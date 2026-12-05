@@ -1,36 +1,56 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Call Center Outsourcing Website (Next.js)
 
-## Getting Started
+SEO-first marketing site for an outsourced call center / BPO offering outbound and inbound calling, lead generation, lead qualification, appointment setting, live transfers, pay-per-call, answering services, customer service, retention, upsell, data annotation and AI contact-center technology.
 
-First, run the development server:
+- **~70 static pages**: 16 services · 5 AI/technology · 29 industries · 3 delivery locations · pricing · how it works · compliance · about · contact · 6 pillar blog guides · legal
+- **SEO**: per-page titles/descriptions/canonicals, keyword-mapped H1s, FAQ blocks, JSON-LD (Organization, WebSite, Service, BreadcrumbList, FAQPage, BlogPosting, ItemList), XML sitemap, robots.txt, `llms.txt`, per-page Open Graph images
+- **Stack**: Next.js 16 (App Router, Cache Components, fully pre-rendered), React 19, Tailwind CSS v4, TypeScript, lucide-react, marked
+
+See [`docs/SEO-COMPETITOR-RESEARCH.md`](docs/SEO-COMPETITOR-RESEARCH.md) for the competitor and keyword research behind the site structure.
+
+## Quick start
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+npm install
+npm run dev     # http://localhost:3000
+npm run build   # production build
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Rebranding and configuration
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+| What | Where |
+|---|---|
+| Brand name, description, phone, email, social links, trust points | `src/lib/site.ts` |
+| Colors and typography | `src/app/globals.css` (`--color-brand-*`) |
+| Logo | `src/components/logo.tsx` and `src/app/icon.svg` |
+| Service, technology, industry, location and blog content | `src/data/*.ts` |
+| Pricing page content | `src/app/pricing/page.tsx` |
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Page copy is written in a brand-neutral "we" voice, so a rename only needs `site.ts`.
 
-## Learn More
+## Environment variables
 
-To learn more about Next.js, take a look at the following resources:
+| Variable | Purpose |
+|---|---|
+| `NEXT_PUBLIC_SITE_URL` | Canonical site URL, e.g. `https://www.example.com`. Falls back to the Vercel production URL. |
+| `CONTACT_WEBHOOK_URL` | Optional. The contact form POSTs each lead as JSON here (Zapier, Make, Slack, CRM). |
+| `RESEND_API_KEY`, `CONTACT_TO_EMAIL`, `CONTACT_FROM_EMAIL` | Optional. Email each lead via Resend. |
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+Without either delivery option, leads are written to the server logs (Vercel → Logs).
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## Deploy to Vercel
 
-## Deploy on Vercel
+1. Go to https://vercel.com/new and import this GitHub repository (framework preset: Next.js, no build settings needed).
+2. Add the environment variables above (at minimum `NEXT_PUBLIC_SITE_URL` once you have a domain).
+3. Add your custom domain under Project → Settings → Domains.
+4. Submit `https://your-domain/sitemap.xml` in Google Search Console and Bing Webmaster Tools.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## Before going live: content to verify
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+The copy avoids fabricated stats, testimonials and certifications, but please confirm these business claims are true for you:
+
+- Trust points in `src/lib/site.ts` (TCPA-aware workflows, onshore/nearshore/offshore teams, pilot programs).
+- Compliance and security practices on `/compliance` (DNC scrubbing, recording, encryption, background screening, HIPAA-aligned and PCI-aware handling).
+- Delivery locations and typical rate ranges on `/locations/*` and `/pricing`.
+- Response-time promise on the contact form ("within one business day").
+- Have counsel review the Privacy Policy, Terms and the regulatory statements in industry pages.

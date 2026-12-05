@@ -1,26 +1,152 @@
 @import "tailwindcss";
 
+@theme {
+  --font-sans: var(--font-geist-sans), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-geist-mono), ui-monospace, monospace;
+
+  --color-brand-50: #eef4ff;
+  --color-brand-100: #dae6ff;
+  --color-brand-200: #bdd3ff;
+  --color-brand-300: #90b6ff;
+  --color-brand-400: #5c8dff;
+  --color-brand-500: #3a66fb;
+  --color-brand-600: #2447f0;
+  --color-brand-700: #1c35dc;
+  --color-brand-800: #1d2eb2;
+  --color-brand-900: #1e2d8c;
+  --color-brand-950: #171e55;
+
+  --color-ink: #0b1020;
+  --color-ink-soft: #141a33;
+}
+
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  color-scheme: light;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html {
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  @apply bg-white text-slate-700 antialiased;
+  font-feature-settings: "ss01", "cv11";
+}
+
+h1,
+h2,
+h3,
+h4 {
+  @apply text-ink tracking-tight;
+  text-wrap: balance;
+}
+
+p {
+  text-wrap: pretty;
+}
+
+::selection {
+  @apply bg-brand-100 text-brand-900;
+}
+
+:focus-visible {
+  @apply outline-2 outline-offset-2 outline-brand-500;
+}
+
+/* Subtle grid backdrop used in hero sections */
+.bg-grid {
+  background-image:
+    linear-gradient(to right, rgb(15 23 42 / 0.05) 1px, transparent 1px),
+    linear-gradient(to bottom, rgb(15 23 42 / 0.05) 1px, transparent 1px);
+  background-size: 44px 44px;
+  mask-image: radial-gradient(ellipse 80% 70% at 50% 0%, #000 40%, transparent 100%);
+}
+
+.bg-grid-dark {
+  background-image:
+    linear-gradient(to right, rgb(255 255 255 / 0.06) 1px, transparent 1px),
+    linear-gradient(to bottom, rgb(255 255 255 / 0.06) 1px, transparent 1px);
+  background-size: 44px 44px;
+  mask-image: radial-gradient(ellipse 70% 70% at 50% 30%, #000 30%, transparent 100%);
+}
+
+/* Long-form article typography (blog posts) */
+.prose-article {
+  @apply text-[17px] leading-8 text-slate-700;
+}
+.prose-article > * + * {
+  @apply mt-5;
+}
+.prose-article h2 {
+  @apply mt-12 scroll-mt-28 text-2xl font-semibold md:text-[28px];
+}
+.prose-article h3 {
+  @apply mt-8 scroll-mt-28 text-xl font-semibold;
+}
+.prose-article a {
+  @apply font-medium text-brand-700 underline decoration-brand-300 underline-offset-4 hover:decoration-brand-600;
+}
+.prose-article strong {
+  @apply font-semibold text-ink;
+}
+.prose-article ul {
+  @apply list-disc space-y-2 pl-6 marker:text-brand-500;
+}
+.prose-article ol {
+  @apply list-decimal space-y-2 pl-6 marker:font-semibold marker:text-brand-600;
+}
+.prose-article blockquote {
+  @apply rounded-r-xl border-l-4 border-brand-500 bg-brand-50/60 px-5 py-4 text-slate-800;
+}
+.prose-article table {
+  @apply w-full border-collapse overflow-hidden rounded-xl text-left text-[15px] leading-6;
+}
+.prose-article .table-wrap {
+  @apply overflow-x-auto rounded-xl border border-slate-200;
+}
+.prose-article thead th {
+  @apply bg-slate-50 px-4 py-3 font-semibold text-ink;
+}
+.prose-article td {
+  @apply border-t border-slate-200 px-4 py-3 align-top;
+}
+.prose-article hr {
+  @apply my-10 border-slate-200;
+}
+.prose-article code {
+  @apply rounded bg-slate-100 px-1.5 py-0.5 text-[0.9em];
+}
+
+/* FAQ disclosure marker */
+details > summary {
+  list-style: none;
+}
+details > summary::-webkit-details-marker {
+  display: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+@keyframes pulse-dot {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.35;
+  }
+}
+.animate-pulse-dot {
+  animation: pulse-dot 1.6s ease-in-out infinite;
 }

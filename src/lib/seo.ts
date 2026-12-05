@@ -1,0 +1,183 @@
+import type { Metadata } from "next";
+import { absoluteUrl, site } from "./site";
+import type { FAQ } from "./types";
+
+/**
+ * Builds page metadata with a canonical URL and Open Graph / Twitter tags.
+ * Open Graph images are intentionally not set here so file-based
+ * `opengraph-image.tsx` files (root or per-segment) are used.
+ */
+export function buildMetadata({
+  title,
+  description,
+  path,
+  type = "website",
+  absoluteTitle,
+  publishedTime,
+  keywords,
+}: {
+  title: string;
+  description: string;
+  path: string;
+  type?: "website" | "article";
+  /** Use the title as-is, without the "| Brand" template. */
+  absoluteTitle?: boolean;
+  publishedTime?: string;
+  keywords?: string[];
+}): Metadata {
+  const url = absoluteUrl(path);
+  const fullTitle = absoluteTitle ? title : `${title} | ${site.name}`;
+  return {
+    title: absoluteTitle ? { absolute: title } : title,
+    description,
+    keywords,
+    alternates: { canonical: url },
+    openGraph: {
+      type,
+      url,
+      title: fullTitle,
+      description,
+      siteName: site.name,
+      locale: "en_US",
+      ...(publishedTime ? { publishedTime } : {}),
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: fullTitle,
+      description,
+    },
+  };
+}
+
+// ---------- JSON-LD builders (schema.org) ----------
+
+export const orgId = () => `${site.url}/#organization`;
+
+export function organizationSchema() {
+  return {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "@id": orgId(),
+    name: site.name,
+    legalName: site.legalName,
+    url: site.url,
+    logo: absoluteUrl("/icon.svg"),
+    description: site.description,
+    ...(site.email ? { email: site.email } : {}),
+    ...(site.phone ? { telephone: site.phone } : {}),
+    ...(site.social.length ? { sameAs: site.social } : {}),
+    contactPoint: {
+      "@type": "ContactPoint",
+      contactType: "sales",
+      url: absoluteUrl("/contact"),
+      availableLanguage: ["English", "Spanish"],
+      ...(site.phone ? { telephone: site.phone } : {}),
+    },
+  };
+}
+
+export function websiteSchema() {
+  return {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "@id": `${site.url}/#website`,
+    url: site.url,
+    name: site.name,
+    description: site.description,
+    publisher: { "@id": orgId() },
+    inLanguage: "en-US",
+  };
+}
+
+export function breadcrumbSchema(items: { name: string; path: string }[]) {
+  return {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    itemListElement: items.map((item, i) => ({
+      "@type": "ListItem",
+      position: i + 1,
+      name: item.name,
+      item: absoluteUrl(item.path),
+    })),
+  };
+}
+
+export function faqSchema(faqs: FAQ[]) {
+  return {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    mainEntity: faqs.map((f) => ({
+      "@type": "Question",
+      name: f.q,
+      acceptedAnswer: { "@type": "Answer", text: f.a },
+    })),
+  };
+}
+
+export function serviceSchema({
+  name,
+  description,
+  path,
+  serviceType,
+  audience,
+}: {
+  name: string;
+  description: string;
+  path: string;
+  serviceType: string;
+  audience?: string;
+}) {
+  return {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "@id": `${absoluteUrl(path)}#service`,
+    name,
+    description,
+    serviceType,
+    url: absoluteUrl(path),
+    provider: { "@id": orgId() },
+    areaServed: { "@type": "Country", name: "United States" },
+    ...(audience ? { audience: { "@type": "BusinessAudience", audienceType: audience } } : {}),
+  };
+}
+
+export function articleSchema({
+  title,
+  description,
+  path,
+  date,
+}: {
+  title: string;
+  description: string;
+  path: string;
+  date: string;
+}) {
+  return {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    headline: title,
+    description,
+    datePublished: date,
+    dateModified: date,
+    mainEntityOfPage: absoluteUrl(path),
+    url: absoluteUrl(path),
+    image: absoluteUrl(`${path}/opengraph-image`),
+    author: { "@type": "Organization", name: `${site.name} Editorial Team`, url: site.url },
+    publisher: { "@id": orgId() },
+    inLanguage: "en-US",
+  };
+}
+
+export function itemListSchema(items: { name: string; path: string }[], name: string) {
+  return {
+    "@context": "https://schema.org",
+    "@type": "ItemList",
+    name,
+    itemListElement: items.map((item, i) => ({
+      "@type": "ListItem",
+      position: i + 1,
+      name: item.name,
+      url: absoluteUrl(item.path),
+    })),
+  };
+}

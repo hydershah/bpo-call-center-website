@@ -1,0 +1,1756 @@
+import type { Offering } from "@/lib/types";
+
+export const services: Offering[] = [
+  {
+    slug: "outbound-call-center",
+    name: "Outbound Call Center",
+    category: "sales",
+    icon: "phone-outgoing",
+    shortDescription:
+      "Trained outbound agents who run compliant calling campaigns for sales, lead follow-up, renewals and surveys, with transparent reporting on every dial.",
+    metaTitle: "Outbound Call Center Services, Fully Managed",
+    metaDescription:
+      "Outbound call center services with trained agents, DNC scrubbing and TCPA-aware scripts. Onshore, nearshore or offshore teams with a custom campaign plan.",
+    primaryKeyword: "outbound call center services",
+    secondaryKeywords: [
+      "outbound calling services",
+      "outsourced outbound call center",
+      "outbound sales calls",
+      "outbound telemarketing",
+    ],
+    h1: "Outbound Call Center Services Built Around Your Pipeline",
+    heroSubtitle:
+      "Dedicated or shared outbound agents who call your leads, customers and prospect lists with compliant scripts, clean data and daily reporting.",
+    intro: [
+      "Outbound call center services are outsourced teams that place calls on your behalf to prospects, leads or existing customers. Agents work from your scripts and CRM to sell, qualify, book appointments, renew policies or gather feedback, while the provider manages hiring, training, dialer technology, quality assurance and compliance.",
+      "We run every outsourced outbound call center program around a specific outcome, such as sales closed, appointments kept or accounts reactivated, rather than raw dial volume. Lists are scrubbed against the National DNC Registry and your internal do-not-call list before any number is loaded, and dialer pacing is set to keep abandoned calls within Telemarketing Sales Rule limits.",
+      "You choose the delivery model that fits your margins and buyer: onshore U.S. agents for regulated or high-ticket offers, nearshore bilingual teams in Latin America, or offshore teams in the Philippines for high-volume outbound telemarketing and outbound calling services. Pricing can be per agent hour, per result, or a hybrid of both.",
+    ],
+    benefits: [
+      {
+        title: "Outcome-based campaign design",
+        text: "Scripts, list segments and dial strategy are planned backward from the result you pay for, whether that is a closed sale, a kept appointment or a renewed policy.",
+      },
+      {
+        title: "Compliance built into the dialer",
+        text: "DNC scrubbing, calling-hour windows by time zone, consent tracking and call recording are configured before launch, not patched in afterward.",
+      },
+      {
+        title: "Faster ramp than hiring in-house",
+        text: "We recruit, train and certify agents on your offer, so you avoid months of hiring, seat buildout and dialer contracts.",
+      },
+      {
+        title: "Number reputation management",
+        text: "We rotate and monitor caller IDs, register numbers with carrier analytics where available and watch for spam labels that suppress answer rates on outbound sales calls.",
+      },
+      {
+        title: "Clear, daily visibility",
+        text: "Dashboards show dials, contacts, conversions and cost per outcome by list, agent and hour, so you can see what is working and what is not.",
+      },
+    ],
+    included: [
+      "Dedicated campaign manager and team lead",
+      "Agent recruiting, product training and certification on your offer",
+      "Predictive, progressive or preview dialing matched to list type",
+      "List hygiene: DNC scrubbing, known-litigator screening and reassigned-number checks",
+      "Script development with objection-handling playbooks",
+      "Call recording and QA scoring on a sample of every agent's calls",
+      "CRM integration and disposition mapping",
+      "Daily and weekly performance reports",
+    ],
+    process: [
+      {
+        title: "Discovery and targeting",
+        text: "We review your offer, ideal customer, past call data and list sources, then agree on the outcome metric and target cost per result.",
+      },
+      {
+        title: "Build and compliance setup",
+        text: "We write scripts, configure the dialer and CRM integration, scrub lists and set calling windows, caller ID strategy and recording rules.",
+      },
+      {
+        title: "Pilot launch",
+        text: "A small team runs a two to four week pilot so we can test scripts, list segments and calling times against real conversion data.",
+      },
+      {
+        title: "Scale and optimize",
+        text: "Winning segments get more agent hours, underperforming lists are cut, and scripts are refined weekly from call recordings and QA findings.",
+      },
+    ],
+    metrics: [
+      "Contact rate (right-party contacts per dial)",
+      "Conversion rate per contact",
+      "Cost per sale or cost per appointment",
+      "Calls per agent hour",
+      "Abandoned call rate",
+      "QA and compliance score",
+    ],
+    relatedIndustries: ["medicare", "final-expense", "solar", "home-warranty", "b2b-technology", "nonprofit"],
+    relatedServices: ["telesales", "cold-calling", "appointment-setting"],
+    faqs: [
+      {
+        q: "What do outbound call center services include?",
+        a: "Most outbound call center services include agent recruiting and training, script development, dialer technology, list scrubbing, call recording, quality assurance and reporting. Our programs also include a dedicated campaign manager, CRM integration and weekly optimization reviews. You supply the offer, target audience and any lead data; we handle staffing, technology and day-to-day management of the calling floor.",
+      },
+      {
+        q: "How much does an outbound call center cost?",
+        a: "Pricing depends on location, campaign complexity and pricing model. Typical market rates run roughly $25 to $45 per agent hour for onshore U.S. agents, $8 to $18 nearshore and $6 to $14 offshore in the Philippines. Many programs also use per-appointment or per-sale pricing, or a hybrid with a lower hourly rate plus a performance bonus.",
+      },
+      {
+        q: "Is outbound calling legal under the TCPA?",
+        a: "Yes, when it follows the rules. The TCPA, the Telemarketing Sales Rule and state mini-TCPA laws govern consent, calling hours, caller ID and do-not-call compliance. Marketing calls to cell phones using autodialers or prerecorded messages generally require prior express written consent. We scrub lists, honor opt-outs and record calls, but you should confirm your obligations with your own counsel.",
+      },
+      {
+        q: "What is the difference between predictive and preview dialing?",
+        a: "A predictive dialer calls several numbers per available agent and connects only answered calls, which maximizes talk time on large consumer lists. Preview dialing shows the agent the record first and lets them decide when to dial, which suits complex B2B accounts and warm follow-up. Progressive dialing sits in between, automatically dialing one number per available agent.",
+      },
+      {
+        q: "How quickly can an outbound campaign launch?",
+        a: "A typical outbound campaign launches in two to four weeks, depending on script complexity, licensing needs and integration work. Simple lead follow-up programs can move faster, while insurance or financial campaigns take longer because agents may need state licensing or carrier certification. We run a short pilot first so scaling decisions are based on real results.",
+      },
+    ],
+  },
+  {
+    slug: "lead-generation",
+    name: "Lead Generation",
+    category: "sales",
+    icon: "target",
+    shortDescription:
+      "Phone-verified, exclusive leads generated by trained agents and multi-channel campaigns, filtered to your criteria and delivered in real time to your CRM.",
+    metaTitle: "Lead Generation Services With Verified Leads",
+    metaDescription:
+      "Lead generation services that deliver exclusive, phone-verified leads to your CRM in real time. Consent captured, criteria filtered, priced per lead or hour.",
+    primaryKeyword: "lead generation services",
+    secondaryKeywords: [
+      "outsourced lead generation",
+      "phone lead generation",
+      "b2b lead generation",
+      "exclusive leads",
+      "lead generation company",
+    ],
+    h1: "Lead Generation Services That Deliver Exclusive, Verified Leads",
+    heroSubtitle:
+      "We combine outbound calling, inbound response and consent-based data to deliver leads that match your filters, belong only to you and arrive while intent is fresh.",
+    intro: [
+      "Lead generation services find and engage potential buyers, capture their contact details and consent, and hand them to your sales team as sales-ready opportunities. A phone-based lead generation partner adds a live conversation to that process, confirming identity, interest and basic eligibility before a lead ever reaches your CRM.",
+      "Shared leads from aggregators are often sold to several buyers at once, which turns every lead into a race. When you evaluate a lead generation company, ask who else receives the same record. Our outsourced lead generation programs focus on exclusive leads: each record is generated for your campaign, filtered against your criteria and never resold. Leads post to your CRM in real time with the consent language and source recorded.",
+      "We generate leads through outbound calling to opted-in data, inbound response lines for your ads, web form follow-up and B2B lead generation prospecting. Because the same agents can qualify and transfer, many clients start with phone lead generation and add appointment setting or live transfers once the volume is proven.",
+    ],
+    benefits: [
+      {
+        title: "Exclusive by default",
+        text: "Leads generated for your campaign go to you only, so your reps are not racing three competitors who bought the same record.",
+      },
+      {
+        title: "Human verification",
+        text: "An agent confirms name, phone, interest and key qualifiers on every lead, which filters out bad numbers, bots and accidental form fills.",
+      },
+      {
+        title: "Consent you can document",
+        text: "We capture and store consent language, timestamps and source details with each record to support your TCPA and state-law obligations.",
+      },
+      {
+        title: "Real-time delivery",
+        text: "Leads post to your CRM or lead distribution system within seconds of the call, while the prospect still remembers the conversation.",
+      },
+      {
+        title: "Flexible pricing",
+        text: "Pay per qualified lead, per agent hour or a hybrid, with return policies defined up front for leads that miss agreed criteria.",
+      },
+    ],
+    included: [
+      "Lead criteria definition and filter configuration",
+      "Outbound calling to opted-in and first-party data",
+      "Inbound response lines for paid media and direct mail",
+      "Verification calls on web form leads",
+      "Real-time CRM posting via API, webhook or email",
+      "Consent capture with recordings and timestamped records",
+      "Duplicate suppression and lead return management",
+      "Source-level reporting on volume, quality and cost",
+    ],
+    process: [
+      {
+        title: "Define the ideal lead",
+        text: "We document exactly what counts as a billable lead: geography, demographics, product fit, intent signals and any disqualifiers.",
+      },
+      {
+        title: "Build sources and scripts",
+        text: "We select data and media sources, write the verification script and connect posting to your CRM with field mapping and duplicate checks.",
+      },
+      {
+        title: "Generate and verify",
+        text: "Agents engage prospects, confirm qualifiers and capture consent, while QA reviews recordings to keep lead quality consistent.",
+      },
+      {
+        title: "Measure downstream results",
+        text: "We track contact, quote and close rates by source using your feedback, so budget moves toward the leads that actually turn into revenue.",
+      },
+    ],
+    metrics: [
+      "Leads delivered per day and per source",
+      "Cost per qualified lead",
+      "Lead acceptance and return rate",
+      "Contact rate on delivered leads",
+      "Lead-to-sale conversion rate",
+      "Duplicate and invalid lead rate",
+    ],
+    relatedIndustries: ["solar", "roofing", "auto-insurance", "mortgage", "legal", "education"],
+    relatedServices: ["lead-qualification", "live-transfers", "appointment-setting"],
+    faqs: [
+      {
+        q: "What is the difference between exclusive and shared leads?",
+        a: "An exclusive lead is sold to one buyer only, so you are the only company calling that prospect. A shared lead is sold to several buyers, usually at a lower price, which means faster competition and lower contact rates. Exclusive leads cost more per record but often produce a better cost per sale because your team is not competing on the first call.",
+      },
+      {
+        q: "How much do lead generation services cost?",
+        a: "Cost depends on industry, lead criteria, volume and exclusivity. Highly regulated or high-value verticals such as Medicare, mortgage or legal generally cost more per lead than home services or retail. Pricing is usually per qualified lead, per agent hour or a hybrid. We quote after reviewing your criteria, target geography and expected volume so the price reflects real difficulty.",
+      },
+      {
+        q: "Are phone-generated leads TCPA compliant?",
+        a: "They can be, when consent and calling practices are handled correctly. We call only data with documented consent or an established business relationship where applicable, scrub against the National DNC Registry and state lists, follow calling-hour rules, and record the consent language each prospect agrees to. Obligations also rest with you as the seller, so have your counsel review the consent language.",
+      },
+      {
+        q: "What happens if a lead does not meet our criteria?",
+        a: "Every program has a written return policy agreed before launch. If a delivered lead fails an agreed criterion, such as a wrong number, out-of-area address or duplicate, you flag it within the return window and it is credited or replaced. We review return reasons weekly because patterns usually point to a script, source or filter that needs fixing.",
+      },
+      {
+        q: "Can you generate B2B leads as well as consumer leads?",
+        a: "Yes. B2B lead generation uses different data, scripts and qualifiers than consumer programs. Agents research accounts, reach decision makers or gatekeepers, and confirm company size, role, current solution and buying timeline. B2B leads are typically delivered as qualified contacts or booked meetings rather than real-time consumer posts, and pricing is more often per meeting or per agent hour.",
+      },
+    ],
+  },
+  {
+    slug: "lead-qualification",
+    name: "Lead Qualification",
+    category: "sales",
+    icon: "filter",
+    shortDescription:
+      "Agents call your inbound and purchased leads quickly, confirm fit against your criteria and pass only sales-ready prospects to your closers.",
+    metaTitle: "Lead Qualification Services for Sales Teams",
+    metaDescription:
+      "Lead qualification services that call every lead fast, confirm need, budget and timing, and route sales-ready prospects to your closers. Stop wasting rep time.",
+    primaryKeyword: "lead qualification services",
+    secondaryKeywords: [
+      "lead qualification process",
+      "outsourced lead qualification",
+      "BANT qualification",
+      "sales qualified leads",
+      "lead scoring",
+    ],
+    h1: "Lead Qualification Services That Protect Your Closers' Time",
+    heroSubtitle:
+      "Our agents work your raw lead flow, separate real buyers from tire kickers, and send your sales team only the conversations worth having.",
+    intro: [
+      "Lead qualification services screen raw leads by phone to confirm that each prospect matches your buying criteria before a salesperson spends time on them. Agents verify contact details, need, budget, authority and timeline, then route qualified leads to closers, nurture the not-yet-ready, and disqualify the rest with a recorded reason.",
+      "Most sales teams buy or generate more leads than their closers can call quickly, so good prospects go cold while reps chase bad numbers. A dedicated qualification layer fixes that. Our agents call new leads immediately, make repeated attempts on a set cadence, and apply the same lead qualification process every time instead of relying on each rep's judgment.",
+      "We adapt the framework to your sale: BANT qualification for B2B, eligibility and coverage questions for insurance, credit and property details for lending, or roof age and homeownership for home improvement. Sales qualified leads can be warm transferred, booked onto a calendar or posted to your CRM with full notes and a lead score.",
+    ],
+    benefits: [
+      {
+        title: "Speed to lead",
+        text: "New leads are called as soon as they arrive, with a multi-attempt cadence across days and times so fewer prospects slip away uncontacted.",
+      },
+      {
+        title: "Consistent criteria",
+        text: "Every lead is measured against the same written qualification rubric, which makes pipeline forecasts more reliable and disputes with lead vendors easier to settle.",
+      },
+      {
+        title: "Higher closer productivity",
+        text: "Your licensed or senior reps spend their hours on qualified conversations instead of dialing disconnected numbers and unqualified inquiries.",
+      },
+      {
+        title: "Better vendor accountability",
+        text: "Disposition data by source shows which lead vendors deliver real buyers, giving you evidence for returns and budget shifts.",
+      },
+      {
+        title: "Clean CRM data",
+        text: "Agents correct contact details, add notes and set lead status, so marketing and sales work from accurate records.",
+      },
+    ],
+    included: [
+      "Qualification framework and lead scoring rubric design",
+      "Immediate first call on new leads plus a multi-day attempt cadence",
+      "SMS and email touchpoints where consent allows",
+      "Warm transfer, calendar booking or CRM handoff options",
+      "Disposition codes and disqualification reasons for every lead",
+      "Lead source quality reporting",
+      "Nurture list management for not-yet-ready prospects",
+    ],
+    process: [
+      {
+        title: "Map your sales criteria",
+        text: "We interview your top closers and review won and lost deals to turn what they know into a written rubric of must-have and nice-to-have qualifiers.",
+      },
+      {
+        title: "Configure routing",
+        text: "We connect your lead sources and CRM, define dispositions, and decide which qualified leads get transferred live, booked or posted.",
+      },
+      {
+        title: "Qualify at speed",
+        text: "Agents call new leads right away, follow the attempt cadence and score each conversation against the rubric.",
+      },
+      {
+        title: "Close the loop",
+        text: "Closer feedback and sales outcomes feed back into the rubric each week, so qualification gets sharper over time.",
+      },
+    ],
+    metrics: [
+      "Speed to first contact attempt",
+      "Contact rate within the attempt cadence",
+      "Qualification rate by lead source",
+      "Sales acceptance rate of qualified leads",
+      "Qualified-lead-to-close rate",
+      "Cost per sales-qualified lead",
+    ],
+    relatedIndustries: ["mortgage", "solar", "life-insurance", "debt-settlement", "b2b-technology", "education"],
+    relatedServices: ["lead-generation", "live-transfers", "appointment-setting"],
+    faqs: [
+      {
+        q: "What is the lead qualification process?",
+        a: "The lead qualification process confirms whether a lead is a real, reachable prospect who fits what you sell. It typically starts with contact verification, then checks need, budget or eligibility, decision authority and timeline. Qualified leads go to sales, leads that are interested but not ready go into nurture, and disqualified leads are closed out with a documented reason.",
+      },
+      {
+        q: "What is BANT lead qualification?",
+        a: "BANT stands for budget, authority, need and timeline. It is a classic B2B framework for deciding whether a prospect can and will buy soon. Many teams now adapt it, putting need first or adding fit criteria such as company size or current solution. We tailor the questions to your sale rather than applying the acronym rigidly.",
+      },
+      {
+        q: "Why outsource lead qualification instead of letting sales reps do it?",
+        a: "Closers are your most expensive talent, and qualification is high-volume, repetitive work. Outsourced lead qualification lets a dedicated team call every lead quickly and consistently, while your reps spend their time on conversations with real buyers. It also produces cleaner data on which lead sources perform, because every lead gets the same treatment and disposition codes.",
+      },
+      {
+        q: "How fast should new leads be called?",
+        a: "As fast as possible. Inbound and purchased leads lose intent quickly, and prospects who filled out several forms will often speak with whoever calls first. We aim to attempt contact within minutes of a lead arriving during calling hours, then follow a multi-day cadence that varies call times. Calling-hour and consent rules still apply to every attempt.",
+      },
+      {
+        q: "What is the difference between a marketing qualified lead and a sales qualified lead?",
+        a: "A marketing qualified lead has shown interest, such as downloading content or filling out a form, but has not been vetted. A sales qualified lead has been contacted and confirmed to meet your criteria for need, fit and timing. Our agents turn marketing qualified leads into sales qualified leads, or disqualify them, through a live conversation.",
+      },
+    ],
+  },
+  {
+    slug: "appointment-setting",
+    name: "Appointment Setting",
+    category: "sales",
+    icon: "calendar-check",
+    shortDescription:
+      "Trained appointment setters book qualified sales meetings directly on your reps' calendars, with confirmations and reminders that protect show rates.",
+    metaTitle: "Appointment Setting Services, B2B and B2C",
+    metaDescription:
+      "Appointment setting services and B2B appointment setting that book qualified prospects on your calendar, with reminders to cut no-shows. Pay per appointment.",
+    primaryKeyword: "appointment setting services",
+    secondaryKeywords: [
+      "b2b appointment setting",
+      "outsourced appointment setting",
+      "appointment setters",
+      "sales appointment setting",
+      "in-home appointment setting",
+    ],
+    h1: "Appointment Setting Services That Fill Your Calendar With Qualified Meetings",
+    heroSubtitle:
+      "From B2B discovery calls to in-home estimates, our appointment setters qualify, book and confirm meetings so your closers only show up to sell.",
+    intro: [
+      "Appointment setting services are outsourced teams that contact prospects, confirm they are qualified and book a meeting directly on a salesperson's calendar. The service covers outreach, qualification, scheduling, confirmations and reminders, so your sales team receives scheduled conversations with interested buyers instead of a list of leads to chase.",
+      "B2B appointment setting and consumer appointment setting look different on the phone. B2B setters navigate gatekeepers, research accounts and book video discovery calls with decision makers. Consumer setters handle in-home appointment setting for estimates, consultations or showroom visits and must confirm homeownership, the service address and that every decision maker can attend before the slot is locked.",
+      "In both cases, sales appointment setting only creates value if the meeting actually happens. We send calendar invites, confirmation texts or emails where consent allows, and reminder calls before the meeting, then reschedule no-shows quickly. Outsourced appointment setting can be priced per agent hour or per qualified appointment, with clear written criteria for what counts as billable.",
+    ],
+    benefits: [
+      {
+        title: "Calendars, not spreadsheets",
+        text: "Setters book directly into your reps' calendars or scheduling tool with territory and availability rules, so there is no manual handoff.",
+      },
+      {
+        title: "Qualified before booked",
+        text: "Each appointment meets written criteria, such as decision-maker role or homeownership, so closers are not driving to unqualified prospects.",
+      },
+      {
+        title: "Show-rate protection",
+        text: "Confirmation and reminder touchpoints, plus quick rescheduling of no-shows, protect the value of every booked slot.",
+      },
+      {
+        title: "Detailed meeting notes",
+        text: "Reps receive context on pain points, current provider, budget signals and objections raised, so the first meeting starts informed.",
+      },
+      {
+        title: "Predictable pipeline",
+        text: "A steady weekly appointment volume makes it easier to plan rep capacity, territory coverage and revenue forecasts.",
+      },
+    ],
+    included: [
+      "Dedicated appointment setters trained on your offer",
+      "Account and contact research for B2B campaigns",
+      "Calendar integration with territory, time zone and capacity rules",
+      "Written qualification criteria for billable appointments",
+      "Confirmation messages and reminder calls before each meeting",
+      "No-show rescheduling and cancellation recovery",
+      "Pre-meeting notes posted to your CRM",
+      "Weekly reporting on set, held and closed appointments",
+    ],
+    process: [
+      {
+        title: "Define a qualified appointment",
+        text: "We agree on the criteria, meeting type, length and calendar rules that make an appointment billable and useful to your closers.",
+      },
+      {
+        title: "Build lists and messaging",
+        text: "We source or enrich target lists, write talk tracks for each persona and connect your calendar and CRM.",
+      },
+      {
+        title: "Book and confirm",
+        text: "Setters reach prospects, qualify them, book the slot, send confirmations and run reminder calls before each meeting.",
+      },
+      {
+        title: "Optimize toward held meetings",
+        text: "We review show rates and closer feedback weekly, adjusting targeting and qualification so more booked meetings turn into real opportunities.",
+      },
+    ],
+    metrics: [
+      "Appointments set per agent hour",
+      "Show rate (held vs. booked)",
+      "Cost per held appointment",
+      "Appointment-to-opportunity rate",
+      "Reschedule recovery rate",
+      "Close rate on held appointments",
+    ],
+    relatedIndustries: ["b2b-technology", "solar", "roofing", "walk-in-tubs", "cabinet-refacing", "legal"],
+    relatedServices: ["lead-qualification", "cold-calling", "outbound-call-center"],
+    faqs: [
+      {
+        q: "What is B2B appointment setting?",
+        a: "B2B appointment setting is the process of booking sales meetings between your account executives and qualified decision makers at target companies. Setters research accounts, get past gatekeepers, confirm fit and book a discovery or demo call on your calendar. It is common for SaaS, IT services, professional services and any business with a considered, multi-stakeholder sale.",
+      },
+      {
+        q: "How much do appointment setting services cost?",
+        a: "Most providers price appointment setting per agent hour, per qualified appointment or a hybrid. Per-appointment pricing varies widely by industry and difficulty, since a C-level B2B meeting is much harder to book than a home improvement estimate. Hourly pricing follows typical market ranges of roughly $25 to $45 onshore, $8 to $18 nearshore and $6 to $14 offshore.",
+      },
+      {
+        q: "How do you reduce appointment no-shows?",
+        a: "No-shows drop when the prospect is genuinely qualified, understands why the meeting matters and is reminded. We confirm the time and purpose on the call, send a calendar invite or confirmation message where consent allows, and make a reminder call before the meeting. If someone misses, we contact them quickly to reschedule rather than letting the opportunity go cold.",
+      },
+      {
+        q: "What is the difference between appointment setting and lead generation?",
+        a: "Lead generation delivers contact details of interested prospects, and your team still has to reach and qualify them. Appointment setting goes further: the prospect has already been contacted, qualified and committed to a specific meeting time with your rep. Appointments cost more per unit than raw leads, but they remove the follow-up work from your sales team.",
+      },
+      {
+        q: "Can appointment setters book in-home sales appointments?",
+        a: "Yes. For home improvement, solar, roofing and similar offers, setters confirm homeownership, the property address, project scope and whether all decision makers will be present, then book an estimate window that fits the rep's route. Requiring every decision maker at the appointment is a common practice for protecting close rates on in-home sales.",
+      },
+    ],
+  },
+  {
+    slug: "live-transfers",
+    name: "Live Transfers",
+    category: "sales",
+    icon: "phone-forwarded",
+    shortDescription:
+      "Pre-qualified prospects transferred live to your licensed agents or closers, with a warm introduction, verified details and billing tied to call duration.",
+    metaTitle: "Live Transfer Leads, Warm and Verified",
+    metaDescription:
+      "Live transfer leads qualified by our agents and warm transferred to your closers in real time. Verified details, recorded consent and duration-based billing.",
+    primaryKeyword: "live transfer leads",
+    secondaryKeywords: [
+      "warm transfer leads",
+      "live transfer calls",
+      "warm transfers",
+      "cold transfers",
+      "billable call duration",
+      "insurance live transfers",
+    ],
+    h1: "Live Transfer Leads Delivered to Your Closers in Real Time",
+    heroSubtitle:
+      "Our agents qualify prospects on the phone, then connect them to your sales floor with a warm introduction, so your team picks up a buyer who is already engaged.",
+    intro: [
+      "Live transfer leads are prospects who have been contacted and qualified by a calling agent, then connected by phone to your sales team during the same call. Instead of receiving a name to call back, your closer picks up a live, interested prospect whose key details have already been verified.",
+      "There are two transfer styles. In a warm transfer, our agent stays on the line, introduces the prospect, shares what was verified and then drops off. In a cold transfer, the call is routed straight into your queue without an introduction. Warm transfer leads cost more than cold transfers, but they give your closer context and give the prospect a smoother handoff.",
+      "Live transfer calls are usually billed on billable call duration: a transfer counts once the connected call passes a threshold agreed per campaign. We verify each transfer with call recordings and dialer logs so both sides can audit what was billed, and we only transfer when your queue has an agent available to answer.",
+    ],
+    benefits: [
+      {
+        title: "Closers only talk to engaged prospects",
+        text: "Your licensed agents skip dialing, voicemail and gatekeepers and spend their time presenting and closing.",
+      },
+      {
+        title: "Context before hello",
+        text: "With warm transfers, our agent introduces the prospect and summarizes verified details, so your closer does not repeat basic questions.",
+      },
+      {
+        title: "Transfer verification",
+        text: "Every transfer is logged with a recording, timestamp and connected duration, giving you an auditable record for billing and quality.",
+      },
+      {
+        title: "Capacity-aware routing",
+        text: "We monitor your queue or agent availability and pause transfers when nobody can pick up, which prevents dropped calls and wasted prospects.",
+      },
+      {
+        title: "Compliance-minded scripting",
+        text: "Scripts include consent capture and required disclosures, and insurance live transfers for Medicare follow CMS TPMO rules such as the required disclaimer and call recording.",
+      },
+    ],
+    included: [
+      "Qualification script built around your eligibility rules",
+      "Warm or cold transfer configuration per campaign",
+      "Real-time queue or agent availability checks before each transfer",
+      "Call recordings of both the qualification and the transfer",
+      "Billable duration tracking and transfer verification logs",
+      "Consent capture and disclosure language in every script",
+      "Hours-of-operation and concurrency caps matched to your floor",
+      "Daily transfer reports with disposition and duration data",
+    ],
+    process: [
+      {
+        title: "Set buyer rules",
+        text: "We agree on qualifiers, states or ZIP codes, hours, daily caps, concurrency limits and the billable call duration threshold.",
+      },
+      {
+        title: "Connect your floor",
+        text: "We set up the transfer number or SIP routing, test ring groups and confirm how your agents receive the warm introduction.",
+      },
+      {
+        title: "Qualify and transfer",
+        text: "Our agents verify each prospect, read required disclosures and transfer only when a closer is available to answer.",
+      },
+      {
+        title: "Verify and reconcile",
+        text: "Transfers are reconciled daily against recordings and call logs, and short or disputed calls are reviewed together before billing.",
+      },
+    ],
+    metrics: [
+      "Transfers delivered per hour and per day",
+      "Billable transfer rate (calls passing the duration threshold)",
+      "Average connected call duration",
+      "Transfer-to-sale or transfer-to-application rate",
+      "Cost per billable transfer",
+      "Dropped or unanswered transfer rate",
+    ],
+    relatedIndustries: ["medicare", "final-expense", "auto-insurance", "aca-health-insurance", "debt-settlement", "solar"],
+    relatedServices: ["pay-per-call", "lead-qualification", "lead-generation"],
+    faqs: [
+      {
+        q: "What is a warm transfer vs. a cold transfer?",
+        a: "In a warm transfer, the qualifying agent stays on the line, introduces the prospect to your closer and shares the verified details before leaving the call. In a cold transfer, the prospect is routed directly into your queue with no introduction. Warm transfers usually cost more but tend to reduce early hang-ups and repeated questions.",
+      },
+      {
+        q: "How are live transfer leads billed?",
+        a: "Most live transfer programs bill per transfer that reaches a minimum connected duration, called the billable call duration. Calls that disconnect before the threshold are not billed. The threshold, price, hours, caps and return rules are set in writing before launch, and each transfer is backed by a recording and call log so either side can verify it.",
+      },
+      {
+        q: "What is a good billable call duration for live transfers?",
+        a: "It depends on the vertical and how long your agents need to confirm a real conversation. Many programs set thresholds between 60 and 120 seconds, with longer thresholds for complex products such as Medicare or debt relief. The right number is long enough to filter out hang-ups and wrong numbers, but short enough to be fair to the qualifying agent.",
+      },
+      {
+        q: "Are live transfer leads exclusive?",
+        a: "Our live transfers are exclusive: each prospect is connected to one buyer on one call. That is different from some lead marketplaces that ping several buyers or resell the same consumer later. Exclusive transfers cost more than shared data, but your closer is the only company speaking with that prospect at that moment.",
+      },
+      {
+        q: "Which industries use live transfer leads the most?",
+        a: "Live transfers are most common in insurance, including Medicare, final expense, ACA and auto, and in financial products such as debt settlement, tax resolution and mortgage. Home services like solar also use them. These industries share a phone-based sale, licensed or specialized closers, and a high value per customer that justifies paying for a qualified live conversation.",
+      },
+    ],
+  },
+  {
+    slug: "pay-per-call",
+    name: "Pay-Per-Call",
+    category: "sales",
+    icon: "badge-dollar",
+    shortDescription:
+      "Performance-based inbound call campaigns where you pay only for qualified calls that meet your duration, geography and hours rules, tracked end to end.",
+    metaTitle: "Pay Per Call Leads and Inbound Call Campaigns",
+    metaDescription:
+      "Pay per call campaigns that send qualified inbound calls to your sales floor, with billable duration rules, call tracking and caps you control. Start small.",
+    primaryKeyword: "pay per call",
+    secondaryKeywords: [
+      "pay per call leads",
+      "pay per call campaigns",
+      "call tracking",
+      "inbound calls",
+      "call buyers",
+      "pay per call publishers",
+    ],
+    h1: "Pay Per Call Leads: Qualified Inbound Calls, Billed on Results",
+    heroSubtitle:
+      "We generate and route inbound calls from consumers who are ready to talk, and you pay only for calls that meet the rules you set.",
+    intro: [
+      "Pay per call is a performance marketing model in which a business pays for each qualified inbound phone call rather than for clicks, impressions or form leads. A call qualifies when it meets agreed rules, typically a minimum call duration, an approved geography, hours of operation and a non-duplicate caller.",
+      "The model has two sides. Call buyers are the businesses that answer and pay for calls, such as insurance agencies, law firms or home service companies. Pay per call publishers are the marketers that generate calls through search, social, TV, direct mail or call centers. Call tracking software sits between them, assigning numbers, routing calls in real time and recording whether each call converted.",
+      "For buyers, we run pay per call campaigns that generate pay per call leads through compliant media and live agent screening, then route callers to your floor. Publishers can also send traffic to our agents for qualification before transfer. Every call carries tracking data on source, duration and caller ID, so billing questions are settled by data instead of debate.",
+    ],
+    benefits: [
+      {
+        title: "Pay for conversations, not clicks",
+        text: "Your budget goes toward callers who stayed on the line past the billable threshold, not ad impressions or form fills that never answer.",
+      },
+      {
+        title: "Rules you control",
+        text: "Set billable duration, states, hours, daily and hourly caps, concurrency limits and duplicate windows for each campaign.",
+      },
+      {
+        title: "Full call tracking",
+        text: "Each call is logged with source, tracking number, caller ID, duration and recording, so you can audit quality and attribution.",
+      },
+      {
+        title: "Pre-call filtering",
+        text: "IVR prompts or live agent screening weed out wrong numbers, existing customers and unqualified callers before they reach your floor.",
+      },
+      {
+        title: "Fast feedback loops",
+        text: "Conversion data posted back from your CRM shows which sources produce sales, so traffic shifts toward the calls that pay off.",
+      },
+    ],
+    included: [
+      "Campaign setup with billable duration and buffer rules",
+      "Dedicated tracking numbers per source and campaign",
+      "IVR or live agent pre-qualification",
+      "Real-time routing with caps, hours and concurrency controls",
+      "Call recording and searchable call logs",
+      "Duplicate caller filtering within an agreed window",
+      "Conversion postback from your CRM for optimization",
+      "Daily billing reconciliation and dispute review",
+    ],
+    process: [
+      {
+        title: "Define the billable call",
+        text: "We set the call duration threshold, approved states, hours, caps, duplicate window and any must-ask qualifiers for your vertical.",
+      },
+      {
+        title: "Set up tracking and routing",
+        text: "We provision tracking numbers, connect routing to your sales floor or ring group, and test recordings, IVR paths and failover.",
+      },
+      {
+        title: "Launch traffic",
+        text: "Calls start on a capped test budget from vetted sources, and we review recordings for quality, compliance and caller intent.",
+      },
+      {
+        title: "Scale what converts",
+        text: "Using your conversion postbacks, we raise caps on sources that produce sales and pause sources that only produce billable minutes.",
+      },
+    ],
+    metrics: [
+      "Billable call rate",
+      "Average call duration",
+      "Cost per billable call",
+      "Call-to-sale conversion rate",
+      "Duplicate and invalid call rate",
+      "Revenue per call by source",
+    ],
+    relatedIndustries: ["medicare", "final-expense", "auto-insurance", "legal", "home-services", "tax-resolution"],
+    relatedServices: ["live-transfers", "inbound-call-center", "lead-generation"],
+    faqs: [
+      {
+        q: "How does pay per call work?",
+        a: "A publisher generates inbound calls through ads, content or outbound qualification and sends them to a tracking number. Call tracking software routes each call to a buyer based on rules such as location, time and capacity. If the call meets the billable criteria, usually a minimum duration, the buyer pays the agreed rate. Calls that fall short are not billed.",
+      },
+      {
+        q: "What is a call duration threshold in pay per call?",
+        a: "The call duration threshold, also called the buffer, is the minimum length a call must reach before it becomes billable. Thresholds commonly range from about 60 to 120 seconds and can be longer for complex products. The timer is typically measured from the moment the buyer's line connects. A well-chosen threshold filters out misdials and hang-ups without penalizing quick sales.",
+      },
+      {
+        q: "Are pay per call leads better than web leads?",
+        a: "They serve different needs. Pay per call leads arrive as live conversations with consumers who chose to call, which often means higher intent and faster sales cycles. Web leads are cheaper per unit and easier to scale, but they must be contacted, and many never answer. Businesses with phone-based sales teams often use both, weighted by cost per sale.",
+      },
+      {
+        q: "What industries use pay per call the most?",
+        a: "Pay per call is most established in insurance, legal services, home services, financial services and travel. These industries sell high-value products over the phone and benefit from talking with consumers at the moment of need, such as after an accident, a home emergency or an insurance renewal notice. Any business with a sales or intake team can buy calls.",
+      },
+      {
+        q: "What is the difference between a pay per call buyer and publisher?",
+        a: "A buyer is the business that answers and pays for calls, such as an insurance agency or law firm. A publisher is the marketer that generates calls through media, content or a call center. Networks and platforms often sit in between, managing tracking, routing and payouts. We work with buyers directly and can also qualify publisher traffic before transfer.",
+      },
+      {
+        q: "Is pay per call TCPA compliant?",
+        a: "Inbound calls initiated by the consumer generally carry lower TCPA risk than outbound dialing, but compliance still matters. Ads must be truthful, any outbound component needs proper consent, and regulated verticals carry their own rules, such as CMS TPMO requirements for Medicare. We review traffic sources and record calls, and buyers should confirm requirements with their own counsel.",
+      },
+    ],
+  },
+  {
+    slug: "telesales",
+    name: "Telesales & Telemarketing",
+    category: "sales",
+    icon: "megaphone",
+    shortDescription:
+      "Outsourced telesales teams that sell, renew and upgrade over the phone, with compliant scripts, verification recordings and payment handling built in.",
+    metaTitle: "Telemarketing Services and Telesales Outsourcing",
+    metaDescription:
+      "Telemarketing services and outsourced telemarketing teams that close sales by phone, with TSR-aware scripts, sale verification and PCI DSS-aligned payments.",
+    primaryKeyword: "telemarketing services",
+    secondaryKeywords: [
+      "outsourced telemarketing",
+      "telesales outsourcing",
+      "telemarketing company",
+      "outbound telesales",
+      "inbound telesales",
+    ],
+    h1: "Telemarketing Services and Telesales Outsourcing That Close on the Call",
+    heroSubtitle:
+      "Our telesales agents sell your product start to finish over the phone, from pitch and objection handling to verification, payment and order entry.",
+    intro: [
+      "Telemarketing services are outsourced phone sales programs in which trained agents promote and sell products or services directly to consumers or businesses. Telesales outsourcing goes beyond lead generation: agents present the offer, handle objections, take the order or payment and complete any required verification during the same call.",
+      "Outsourced telemarketing works best for offers that can be explained and closed in one or two conversations, such as subscriptions, memberships, warranties, donations, media, utilities and add-on products. Our agents follow your pitch but are trained to listen, ask questions and adapt, because people hang up quickly on reps who sound like they are reading.",
+      "Phone sales are regulated, and any telemarketing company you hire should build compliance into the call flow rather than leave it to agents. Our scripts include the Telemarketing Sales Rule's required prompt disclosures, express verifiable authorization for payments where the rule requires it, and recorded confirmation of material terms. Card details are taken with PCI DSS-aligned controls such as pause-and-resume recording or secure keypad entry.",
+    ],
+    benefits: [
+      {
+        title: "Full-cycle phone sales",
+        text: "Agents take a prospect from first hello to completed order, including payment capture and order entry in your system.",
+      },
+      {
+        title: "Inbound and outbound coverage",
+        text: "The same team can run outbound telesales campaigns and handle inbound telesales from ads, catalogs or renewal notices.",
+      },
+      {
+        title: "Built-in verification",
+        text: "Recorded verification of key terms and, where needed, third-party verification helps reduce cancellations, chargebacks and disputes.",
+      },
+      {
+        title: "Secure payment handling",
+        text: "PCI DSS-aligned call flows keep card numbers out of recordings and limit who can see payment data.",
+      },
+      {
+        title: "Quality-aligned incentives",
+        text: "Agent incentive plans can be tied to verified, non-cancelled sales, so the team is rewarded for sales that stick rather than raw volume.",
+      },
+    ],
+    included: [
+      "Sales script and rebuttal library tailored to your offer",
+      "Outbound telesales and inbound sales line coverage",
+      "TSR disclosure prompts and recorded confirmation of terms",
+      "Third-party verification where required",
+      "PCI DSS-aligned payment capture",
+      "Order entry into your CRM, billing or ecommerce platform",
+      "Cancellation and chargeback tracking by agent",
+      "Daily sales, conversion and revenue reporting",
+    ],
+    process: [
+      {
+        title: "Offer and pitch review",
+        text: "We study your product, pricing, current scripts and recorded calls to identify the strongest pitch and the most common objections.",
+      },
+      {
+        title: "Script, compliance and systems",
+        text: "We finalize scripts with required disclosures, set up payment and order entry flows, and configure verification steps.",
+      },
+      {
+        title: "Train and certify agents",
+        text: "Agents complete product training and role plays, and each must pass a certification call before taking live calls on your program.",
+      },
+      {
+        title: "Coach to revenue",
+        text: "QA reviews calls daily, top-performer techniques are shared across the team, and offers or scripts are tested against sales per hour.",
+      },
+    ],
+    metrics: [
+      "Sales per agent hour",
+      "Conversion rate per contact",
+      "Average order value",
+      "Cancellation and chargeback rate",
+      "Revenue per call",
+      "QA and disclosure compliance score",
+    ],
+    relatedIndustries: ["home-warranty", "home-security", "nonprofit", "retail-ecommerce", "final-expense", "auto-insurance"],
+    relatedServices: ["outbound-call-center", "upselling-cross-selling", "customer-acquisition"],
+    faqs: [
+      {
+        q: "What is the difference between telemarketing and telesales?",
+        a: "The terms overlap. Telemarketing is the broader umbrella of marketing by phone, including surveys, lead generation and appointment setting. Telesales refers specifically to selling and closing over the phone. A telesales outsourcing program measures success by completed sales and revenue, while many telemarketing programs measure leads or appointments that a separate team will close.",
+      },
+      {
+        q: "How much do outsourced telemarketing services cost?",
+        a: "Telemarketing is usually priced per agent hour, per sale or a hybrid. Typical market rates run roughly $25 to $45 per agent hour onshore, $8 to $18 nearshore and $6 to $14 offshore. Commission-only arrangements exist but are less common for complex offers. The right model depends on your margins, sales cycle and how predictable conversion rates are.",
+      },
+      {
+        q: "Is telemarketing still effective?",
+        a: "Telemarketing remains effective for offers that benefit from a conversation, such as subscriptions, insurance, warranties, donations and B2B services. It works best with targeted, consented lists, skilled agents and a clear offer. Effectiveness drops quickly with poor data or aggressive scripts, which is why list quality and compliance have become as important as the pitch itself.",
+      },
+      {
+        q: "What rules apply to telemarketing calls?",
+        a: "Key U.S. rules include the Telephone Consumer Protection Act, the FTC's Telemarketing Sales Rule, the National Do Not Call Registry and state telemarketing laws, some of which require registration or set stricter calling hours. Rules cover consent, disclosures, calling times, caller ID and payment authorization. We build these into scripts and systems, but this is not legal advice.",
+      },
+      {
+        q: "Can telesales agents take payments over the phone?",
+        a: "Yes. Agents can take card or bank payments during the call using PCI DSS-aligned processes, such as pausing recordings while card details are spoken or having customers enter numbers on their keypad. For payment methods the Telemarketing Sales Rule treats differently, agents capture express verifiable authorization. Order details are then entered directly into your billing or ecommerce system.",
+      },
+    ],
+  },
+  {
+    slug: "cold-calling",
+    name: "Cold Calling & Outsourced SDR",
+    category: "sales",
+    icon: "snowflake",
+    shortDescription:
+      "Outsourced SDRs who research accounts, cold call decision makers and book qualified meetings for your account executives, working inside your CRM.",
+    metaTitle: "Cold Calling Services and Outsourced SDR Teams",
+    metaDescription:
+      "B2B cold calling services from outsourced SDR teams who research accounts, reach decision makers and book qualified meetings. Ramp in weeks, not quarters.",
+    primaryKeyword: "cold calling services",
+    secondaryKeywords: [
+      "outsourced sdr",
+      "b2b cold calling",
+      "sdr as a service",
+      "outbound prospecting",
+      "sales development",
+    ],
+    h1: "Cold Calling Services and Outsourced SDR Teams for B2B Pipeline",
+    heroSubtitle:
+      "Sales development reps who prospect your target accounts by phone and email, handle gatekeepers and book meetings your account executives want to take.",
+    intro: [
+      "Cold calling services provide trained sales development representatives who phone prospects with no prior relationship to start sales conversations. An outsourced SDR team researches target accounts, finds the right contacts, calls and emails them in coordinated sequences, and books qualified meetings for your account executives, without you hiring and managing an in-house SDR team.",
+      "B2B cold calling still works when outbound prospecting is targeted and well prepared. Our SDRs start from your ideal customer profile, build account lists with the right titles, and research each company before dialing so the opener references something relevant. They are trained to get past gatekeepers politely, earn 30 seconds of attention and ask for a specific next step.",
+      "Hiring, ramping and retaining in-house SDRs is slow and expensive, and turnover in the role is high. SDR as a service gives you a managed team with a dedicated manager, call coaching and a working tech stack from day one. Your account executives keep closing, and the SDR team works inside your CRM so pipeline data stays yours.",
+    ],
+    benefits: [
+      {
+        title: "Faster ramp than hiring",
+        text: "Skip recruiting, onboarding and tooling. A managed SDR pod can be calling your accounts within weeks of kickoff.",
+      },
+      {
+        title: "Research-led conversations",
+        text: "SDRs prepare account notes and personalized openers, which earns more conversations than reading a generic script.",
+      },
+      {
+        title: "Multichannel sequences",
+        text: "Calls are coordinated with email and social touches, so each prospect sees a consistent message across channels.",
+      },
+      {
+        title: "Your CRM, your data",
+        text: "SDRs log every call, email and meeting in your CRM, so activity and pipeline history stay with your company.",
+      },
+      {
+        title: "Coached for quality",
+        text: "Managers review recordings weekly and coach on openers, discovery questions and objection handling to raise meeting quality.",
+      },
+    ],
+    included: [
+      "Ideal customer profile and persona workshop",
+      "Account and contact list building with direct dials",
+      "Account research and personalized opener notes",
+      "Multichannel sequences combining phone, email and social touches",
+      "Gatekeeper and objection-handling playbooks",
+      "Meeting booking on account executive calendars",
+      "Call recording, coaching and weekly SDR performance reviews",
+      "Pipeline reporting inside your CRM",
+    ],
+    process: [
+      {
+        title: "ICP and messaging workshop",
+        text: "We define target industries, company sizes, titles and pain points, then draft talk tracks and email copy for each persona.",
+      },
+      {
+        title: "List build and research",
+        text: "We build and verify account and contact lists, prioritize tiers and prepare research notes on top accounts before the first dial.",
+      },
+      {
+        title: "Sequenced outreach",
+        text: "SDRs run call-led sequences on a set cadence, logging every touch and booking meetings that meet your qualification criteria.",
+      },
+      {
+        title: "Pipeline reviews",
+        text: "Weekly reviews with your sales leaders cover meetings held, opportunities created and account executive feedback on meeting quality.",
+      },
+    ],
+    metrics: [
+      "Dials and conversations per SDR per day",
+      "Connect rate to decision makers",
+      "Meetings booked and meetings held",
+      "Meeting-to-opportunity conversion rate",
+      "Pipeline value sourced",
+      "Cost per held meeting",
+    ],
+    relatedIndustries: ["b2b-technology", "commercial-lending", "financial-services", "healthcare", "education"],
+    relatedServices: ["appointment-setting", "lead-qualification", "outbound-call-center"],
+    faqs: [
+      {
+        q: "What is an outsourced SDR?",
+        a: "An outsourced SDR is a sales development representative employed and managed by a third party who prospects on your behalf. They research accounts, make cold calls, send outreach emails and book meetings for your account executives. You get the output of an SDR team without recruiting, training, tooling or managing the role internally, typically on a monthly retainer or per-meeting model.",
+      },
+      {
+        q: "Does B2B cold calling still work?",
+        a: "Yes, when it is targeted and prepared. Calling a well-defined list of decision makers with a relevant, researched opener still produces conversations that email alone often cannot. Cold calling performs poorly when lists are outdated, callers read rigid scripts or there is no clear reason for the prospect to talk. Pairing calls with email sequences usually improves reach.",
+      },
+      {
+        q: "How much do cold calling services cost?",
+        a: "Pricing usually follows one of three models: a monthly fee per dedicated SDR, a per-meeting fee for qualified meetings held, or a hybrid with a lower base plus a meeting bonus. Costs depend on deal size, target seniority and delivery location. Onshore SDRs cost more than nearshore or offshore teams but are often preferred for senior or highly technical buyers.",
+      },
+      {
+        q: "Are B2B cold calls subject to the Do Not Call Registry?",
+        a: "The National Do Not Call Registry covers personal phone numbers, and most business-to-business calls are exempt from the Telemarketing Sales Rule, with limited exceptions. However, many professionals list personal cell phones, and some state laws are broader. We scrub numbers that could be personal lines and honor every do-not-call request, whether or not a rule requires it.",
+      },
+      {
+        q: "How long does it take for an outsourced SDR team to ramp?",
+        a: "Most outsourced SDR programs spend the first two to four weeks on onboarding, list building, messaging and tool setup, with calling starting during or right after that window. Meeting volume typically builds over the following weeks as messaging is refined and sequences mature. That is still much faster than recruiting, hiring and ramping an in-house SDR.",
+      },
+    ],
+  },
+  {
+    slug: "customer-acquisition",
+    name: "Customer Acquisition",
+    category: "sales",
+    icon: "user-plus",
+    shortDescription:
+      "End-to-end acquisition programs that combine lead sourcing, speed-to-lead calling, qualification and closing, built to lower your cost of winning each customer.",
+    metaTitle: "Customer Acquisition Services, End to End",
+    metaDescription:
+      "Customer acquisition services that connect lead sourcing, fast follow-up, qualification and closing in one program. Track cost per customer, not just leads.",
+    primaryKeyword: "customer acquisition services",
+    secondaryKeywords: [
+      "customer acquisition strategy",
+      "customer acquisition cost",
+      "new customer acquisition",
+      "acquisition campaigns",
+      "speed to lead",
+    ],
+    h1: "Customer Acquisition Services From First Touch to Signed Customer",
+    heroSubtitle:
+      "We run the phone-driven parts of your acquisition funnel as one managed program, so every stage is measured against the cost of winning a customer.",
+    intro: [
+      "Customer acquisition services are managed programs that find, engage and convert new customers across the full funnel, from sourcing and responding to leads through qualification, closing and onboarding. Instead of buying disconnected pieces, you get one team accountable for the end result: new paying customers at a target customer acquisition cost.",
+      "Many companies optimize each funnel stage separately, then discover that cheap leads produced expensive customers. We work backward from customer acquisition cost. That means tracking every lead from source to signed customer, comparing contact, qualification and close rates by channel, and moving budget and agent time toward the paths that actually produce revenue.",
+      "A typical new customer acquisition program combines several services we already run: inbound response for ads, speed-to-lead calls on web forms, outbound follow-up, qualification, appointment setting or live transfers, and a welcome call after the sale. The mix changes by industry, but the reporting always ends at the same number: what it cost to win each new customer.",
+    ],
+    benefits: [
+      {
+        title: "One owner for the funnel",
+        text: "A single team runs response, qualification and closing support, which removes the finger-pointing between lead vendors and sales.",
+      },
+      {
+        title: "CAC-first reporting",
+        text: "Dashboards trace every customer back to its source, so you can see true cost per customer by channel, campaign and agent.",
+      },
+      {
+        title: "Speed-to-lead coverage",
+        text: "New inquiries are called quickly during business hours and after hours, so paid leads are not left waiting for a free rep.",
+      },
+      {
+        title: "Funnel leak detection",
+        text: "Stage-by-stage conversion data shows exactly where prospects drop out, whether at contact, qualification, appointment or close.",
+      },
+      {
+        title: "Onboarding that sticks",
+        text: "Welcome calls confirm details and set expectations, reducing the early cancellations that quietly raise acquisition cost.",
+      },
+    ],
+    included: [
+      "Funnel audit and customer acquisition cost baseline",
+      "Inbound response lines for paid media and offline campaigns",
+      "Speed-to-lead calling on web forms and inquiries",
+      "Qualification, appointment setting or live transfer stages",
+      "Closing support or full telesales where appropriate",
+      "Welcome and onboarding calls for new customers",
+      "Source-to-customer attribution reporting",
+    ],
+    process: [
+      {
+        title: "Audit the funnel",
+        text: "We map every step from lead source to signed customer, establish baseline conversion rates and calculate your current acquisition cost by channel.",
+      },
+      {
+        title: "Design the program",
+        text: "We decide which stages our agents own, how handoffs to your team work, and which metrics define success at each stage.",
+      },
+      {
+        title: "Launch and instrument",
+        text: "Agents go live with tracking on every lead, so contact, qualification, conversion and early retention are measured from the first week.",
+      },
+      {
+        title: "Reallocate monthly",
+        text: "Each month we review cost per customer by source and shift agent hours, scripts and spend across acquisition campaigns toward the most efficient paths.",
+      },
+    ],
+    metrics: [
+      "Customer acquisition cost by channel",
+      "Lead-to-customer conversion rate",
+      "Speed to first contact",
+      "Stage-by-stage funnel conversion",
+      "Early cancellation rate (first 30 to 90 days)",
+      "Revenue per acquired customer",
+    ],
+    relatedIndustries: ["solar", "home-security", "personal-lending", "education", "retail-ecommerce", "aca-health-insurance"],
+    relatedServices: ["lead-generation", "telesales", "customer-retention"],
+    faqs: [
+      {
+        q: "What are customer acquisition services?",
+        a: "Customer acquisition services are outsourced programs that manage the work of turning prospects into paying customers. Depending on the provider, that can include lead generation, inbound response, follow-up calling, qualification, appointment setting, closing and onboarding. The defining feature is accountability for new customers and acquisition cost, rather than for leads or calls alone.",
+      },
+      {
+        q: "How do you calculate customer acquisition cost?",
+        a: "Customer acquisition cost, or CAC, is total sales and marketing spend for a period divided by the number of new customers won in that period. Spend should include media, lead purchases, agent or outsourcing fees, tools and sales compensation. Calculating CAC by channel, not just in aggregate, shows which sources are actually profitable and which only look cheap at the lead level.",
+      },
+      {
+        q: "What is a good customer acquisition strategy for phone-based sales?",
+        a: "A strong phone-based acquisition strategy pairs targeted lead sources with fast follow-up, consistent qualification and a clear handoff to closers. Measure every stage, from contact rate to close rate, by source. Invest in sources that produce customers at an acceptable cost, cut the rest, and add onboarding calls so new customers stay long enough to be profitable.",
+      },
+      {
+        q: "Why does speed to lead matter for customer acquisition?",
+        a: "Interest fades quickly after someone submits a form or responds to an ad, and many prospects contact several companies at once. Calling first often means being the company that sets expectations and earns the appointment. Slow follow-up wastes the money already spent generating the lead, which raises customer acquisition cost even when lead prices look reasonable.",
+      },
+      {
+        q: "Should we outsource the whole funnel or only one stage?",
+        a: "Either can work. Outsourcing a single stage, such as qualification, is a good starting point when your sales team is strong but overloaded. Outsourcing the full acquisition funnel makes sense when you lack internal capacity, want one accountable partner, or need to scale quickly into new markets. Many programs start with one stage and expand after results are proven.",
+      },
+    ],
+  },
+  {
+    slug: "upselling-cross-selling",
+    name: "Upselling & Cross-Selling",
+    category: "sales",
+    icon: "trending-up",
+    shortDescription:
+      "Agents who turn service calls and account reviews into relevant upgrades, add-ons and renewals, growing revenue per customer without pushy tactics.",
+    metaTitle: "Upselling and Cross Selling Programs",
+    metaDescription:
+      "Upselling and cross selling programs that grow revenue per customer through service-to-sales calls, account reviews and renewal outreach customers welcome.",
+    primaryKeyword: "upselling and cross selling",
+    secondaryKeywords: [
+      "upsell and cross-sell",
+      "customer upsell program",
+      "service to sales",
+      "revenue per customer",
+      "account expansion",
+    ],
+    h1: "Upselling and Cross Selling Programs That Grow Revenue per Customer",
+    heroSubtitle:
+      "We help you sell more to the customers you already have, with offers timed to real needs and agents trained to recommend, not pressure.",
+    intro: [
+      "Upselling and cross selling are sales techniques that increase revenue from existing customers. Upselling moves a customer to a higher tier, larger plan or premium version of what they already buy. Cross selling offers a related product, such as an add-on, bundle or second policy, that complements the original purchase.",
+      "Existing customers already trust you, and you already know what they own, which makes them the easiest revenue to win when offers are relevant. We run upsell and cross-sell programs in two ways: service to sales, where agents recognize opportunities during inbound support calls after the issue is resolved, and proactive outreach, such as account reviews, renewal calls and usage-based upgrade campaigns.",
+      "The difference between helpful and annoying is timing and fit. We build offer rules from your customer data, such as product holdings, tenure, usage and recent interactions, so agents only present offers that make sense. Agents always resolve the reason for the call first, and every offer is tracked against later cancellations, not just immediate acceptance.",
+    ],
+    benefits: [
+      {
+        title: "Grow accounts you already won",
+        text: "Account expansion improves customer lifetime value without adding new acquisition spend, because these customers already know and trust you.",
+      },
+      {
+        title: "Offers that fit",
+        text: "Rules based on holdings, usage and tenure make sure each customer hears an offer relevant to them, not a generic pitch.",
+      },
+      {
+        title: "Service first, sale second",
+        text: "Agents resolve the issue before presenting any offer, which protects satisfaction and keeps the sale from feeling forced.",
+      },
+      {
+        title: "Careful handling of regulated products",
+        text: "For insurance and financial products, interested customers are routed to licensed agents and offers follow required disclosures.",
+      },
+      {
+        title: "Measured on net revenue",
+        text: "Reporting tracks take rates alongside cancellations and complaints, so incentives reward sales that stick.",
+      },
+    ],
+    included: [
+      "Customer upsell program design with offer eligibility rules",
+      "Service-to-sales training for inbound support agents",
+      "Outbound account review and renewal campaigns",
+      "Bundle and add-on talk tracks with objection handling",
+      "Licensed-agent routing for regulated products",
+      "Order entry and confirmation of new terms",
+      "Take-rate, revenue and cancellation reporting by offer",
+    ],
+    process: [
+      {
+        title: "Analyze your base",
+        text: "We segment customers by product holdings, tenure, usage and value to find the most natural upgrade and add-on paths.",
+      },
+      {
+        title: "Design offers and triggers",
+        text: "We define which offer each segment hears, when it is presented and what the agent must confirm before offering it.",
+      },
+      {
+        title: "Train service-to-sales skills",
+        text: "Agents practice moving from a resolved issue to a relevant recommendation, with clear rules on when not to make an offer.",
+      },
+      {
+        title: "Measure net impact",
+        text: "We compare take rates, revenue per call, satisfaction and later cancellations, so the program grows revenue without hurting retention.",
+      },
+    ],
+    metrics: [
+      "Offer rate (offers made per eligible contact)",
+      "Take rate per offer",
+      "Incremental revenue per call",
+      "Average revenue per customer",
+      "Post-sale cancellation rate",
+      "Customer satisfaction on calls with an offer",
+    ],
+    relatedIndustries: ["auto-insurance", "home-insurance", "home-security", "retail-ecommerce", "financial-services", "home-warranty"],
+    relatedServices: ["customer-service", "customer-retention", "telesales"],
+    faqs: [
+      {
+        q: "What is the difference between upselling and cross selling?",
+        a: "Upselling encourages a customer to buy a more expensive or upgraded version of the product they are considering or already own, such as a premium plan. Cross selling offers a different but related product, such as adding renters insurance to an auto policy. Both increase revenue per customer, and many programs use them together in the same conversation.",
+      },
+      {
+        q: "How do you upsell without being pushy?",
+        a: "Resolve the customer's issue first, then make one relevant recommendation tied to something they told you. Explain the benefit in their terms, give a clear price, and accept no gracefully. Offers based on real usage or holdings feel helpful, while scripted pitches to every caller feel pushy. Tracking satisfaction on calls with an offer helps keep the balance right.",
+      },
+      {
+        q: "Can customer service agents also sell?",
+        a: "Yes, with the right training and incentives. Service-to-sales programs teach support agents to recognize opportunities after the issue is solved and to present offers naturally. Not every agent excels at it, so we monitor offer and take rates, coach individually, and sometimes route interested customers to a dedicated sales specialist instead of asking every agent to close.",
+      },
+      {
+        q: "Which industries benefit most from upselling and cross selling?",
+        a: "Industries with multiple products and ongoing relationships benefit most. Insurance carriers and agencies bundle auto, home and life policies. Home security and home warranty companies offer upgraded plans and added coverage. Retailers and subscription businesses sell add-ons and higher tiers. Financial services firms cross sell accounts and cards, subject to disclosure and suitability rules.",
+      },
+      {
+        q: "How do you measure an upsell program?",
+        a: "Look beyond immediate take rate. Useful measures include offer rate, take rate, incremental revenue per call, average revenue per customer, and the cancellation rate of upsold customers over the following months. Customer satisfaction on calls where an offer was made matters too. A program that boosts take rates but drives cancellations or complaints is not really adding revenue.",
+      },
+    ],
+  },
+  {
+    slug: "inbound-call-center",
+    name: "Inbound Call Center",
+    category: "cx",
+    icon: "phone-incoming",
+    shortDescription:
+      "Trained agents who answer your inbound sales, support and order lines, with smart routing and staffing built around your real call patterns.",
+    metaTitle: "Inbound Call Center Services for Sales and CX",
+    metaDescription:
+      "Inbound call center services for sales, support and order lines, with skills-based routing, forecast-driven staffing and real-time reporting on every queue.",
+    primaryKeyword: "inbound call center services",
+    secondaryKeywords: [
+      "inbound call center outsourcing",
+      "inbound customer support",
+      "inbound sales calls",
+      "skills-based routing",
+      "order taking",
+    ],
+    h1: "Inbound Call Center Services Ready for Every Call You Receive",
+    heroSubtitle:
+      "We staff, train and manage agents who handle your inbound sales and support calls, with routing and forecasting built around when your customers actually call.",
+    intro: [
+      "Inbound call center services are outsourced teams that answer calls initiated by customers and prospects, such as sales inquiries, orders, support requests, billing questions and appointment bookings. The provider supplies trained agents, phone systems, routing, workforce management and reporting, and handles calls using your scripts, knowledge base and service standards.",
+      "Inbound calls are expensive to generate and easy to lose. A prospect who calls from an ad and waits on hold may simply call a competitor. We build staffing plans from your historical call data, intraday patterns and marketing calendar, then use workforce management to match agents to forecast volume so service levels hold during peaks.",
+      "Routing matters as much as headcount. We configure IVR menus and skills-based routing so inbound sales calls reach agents trained to convert, Spanish speakers reach bilingual agents and existing customers reach inbound customer support. Inbound call center outsourcing also gives you options for overflow, after-hours coverage and seasonal surges without hiring for your busiest week.",
+    ],
+    benefits: [
+      {
+        title: "Forecast-driven staffing",
+        text: "Schedules are built from your interval-level call history and campaign calendar, so coverage matches demand instead of a fixed headcount.",
+      },
+      {
+        title: "Skills-based routing",
+        text: "Callers reach the right agent group the first time, whether that is sales, billing, technical support or a bilingual team.",
+      },
+      {
+        title: "Sales-ready inbound agents",
+        text: "Agents handling marketing calls are trained to qualify, quote and close, so paid inbound calls are not treated like support tickets.",
+      },
+      {
+        title: "Elastic capacity",
+        text: "Add agents for launches, open enrollment or seasonal peaks and scale back afterward, without long hiring cycles.",
+      },
+      {
+        title: "Complete call visibility",
+        text: "Real-time dashboards and recordings show service level, abandonment, handle time and outcomes by queue.",
+      },
+    ],
+    included: [
+      "Dedicated or shared inbound agent teams",
+      "IVR design and skills-based routing configuration",
+      "Workforce management, forecasting and intraday staffing",
+      "Inbound sales, order taking and support call handling",
+      "Bilingual English and Spanish coverage",
+      "CRM, help desk and order system integration",
+      "Call recording and QA scorecards",
+      "Real-time and historical reporting by queue",
+    ],
+    process: [
+      {
+        title: "Analyze call patterns",
+        text: "We study your call volumes by interval, call types, handle times and current IVR paths to size the team and design routing.",
+      },
+      {
+        title: "Build knowledge and routing",
+        text: "We create call flows, a searchable knowledge base and routing rules, then integrate with your CRM or help desk.",
+      },
+      {
+        title: "Train and go live",
+        text: "Agents complete product and systems training plus supervised nesting calls before handling your queues independently.",
+      },
+      {
+        title: "Manage service levels",
+        text: "Workforce managers adjust staffing intraday, while QA and reporting drive weekly improvements to resolution and conversion.",
+      },
+    ],
+    metrics: [
+      "Service level (calls answered within target time)",
+      "Average speed of answer",
+      "Abandonment rate",
+      "First call resolution",
+      "Average handle time",
+      "Inbound sales conversion rate",
+    ],
+    relatedIndustries: ["medicare", "aca-health-insurance", "healthcare", "retail-ecommerce", "home-services", "education"],
+    relatedServices: ["customer-service", "after-hours-overflow", "answering-services"],
+    faqs: [
+      {
+        q: "What is the difference between inbound and outbound call centers?",
+        a: "An inbound call center answers calls that customers or prospects place, such as orders, support requests and sales inquiries. An outbound call center places calls to prospects or customers for sales, lead follow-up, renewals or surveys. Inbound work centers on service levels and resolution, while outbound work centers on contact rates and conversion. Many programs combine both.",
+      },
+      {
+        q: "How much do inbound call center services cost?",
+        a: "Inbound pricing is most often per agent hour for dedicated teams or per minute for shared agents handling lower volumes. Typical market rates run roughly $25 to $45 per agent hour onshore, $8 to $18 nearshore and $6 to $14 offshore. Cost also depends on call complexity, required languages, hours of coverage and the systems agents must use.",
+      },
+      {
+        q: "What is a good service level for an inbound call center?",
+        a: "A widely used benchmark is answering 80 percent of calls within 20 seconds, but the right target depends on your business. Sales lines and urgent support often justify faster answer times, while callback queues can tolerate longer waits. We set targets with you based on caller expectations, abandonment data and the cost of staffing to each level.",
+      },
+      {
+        q: "What does an inbound call center agent do?",
+        a: "Inbound agents answer incoming calls, identify the caller's need and resolve it using your systems and knowledge base. Depending on the program, that can mean taking orders, answering product questions, troubleshooting, updating accounts, processing payments, booking appointments or qualifying sales leads. They document each interaction in your CRM and escalate complex issues according to your rules.",
+      },
+      {
+        q: "Can an inbound call center handle overflow and after-hours calls?",
+        a: "Yes. Many companies keep a core team in-house and use an inbound call center for overflow during peaks, after-hours coverage or both. Calls route to us automatically when your queue exceeds a set wait time or outside your business hours. Agents use the same scripts and systems as your team, so callers get consistent answers.",
+      },
+    ],
+  },
+  {
+    slug: "customer-service",
+    name: "Customer Service Outsourcing",
+    category: "cx",
+    icon: "headset",
+    shortDescription:
+      "Outsourced customer service teams for phone, email, chat and SMS, trained on your brand voice and measured on resolution and customer satisfaction.",
+    metaTitle: "Customer Service Outsourcing Across Channels",
+    metaDescription:
+      "Customer service outsourcing for phone, email, chat and SMS. Outsourced customer service agents trained on your brand and measured on CSAT and resolution.",
+    primaryKeyword: "customer service outsourcing",
+    secondaryKeywords: [
+      "outsourced customer service",
+      "customer support outsourcing",
+      "omnichannel support",
+      "outsourced help desk",
+      "CSAT",
+    ],
+    h1: "Customer Service Outsourcing That Sounds Like Your Own Team",
+    heroSubtitle:
+      "Our agents learn your products, policies and tone of voice, then support your customers across phone, email, chat and SMS with clear quality standards.",
+    intro: [
+      "Customer service outsourcing is the practice of hiring a specialized partner to handle customer support on your behalf across phone, email, chat, SMS and social channels. The partner recruits and trains agents, provides technology and management, and resolves customer questions and issues according to your policies, service levels and brand voice.",
+      "Customers do not care who employs the agent; they care whether their problem gets solved quickly and politely. Our outsourced customer service teams are trained on your products and tone, given a well-organized knowledge base and clear escalation rules, so agents can resolve issues in the first interaction whenever your policies allow.",
+      "As an outsourced help desk, we handle tier 1 contacts such as order status, returns, billing questions, password resets and account changes, and can take on tier 2 troubleshooting with the right training. For regulated industries we use PCI DSS-aligned payment handling, HIPAA-aligned workflows for health information and GLBA-aware handling of consumer financial data.",
+    ],
+    benefits: [
+      {
+        title: "Omnichannel coverage",
+        text: "One team provides omnichannel support across voice, email, chat and SMS with shared context, so customers do not repeat themselves when they switch channels.",
+      },
+      {
+        title: "Brand-true conversations",
+        text: "Tone guides, approved phrasing and QA scorecards keep every interaction consistent with how your company wants to sound.",
+      },
+      {
+        title: "Resolution over speed",
+        text: "We balance handle time with first contact resolution, because a fast call that leads to a callback is not efficient.",
+      },
+      {
+        title: "Scalable staffing",
+        text: "Add agents for product launches, holiday peaks or growth without the hiring, training and attrition burden falling on your team.",
+      },
+      {
+        title: "Voice of the customer insights",
+        text: "Contact reasons and verbatims are tagged and reported, highlighting product, policy and website issues that drive avoidable contacts.",
+      },
+    ],
+    included: [
+      "Phone, email, live chat, SMS and social support",
+      "Tier 1 support with optional tier 2 troubleshooting",
+      "Knowledge base creation and maintenance",
+      "Help desk and CRM integration",
+      "QA scorecards aligned to your brand standards",
+      "CSAT surveys and customer feedback tagging",
+      "Escalation paths to your internal teams",
+      "Weekly contact-reason and performance reporting",
+    ],
+    process: [
+      {
+        title: "Discovery and contact audit",
+        text: "We review contact volumes, channels, top contact reasons, existing macros and policies to scope the team and identify quick wins.",
+      },
+      {
+        title: "Knowledge and tooling setup",
+        text: "We build or refresh the knowledge base, configure help desk access and agree on escalation paths and service levels.",
+      },
+      {
+        title: "Training and nesting",
+        text: "Agents learn your products, policies and tone, then handle live contacts under close supervision before working independently.",
+      },
+      {
+        title: "Continuous improvement",
+        text: "Weekly QA calibration, CSAT review and contact-reason analysis drive coaching and recommendations to reduce avoidable contacts.",
+      },
+    ],
+    metrics: [
+      "Customer satisfaction (CSAT)",
+      "First contact resolution",
+      "Average handle time",
+      "First response time for email and chat",
+      "Service level and abandonment rate",
+      "Contacts per order or per customer",
+    ],
+    relatedIndustries: ["retail-ecommerce", "healthcare", "financial-services", "home-warranty", "b2b-technology", "education"],
+    relatedServices: ["inbound-call-center", "customer-retention", "upselling-cross-selling"],
+    faqs: [
+      {
+        q: "What is outsourced customer service?",
+        a: "Outsourced customer service means a third-party provider handles your customer support interactions, such as calls, emails, chats and messages, on your behalf. The provider hires and trains the agents, supplies technology and management, and works within your policies and systems. Companies outsource to scale quickly, extend hours, control costs or free internal teams to focus on complex issues.",
+      },
+      {
+        q: "How much does customer service outsourcing cost?",
+        a: "Most providers charge per agent hour for dedicated teams, while some price per contact or per minute for smaller or variable volumes. Typical market rates run roughly $25 to $45 per agent hour onshore, $8 to $18 nearshore and $6 to $14 offshore in the Philippines. Complexity, channel mix, language requirements and coverage hours all affect the final price.",
+      },
+      {
+        q: "What customer service tasks can be outsourced?",
+        a: "Most tier 1 work suits customer support outsourcing well: order status, returns and exchanges, billing questions, account updates, password resets, appointment changes and product questions. With proper training, tier 2 troubleshooting and technical support can be outsourced too. Many companies keep sensitive escalations, policy exceptions and VIP accounts in-house while a partner handles the high-volume, repeatable contacts.",
+      },
+      {
+        q: "Will customers know they are talking to an outsourced team?",
+        a: "Usually not, if the program is set up well. Agents use your company name, systems and approved language, and they are trained on your products and tone. Consistency comes from a strong knowledge base, regular QA calibration with your team and clear escalation paths. Choosing a delivery location that fits your customers' expectations also matters.",
+      },
+      {
+        q: "How do you protect customer data in an outsourced contact center?",
+        a: "Data protection relies on access controls, secure systems and process design. Agents receive only the system permissions they need, payment details are handled with PCI DSS-aligned methods, and health or financial information follows HIPAA-aligned or GLBA-aware workflows where relevant. Workstations, recordings and data retention follow agreed security policies, which we document during onboarding.",
+      },
+    ],
+  },
+  {
+    slug: "answering-services",
+    name: "24/7 Answering Service",
+    category: "cx",
+    icon: "clock",
+    shortDescription:
+      "Live agents answer your business line around the clock to take messages, patch urgent calls, book appointments and handle intake using your instructions.",
+    metaTitle: "24/7 Answering Service With Live Agents",
+    metaDescription:
+      "24/7 answering service with live agents who take messages, patch urgent calls, book appointments and run HIPAA-aligned medical intake. Skip the voicemail.",
+    primaryKeyword: "24/7 answering service",
+    secondaryKeywords: [
+      "answering service",
+      "live answering service",
+      "medical answering service",
+      "call patching",
+      "message taking",
+      "virtual receptionist",
+    ],
+    h1: "24/7 Answering Service With Live Agents Who Follow Your Rules",
+    heroSubtitle:
+      "Real people answer your calls day and night, take accurate messages, reach your on-call staff when it matters and leave the rest for business hours.",
+    intro: [
+      "A 24/7 answering service is a team of live agents who answer a business's phone calls at any hour, using that business's greeting and instructions. Agents take detailed messages, answer common questions, book appointments, and patch or escalate urgent calls to on-call staff, so callers reach a person instead of voicemail.",
+      "The value of a live answering service is in the call handling instructions. We document exactly how each call type is treated: which messages can wait until morning, which require an immediate call patch to the on-call provider or technician, who to try next if they do not answer, and how messages are delivered, whether by secure text, email, portal or a call to your office.",
+      "Medical practices, home service contractors, property managers and law firms are among the most common users. For healthcare clients we run HIPAA-aligned medical intake: agents capture the patient's name, date of birth, callback number and reason for calling, follow escalation rules set by your clinicians, and never give medical advice. Calls are recorded and time-stamped for your records.",
+    ],
+    benefits: [
+      {
+        title: "A live voice at every hour",
+        text: "Callers reach a trained person nights, weekends and holidays, which matters most when the call is urgent or the caller is ready to buy.",
+      },
+      {
+        title: "Accurate message taking",
+        text: "Structured message templates capture what your team needs, such as callback number, account or patient identifiers and the reason for the call.",
+      },
+      {
+        title: "Reliable call patching",
+        text: "Urgent calls are connected directly to your on-call staff, with an escalation ladder if the first contact does not answer.",
+      },
+      {
+        title: "HIPAA-aligned medical intake",
+        text: "Healthcare calls follow secure messaging, minimum-necessary data capture and clinician-defined escalation rules.",
+      },
+      {
+        title: "Appointment booking",
+        text: "Agents can schedule, reschedule and cancel appointments in your calendar or practice management system.",
+      },
+      {
+        title: "Spam and sales call screening",
+        text: "Solicitors and robocalls are filtered out, so your on-call staff are only woken for real issues.",
+      },
+    ],
+    included: [
+      "Custom greeting and call handling instructions by call type",
+      "Message taking with structured templates",
+      "Call patching and warm transfers to on-call staff",
+      "On-call schedule management and escalation ladders",
+      "Secure message delivery by text, email, portal or callback",
+      "Appointment scheduling in your calendar or practice system",
+      "HIPAA-aligned medical intake and triage routing",
+      "Call recordings and time-stamped message logs",
+    ],
+    process: [
+      {
+        title: "Map your call types",
+        text: "We list every reason people call you and agree on how each should be handled, from routine messages to emergencies.",
+      },
+      {
+        title: "Build scripts and on-call rules",
+        text: "We write the greeting and call scripts and load your on-call schedule, escalation ladder and message delivery preferences.",
+      },
+      {
+        title: "Forward your lines",
+        text: "You forward calls all the time, after hours or on no-answer, and we run test calls to confirm every path works.",
+      },
+      {
+        title: "Review and refine",
+        text: "We share message logs and call recordings, and update instructions as your staff, schedules and services change.",
+      },
+    ],
+    metrics: [
+      "Average speed of answer",
+      "Message accuracy (QA audited)",
+      "Urgent call patch time",
+      "Escalation success on first contact",
+      "Calls by type and hour",
+      "Appointments booked by agents",
+    ],
+    relatedIndustries: ["healthcare", "legal", "hvac", "roofing", "home-services", "hearing-aids"],
+    relatedServices: ["after-hours-overflow", "inbound-call-center", "customer-service"],
+    faqs: [
+      {
+        q: "What does a 24/7 answering service do?",
+        a: "A 24/7 answering service answers your calls at any hour with live agents who follow your instructions. Typical tasks include greeting callers in your company's name, taking messages, answering frequently asked questions, booking appointments, screening calls and connecting urgent callers to on-call staff. Messages are delivered by text, email or a secure portal according to your preferences.",
+      },
+      {
+        q: "How much does an answering service cost?",
+        a: "Answering services are usually priced by the minute or by the call, often with a monthly plan that includes a set number of minutes. Dedicated agent teams for higher volumes are typically priced per agent hour. Cost depends on call volume, average call length, coverage hours and complexity, such as medical intake or scheduling inside your software.",
+      },
+      {
+        q: "What is call patching in an answering service?",
+        a: "Call patching connects a caller directly to someone on your team while the agent stays on the line or drops off after an introduction. It is used for urgent situations, such as a patient with worsening symptoms or a burst pipe, where a message is not enough. If the on-call person does not answer, agents follow your escalation ladder.",
+      },
+      {
+        q: "Is a medical answering service HIPAA compliant?",
+        a: "HIPAA compliance depends on how a service handles protected health information, not on a certificate. Look for HIPAA-aligned workflows such as secure message delivery, role-based access, minimum-necessary data capture, securely stored recordings and staff privacy training. Your practice remains responsible for its own HIPAA obligations, so review a provider's safeguards before sharing patient information.",
+      },
+      {
+        q: "What is the difference between an answering service and a virtual receptionist?",
+        a: "The terms overlap. An answering service traditionally focuses on taking messages and handling urgent calls, especially after hours. A virtual receptionist acts more like a front desk, transferring calls to staff, scheduling appointments and answering detailed questions during business hours. Many providers, including us, offer both through the same team with different instructions by time of day.",
+      },
+    ],
+  },
+  {
+    slug: "after-hours-overflow",
+    name: "After-Hours & Overflow",
+    category: "cx",
+    icon: "moon",
+    shortDescription:
+      "Coverage for nights, weekends, holidays and peak-hour spillover, so calls your team cannot reach are answered by trained agents instead of voicemail.",
+    metaTitle: "After Hours Answering Service and Overflow",
+    metaDescription:
+      "After hours answering service and overflow call center coverage for nights, weekends and peaks. Calls route automatically when your team is busy or closed.",
+    primaryKeyword: "after hours answering service",
+    secondaryKeywords: [
+      "overflow call center",
+      "overflow call handling",
+      "after hours call center",
+      "holiday call coverage",
+      "call overflow routing",
+    ],
+    h1: "After Hours Answering Service and Overflow Call Center Coverage",
+    heroSubtitle:
+      "Keep your in-house team for the hours it works best and let us catch everything else: nights, weekends, holidays and the calls that spill over during peaks.",
+    intro: [
+      "An after hours answering service answers your calls when your office is closed, while an overflow call center picks up calls your in-house team cannot answer during busy periods. Together they give you complete phone coverage without staffing your own team for every hour or every spike in volume.",
+      "Call overflow routing works through rules in your phone system. Calls ring your team first, then roll to our agents when the queue passes a set wait time, when a set number of callers are waiting, or when no one is logged in. After-hours coverage uses a time-of-day schedule, with holiday call coverage and separate rules for unexpected closures such as storms or system outages.",
+      "Unlike a message-only service, our overflow and after hours call center agents can be trained to do the same work as your team. They can book service calls, take orders, answer policy questions or start a claim, using your systems with limited permissions. That keeps the customer experience consistent at 2 p.m. on your busiest day and at 2 a.m. on a holiday.",
+    ],
+    benefits: [
+      {
+        title: "Capture calls outside business hours",
+        text: "Buying and emergency calls do not stop at 5 p.m.; answering them live keeps those customers from dialing the next company on the list.",
+      },
+      {
+        title: "Protect service levels during spikes",
+        text: "Overflow call handling keeps hold times and abandonment in check during campaign launches, outages, storms and seasonal peaks.",
+      },
+      {
+        title: "Pay for coverage, not idle seats",
+        text: "You avoid staffing night shifts or hiring for peak weeks, paying for the coverage and capacity you actually use.",
+      },
+      {
+        title: "Consistent handling",
+        text: "Overflow agents use your scripts, knowledge base and systems, so callers get the same answers regardless of who picks up.",
+      },
+      {
+        title: "Event-ready surge plans",
+        text: "We pre-build surge playbooks for predictable events, such as storm season for roofing and HVAC companies or open enrollment for insurers.",
+      },
+    ],
+    included: [
+      "Time-of-day, holiday and emergency routing schedules",
+      "Overflow triggers based on wait time, queue depth or no agents available",
+      "Message taking, call patching and on-call escalation",
+      "Full transactional handling such as booking, orders or claims intake",
+      "Surge playbooks for storms, outages, launches and enrollment periods",
+      "Next-morning summary reports for your team",
+      "Shared knowledge base kept in sync with your in-house team",
+    ],
+    process: [
+      {
+        title: "Find your coverage gaps",
+        text: "We review interval-level call data to show when calls go unanswered, abandon or roll to voicemail, and size coverage accordingly.",
+      },
+      {
+        title: "Set routing triggers",
+        text: "We work with your phone system or carrier to configure after-hours schedules and overflow triggers, then test every path.",
+      },
+      {
+        title: "Train for consistency",
+        text: "Agents learn your call types, scripts and systems, so overflow and after-hours callers get the same experience as daytime callers.",
+      },
+      {
+        title: "Hand off cleanly",
+        text: "Each morning your team receives a summary of calls, messages, bookings and escalations, with recordings available for review.",
+      },
+    ],
+    metrics: [
+      "Answer rate on overflow and after-hours calls",
+      "Average speed of answer",
+      "Abandonment rate before and after overflow",
+      "Bookings or orders captured after hours",
+      "Urgent escalation response time",
+      "Calls handled by hour and trigger type",
+    ],
+    relatedIndustries: ["hvac", "roofing", "home-services", "healthcare", "home-insurance", "legal"],
+    relatedServices: ["answering-services", "inbound-call-center", "customer-service"],
+    faqs: [
+      {
+        q: "What is an overflow call center?",
+        a: "An overflow call center is an outsourced team that answers calls your in-house agents cannot pick up in time. Your phone system routes calls to the overflow team when wait times, queue length or agent availability cross a set threshold. It protects service levels during peaks without forcing you to staff for your busiest hour every day.",
+      },
+      {
+        q: "How does an after hours answering service work?",
+        a: "You set a schedule in your phone system that forwards calls to the answering service outside business hours and on holidays. Agents answer in your company's name, follow your call handling instructions, take messages, book appointments where allowed and contact on-call staff for urgent issues. Your team receives a summary or individual messages before the next business day.",
+      },
+      {
+        q: "What triggers should send calls to overflow?",
+        a: "Common triggers include a caller waiting longer than a set number of seconds, more than a certain number of callers in queue, or no agents logged in. Some businesses also route specific call types, such as new sales inquiries, straight to overflow during peaks. The right triggers balance customer wait time against keeping calls with your own team when possible.",
+      },
+      {
+        q: "How much does after hours call coverage cost?",
+        a: "After-hours and overflow coverage is often priced per minute or per call for lower volumes, and per agent hour for dedicated or high-volume programs. The price depends on how many calls you expect, how long they last, which hours need coverage, and whether agents only take messages or complete full transactions in your systems.",
+      },
+      {
+        q: "Can overflow agents use our CRM and scheduling software?",
+        a: "Yes. Overflow and after-hours agents can work inside your CRM, help desk, field service or scheduling software with role-based access limited to what they need. This lets them book jobs, update records and create tickets instead of just taking messages. We align their training and knowledge base with your in-house team to keep answers consistent.",
+      },
+    ],
+  },
+  {
+    slug: "customer-retention",
+    name: "Customer Retention",
+    category: "cx",
+    icon: "handshake",
+    shortDescription:
+      "Save desks, proactive outreach and win-back campaigns that reduce cancellations and recover lapsed customers, measured on revenue actually retained.",
+    metaTitle: "Customer Retention Services and Save Desks",
+    metaDescription:
+      "Customer retention services that reduce churn with trained save desk agents, proactive outreach and win-back campaigns, reported on revenue saved, not calls.",
+    primaryKeyword: "customer retention services",
+    secondaryKeywords: [
+      "customer retention call center",
+      "save desk",
+      "churn reduction",
+      "win-back campaigns",
+      "retention outreach",
+      "cancellation prevention",
+    ],
+    h1: "Customer Retention Services That Keep More of the Customers You Win",
+    heroSubtitle:
+      "We run save desks, proactive outreach and win-back calling that address why customers leave and give them a real reason to stay.",
+    intro: [
+      "Customer retention services are outsourced programs that reduce customer churn and recover lost revenue. They typically include a save desk that handles cancellation requests, proactive outreach to at-risk customers before they leave, renewal and payment reminder calls, and win-back campaigns that bring former customers back with a relevant offer.",
+      "Churn reduction starts with understanding why people leave. Our agents capture a structured cancellation reason on every call, so you can see whether churn is driven by price, service failures, competitor offers, life changes or confusion about the product. That data shapes the save offers agents can make and often points to fixes upstream in billing, onboarding or product.",
+      "Good save desks listen first and offer second. Agents are trained to resolve the underlying problem, present an offer matched to the stated reason, such as a downgrade, pause or service fix, and accept a firm no respectfully. Cancellation must stay easy to complete, so we design save flows around applicable state automatic renewal laws and consumer protection rules.",
+    ],
+    benefits: [
+      {
+        title: "Revenue saved, not calls handled",
+        text: "Programs are measured on saved accounts that are still active months later, so incentives reward durable saves.",
+      },
+      {
+        title: "Reason-matched offers",
+        text: "Cancellation prevention works best when agents use an offer matrix tied to cancellation reasons, so a price objection and a service complaint get different responses.",
+      },
+      {
+        title: "Proactive risk outreach",
+        text: "Using signals you share, such as declining usage, failed payments or expiring contracts, we contact at-risk customers before they call to cancel.",
+      },
+      {
+        title: "Win-back campaigns",
+        text: "Former customers are re-engaged with timed offers based on why they left and how long ago they cancelled.",
+      },
+      {
+        title: "Churn intelligence",
+        text: "Structured cancellation reasons and verbatims give your product, pricing and service teams evidence about what drives churn.",
+      },
+    ],
+    included: [
+      "Dedicated save desk for inbound cancellation requests",
+      "Cancellation reason taxonomy and offer matrix",
+      "Proactive retention outreach to at-risk customer segments",
+      "Failed payment and renewal reminder calls",
+      "Win-back calling to lapsed customers",
+      "Save-flow review against applicable renewal and cancellation laws",
+      "Saved-revenue and save durability reporting",
+      "Monthly churn insight reviews with your team",
+    ],
+    process: [
+      {
+        title: "Diagnose churn",
+        text: "We analyze cancellation data, call recordings and customer segments to find the biggest, most addressable reasons customers leave.",
+      },
+      {
+        title: "Design the offer matrix",
+        text: "We map each cancellation reason to approved responses and offers, with discount limits and clear rules for honoring a firm cancellation.",
+      },
+      {
+        title: "Launch save and outreach teams",
+        text: "Trained agents in our customer retention call center take inbound cancellation calls and run proactive and win-back campaigns on the segments you prioritize.",
+      },
+      {
+        title: "Track durable saves",
+        text: "We follow saved customers for months, not days, and refine offers and scripts based on which saves actually stick.",
+      },
+    ],
+    metrics: [
+      "Save rate on cancellation requests",
+      "Save durability (still active at 30, 60 and 90 days)",
+      "Revenue retained per agent hour",
+      "Win-back reactivation rate",
+      "Net churn rate",
+      "Offer cost per saved account",
+    ],
+    relatedIndustries: ["home-security", "home-warranty", "auto-insurance", "retail-ecommerce", "nonprofit", "financial-services"],
+    relatedServices: ["customer-service", "upselling-cross-selling", "inbound-call-center"],
+    faqs: [
+      {
+        q: "What is a save desk?",
+        a: "A save desk is a team of agents dedicated to handling customer cancellation requests. Instead of processing every cancellation immediately, agents learn why the customer wants to leave, try to solve the underlying issue and, where appropriate, present an offer such as a discount, downgrade or pause. If the customer still wants to cancel, the agent processes it promptly.",
+      },
+      {
+        q: "How do customer retention services reduce churn?",
+        a: "They reduce churn in three ways: saving customers who call to cancel, contacting at-risk customers before they decide to leave, and winning back customers who already left. Just as important, they capture structured reasons for every cancellation, which helps companies fix the pricing, billing, onboarding or service problems that caused customers to leave in the first place.",
+      },
+      {
+        q: "What is a good customer retention rate?",
+        a: "It varies widely by industry, contract type and price point, so benchmarks from other industries can mislead. Subscription businesses usually track monthly churn, while insurers and service contract companies focus on renewal rates. A more useful goal is improving your own baseline segment by segment, and measuring whether saved customers are still active months later.",
+      },
+      {
+        q: "Is it legal to require customers to speak with a retention agent before cancelling?",
+        a: "Rules vary. Several states have automatic renewal laws that require easy cancellation methods, and regulators have scrutinized cancellation flows that are hard to complete. A save offer is generally less risky when it does not obstruct or unreasonably delay a cancellation. We design save flows to respect a clear cancellation request, but your counsel should review your specific process.",
+      },
+      {
+        q: "What is a win-back campaign?",
+        a: "A win-back campaign contacts former customers to bring them back. Effective programs segment lapsed customers by why and when they left, then present an offer or update that addresses that reason, such as a new plan, improved service or a returning-customer price. Calls follow consent and do-not-call rules, including limits on how long an established business relationship lasts.",
+      },
+    ],
+  },
+  {
+    slug: "data-annotation",
+    name: "Data Annotation",
+    category: "back-office",
+    icon: "database",
+    shortDescription:
+      "Human-labeled training and evaluation data for AI models, including text, audio, image and LLM response annotation with consensus QA and rubric checks.",
+    metaTitle: "Data Annotation Services for AI Training Data",
+    metaDescription:
+      "Data annotation services for text, audio, image and LLM data. Trained annotators, consensus QA and rubric adherence checks deliver consistent AI training data.",
+    primaryKeyword: "data annotation services",
+    secondaryKeywords: [
+      "data labeling services",
+      "AI training data",
+      "text annotation",
+      "audio transcription",
+      "RLHF annotation",
+      "human-in-the-loop",
+    ],
+    h1: "Data Annotation Services With Consensus QA and Rubric Discipline",
+    heroSubtitle:
+      "Trained, managed annotation teams that label, transcribe, rank and review data for machine learning and generative AI, with quality you can measure.",
+    intro: [
+      "Data annotation services provide trained people who label raw data so machine learning models can learn from it or be evaluated against it. Work includes tagging text, transcribing and labeling audio, drawing boxes or polygons on images, and rating or ranking AI-generated responses, all according to detailed guidelines and measured quality checks.",
+      "Contact center operations translate naturally to data labeling services: both depend on recruiting at scale, training people on detailed procedures, measuring accuracy and running calibration sessions. Contact center experience is especially useful for conversational AI training data, such as call transcripts, intent tagging and chatbot evaluation, because annotators understand how real customers speak.",
+      "Quality is the product. We use gold-standard test items, multi-annotator consensus and adjudication by senior reviewers to catch disagreements, and we track inter-annotator agreement over time. For generative AI work, reviewers score adherence to your rubric item by item, flag ambiguous guidelines and send edge cases back to you so the rubric itself improves.",
+    ],
+    benefits: [
+      {
+        title: "Broad labeling coverage",
+        text: "Text classification, entity tagging, sentiment and intent labeling, audio transcription, image annotation and LLM response evaluation from one managed team.",
+      },
+      {
+        title: "Measurable quality",
+        text: "Gold-standard items, consensus scoring and inter-annotator agreement give you numbers, not just assurances, on label quality.",
+      },
+      {
+        title: "Rubric adherence for generative AI",
+        text: "Reviewers apply your scoring rubric consistently, document their rationale and escalate cases the rubric does not cover.",
+      },
+      {
+        title: "Managed, scalable teams",
+        text: "Dedicated pods with team leads support ongoing human-in-the-loop review and scale up or down by project phase without the turnover and inconsistency of open crowd platforms.",
+      },
+      {
+        title: "Controlled data handling",
+        text: "Work happens in your tools or ours with role-based access, restricted devices where required and agreed data retention and deletion.",
+      },
+    ],
+    included: [
+      "Guideline review and pilot batch to surface ambiguities",
+      "Text annotation: classification, entity tagging, sentiment and intent",
+      "Audio transcription, speaker labeling and timestamping",
+      "Image annotation: bounding boxes, polygons and classification",
+      "LLM evaluation: preference ranking, rubric scoring and response rewriting",
+      "Gold-standard tasks, consensus labeling and senior adjudication",
+      "Inter-annotator agreement and accuracy reporting",
+      "Work in your labeling platform or ours",
+    ],
+    process: [
+      {
+        title: "Guidelines and pilot",
+        text: "We review your guidelines, label a pilot batch, and return a list of ambiguous cases and suggested rule clarifications before scaling.",
+      },
+      {
+        title: "Train and qualify annotators",
+        text: "Annotators study the guidelines and must pass a qualification set scored against gold-standard answers before touching production data.",
+      },
+      {
+        title: "Label with layered QA",
+        text: "Production work runs with embedded gold items, overlapping assignments for consensus and senior review of every disagreement.",
+      },
+      {
+        title: "Report and recalibrate",
+        text: "Weekly reports cover throughput, accuracy and agreement, and calibration sessions realign the team whenever guidelines change.",
+      },
+    ],
+    metrics: [
+      "Label accuracy against gold-standard items",
+      "Inter-annotator agreement",
+      "Rubric adherence score on reviewed items",
+      "Throughput per annotator hour",
+      "Rework and adjudication rate",
+      "Turnaround time per batch",
+    ],
+    relatedIndustries: ["b2b-technology", "healthcare", "financial-services", "retail-ecommerce", "legal"],
+    relatedServices: ["customer-service", "inbound-call-center", "outbound-call-center"],
+    faqs: [
+      {
+        q: "What is data annotation?",
+        a: "Data annotation is the process of adding labels to raw data, such as text, audio, images or video, so machine learning models can learn patterns from it. Examples include tagging the intent of a customer message, transcribing speech, drawing a box around an object in a photo or ranking two chatbot answers by quality. Labeled data is used for both training and evaluation.",
+      },
+      {
+        q: "What is the difference between data annotation and data labeling?",
+        a: "The terms are mostly used interchangeably. Some teams use data labeling for simpler tasks, such as assigning a single category to an item, and data annotation for richer work, such as marking entities within text, segmenting images or adding timestamps to audio. In practice, data annotation services usually cover both, along with transcription and model output evaluation.",
+      },
+      {
+        q: "How do you measure data annotation quality?",
+        a: "Common quality measures include accuracy against gold-standard items with known correct answers, inter-annotator agreement when several people label the same item, and reviewer audit scores. Agreement statistics such as Cohen's or Fleiss' kappa adjust for chance agreement. Disagreements go to senior reviewers for adjudication, and recurring patterns usually reveal guideline gaps that need clarification.",
+      },
+      {
+        q: "What is RLHF annotation?",
+        a: "RLHF stands for reinforcement learning from human feedback. Annotators compare or rate AI model responses, typically choosing which of two answers is better or scoring responses against a rubric for helpfulness, accuracy, safety and tone. That human preference data helps train and evaluate generative models. The work requires careful reading, strong writing skills and consistent application of the rubric.",
+      },
+      {
+        q: "How much do data annotation services cost?",
+        a: "Pricing is usually per annotator hour or per labeled item. Per-item pricing suits simple, high-volume tasks with predictable effort, while hourly pricing fits complex work such as LLM evaluation, medical text or long-form audio. Cost also depends on required expertise, language, quality targets such as overlap and review levels, and the security environment the data requires.",
+      },
+    ],
+  },
+];

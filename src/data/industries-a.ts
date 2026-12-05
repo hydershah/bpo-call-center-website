@@ -1,0 +1,1262 @@
+import type { Industry } from "@/lib/types";
+
+export const industriesA: Industry[] = [
+  // ---------------------------------------------------------------------------
+  // Medicare
+  // ---------------------------------------------------------------------------
+  {
+    slug: "medicare",
+    name: "Medicare",
+    group: "insurance",
+    icon: "shield-plus",
+    shortDescription:
+      "Permission-based Medicare leads, eligibility screening and licensed-agent transfers, staffed for AEP peaks and built around CMS TPMO marketing rules.",
+    metaTitle: "Medicare Leads & Enrollment Call Center",
+    metaDescription:
+      "Medicare leads and live transfers screened for Parts A and B, ZIP code and enrollment period, with TPMO disclaimers and call recording built into every script.",
+    primaryKeyword: "medicare leads",
+    secondaryKeywords: [
+      "medicare live transfers",
+      "medicare advantage leads",
+      "medicare supplement leads",
+      "medicare call center",
+      "aep call center",
+    ],
+    h1: "Medicare Leads and Live Transfers for Licensed Agents",
+    heroSubtitle:
+      "Our agents screen beneficiaries, deliver the TPMO disclaimer and warm-transfer qualified callers to your licensed team, scaled for AEP and steady through SEP season.",
+    intro: [
+      "Medicare leads are Medicare-eligible consumers who have asked to hear about Medicare Advantage, Medicare Supplement or Part D options. We generate and screen those leads by phone, confirming Parts A and B, ZIP code, current coverage and enrollment period eligibility, then warm-transfer qualified beneficiaries to your licensed agents on a recorded line.",
+      "Medicare is a seasonal business. The Annual Enrollment Period (October 15 to December 7) compresses much of the year's sales into roughly eight weeks, the Medicare Advantage Open Enrollment Period runs January 1 to March 31, and Special Enrollment Periods and turning-65 prospects fill the rest of the year. We staff to that curve instead of a flat headcount.",
+    ],
+    challenges: [
+      {
+        title: "AEP capacity whiplash",
+        text: "Call volume can multiply during the Annual Enrollment Period, then drop sharply in January. In-house teams either miss calls in the fall or carry idle agents the rest of the year.",
+      },
+      {
+        title: "Strict CMS marketing rules",
+        text: "TPMO disclaimers, full call recording, scope-of-appointment documentation and limits on unsolicited contact leave no room for improvised scripts or loosely sourced lists.",
+      },
+      {
+        title: "Licensed time spent on unqualified callers",
+        text: "Agents lose hours to callers without Part B, outside your plan service areas or with no valid election period, which drags down enrollments per agent hour.",
+      },
+    ],
+    solutions: [
+      {
+        title: "Eligibility screening",
+        text: "Screeners confirm Part A and Part B status, ZIP and county, current plan, Medicaid or Extra Help status, and which enrollment period applies before any transfer.",
+      },
+      {
+        title: "TPMO-ready scripting",
+        text: "Your disclaimer, consent language and recording notice open every call, and QA reviews check each agent's adherence on an ongoing basis.",
+      },
+      {
+        title: "Warm transfers to licensed agents",
+        text: "Our screeners never discuss plan benefits. They introduce the beneficiary, pass captured data to your CRM and stay on the line until your licensed agent connects.",
+      },
+      {
+        title: "AEP surge staffing",
+        text: "We ramp trained screeners before October 15, forecast by interval and day of week, and scale down after December 7 so you pay for capacity only when you need it.",
+      },
+      {
+        title: "Turning-65 and SEP follow-up",
+        text: "Between peaks, we work turning-65 requests, SEP inquiries and post-enrollment welcome calls for beneficiaries who asked to be contacted.",
+      },
+    ],
+    compliance: [
+      "CMS requires third-party marketing organizations (TPMOs) to state a standardized disclaimer within the first minute of a sales call; we script it verbatim with your current organization and plan counts.",
+      "TPMO marketing, sales and enrollment calls must be recorded in their entirety, and recordings are retained according to CMS record-retention requirements.",
+      "A documented scope of appointment is required before a personal marketing appointment, and a 48-hour waiting period applies in many cases; we schedule follow-ups with those timing rules in mind.",
+      "CMS restricts unsolicited contact with beneficiaries, so we call only consumers who requested contact and scrub every list against the National DNC Registry, internal DNC lists and applicable state rules.",
+    ],
+    relatedServices: [
+      "live-transfers",
+      "inbound-call-center",
+      "lead-qualification",
+      "appointment-setting",
+      "after-hours-overflow",
+    ],
+    faqs: [
+      {
+        q: "How do you generate Medicare leads compliantly?",
+        a: "Compliant Medicare leads start with documented, permission-based contact: an inbound call, a web form with clear consent language or a direct request for information. We contact only those consumers, deliver the TPMO disclaimer, record every call in full and transfer to licensed agents. Lists are scrubbed against DNC databases, and scripts are reviewed with your compliance team before launch.",
+      },
+      {
+        q: "What is the difference between Medicare live transfers and Medicare leads?",
+        a: "A Medicare lead is contact data for a beneficiary who showed interest, and your team still has to reach them. A live transfer is a real-time call: our screener confirms eligibility and enrollment period, then connects the beneficiary directly to your licensed agent. Transfers cost more per unit but remove the contact-rate problem that comes with aged or shared data.",
+      },
+      {
+        q: "When is the busiest time for Medicare call centers?",
+        a: "The Annual Enrollment Period, October 15 through December 7, is the peak, because beneficiaries can switch Medicare Advantage and Part D plans. Volume stays elevated during the Medicare Advantage Open Enrollment Period from January 1 to March 31. Turning-65 prospects and Special Enrollment Periods, such as a move or loss of coverage, create steadier demand the rest of the year.",
+      },
+      {
+        q: "Can unlicensed call center agents talk to Medicare beneficiaries?",
+        a: "Unlicensed screeners can typically handle non-sales tasks such as confirming interest, collecting basic eligibility information and scheduling. Discussing specific plan benefits or enrolling a beneficiary requires a licensed, appointed agent. Exact boundaries vary by state and carrier, so we build scripts with your compliance team and hand off to a licensed agent before any plan conversation begins.",
+      },
+    ],
+  },
+
+  // ---------------------------------------------------------------------------
+  // ACA Health Insurance
+  // ---------------------------------------------------------------------------
+  {
+    slug: "aca-health-insurance",
+    name: "ACA Health Insurance",
+    group: "insurance",
+    icon: "heart-pulse",
+    shortDescription:
+      "ACA leads and live transfers pre-screened for household size, income range and enrollment eligibility before they reach your licensed agents.",
+    metaTitle: "ACA Leads & Health Insurance Live Transfers",
+    metaDescription:
+      "ACA leads and live transfers pre-screened for household income, subsidy eligibility and enrollment window, so licensed agents spend time on enrollable shoppers.",
+    primaryKeyword: "aca leads",
+    secondaryKeywords: [
+      "aca live transfers",
+      "obamacare leads",
+      "health insurance leads",
+      "marketplace health insurance leads",
+      "open enrollment call center",
+    ],
+    h1: "ACA Leads and Health Insurance Live Transfers",
+    heroSubtitle:
+      "We pre-screen Marketplace shoppers for income, household size and enrollment eligibility, then transfer them to your licensed, Marketplace-registered agents.",
+    intro: [
+      "ACA leads are consumers shopping for individual or family health coverage through the Affordable Care Act Marketplace. We contact and pre-screen them by phone, confirming household size, estimated income, ZIP code, current coverage and enrollment eligibility, then transfer subsidy-likely, enrollable shoppers to your licensed agents while their interest is still high.",
+      "Marketplace sales run on two clocks. Open Enrollment each fall brings the bulk of new business in a few weeks, while Special Enrollment Periods triggered by job loss, a move, marriage or a new baby create year-round opportunities with short deadlines. Our call flows identify which clock a shopper is on early in the conversation.",
+    ],
+    challenges: [
+      {
+        title: "Open Enrollment compression",
+        text: "Most annual volume lands in a short fall window, and every missed or abandoned call is a household that may enroll elsewhere or stay uninsured.",
+      },
+      {
+        title: "Subsidy and eligibility confusion",
+        text: "Shoppers rarely know whether they qualify for premium tax credits, Medicaid or a Special Enrollment Period, so agents burn time on callers who can't enroll yet.",
+      },
+      {
+        title: "Scrutiny of unauthorized enrollments",
+        text: "CMS has tightened oversight of enrollments and plan switches made without documented consumer consent, raising the stakes on lead sourcing and call documentation.",
+      },
+    ],
+    solutions: [
+      {
+        title: "Subsidy pre-screening",
+        text: "Agents gather household size, projected annual income and any employer coverage offer so your licensed team can quickly estimate tax credit or Medicaid eligibility.",
+      },
+      {
+        title: "SEP qualification",
+        text: "We ask about qualifying life events and their dates, such as lost coverage, a move or a new child, and flag shoppers whose window is about to close.",
+      },
+      {
+        title: "Open Enrollment surge staffing",
+        text: "Trained screeners ramp before November 1, with extended evening and weekend hours, overflow routing and bilingual English and Spanish coverage.",
+      },
+      {
+        title: "Licensed agent handoff",
+        text: "Warm transfers include a verbal introduction and a CRM data pass, so your Marketplace-registered agents never re-ask screening questions.",
+      },
+      {
+        title: "Retention and document follow-up",
+        text: "Off-season, we run renewal reminders, data-matching document follow-ups and payment reminders that help enrolled members keep coverage active.",
+      },
+    ],
+    compliance: [
+      "Plan recommendations and enrollment stay with your licensed agents, who must be registered with CMS to sell on the federal Marketplace; our screeners don't complete applications.",
+      "CMS requires agents and brokers to document consumer consent before helping with a Marketplace application, so transfers are structured for your agent to capture that consent on a recorded line.",
+      "Outbound calls follow the TCPA, the Telemarketing Sales Rule and state mini-TCPA laws; we dial only consented records and scrub against the National DNC Registry.",
+      "Scripts avoid promises such as guaranteed $0 premiums; any price conversation belongs to your licensed agent after eligibility is reviewed.",
+    ],
+    relatedServices: [
+      "live-transfers",
+      "lead-qualification",
+      "inbound-call-center",
+      "after-hours-overflow",
+      "customer-retention",
+    ],
+    faqs: [
+      {
+        q: "What are ACA leads?",
+        a: "ACA leads are consumers who have shown interest in individual or family health insurance through the Affordable Care Act Marketplace, usually via a web form, inbound call or ad response. The best ACA leads are pre-screened for household size, income range and enrollment eligibility, so a licensed agent can quickly estimate subsidies and help them choose and enroll in a plan.",
+      },
+      {
+        q: "Can you sell ACA plans outside Open Enrollment?",
+        a: "Yes, if the consumer qualifies for a Special Enrollment Period. Common qualifying events include losing other health coverage, moving to a new area, getting married, or having or adopting a child, and the window is usually 60 days from the event. People eligible for Medicaid or CHIP can apply any time. Our screeners ask about these events and dates before transferring.",
+      },
+      {
+        q: "How do you pre-screen for ACA subsidy eligibility?",
+        a: "Premium tax credits depend mainly on household size, projected annual income and whether the person has access to affordable employer coverage. Our agents collect those details, plus ZIP code and current coverage, without quoting plans or prices. Your licensed agent then runs the official eligibility estimate, which speeds up the conversation and avoids transferring shoppers who can't enroll.",
+      },
+      {
+        q: "Are ACA live transfers better than ACA data leads?",
+        a: "Live transfers connect a screened shopper to your agent in real time, so contact rates aren't an issue and intent is fresh. Data leads cost less per record but need fast, repeated dialing, especially during Open Enrollment when shoppers compare options quickly. Many agencies use both: transfers for core volume and data leads worked by an outbound calling team.",
+      },
+    ],
+  },
+
+  // ---------------------------------------------------------------------------
+  // Medicaid
+  // ---------------------------------------------------------------------------
+  {
+    slug: "medicaid",
+    name: "Medicaid",
+    group: "insurance",
+    icon: "clipboard-check",
+    shortDescription:
+      "Inbound and outreach support for Medicaid managed care plans and program partners, from application questions to renewal reminders and member services.",
+    metaTitle: "Medicaid Enrollment Call Center Services",
+    metaDescription:
+      "Medicaid enrollment call center support for managed care plans and partners: renewal outreach, member services and bilingual help in HIPAA-aligned workflows.",
+    primaryKeyword: "medicaid enrollment call center",
+    secondaryKeywords: [
+      "medicaid call center",
+      "medicaid renewal outreach",
+      "medicaid member services outsourcing",
+      "medicaid managed care call center",
+      "medicaid redetermination outreach",
+    ],
+    h1: "Medicaid Enrollment Call Center and Member Support",
+    heroSubtitle:
+      "Bilingual agents help applicants and members with applications, renewals and plan questions, using HIPAA-aligned workflows and the scripts your program approves.",
+    intro: [
+      "A Medicaid enrollment call center helps applicants and members complete applications, understand eligibility, renew coverage on time and resolve plan questions. We provide that support for Medicaid managed care plans and program partners, handling inbound calls and approved outreach with bilingual agents, HIPAA-aligned workflows and scripts that follow your state contract requirements.",
+      "Medicaid volume is driven by renewals as much as new applications. Members who miss a renewal notice or a document request can lose coverage for procedural reasons, and federal changes enacted in 2025 add work-reporting requirements and more frequent eligibility checks for many expansion adults. Proactive, plain-language outreach helps eligible people stay covered.",
+    ],
+    challenges: [
+      {
+        title: "Procedural disenrollment",
+        text: "Eligible members lose coverage when renewal packets go to old addresses or document requests go unanswered, costing plans revenue and members continuity of care.",
+      },
+      {
+        title: "Unpredictable surge volume",
+        text: "Renewal cycles, policy changes and state notice mailings create call spikes that in-house member services teams can't absorb without long hold times.",
+      },
+      {
+        title: "Strict marketing and privacy limits",
+        text: "Managed care plans can't cold-call potential enrollees, and member calls involve protected health information, so outreach needs tight scripting and access controls.",
+      },
+    ],
+    solutions: [
+      {
+        title: "Renewal outreach campaigns",
+        text: "Agents contact members ahead of renewal dates to confirm addresses, explain required documents and point them to the state's submission channels.",
+      },
+      {
+        title: "Inbound member services",
+        text: "We answer questions about ID cards, covered benefits, provider search, transportation benefits and PCP changes using your knowledge base and escalation paths.",
+      },
+      {
+        title: "Application assistance",
+        text: "Trained agents walk applicants through application steps and document checklists, while eligibility determinations stay with the state agency.",
+      },
+      {
+        title: "Language access",
+        text: "English and Spanish agents handle calls directly, with interpreter-line escalation for other languages as your contract requires.",
+      },
+      {
+        title: "Surge and overflow coverage",
+        text: "We absorb renewal-cycle peaks and after-hours overflow so answer times and service levels stay within your contract targets.",
+      },
+    ],
+    compliance: [
+      "Federal Medicaid managed care rules prohibit plans from cold-call marketing to potential enrollees, so our outbound work focuses on current members and applicants as your contract allows.",
+      "Member calls involve protected health information; we use HIPAA-aligned workflows, including identity verification, role-based access and minimum-necessary data handling.",
+      "Calls and texts to enrollees still raise TCPA consent questions, so we follow the consent rules and calling windows your program's counsel defines.",
+      "State contracts often set language-access, recording and reporting standards, and we configure scripts, QA and reports to match them.",
+    ],
+    relatedServices: [
+      "inbound-call-center",
+      "customer-service",
+      "customer-retention",
+      "after-hours-overflow",
+      "outbound-call-center",
+    ],
+    faqs: [
+      {
+        q: "What does a Medicaid enrollment call center do?",
+        a: "A Medicaid enrollment call center answers applicant and member questions, explains which documents the state needs, reminds members about upcoming renewals and resolves plan issues such as ID cards or provider changes. Final eligibility decisions are always made by the state Medicaid agency. Outsourced teams typically support managed care plans, community partners and program administrators during busy renewal cycles.",
+      },
+      {
+        q: "Can Medicaid managed care plans make outbound calls?",
+        a: "Plans can generally contact their own members about renewals, care programs and benefits, but federal rules prohibit cold-call marketing to potential enrollees by phone, text, email or door-to-door. State contracts may add restrictions on scripts, timing and materials. We build outreach programs around the member lists and approved scripts your compliance team provides, never purchased prospect lists.",
+      },
+      {
+        q: "How can a call center reduce Medicaid procedural disenrollment?",
+        a: "Most procedural losses happen when members never see or answer renewal requests. Outreach calls before the renewal date confirm addresses, explain which documents are needed and direct members to the fastest submission channel. Follow-up calls after packets are mailed reach members who haven't responded, giving them a chance to complete renewal before their coverage ends.",
+      },
+      {
+        q: "Do you offer bilingual Medicaid member services?",
+        a: "Yes. We staff English and Spanish speaking agents for inbound member services and renewal outreach, and we connect calls in other languages through an interpreter line when your contract requires broader language access. Scripts and knowledge base articles are prepared in both languages, so members get consistent, plain-language answers whichever language they choose.",
+      },
+    ],
+  },
+
+  // ---------------------------------------------------------------------------
+  // Final Expense
+  // ---------------------------------------------------------------------------
+  {
+    slug: "final-expense",
+    name: "Final Expense",
+    group: "insurance",
+    icon: "handshake",
+    shortDescription:
+      "Final expense leads and live transfers pre-qualified for age, health and budget, handled by patient agents trained to talk with seniors.",
+    metaTitle: "Final Expense Leads & Live Transfers",
+    metaDescription:
+      "Final expense leads and live transfers pre-qualified for age, health conditions and bank draft readiness, handled by patient agents trained for senior callers.",
+    primaryKeyword: "final expense leads",
+    secondaryKeywords: [
+      "final expense live transfers",
+      "burial insurance leads",
+      "final expense telemarketing",
+      "final expense inbound calls",
+      "senior life insurance leads",
+    ],
+    h1: "Final Expense Leads and Live Transfers",
+    heroSubtitle:
+      "Patient, senior-friendly agents pre-qualify burial insurance prospects on age, health and budget, then warm-transfer them to your licensed agents.",
+    intro: [
+      "Final expense leads are older adults, typically ages 50 to 85, who want a small whole life policy to cover funeral, burial and end-of-life costs. We qualify those prospects by phone on age, key health questions, coverage goals and payment method, then transfer ready-to-quote callers to your licensed final expense agents in real time.",
+      "Final expense buyers respond to TV, direct mail and digital ads, but they rarely buy when they feel rushed. Our agents speak at a comfortable pace, check for understanding and identify the decision maker, whether that's the insured or an adult child, before handing off.",
+    ],
+    challenges: [
+      {
+        title: "Underwriting surprises mid-pitch",
+        text: "Agents build rapport for twenty minutes, then discover a condition that pushes the prospect into a graded or guaranteed-issue product, or out of budget entirely.",
+      },
+      {
+        title: "Reaching older consumers",
+        text: "Seniors screen unknown numbers, live on fixed incomes and are wary of scams, so aged or shared leads convert poorly without patient follow-up.",
+      },
+      {
+        title: "Heightened regulatory sensitivity",
+        text: "Telemarketing to seniors draws regulator attention, and pressure tactics, government-program claims or unclear consent create serious exposure.",
+      },
+    ],
+    solutions: [
+      {
+        title: "Health and age pre-qualification",
+        text: "Screeners ask your carrier-informed knockout questions, such as recent hospitalizations, oxygen use or cancer treatment, so agents know which product tier to expect.",
+      },
+      {
+        title: "Payment readiness checks",
+        text: "We confirm a checking or savings account or other payment method for monthly premiums and a realistic coverage budget before transfer.",
+      },
+      {
+        title: "Senior-friendly call handling",
+        text: "Agents are coached to slow down, repeat key points, avoid jargon and welcome adult children or caregivers onto the call.",
+      },
+      {
+        title: "Inbound response for TV and mail",
+        text: "We answer response-ad calls quickly, capture the lead source and qualify on the spot, with overflow coverage during campaign drops.",
+      },
+      {
+        title: "Aged lead reactivation",
+        text: "Outbound teams rework consented, aged final expense leads with fresh scripts and DNC scrubs to surface prospects who are ready now.",
+      },
+    ],
+    compliance: [
+      "Only licensed agents should discuss specific products, premiums or carrier underwriting; our screeners gather information and transfer without quoting.",
+      "Outbound programs follow the TCPA, the Telemarketing Sales Rule, the National DNC Registry and state DNC lists, and stop requests are honored immediately.",
+      "Several states require all-party consent to record calls, so a recording disclosure is part of every script opening.",
+      "Scripts never imply government affiliation or a 'free' burial benefit, and agents escalate calls where a senior seems confused or pressured.",
+    ],
+    relatedServices: [
+      "live-transfers",
+      "inbound-call-center",
+      "outbound-call-center",
+      "lead-qualification",
+      "pay-per-call",
+    ],
+    faqs: [
+      {
+        q: "What are final expense leads?",
+        a: "Final expense leads are older adults, usually ages 50 to 85, interested in small whole life policies that pay for a funeral, burial or cremation and other end-of-life costs. They come from TV, direct mail, digital ads and inbound calls. The most valuable final expense leads are pre-qualified for age, health and payment method before a licensed agent speaks with them.",
+      },
+      {
+        q: "Are final expense live transfers worth the cost?",
+        a: "Live transfers cost more than raw data leads, but the prospect is on the line, has answered screening questions and expects to talk with an agent. For agencies with limited dialing capacity, that can make agent time far more productive. Results still depend on transfer criteria, agent skill and lead source, so we agree on qualification rules before launch.",
+      },
+      {
+        q: "What health questions pre-qualify final expense prospects?",
+        a: "Screening usually covers age, tobacco use and a short list of knockout conditions your carriers care about, such as recent hospital stays, oxygen use, cancer treatment, kidney dialysis or heart failure. The goal isn't underwriting; it's helping your agent anticipate whether a level, graded or guaranteed-issue product fits. We use only the questions your team approves.",
+      },
+      {
+        q: "Can final expense leads come from inbound calls?",
+        a: "Yes. Many carriers and agencies run TV, radio and direct mail that prompt seniors to call a toll-free number. Inbound callers often show strong intent, but they need a fast, patient answer. We handle those calls in real time, qualify them and warm-transfer to your agents, or schedule a callback when no licensed agent is available.",
+      },
+    ],
+  },
+
+  // ---------------------------------------------------------------------------
+  // Life Insurance
+  // ---------------------------------------------------------------------------
+  {
+    slug: "life-insurance",
+    name: "Life Insurance",
+    group: "insurance",
+    icon: "shield-check",
+    shortDescription:
+      "Term, whole life and mortgage protection leads qualified on health, coverage goals and budget, delivered as live transfers or booked appointments.",
+    metaTitle: "Life Insurance Leads & Appointment Setting",
+    metaDescription:
+      "Life insurance leads qualified on age, tobacco use, health and coverage goals, then delivered as live transfers or booked appointments for your licensed agents.",
+    primaryKeyword: "life insurance leads",
+    secondaryKeywords: [
+      "life insurance live transfers",
+      "term life insurance leads",
+      "mortgage protection leads",
+      "life insurance appointment setting",
+      "life insurance telemarketing",
+    ],
+    h1: "Life Insurance Leads, Live Transfers and Appointments",
+    heroSubtitle:
+      "We qualify term, whole life and mortgage protection prospects, then connect them to your licensed agents live or on a confirmed calendar slot.",
+    intro: [
+      "Life insurance leads are consumers actively looking for term, whole life, universal life or mortgage protection coverage. We turn them into sales conversations by calling quickly, confirming age, tobacco use, health basics, coverage amount and budget, and then either warm-transferring to a licensed agent or booking a confirmed appointment on their calendar.",
+      "Life insurance is rarely urgent until a trigger appears: a new baby, a home purchase, a marriage or a health scare. Buyers procrastinate, so speed to lead and disciplined follow-up decide who writes the policy. We work each lead through a defined cadence and pass along the trigger event so your agent opens with context.",
+    ],
+    challenges: [
+      {
+        title: "Procrastinating buyers",
+        text: "Prospects request quotes, then go quiet. Without a structured multi-touch cadence, much of that interest fades before an agent ever reaches them.",
+      },
+      {
+        title: "Underwriting surprises",
+        text: "Build, tobacco use and medical history can change rate class or eligibility, so unscreened leads waste agent time on quotes that never hold.",
+      },
+      {
+        title: "Mixed product intent",
+        text: "A term shopper, a mortgage protection prospect and a whole life buyer need different conversations, and generic scripts send them to the wrong agent.",
+      },
+    ],
+    solutions: [
+      {
+        title: "Speed-to-lead dialing",
+        text: "Web leads are called within minutes, with follow-up attempts by phone, and text where permitted, spread across days and dayparts.",
+      },
+      {
+        title: "Underwriting-aware screening",
+        text: "Agents capture height and weight, tobacco use, major conditions, medications and coverage amount so your agent can anticipate likely rate classes.",
+      },
+      {
+        title: "Product-based routing",
+        text: "We tag each prospect as term, permanent, final expense or mortgage protection and route them to the right agent or team.",
+      },
+      {
+        title: "Appointments for field and virtual agents",
+        text: "We book phone, video or in-home appointments with confirmations and reminders, and we reschedule no-shows.",
+      },
+      {
+        title: "Policy review campaigns",
+        text: "Our team calls your existing clients about annual reviews, beneficiary updates and coverage gaps, then books licensed follow-ups.",
+      },
+    ],
+    compliance: [
+      "Discussing specific policies, rates or carriers requires a state insurance license, so our screeners collect information and hand off to your producers.",
+      "We dial only records with documented consent, scrub against the National DNC Registry and state DNC lists, and honor internal opt-outs under the TCPA and state laws.",
+      "Health and financial details are collected only as needed for quoting and protected with access controls and GLBA-aligned data handling.",
+      "A recording disclosure opens every call to account for states that require all-party consent.",
+    ],
+    relatedServices: [
+      "live-transfers",
+      "appointment-setting",
+      "lead-qualification",
+      "outbound-call-center",
+      "upselling-cross-selling",
+    ],
+    faqs: [
+      {
+        q: "How do you qualify life insurance leads?",
+        a: "We confirm the prospect's age, state, tobacco use, height and weight, major health conditions, desired coverage amount and monthly budget, plus the reason they're shopping, such as a new mortgage or child. Those answers help your licensed agent anticipate rate class and product fit. Prospects who don't meet your criteria are dispositioned and reported rather than transferred.",
+      },
+      {
+        q: "What is the difference between term and mortgage protection leads?",
+        a: "Term life leads come from consumers shopping for coverage over a set period, usually for income replacement. Mortgage protection leads are homeowners, often recent buyers, who want coverage sized to pay off their mortgage if they die, commonly sold as term or return-of-premium term with optional riders. The two respond to different scripts and often to different agents.",
+      },
+      {
+        q: "Should I buy life insurance live transfers or appointments?",
+        a: "Live transfers suit agents who sell by phone and can take calls during set hours. Appointments suit field agents or anyone who prefers scheduled video or in-home meetings, and they give more scheduling flexibility. Many agencies use both. We can deliver either model and confirm every appointment with reminders to reduce no-shows.",
+      },
+      {
+        q: "Can a call center sell life insurance?",
+        a: "Only licensed, appointed agents can recommend specific policies, quote rates or take applications. An outsourced call center typically handles the work around the sale: contacting leads, pre-qualifying, setting appointments, transferring calls and following up. That division of labor frees your licensed producers to spend their hours on sales conversations instead of dialing.",
+      },
+    ],
+  },
+
+  // ---------------------------------------------------------------------------
+  // Auto Insurance
+  // ---------------------------------------------------------------------------
+  {
+    slug: "auto-insurance",
+    name: "Auto Insurance",
+    group: "insurance",
+    icon: "car",
+    shortDescription:
+      "Quote-ready auto insurance leads and live transfers, with drivers, vehicles, current carrier and coverage needs collected before your agent answers.",
+    metaTitle: "Auto Insurance Leads & Live Transfers",
+    metaDescription:
+      "Auto insurance leads and live transfers with driver, vehicle and current-carrier details captured up front, so your licensed agents can quote on the first call.",
+    primaryKeyword: "auto insurance leads",
+    secondaryKeywords: [
+      "auto insurance live transfers",
+      "car insurance leads",
+      "auto insurance call center",
+      "sr-22 insurance leads",
+      "auto and home bundle leads",
+    ],
+    h1: "Auto Insurance Leads and Quote-Ready Live Transfers",
+    heroSubtitle:
+      "We reach shoppers fast, collect the details your rater needs and transfer quote-ready drivers to your licensed agents while they're still comparing.",
+    intro: [
+      "Auto insurance leads are drivers shopping for a new car insurance policy, usually because of a renewal increase, a new vehicle or a move. We call them within minutes, collect drivers, vehicles, current carrier, coverage limits and driving history, and transfer quote-ready shoppers to licensed agents at captive agencies, independent agencies and carriers.",
+      "Auto shoppers request several quotes at once, so the first agent with an accurate, competitive number has the edge. Our screeners gather rating data in the order your comparative rater expects, flag bundling opportunities with home or renters coverage, and note SR-22 or non-standard needs so each call lands with the right agent.",
+    ],
+    challenges: [
+      {
+        title: "Shoppers compare multiple carriers",
+        text: "Leads are often sold to several agencies, and a few minutes of delay can mean the shopper has already bound a policy elsewhere.",
+      },
+      {
+        title: "Incomplete rating data",
+        text: "Agents spend the opening minutes of every call chasing VINs, license dates and accident history before they can run a single quote.",
+      },
+      {
+        title: "Mismatched risks",
+        text: "Drivers who need SR-22 filings or have coverage lapses land with agents who can't write them, while preferred risks wait in the queue.",
+      },
+    ],
+    solutions: [
+      {
+        title: "Real-time live transfers",
+        text: "We screen and transfer during your agents' hours and schedule callbacks when no licensed agent is available.",
+      },
+      {
+        title: "Rater-ready data capture",
+        text: "Agents collect every driver, dates of birth, license status, year, make and model or VIN, current carrier, limits, continuous coverage and incidents.",
+      },
+      {
+        title: "Risk-tier routing",
+        text: "Standard, preferred and non-standard shoppers, including SR-22 needs, go to the agents or carriers best positioned to write them.",
+      },
+      {
+        title: "Bundle identification",
+        text: "Screeners ask about homeownership and renters coverage so your agents can quote auto with home or renters in one conversation.",
+      },
+      {
+        title: "Renewal and retention outreach",
+        text: "We contact policyholders before renewal, answer billing questions and route rate-shopping customers to a retention specialist.",
+      },
+    ],
+    compliance: [
+      "Quoting, binding and coverage advice stay with your licensed producers; our screeners collect information and transfer.",
+      "We dial only consented records, scrub against the National DNC Registry and state lists, and follow TCPA and state mini-TCPA rules on calling hours and call frequency.",
+      "Driver and vehicle details are nonpublic personal information, so access is limited and data is handled in GLBA-aligned workflows.",
+      "A recording disclosure opens every call to account for states that require all-party consent.",
+    ],
+    relatedServices: [
+      "live-transfers",
+      "lead-qualification",
+      "inbound-call-center",
+      "customer-retention",
+      "upselling-cross-selling",
+    ],
+    faqs: [
+      {
+        q: "What makes auto insurance leads quote-ready?",
+        a: "Quote-ready auto insurance leads include everything a comparative rater needs: each driver's date of birth and license status, each vehicle's year, make and model or VIN, current carrier and limits, continuous coverage history and recent accidents or violations. When that data arrives with the transfer, a licensed agent can quote in minutes instead of spending the call on data entry.",
+      },
+      {
+        q: "Are exclusive auto insurance leads better than shared leads?",
+        a: "Exclusive leads go to one buyer, so you're not racing other agencies, but they cost more. Shared leads are cheaper but are sent to several buyers at once, which makes speed to lead critical. Either way, results depend on how fast and how persistently each lead is worked, which is where a dedicated outbound team helps.",
+      },
+      {
+        q: "How fast should you call an auto insurance lead?",
+        a: "As fast as possible. Auto shoppers often request quotes from several sources at once, and the first credible caller has an advantage. Many agencies aim to dial within the first few minutes, then follow up with several attempts over the next days at different times. We build that cadence into the dialer and report contact rates by attempt.",
+      },
+      {
+        q: "Can you handle SR-22 and non-standard auto insurance calls?",
+        a: "Yes. Our screeners ask whether the driver needs an SR-22 or FR-44 filing, has a lapse in coverage or has recent violations, then route the call to agents or carriers that write non-standard risks. That keeps preferred-risk agents focused and gives high-risk drivers a faster path to someone who can actually help them.",
+      },
+    ],
+  },
+
+  // ---------------------------------------------------------------------------
+  // Home Insurance
+  // ---------------------------------------------------------------------------
+  {
+    slug: "home-insurance",
+    name: "Home Insurance",
+    group: "insurance",
+    icon: "home",
+    shortDescription:
+      "Homeowners insurance leads qualified on property details, roof age, claims history and closing dates, with live transfers to your licensed agents.",
+    metaTitle: "Home Insurance Leads for Agencies & Carriers",
+    metaDescription:
+      "Home insurance leads screened on property details, roof age, claims history and closing dates, then transferred to licensed agents ready to quote and bundle.",
+    primaryKeyword: "home insurance leads",
+    secondaryKeywords: [
+      "homeowners insurance leads",
+      "home insurance live transfers",
+      "new homeowner insurance leads",
+      "home and auto bundle leads",
+      "property insurance call center",
+    ],
+    h1: "Home Insurance Leads Qualified on Property and Timing",
+    heroSubtitle:
+      "We capture the property details underwriters ask for, prioritize buyers with closing deadlines and transfer quote-ready homeowners to your agents.",
+    intro: [
+      "Home insurance leads are property owners, buyers and renters looking for a new homeowners, condo, landlord or renters policy. We qualify them by phone on property type, year built, roof age, claims history, mortgage closing date and bundling interest, then transfer quote-ready prospects to your licensed agents or book a callback before their deadline.",
+      "Homeowners insurance demand has two engines: purchase transactions, where lenders require proof of coverage before closing, and renewal shoppers reacting to premium increases or non-renewal notices. In catastrophe-exposed markets, carrier appetite and binding restrictions can change week to week, so our routing rules change with them.",
+    ],
+    challenges: [
+      {
+        title: "Shifting carrier appetite",
+        text: "Carriers tighten guidelines on roof age, wildfire or wind exposure and prior claims, so leads that were writable last quarter may not be today.",
+      },
+      {
+        title: "Closing-date pressure",
+        text: "Buyers need proof of insurance before closing, and a slow quote can delay the transaction and strain your relationships with lenders and real estate agents.",
+      },
+      {
+        title: "Non-renewal surges",
+        text: "When carriers exit or shrink in a state, waves of policyholders call at once, overwhelming agency phone lines exactly when service matters most.",
+      },
+    ],
+    solutions: [
+      {
+        title: "Property pre-screening",
+        text: "Agents collect address, dwelling type, year built, square footage, roof age and material, system updates and prior claims for your rater.",
+      },
+      {
+        title: "Closing-date prioritization",
+        text: "Purchase leads are flagged by closing date and routed first, with lender and real estate agent contacts captured for your team.",
+      },
+      {
+        title: "Appetite-based routing",
+        text: "Routing rules by ZIP, roof age and risk factors update when you change carrier appetite, and transfers pause in areas under a binding moratorium during named storms.",
+      },
+      {
+        title: "Bundle and cross-sell discovery",
+        text: "Screeners identify auto, umbrella, flood and valuables needs so agents can quote the whole household account.",
+      },
+      {
+        title: "Non-renewal and storm overflow",
+        text: "We take overflow and after-hours calls during non-renewal waves and storm events, log details and schedule licensed callbacks by priority.",
+      },
+    ],
+    compliance: [
+      "Only licensed producers can quote, bind or advise on coverage; our screeners gather property facts and transfer.",
+      "Outbound calling follows the TCPA, the Telemarketing Sales Rule, the National DNC Registry, state DNC lists and state calling-hour rules.",
+      "Property, mortgage and personal details are treated as nonpublic personal information and handled in GLBA-aligned, access-controlled workflows.",
+      "After declared disasters, some states issue emergency orders affecting cancellations and non-renewals; we follow the guidance your compliance team provides for affected areas.",
+    ],
+    relatedServices: [
+      "live-transfers",
+      "lead-qualification",
+      "after-hours-overflow",
+      "inbound-call-center",
+      "upselling-cross-selling",
+    ],
+    faqs: [
+      {
+        q: "What information do you collect on home insurance leads?",
+        a: "We capture the property address, dwelling type, year built, approximate square footage, roof age and material, updates to plumbing, electrical and heating, prior claims, current carrier and premium, mortgage closing date and interest in bundling auto. That gives your licensed agent enough to run a quote immediately and see whether the property fits carrier appetite.",
+      },
+      {
+        q: "How do new homeowner insurance leads differ from renewal shoppers?",
+        a: "New homeowner leads are driven by a closing date, since lenders require proof of coverage before funding, so speed and reliability matter more than price shopping. Renewal shoppers are usually reacting to a premium increase or non-renewal notice and compare several options. We tag each lead type and route purchase leads first so no closing deadline is missed.",
+      },
+      {
+        q: "Can a call center help during homeowners insurance non-renewal waves?",
+        a: "Yes. When a carrier non-renews policies across a region, agencies can be flooded with calls. An overflow team answers quickly, gathers property and policy details, explains next steps from your approved script and schedules licensed callbacks by priority. That keeps customers informed and lets your producers focus on remarketing accounts instead of answering phones.",
+      },
+      {
+        q: "Do home insurance leads include auto bundling opportunities?",
+        a: "They can. Many homeowners prefer to insure home and auto with one carrier, and bundled households tend to be more valuable accounts for an agency. Our screeners ask about vehicles, the current auto carrier and renewal dates, then pass that information along so your agent can quote both lines in the same conversation.",
+      },
+    ],
+  },
+
+  // ---------------------------------------------------------------------------
+  // Mortgage
+  // ---------------------------------------------------------------------------
+  {
+    slug: "mortgage",
+    name: "Mortgage",
+    group: "financial",
+    icon: "landmark",
+    shortDescription:
+      "Purchase and refinance mortgage leads screened on loan goals, property and timeline, then warm-transferred to your licensed loan officers.",
+    metaTitle: "Mortgage Leads & Loan Officer Live Transfers",
+    metaDescription:
+      "Mortgage leads for purchase and refinance, screened on property, loan goals and timeline, then warm-transferred to licensed loan officers with notes attached.",
+    primaryKeyword: "mortgage leads",
+    secondaryKeywords: [
+      "mortgage live transfers",
+      "refinance leads",
+      "purchase mortgage leads",
+      "mortgage call center",
+      "loan officer appointment setting",
+    ],
+    h1: "Mortgage Leads and Live Transfers for Loan Officers",
+    heroSubtitle:
+      "We separate purchase from refinance demand, screen borrowers on property and timeline, and hand ready conversations to your licensed loan officers.",
+    intro: [
+      "Mortgage leads are consumers looking to buy a home, refinance an existing loan or tap home equity. We contact and pre-screen them by phone on loan purpose, property type and occupancy, estimated value and balance, self-reported credit range and timeline, then warm-transfer ready borrowers to your licensed loan officers without discussing rates or terms.",
+      "Purchase and refinance are different businesses. Refinance demand rises and falls with rates and needs instant capacity when a window opens; purchase borrowers move on a real estate timeline and need patient nurturing, pre-approval follow-up and coordination with buyers' agents. We build separate call flows and cadences for each.",
+    ],
+    challenges: [
+      {
+        title: "Rate-driven volume swings",
+        text: "A drop in rates can flood a refinance pipeline almost overnight, while a rise can empty it, leaving in-house staffing either too thin or too expensive.",
+      },
+      {
+        title: "Loan officer time on unready borrowers",
+        text: "LOs spend hours on shoppers with no property, too little equity or no timeline, while warm purchase borrowers wait for callbacks.",
+      },
+      {
+        title: "Heavily regulated conversations",
+        text: "Under the SAFE Act, TILA advertising rules, RESPA and fair lending laws, an untrained caller who quotes a rate or steers a borrower creates real exposure.",
+      },
+    ],
+    solutions: [
+      {
+        title: "Purchase vs. refinance segmentation",
+        text: "Scripts branch at the first question: purchase price, down payment and agent status for buyers; current rate, balance and cash-out goals for refinances.",
+      },
+      {
+        title: "Licensed LO handoff",
+        text: "Screeners warm-transfer with a verbal summary and push notes to your LOS or CRM, so loan officers never restart the conversation.",
+      },
+      {
+        title: "Pre-approval nurturing",
+        text: "We stay in touch with purchase borrowers during the home search with scheduled check-ins and book LO appointments when they go under contract.",
+      },
+      {
+        title: "Refinance surge capacity",
+        text: "Trained screeners scale up when rates move, working your past-client and inquiry lists within consent and DNC rules.",
+      },
+      {
+        title: "Application abandonment recovery",
+        text: "We call borrowers who started an online application but stopped, identify the obstacle and route them back to a loan officer.",
+      },
+    ],
+    compliance: [
+      "Under the SAFE Act and state licensing laws, taking applications and offering or negotiating loan terms are reserved for licensed or registered mortgage loan originators; our screeners do neither.",
+      "Scripts avoid TILA and Regulation Z advertising trigger terms, such as payment amounts or down payment figures, unless your compliance team supplies the required disclosures.",
+      "RESPA Section 8 restricts referral fees and kickbacks for settlement services, so pricing models for mortgage programs are reviewed with your counsel before launch.",
+      "Fair lending and ECOA principles shape every script: consistent questions for every caller, no prohibited-basis inquiries and no discouraging statements.",
+      "Borrower data is handled in GLBA-aligned workflows, and outbound dialing follows TCPA consent and DNC scrubbing requirements.",
+    ],
+    relatedServices: [
+      "live-transfers",
+      "lead-qualification",
+      "appointment-setting",
+      "outbound-call-center",
+      "lead-generation",
+    ],
+    faqs: [
+      {
+        q: "How are mortgage leads qualified before transfer?",
+        a: "Screeners confirm loan purpose, property type and occupancy, estimated value and current balance, self-reported credit range, employment status and timeline. Purchase borrowers are also asked about pre-approval status and whether they're working with a real estate agent. Our team never quotes rates or terms; the answers simply help your licensed loan officer decide how to open the conversation.",
+      },
+      {
+        q: "Are purchase mortgage leads or refinance leads better?",
+        a: "It depends on the rate environment and your sales model. Refinance leads can close quickly when rates fall, but volume disappears when rates rise. Purchase leads take longer and need nurturing through the home search, but they're steadier and build referral relationships with real estate agents. Many lenders run both, with separate scripts and cadences for each.",
+      },
+      {
+        q: "Can call center agents talk about mortgage rates?",
+        a: "Unlicensed call center agents should not offer or negotiate rates or loan terms, which the SAFE Act reserves for licensed or registered mortgage loan originators. Mentioning specific payment amounts or terms in marketing can also trigger TILA disclosure requirements. Our screeners collect information, set expectations and transfer borrowers to licensed loan officers for any rate conversation.",
+      },
+      {
+        q: "What are mortgage live transfers?",
+        a: "Mortgage live transfers are real-time calls where a screener confirms a borrower's goals and basic eligibility, then connects them directly to a licensed loan officer while the borrower is still on the line. Compared with data leads, live transfers remove the contact-rate problem and arrive with notes attached, so the loan officer can start the application conversation immediately.",
+      },
+    ],
+  },
+
+  // ---------------------------------------------------------------------------
+  // Commercial Lending
+  // ---------------------------------------------------------------------------
+  {
+    slug: "commercial-lending",
+    name: "Commercial Lending",
+    group: "financial",
+    icon: "building",
+    shortDescription:
+      "Commercial mortgage and business loan leads qualified on time in business, revenue, property type and loan size before they reach your originators.",
+    metaTitle: "Commercial Mortgage Leads for Lenders",
+    metaDescription:
+      "Commercial mortgage leads and business loan appointments qualified on property type, loan size, time in business and revenue for lenders, brokers and SBA teams.",
+    primaryKeyword: "commercial mortgage leads",
+    secondaryKeywords: [
+      "commercial lending leads",
+      "business loan leads",
+      "sba loan leads",
+      "commercial real estate loan leads",
+      "small business lending call center",
+    ],
+    h1: "Commercial Mortgage Leads and Business Lending Appointments",
+    heroSubtitle:
+      "Our B2B callers reach investors and business owners, qualify deals against your credit box and book conversations with your originators.",
+    intro: [
+      "Commercial mortgage leads are real estate investors and business owners seeking financing for income-producing or owner-occupied property. We find and qualify them by phone against your credit box, including property type, loan amount, purpose, occupancy, time in business and annual revenue, then book meetings or transfer live to your commercial loan originators.",
+      "The same program can support SBA 7(a) and 504 loans, equipment financing, bridge loans and business lines of credit. These are B2B conversations with longer cycles, so our agents work like outsourced SDRs: researching the borrower, reaching decision makers and keeping deals warm until documents are ready.",
+    ],
+    challenges: [
+      {
+        title: "Low-fit inquiries",
+        text: "Startups without revenue, deals outside your loan size range and property types you don't finance consume originator and underwriter time.",
+      },
+      {
+        title: "Hard-to-reach decision makers",
+        text: "Owners and investors are busy, gatekeepers screen calls, and a single contact attempt rarely produces a meeting.",
+      },
+      {
+        title: "Long, document-heavy cycles",
+        text: "Commercial deals stall waiting for tax returns, rent rolls and financial statements, and borrowers go cold without consistent follow-up.",
+      },
+    ],
+    solutions: [
+      {
+        title: "Credit-box qualification",
+        text: "We screen time in business, annual revenue, self-reported credit, property type, loan size, estimated value, existing debt and use of funds against your criteria.",
+      },
+      {
+        title: "Outsourced SDR outreach",
+        text: "Agents prospect investors, owners and referral partners such as CPAs and commercial brokers with multi-touch call sequences.",
+      },
+      {
+        title: "Appointment setting for originators",
+        text: "Qualified borrowers are booked on originator calendars with a deal summary, a confirmation and a reminder.",
+      },
+      {
+        title: "Document chase",
+        text: "We remind borrowers about outstanding items like tax returns, rent rolls and bank statements to keep deals moving toward underwriting.",
+      },
+      {
+        title: "Maturity and renewal outreach",
+        text: "We contact existing borrowers ahead of loan maturities and balloon dates to start refinance conversations early.",
+      },
+    ],
+    compliance: [
+      "B2B calls are exempt from most, but not all, Telemarketing Sales Rule requirements, and TCPA restrictions on autodialed or prerecorded calls to mobile numbers still apply, and many owners use personal cell phones.",
+      "Several states, including California and New York, require cost disclosures for certain commercial financing offers; terms and disclosures stay with your team.",
+      "Some states license commercial lenders or brokers, so our callers qualify and schedule but never arrange or negotiate financing.",
+      "Business financials and personal guarantor details are handled as sensitive data, with access controls and secure transfer to your systems.",
+    ],
+    relatedServices: [
+      "appointment-setting",
+      "cold-calling",
+      "lead-qualification",
+      "lead-generation",
+      "outbound-call-center",
+    ],
+    faqs: [
+      {
+        q: "How do you generate commercial mortgage leads?",
+        a: "We combine targeted outbound calling to property owners, investors and business owners with fast follow-up on inbound inquiries and outreach to referral partners such as CPAs, brokers and real estate agents. Every contact is qualified against your credit box, including property type, loan size and purpose, before it reaches an originator as a scheduled meeting or live transfer.",
+      },
+      {
+        q: "What qualifies a business for a commercial loan?",
+        a: "Criteria vary by lender, but common screens include time in business, often two years or more, annual revenue, the owner's credit, the loan amount and purpose, and, for real estate, property type, occupancy and estimated value. We set qualification rules with you so originators only see deals that fit their programs and appetite.",
+      },
+      {
+        q: "Are calls to businesses covered by Do Not Call rules?",
+        a: "The National Do Not Call Registry is designed for consumer numbers, and business-to-business calls are exempt from most Telemarketing Sales Rule requirements. However, TCPA restrictions on autodialed and prerecorded calls to cell phones still apply, and many small-business owners use mobile numbers. We scrub lists, honor every opt-out and follow consent rules for mobile numbers.",
+      },
+      {
+        q: "Can an outsourced SDR team work for SBA lenders?",
+        a: "Yes. SBA 7(a) and 504 programs have specific eligibility rules around business size, use of proceeds and owner equity, and an outsourced SDR team can screen for those basics before booking a meeting. Our agents collect the facts, but eligibility decisions, loan terms and SBA paperwork remain with your lending team.",
+      },
+    ],
+  },
+
+  // ---------------------------------------------------------------------------
+  // Personal Loans
+  // ---------------------------------------------------------------------------
+  {
+    slug: "personal-lending",
+    name: "Personal Loans",
+    group: "financial",
+    icon: "wallet",
+    shortDescription:
+      "Personal loan leads screened on amount, purpose, income and state, plus application recovery calls that bring stalled borrowers back.",
+    metaTitle: "Personal Loan Leads & Application Support",
+    metaDescription:
+      "Personal loan leads screened on amount, purpose, income and state eligibility, plus abandoned-application recovery calls that bring stalled borrowers back.",
+    primaryKeyword: "personal loan leads",
+    secondaryKeywords: [
+      "personal loan live transfers",
+      "debt consolidation loan leads",
+      "installment loan leads",
+      "loan application follow-up",
+      "consumer lending call center",
+    ],
+    h1: "Personal Loan Leads and Application Follow-Up",
+    heroSubtitle:
+      "We qualify borrowers, recover abandoned applications and guide applicants through verification, with fair lending consistency in every script.",
+    intro: [
+      "Personal loan leads are consumers seeking an unsecured installment loan for debt consolidation, home improvement, a large purchase or an emergency expense. We qualify them by phone on loan amount, purpose, state, income, employment and self-reported credit range, then transfer likely-eligible applicants to your loan team or guide them back to finish an online application.",
+      "Most personal lending happens online, so the costliest losses happen quietly: applicants who stop at income verification, never upload a pay stub or don't accept an approved offer. A phone call at the right moment answers their question and gets the file moving again. We support online lenders, credit unions and loan marketplaces.",
+    ],
+    challenges: [
+      {
+        title: "Application drop-off",
+        text: "Applicants abandon at identity verification, income documentation or offer acceptance, and automated emails alone rarely bring them back.",
+      },
+      {
+        title: "State-by-state eligibility",
+        text: "Licensing, rate limits and product availability vary by state, so leads from states you don't serve waste marketing spend and agent time.",
+      },
+      {
+        title: "Mixed credit quality",
+        text: "Lead sources deliver a wide spread of credit profiles, and working every lead the same way buries strong borrowers in a long queue.",
+      },
+    ],
+    solutions: [
+      {
+        title: "Pre-qualification screening",
+        text: "We confirm state of residence, loan amount, purpose, income, employment and credit range, then route each lead to the right product or partner.",
+      },
+      {
+        title: "Abandoned application recovery",
+        text: "Agents call applicants who stopped mid-flow, resolve the question that stalled them and send them back to your secure application link.",
+      },
+      {
+        title: "Verification support",
+        text: "We remind applicants about pay stubs, bank statements and ID uploads and explain what each verification step means.",
+      },
+      {
+        title: "Funded-loan welcome calls",
+        text: "After funding, we confirm payment dates, autopay setup and contact details to set borrowers up for on-time payments.",
+      },
+    ],
+    compliance: [
+      "Credit decisions, rates and disclosures belong to the lender; scripts never promise approval or quote APRs, keeping TILA and Regulation Z disclosures with your team.",
+      "We apply ECOA and Regulation B principles by asking every applicant the same approved questions and avoiding any comment that could discourage someone from applying.",
+      "Consumer financial data is handled in GLBA-aligned workflows, and outbound calls follow TCPA consent, DNC scrubbing and state calling-hour rules.",
+      "The Military Lending Act limits credit terms for covered service members and dependents, so we route those applicants according to your policy rather than judging eligibility.",
+    ],
+    relatedServices: [
+      "lead-qualification",
+      "live-transfers",
+      "outbound-call-center",
+      "customer-service",
+      "customer-retention",
+    ],
+    faqs: [
+      {
+        q: "How do you qualify personal loan leads?",
+        a: "We confirm the borrower's state, desired loan amount, purpose, income, employment status and self-reported credit range, then check those answers against your product rules. Leads that fit are transferred live or sent back to your application with a callback scheduled. Leads that don't fit get a reason code, so you can see which sources deliver eligible borrowers.",
+      },
+      {
+        q: "Can a call center recover abandoned loan applications?",
+        a: "Yes. Abandoned applications usually stall on a specific step, such as identity verification, income documentation or reviewing an offer. A prompt, friendly call identifies the obstacle, answers process questions and sends the borrower back to your secure application link. Agents never collect sensitive data outside your approved systems or make promises about approval or rates.",
+      },
+      {
+        q: "Are debt consolidation leads the same as personal loan leads?",
+        a: "They overlap, because debt consolidation is one of the most common reasons people take out personal loans, but they're not identical. Personal loan leads also include home improvement, medical, moving and major purchase borrowers. Consumers with heavy unsecured debt who can't qualify for a loan may be better suited to credit counseling or a debt relief program.",
+      },
+      {
+        q: "What rules apply to personal loan telemarketing?",
+        a: "Common considerations include the TCPA and state mini-TCPA laws for calls and texts, the National Do Not Call Registry, the Telemarketing Sales Rule, ECOA fair lending principles, TILA disclosure requirements and GLBA privacy rules. State lending licenses also determine where a lender can make loans. We build scripts around your counsel's guidance rather than offering legal interpretations ourselves.",
+      },
+    ],
+  },
+
+  // ---------------------------------------------------------------------------
+  // Debt Settlement
+  // ---------------------------------------------------------------------------
+  {
+    slug: "debt-settlement",
+    name: "Debt Settlement",
+    group: "financial",
+    icon: "scale",
+    shortDescription:
+      "Debt settlement leads and live transfers pre-qualified on unsecured debt, hardship and state, using scripts built around Telemarketing Sales Rule requirements.",
+    metaTitle: "Debt Settlement Leads & Live Transfers",
+    metaDescription:
+      "Debt settlement leads and live transfers pre-qualified on unsecured debt, creditors, hardship and state, using scripts built around TSR debt relief rules.",
+    primaryKeyword: "debt settlement leads",
+    secondaryKeywords: [
+      "debt relief leads",
+      "debt settlement live transfers",
+      "debt consolidation leads",
+      "debt relief call center",
+      "unsecured debt leads",
+    ],
+    h1: "Debt Settlement Leads Pre-Qualified on Unsecured Debt",
+    heroSubtitle:
+      "We screen consumers on debt type, balances, hardship and program fit, then warm-transfer qualified callers to your enrollment specialists.",
+    intro: [
+      "Debt settlement leads are consumers with significant unsecured debt, such as credit card balances and personal loans, who want help negotiating lower payoffs. We pre-qualify them by phone on total unsecured debt, creditor mix, hardship, monthly budget and state, then transfer program-ready callers to your debt specialists using scripts built around Telemarketing Sales Rule requirements.",
+      "Many programs set a minimum enrolled debt, often in the $7,500 to $10,000 range, and exclude secured loans, federal student loans and most tax debt. Screening for those rules up front keeps your enrollment team talking to consumers it can actually serve.",
+    ],
+    challenges: [
+      {
+        title: "Unqualified callers",
+        text: "Consumers with secured debt, federal student loans or balances below your minimum flood the lines after ad campaigns and burn specialist time.",
+      },
+      {
+        title: "Strict telemarketing rules",
+        text: "The TSR's advance-fee ban and required disclosures apply to debt relief telemarketing, including many inbound calls, so loose scripts create real risk.",
+      },
+      {
+        title: "High-stress conversations",
+        text: "Callers are often anxious or embarrassed about their finances, and pushy or careless handling drives hang-ups and complaints.",
+      },
+    ],
+    solutions: [
+      {
+        title: "Debt threshold screening",
+        text: "Agents total unsecured balances by creditor type and confirm they meet your program minimum before any transfer.",
+      },
+      {
+        title: "Hardship and affordability discovery",
+        text: "We document the hardship, monthly income and a realistic program deposit budget so specialists can assess fit quickly.",
+      },
+      {
+        title: "State eligibility routing",
+        text: "Leads from states where your program isn't offered are routed to alternatives you approve, such as a credit counseling partner.",
+      },
+      {
+        title: "Warm transfers with context",
+        text: "Specialists receive a verbal handoff and CRM notes on debt totals, creditors and hardship, so the call starts at analysis, not intake.",
+      },
+      {
+        title: "Enrolled-client support",
+        text: "We answer enrolled clients' questions about program status, deposits and creditor calls, escalating settlement decisions to your team.",
+      },
+    ],
+    compliance: [
+      "Under the TSR, debt relief providers generally can't collect fees until at least one debt is settled or changed and the consumer has made a payment under that agreement; our scripts present fee information only as your compliance team approves.",
+      "The TSR requires specific disclosures before enrollment, including how long results may take, how much must be saved before offers are made and possible negative consequences; your specialists deliver them from approved scripts.",
+      "Scripts avoid promising specific savings, implying government affiliation or guaranteeing results, claims the FTC and state regulators have repeatedly challenged.",
+      "Many states license or restrict debt settlement services and cap fees, so your state eligibility list is applied to every lead.",
+      "Outbound dialing follows TCPA consent rules, National DNC Registry scrubbing and state calling restrictions.",
+    ],
+    relatedServices: [
+      "live-transfers",
+      "lead-qualification",
+      "inbound-call-center",
+      "pay-per-call",
+      "customer-service",
+    ],
+    faqs: [
+      {
+        q: "What makes good debt settlement leads?",
+        a: "Good debt settlement leads have unsecured debt above your program minimum, often $7,500 to $10,000 or more, spread across credit cards, personal loans or medical bills, plus a genuine financial hardship and a budget that can support monthly program deposits. The consumer should live in a state you serve and understand they're speaking with a settlement company, not a lender.",
+      },
+      {
+        q: "What is the TSR advance-fee rule for debt relief?",
+        a: "The Telemarketing Sales Rule generally prohibits debt relief companies that sell by phone from collecting fees until they have settled, reduced or otherwise changed at least one of the customer's debts and the customer has made at least one payment under that new agreement. The rule also requires specific disclosures. Your counsel should confirm how it applies to your program.",
+      },
+      {
+        q: "Why don't debt settlement programs accept student loans or secured debt?",
+        a: "Settlement negotiations work best with unsecured creditors who may accept less than the full balance. Secured debts like mortgages and auto loans are backed by collateral the lender can repossess, and federal student loans have their own repayment and forgiveness options set by the government. Most programs focus on credit cards, personal loans, medical bills and some private student loans.",
+      },
+      {
+        q: "Are inbound debt relief calls exempt from the Telemarketing Sales Rule?",
+        a: "Not necessarily. Many inbound calls prompted by general media advertising are exempt from parts of the TSR, but that exemption does not extend to debt relief services. Inbound callers responding to debt relief ads are generally treated like telemarketing calls, so disclosures and fee rules still matter. We script inbound and outbound flows to the same compliance standard.",
+      },
+    ],
+  },
+
+  // ---------------------------------------------------------------------------
+  // Tax Resolution
+  // ---------------------------------------------------------------------------
+  {
+    slug: "tax-resolution",
+    name: "Tax Resolution",
+    group: "financial",
+    icon: "receipt",
+    shortDescription:
+      "Tax resolution leads pre-qualified on IRS or state balance, unfiled returns and enforcement status before transfer to your tax professionals.",
+    metaTitle: "Tax Leads for Tax Resolution Firms",
+    metaDescription:
+      "Tax leads for tax resolution firms, pre-qualified on IRS or state debt amount, unfiled returns, notices and levies, then live-transferred to your tax team.",
+    primaryKeyword: "tax leads",
+    secondaryKeywords: [
+      "tax resolution leads",
+      "tax debt leads",
+      "irs debt relief leads",
+      "tax relief live transfers",
+      "back tax leads",
+    ],
+    h1: "Tax Leads Pre-Qualified for Tax Resolution Firms",
+    heroSubtitle:
+      "We screen taxpayers on balance owed, filing status and IRS notices, then hand qualified cases to your enrolled agents, CPAs or tax attorneys.",
+    intro: [
+      "Tax leads, in the tax resolution industry, are individuals and business owners who owe back taxes to the IRS or a state and want professional help. We pre-qualify them by phone on amount owed, unfiled years, notices received, levy or lien status and income, then transfer qualified taxpayers to your enrolled agents, CPAs or tax attorneys.",
+      "Debt amount is the first filter. Many firms set a minimum balance, often $10,000 or more in federal tax debt, because smaller balances can usually be handled through an IRS payment plan without representation. We also flag urgency: a final notice of intent to levy, a wage garnishment or a bank levy changes how fast your team needs to act.",
+    ],
+    challenges: [
+      {
+        title: "Low-balance callers",
+        text: "Tax relief ads attract taxpayers who owe amounts they could resolve with a simple IRS payment plan, filling consultation slots with poor-fit cases.",
+      },
+      {
+        title: "Urgency hidden in the details",
+        text: "A caller facing an active levy or garnishment needs immediate attention, but generic intake treats them like any other inquiry.",
+      },
+      {
+        title: "Skeptical, scam-wary taxpayers",
+        text: "IRS impersonation scams make taxpayers suspicious of tax-related calls, and aggressive tax relief marketing has drawn regulatory scrutiny.",
+      },
+    ],
+    solutions: [
+      {
+        title: "Debt amount and type screening",
+        text: "Agents confirm federal versus state balances, personal versus business or payroll taxes, and whether the total meets your minimum.",
+      },
+      {
+        title: "Enforcement status triage",
+        text: "We ask which IRS letters the taxpayer has received and whether a lien, levy or wage garnishment is in place, then prioritize urgent cases.",
+      },
+      {
+        title: "Unfiled return discovery",
+        text: "Screeners note unfiled tax years and available records, since most resolution options require the taxpayer to be current on filing.",
+      },
+      {
+        title: "Consultation booking and transfer",
+        text: "Qualified taxpayers are warm-transferred or booked with your tax professionals, with intake notes attached.",
+      },
+      {
+        title: "New client onboarding follow-up",
+        text: "We remind new clients to return engagement letters, Form 2848 and financial documents so your team can open the case.",
+      },
+    ],
+    compliance: [
+      "Practice before the IRS is governed by Treasury Circular 230; credentialed professionals such as CPAs, enrolled agents and attorneys advise on and represent cases, and our screeners do neither.",
+      "Scripts never imply IRS or government affiliation or promise outcomes like settling for 'pennies on the dollar,' claims regulators have challenged in tax relief marketing.",
+      "Outbound tax relief telemarketing is subject to the Telemarketing Sales Rule, TCPA consent requirements and National DNC Registry scrubbing.",
+      "Taxpayer details are sensitive financial data, so we collect only what intake requires and keep it in access-controlled systems.",
+    ],
+    relatedServices: [
+      "live-transfers",
+      "lead-qualification",
+      "appointment-setting",
+      "inbound-call-center",
+      "pay-per-call",
+    ],
+    faqs: [
+      {
+        q: "What are tax leads?",
+        a: "In tax resolution, tax leads are individuals or businesses who owe back taxes to the IRS or a state and are looking for professional help. They typically come from TV, radio, direct mail and online ads. The most useful tax leads are pre-qualified on amount owed, type of tax, unfiled returns and enforcement status before a tax professional speaks with them.",
+      },
+      {
+        q: "How much tax debt should a tax resolution lead owe?",
+        a: "Many tax resolution firms set a minimum around $10,000 in federal tax debt, and some go higher. Below that, taxpayers can often set up a payment plan with the IRS on their own, so paid representation may offer less value. We set the threshold with your firm and also capture state balances, payroll tax issues and unfiled years.",
+      },
+      {
+        q: "What questions qualify a tax resolution prospect?",
+        a: "Key questions include how much is owed and to whom, whether it's personal or business tax, how many years are unfiled, which IRS letters the person has received, and whether a lien, levy or wage garnishment is in place. Income and employment details help your team judge which options may fit, such as an installment agreement or an offer in compromise.",
+      },
+      {
+        q: "Why are live transfers useful for tax relief firms?",
+        a: "Taxpayers facing IRS notices are anxious and often call several firms. A live transfer puts a screened prospect on the phone with your tax professional immediately, while urgency is high and before a competitor calls back. Our screeners also triage urgent cases, such as active levies or garnishments, so your team can prioritize them.",
+      },
+    ],
+  },
+
+  // ---------------------------------------------------------------------------
+  // Financial Services
+  // ---------------------------------------------------------------------------
+  {
+    slug: "financial-services",
+    name: "Financial Services",
+    group: "financial",
+    icon: "line-chart",
+    shortDescription:
+      "Outsourced customer service, onboarding and servicing calls for banks, credit unions and fintechs, with authenticated, PCI DSS-aligned call handling.",
+    metaTitle: "Financial Services Call Center Outsourcing",
+    metaDescription:
+      "Financial services call center outsourcing for banks, credit unions and fintechs: authenticated account support, onboarding, servicing and secure payments.",
+    primaryKeyword: "financial services call center",
+    secondaryKeywords: [
+      "banking call center outsourcing",
+      "credit union call center",
+      "fintech customer support outsourcing",
+      "financial services customer service",
+      "loan servicing call center",
+    ],
+    h1: "Financial Services Call Center Outsourcing",
+    heroSubtitle:
+      "Authenticated support, onboarding and outbound programs for banks, credit unions, fintechs and lenders, built on secure, audit-ready processes.",
+    intro: [
+      "A financial services call center handles customer conversations for banks, credit unions, fintechs, lenders and payment companies, from account questions and card support to onboarding and loan servicing. We provide outsourced agents who authenticate every caller, follow your procedures exactly, protect payment and account data, and escalate disputes, fraud concerns and complaints through defined paths.",
+      "Customers judge a financial institution by how it handles a problem call: a declined card at checkout, a missing deposit, a locked online account. Our agents are trained on your products, systems and escalation matrix, and quality reviews score accuracy and authentication, not just handle time.",
+    ],
+    challenges: [
+      {
+        title: "Authentication and data security",
+        text: "Every call touches account data, so weak identity verification or careless note-taking creates fraud and privacy exposure.",
+      },
+      {
+        title: "Volume spikes you can't predict",
+        text: "Outages, fraud events, rate changes and product launches drive sudden call surges that fixed in-house teams can't absorb.",
+      },
+      {
+        title: "Complaints and vendor oversight",
+        text: "Mishandled disputes and complaints can escalate to regulators, and examiners expect documented procedures and oversight of third-party vendors.",
+      },
+    ],
+    solutions: [
+      {
+        title: "Authenticated account support",
+        text: "Agents verify identity with your authentication steps before handling balances, transactions, card activation, address changes and online banking access.",
+      },
+      {
+        title: "Onboarding and activation",
+        text: "We welcome new account holders, help with funding and digital banking setup, and follow up on incomplete applications.",
+      },
+      {
+        title: "Dispute and complaint intake",
+        text: "Agents capture dispute and complaint details completely, tag them by category and route them into your resolution workflow on time.",
+      },
+      {
+        title: "Loan and card servicing",
+        text: "We answer payment, payoff and statement questions and take payments through secure, PCI DSS-aligned methods.",
+      },
+      {
+        title: "Retention and cross-sell",
+        text: "Outbound teams call customers about expiring promotions, dormant accounts and relevant products using approved scripts and consent rules.",
+      },
+    ],
+    compliance: [
+      "GLBA privacy and safeguards requirements apply to customer information, so our workflows use access controls, secure workstations and least-privilege system access.",
+      "Card payments run through PCI DSS-aligned processes such as pause-and-resume recording or a secure payment IVR, and card numbers never go into notes.",
+      "Regulation E and Regulation Z give consumers specific dispute rights with deadlines, so agents capture complete error and billing dispute details and route them immediately.",
+      "We work from scripts your compliance team approves for UDAAP risk and support third-party risk reviews with documented procedures, QA records and reporting.",
+    ],
+    relatedServices: [
+      "customer-service",
+      "inbound-call-center",
+      "customer-retention",
+      "upselling-cross-selling",
+      "after-hours-overflow",
+    ],
+    faqs: [
+      {
+        q: "What does a financial services call center do?",
+        a: "A financial services call center handles inbound and outbound customer conversations for banks, credit unions, fintechs, lenders and payment companies. Typical work includes account and card support, onboarding, loan servicing questions, payment processing, dispute intake and retention calls. Agents authenticate callers, follow the institution's procedures and escalate fraud, disputes and complaints to the right internal team.",
+      },
+      {
+        q: "Is it safe for banks to outsource customer service?",
+        a: "It can be, with the right controls. Institutions remain responsible for their vendors, so regulators expect due diligence, contracts, ongoing monitoring and clear procedures. A well-run partner uses strong authentication, restricted system access, secure payment handling and documented QA. We share our procedures and reporting during your vendor review so your risk team can evaluate them directly.",
+      },
+      {
+        q: "How do outsourced agents handle card payments securely?",
+        a: "Secure programs keep card data out of recordings, notes and agent screens wherever possible. Common methods include pause-and-resume call recording, transferring the caller to a secure payment IVR, or DTMF masking so keypad entries aren't heard or stored. We follow PCI DSS-aligned procedures and configure the approach that fits your payment platform.",
+      },
+      {
+        q: "Can a credit union outsource its call center?",
+        a: "Yes. Many credit unions outsource after-hours, overflow or seasonal volume while keeping core member service in-house, and some outsource lending and onboarding calls. Agents are trained on your member-first tone, products and core systems, and they authenticate members the same way your branch staff do. Outsourcing can extend service hours without adding permanent headcount.",
+      },
+    ],
+  },
+];
