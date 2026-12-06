@@ -19,7 +19,7 @@ export const metadata: Metadata = buildMetadata({
   title: `Call Center Outsourcing & Lead Generation Services | ${site.name}`,
   absoluteTitle: true,
   description:
-    "Outsourced call center services for lead generation, appointment setting, live transfers, pay-per-call and 24/7 support. Flexible pricing. Get a free quote.",
+    "Outsourced call center services for lead generation, appointment setting, live transfers, pay-per-call and customer support. Flexible pricing. Get a free quote.",
   path: "/",
 });
 
@@ -30,7 +30,7 @@ const homeFaqs: FAQ[] = [
   },
   {
     q: "How much does it cost to outsource a call center?",
-    a: "Cost depends on the pricing model, delivery location and complexity. Typical market rates run roughly $25–$45 per agent hour for U.S.-based agents, $8–$18 for nearshore and $6–$14 for offshore teams. Performance models such as per qualified lead, per appointment or pay-per-call shift more risk to the provider. We quote every program after a short discovery call.",
+    a: "Cost depends on the pricing model, delivery location and complexity. Dialora's per-agent-hour rates run roughly $25–$45 for U.S.-based agents, $8–$18 for nearshore and $6–$14 for offshore delivery. Performance models such as per qualified lead, per appointment or pay-per-call shift more risk to the provider. We quote every program after a short discovery call.",
   },
   {
     q: "Which pricing models do you offer?",
@@ -38,33 +38,33 @@ const homeFaqs: FAQ[] = [
   },
   {
     q: "How quickly can a new calling program launch?",
-    a: "Most programs follow a four-step launch: discovery, scripting and compliance review, agent training with a pilot, then scale-up. Timelines depend on volume, licensing needs and integrations, so we give you a concrete launch date in your proposal rather than a generic promise.",
+    a: "Programs follow a four-step launch: discovery, scripting and compliance review, agent training with a pilot, then scale-up. Timelines depend on volume, licensing needs and integrations, so we give you a concrete launch date in your proposal rather than a generic promise.",
   },
   {
     q: "Do you use AI or human agents?",
-    a: "Both. Trained human agents handle conversations that need judgment, empathy and persuasion. AI supports them with real-time accent harmonization, automated quality scoring of every call, chatbots and voice agents for routine or after-hours tasks, with clear escalation to a live person whenever it's needed.",
+    a: "Both. Trained human agents handle conversations that need judgment, empathy and persuasion. A program can add AI support, such as quality scoring of recorded calls, or chatbots and voice agents for routine or after-hours tasks, with escalation to a live person whenever it's needed.",
   },
   {
     q: "How do you handle TCPA and Do Not Call compliance?",
-    a: "Compliance is designed into every outbound workflow: consent verification, National and internal Do Not Call scrubbing, calling-hour controls by time zone, call recording and disclosure language approved by your legal team. We follow industry-specific rules such as CMS marketing requirements for Medicare. We don't give legal advice, so your counsel signs off on scripts.",
+    a: "Our standard procedure for outbound programs is to scrub against the National Do Not Call Registry, state lists and your internal list before dialing, record consent language and source for each lead, apply calling-hour controls by time zone, and use call recording and disclosure language approved by your legal team. Programs follow the rules that apply to your industry. We don't give legal advice, so your counsel signs off on scripts.",
   },
 ];
 
 const differentiators = [
   {
     icon: "users" as const,
-    title: "Human + AI, not either/or",
-    text: "Experienced agents for the conversations that close, AI for speed, consistency and 100% call coverage in QA.",
+    title: "Human agents, AI where it helps",
+    text: "Trained agents for the conversations that close, with AI-assisted QA scoring of calls available as part of a program.",
   },
   {
     icon: "line-chart" as const,
-    title: "Transparent, real-time reporting",
-    text: "Live dashboards, call recordings and disposition data so you see exactly what you are paying for.",
+    title: "Transparent reporting",
+    text: "Reporting, call recordings and disposition data are scoped with you in each proposal, so you can see what you are paying for.",
   },
   {
     icon: "shield-check" as const,
-    title: "Compliance-first workflows",
-    text: "Consent capture, DNC scrubbing, calling-window controls and script governance built into every campaign.",
+    title: "Compliance controls scoped per program",
+    text: "A program can include consent capture, DNC scrubbing, calling-window controls and script review by your compliance team.",
   },
   {
     icon: "badge-dollar" as const,
@@ -98,7 +98,7 @@ const homeProcess = [
   },
   {
     title: "Optimize & scale",
-    text: "Weekly reviews, A/B-tested scripts and AI-scored QA lift results while we add capacity as you grow.",
+    text: "Weekly reviews and script testing, with AI-assisted QA scoring where a program includes it, aim to improve results while we add capacity as you grow.",
   },
 ];
 
@@ -135,8 +135,8 @@ export default function HomePage() {
               <span className="bg-gradient-to-r from-brand-600 to-brand-400 bg-clip-text text-transparent">revenue</span>
             </h1>
             <p className="mt-7 max-w-xl text-lg leading-8 text-slate-600 md:text-xl md:leading-9">
-              Outbound lead generation, appointment setting, live transfers and 24/7 customer support, delivered by trained
-              agents and amplified by AI. Billed by the hour, the lead or the call.
+              Outbound lead generation, appointment setting, live transfers and customer support, delivered by trained
+              agents, with AI tools available where a program calls for them. Billed by the hour, the lead or the call.
             </p>
             <div className="mt-10 flex flex-wrap gap-3">
               <ButtonLink href="/contact" size="lg" arrow>
@@ -164,7 +164,7 @@ export default function HomePage() {
         <SectionHeader
           eyebrow="Why us"
           title="A calling partner built for accountability"
-          description="The best outsourcing relationships are transparent, measurable and flexible. Ours are built that way from day one."
+          description="The best outsourcing relationships are transparent, measurable and flexible. That is how we scope each program, from the first discovery call."
         />
         <div className="mt-14">
           <FeatureGrid items={differentiators} />
@@ -176,7 +176,7 @@ export default function HomePage() {
         <SectionHeader
           eyebrow="How it works"
           title="From discovery call to live program"
-          description="A proven launch process that de-risks outsourcing and gets you to measurable results quickly."
+          description="A four-step launch process, from discovery call to a pilot, then scale-up."
         />
         <div className="mt-14">
           <ProcessSteps steps={homeProcess} />
@@ -192,7 +192,7 @@ export default function HomePage() {
       <Section>
         <SectionHeader
           eyebrow="Industries"
-          title="Specialists in high-intent, regulated markets"
+          title="Built for roofing, HVAC, home services and mortgage"
           description="Industry-specific scripts, qualification criteria and compliance controls for roofing, HVAC and home services, and mortgage."
         />
         <div className="mt-14 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">

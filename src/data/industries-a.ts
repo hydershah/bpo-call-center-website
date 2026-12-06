@@ -745,11 +745,11 @@ export const industriesA: Industry[] = [
       },
     ],
     compliance: [
-      "Under the SAFE Act and state licensing laws, taking applications and offering or negotiating loan terms are reserved for licensed or registered mortgage loan originators; our screeners do neither.",
+      "Under the SAFE Act and state licensing laws, anyone who takes a mortgage application and offers or negotiates loan terms for pay must be a licensed or registered loan originator; our screeners collect information and transfer borrowers, and do not quote rates, negotiate terms or steer borrowers to a lender.",
       "Scripts avoid TILA and Regulation Z advertising trigger terms, such as payment amounts or down payment figures, unless your compliance team supplies the required disclosures.",
       "RESPA Section 8 restricts referral fees and kickbacks for settlement services, so pricing models for mortgage programs are reviewed with your counsel before launch.",
       "Fair lending and ECOA principles shape every script: consistent questions for every caller, no prohibited-basis inquiries and no discouraging statements.",
-      "Borrower data is handled in GLBA-aligned workflows, and outbound dialing follows TCPA consent and DNC scrubbing requirements.",
+      "Borrower data is protected with encryption and access reviews, and outbound dialing is built around TCPA consent and DNC scrubbing requirements.",
     ],
     relatedServices: [
       "live-transfers",
@@ -769,7 +769,7 @@ export const industriesA: Industry[] = [
       },
       {
         q: "Can call center agents talk about mortgage rates?",
-        a: "Unlicensed call center agents should not offer or negotiate rates or loan terms, which the SAFE Act reserves for licensed or registered mortgage loan originators. Mentioning specific payment amounts or terms in marketing can also trigger TILA disclosure requirements. Our screeners collect information, set expectations and transfer borrowers to licensed loan officers for any rate conversation.",
+        a: "Unlicensed call center agents should not offer or negotiate rates or loan terms; under the SAFE Act and state licensing laws, anyone who takes a mortgage application and offers or negotiates loan terms for pay must be a licensed or registered loan originator. Mentioning specific payment amounts or terms in marketing can also trigger TILA disclosure requirements. Our screeners collect information, set expectations and transfer borrowers to licensed loan officers for any rate conversation.",
       },
       {
         q: "What are mortgage live transfers?",

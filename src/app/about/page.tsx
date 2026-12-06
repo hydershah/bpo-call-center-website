@@ -6,7 +6,7 @@ import { site } from "@/lib/site";
 
 export const metadata: Metadata = buildMetadata({
   title: "About Us: Outsourced Call Center Partner",
-  description: `Learn how ${site.name} combines trained agents, AI and compliance-first operations to deliver outsourced lead generation and customer experience programs.`,
+  description: `Learn how ${site.name} plans outsourced phone lead generation programs around trained agents, compliance requirements and clear reporting.`,
   path: "/about",
 });
 
@@ -18,7 +18,7 @@ export default function AboutPage() {
         eyebrow="About us"
         icon="users"
         title="Conversations are still the fastest path to revenue"
-        subtitle={`${site.name} is an outsourced call center and lead generation partner. We help growing companies reach, qualify, convert and keep customers through people, process and practical AI.`}
+        subtitle={`${site.name} is an outsourced call center and lead generation partner. We build phone programs that help growing companies reach and qualify customers through people and process.`}
         secondaryCta={{ label: "Lead generation services", href: "/services/lead-generation" }}
       />
       <Section>
@@ -31,7 +31,7 @@ export default function AboutPage() {
           <div className="space-y-5 text-lg leading-8 text-slate-600">
             <p>
               Too many outsourcing relationships are black boxes: unclear pricing, vague reporting and agents who don&apos;t
-              understand the product. We built {site.name} to be the opposite: transparent, measurable and accountable to the
+              understand the product. We are building {site.name} to be the opposite: transparent, measurable and accountable to the
               outcomes you care about.
             </p>
             <p>
@@ -46,12 +46,12 @@ export default function AboutPage() {
         <div className="mt-14">
           <FeatureGrid
             items={[
-              { icon: "line-chart", title: "Transparency over spin", text: "Live dashboards, recordings and honest weekly reviews, including what isn't working yet." },
-              { icon: "shield-check", title: "Compliance is non-negotiable", text: "We would rather lose a campaign than cut a corner on consent, DNC or disclosures." },
-              { icon: "users", title: "People first, AI-assisted", text: "Great agents, well trained and well coached, made faster and more consistent by technology." },
-              { icon: "target", title: "Outcomes, not activity", text: "We measure success by your pipeline, revenue and retention, not by how many dials we made." },
-              { icon: "repeat", title: "Continuous improvement", text: "Every week we test, learn and refine scripts, lists, timing and coaching." },
-              { icon: "handshake", title: "Partnership", text: "Flexible models, pilots before scale and no surprises in pricing or scope." },
+              { icon: "line-chart", title: "Transparency over spin", text: "Program reporting and honest weekly reviews of what is working and what is not." },
+              { icon: "shield-check", title: "Compliance is non-negotiable", text: "Consent, DNC and disclosure requirements come before any campaign target." },
+              { icon: "users", title: "People first", text: "Great agents, well trained and well coached, supported by technology where it helps." },
+              { icon: "target", title: "Outcomes, not activity", text: "Programs are measured against your pipeline and revenue, not by how many dials were made." },
+              { icon: "repeat", title: "Continuous improvement", text: "Each program is reviewed weekly so scripts, lists, timing and coaching are tested and refined." },
+              { icon: "handshake", title: "Partnership", text: "Flexible models and a pilot before you commit to scale." },
             ]}
           />
         </div>

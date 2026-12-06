@@ -39,7 +39,7 @@ export function ContactForm({ serviceOptions }: { serviceOptions: string[] }) {
         <CheckCircle2 className="h-12 w-12 text-emerald-600" />
         <h2 className="mt-5 text-2xl font-semibold">Thanks, we&apos;ve got it.</h2>
         <p className="mt-3 max-w-md leading-7 text-slate-600">
-          A solutions specialist will review your goals and reply within one business day with next steps.
+          We will review your goals and reply with next steps.
         </p>
       </div>
     );

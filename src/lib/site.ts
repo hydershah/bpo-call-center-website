@@ -17,7 +17,7 @@ export const site = {
   legalName: "Dialora",
   tagline: "Call center outsourcing that turns conversations into revenue",
   description:
-    "Outsourced call center services for lead generation, appointment setting, live transfers, pay-per-call and 24/7 customer support. Human agents plus AI, onshore, nearshore and offshore.",
+    "Outsourced call center services for lead generation, appointment setting, live transfers, pay-per-call and customer support. Trained human agents, with AI tools available, delivered onshore, nearshore or offshore.",
   url: resolveSiteUrl(),
   /** Public contact details. Leave empty to hide. */
   phone: "" as string,
@@ -27,8 +27,8 @@ export const site = {
   social: [] as string[],
   /** Short trust points shown in the hero and CTA bands. Keep these true for your business. */
   trustPoints: [
-    "TCPA-aware calling workflows",
-    "Onshore, nearshore & offshore teams",
+    "Built around TCPA and Do Not Call rules",
+    "Onshore, nearshore & offshore delivery options",
     "Pilot programs available",
   ],
 } as const;
