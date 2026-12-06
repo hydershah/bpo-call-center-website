@@ -1,4 +1,3 @@
-import Link from "next/link";
 import { ButtonLink, Container } from "@/components/ui";
 
 export default function NotFound() {
@@ -13,16 +12,13 @@ export default function NotFound() {
         <ButtonLink href="/" arrow>
           Go home
         </ButtonLink>
-        <ButtonLink href="/services" variant="secondary">
-          Services
+        <ButtonLink href="/services/lead-generation" variant="secondary">
+          Lead generation
         </ButtonLink>
         <ButtonLink href="/contact" variant="secondary">
           Contact us
         </ButtonLink>
       </div>
-      <Link href="/blog" className="mt-8 text-sm font-semibold text-brand-600">
-        Or browse our guides →
-      </Link>
     </Container>
   );
 }

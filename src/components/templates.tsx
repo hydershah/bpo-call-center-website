@@ -100,7 +100,7 @@ export function OfferingPage({
         <SectionHeader
           eyebrow="Benefits"
           title={isAi ? `Benefits of ${lower}` : `Why outsource ${lower} to us`}
-          description="Trained people, proven process and the right technology — accountable to the metrics that matter to your business."
+          description="Trained people, a clear process and the right technology — accountable to the metrics that matter to your business."
         />
         <div className="mt-14">
           <FeatureGrid items={offering.benefits} />
@@ -111,7 +111,7 @@ export function OfferingPage({
         <SectionHeader
           eyebrow="Process"
           title={isAi ? `How we deploy ${lower}` : `How our ${lower} program works`}
-          description="A structured launch that gets you live quickly, then a weekly optimization rhythm that compounds results."
+          description="A structured launch that gets you live quickly, then a weekly optimization rhythm aimed at improving results."
         />
         <div className="mt-14">
           <ProcessSteps steps={offering.process} />
@@ -132,7 +132,7 @@ export function OfferingPage({
           </div>
           <div className="mt-8 text-center">
             <Link href="/industries" className="text-sm font-semibold text-brand-600 hover:text-brand-700">
-              See all industries we serve →
+              See all industries →
             </Link>
           </div>
         </Section>
@@ -218,7 +218,7 @@ export function IndustryPage({ industry }: { industry: Industry }) {
       <Section>
         <SectionHeader
           eyebrow="Our approach"
-          title={`How we drive results for ${industry.name.toLowerCase()} teams`}
+          title={`How we help ${industry.name.toLowerCase()} teams`}
         />
         <div className="mt-12">
           <FeatureGrid items={industry.solutions} />
@@ -232,7 +232,7 @@ export function IndustryPage({ industry }: { industry: Industry }) {
             align="left"
             eyebrow="Compliance"
             title="Compliance built into every call"
-            description="Our workflows are designed around the rules that govern your market. We follow your legal team's guidance and document everything."
+            description="Our workflows are designed around the rules that govern your market. We follow your legal team's guidance."
           />
           <CheckList dark items={industry.compliance} className="text-[16px] leading-7" />
         </div>

@@ -17,13 +17,13 @@ export function DashboardMock() {
           </div>
           <span className="inline-flex items-center gap-1.5 rounded-full bg-emerald-50 px-2.5 py-1 text-xs font-semibold text-emerald-700">
             <span className="animate-pulse-dot h-1.5 w-1.5 rounded-full bg-emerald-500" />
-            Live
+            Sample view
           </span>
         </div>
 
         <div className="mt-5 grid grid-cols-3 gap-3">
           {[
-            { label: "Dials", value: "Real-time" },
+            { label: "Dials", value: "Logged" },
             { label: "Contacts", value: "Tracked" },
             { label: "Booked", value: "Synced" },
           ].map((k) => (
@@ -37,7 +37,7 @@ export function DashboardMock() {
         <div className="mt-5 rounded-xl border border-slate-100 p-4">
           <div className="flex items-center justify-between text-xs text-slate-500">
             <span>Qualified conversations</span>
-            <span>Last 12 weeks</span>
+            <span>Illustrative data</span>
           </div>
           <div className="mt-4 flex h-28 items-end gap-1.5">
             {bars.map((h, i) => (
@@ -54,7 +54,7 @@ export function DashboardMock() {
           {[
             { icon: PhoneCall, text: "Warm transfer → licensed agent", tag: "Transferred" },
             { icon: CalendarCheck, text: "Demo booked for Thu 2:30 PM", tag: "Appointment" },
-            { icon: ShieldCheck, text: "Consent captured & recorded", tag: "Compliant" },
+            { icon: ShieldCheck, text: "Consent capture step (sample)", tag: "Consent" },
           ].map((row) => (
             <li key={row.text} className="flex items-center justify-between rounded-xl border border-slate-100 px-3.5 py-2.5">
               <span className="flex items-center gap-2.5 text-sm text-slate-700">
@@ -73,7 +73,7 @@ export function DashboardMock() {
         </span>
         <div>
           <p className="text-xs text-slate-500">AI quality assurance</p>
-          <p className="text-sm font-semibold text-ink">Every call scored</p>
+          <p className="text-sm font-semibold text-ink">Optional per program</p>
         </div>
       </div>
     </div>

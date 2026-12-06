@@ -9,7 +9,7 @@ export function serviceColumns(): NavColumn[] {
     services
       .filter((s) => s.category === cat)
       .map((s) => ({ name: s.name, href: `/services/${s.slug}`, icon: s.icon }));
-  return [
+  const columns: NavColumn[] = [
     { title: serviceCategories.sales.label, links: by("sales") },
     { title: serviceCategories.cx.label, links: [...by("cx"), ...by("back-office")] },
     {
@@ -18,22 +18,24 @@ export function serviceColumns(): NavColumn[] {
       links: technologies.map((t) => ({ name: t.name, href: `/technology/${t.slug}`, icon: t.icon })),
     },
   ];
+  // Held families (launch set in src/data/index.ts) leave empty columns; never render or link them.
+  return columns.filter((c) => c.links.length > 0);
 }
 
 export function industryColumns(): NavColumn[] {
-  return (Object.keys(industryGroups) as (keyof typeof industryGroups)[]).map((group) => ({
-    title: industryGroups[group],
-    links: industries
-      .filter((i) => i.group === group)
-      .map((i) => ({ name: i.name, href: `/industries/${i.slug}`, icon: i.icon })),
-  }));
+  return (Object.keys(industryGroups) as (keyof typeof industryGroups)[])
+    .map((group) => ({
+      title: industryGroups[group],
+      links: industries
+        .filter((i) => i.group === group)
+        .map((i) => ({ name: i.name, href: `/industries/${i.slug}`, icon: i.icon })),
+    }))
+    .filter((c) => c.links.length > 0);
 }
 
 export const companyLinks: NavLink[] = [
-  { name: "How It Works", href: "/how-it-works", description: "From discovery call to live program in weeks" },
+  { name: "How It Works", href: "/how-it-works", description: "From discovery call to pilot to full program" },
   { name: "Pricing", href: "/pricing", description: "Hourly, per-lead, pay-per-call and hybrid models" },
-  { name: "Compliance & Security", href: "/compliance", description: "TCPA, DNC, HIPAA-aligned and PCI-aware workflows" },
-  { name: "Locations", href: "/locations", description: "Onshore, nearshore and offshore delivery" },
-  { name: "Blog", href: "/blog", description: "Guides on pricing, lead gen and operations" },
+  { name: "Compliance & Security", href: "/compliance", description: "TCPA and Do Not Call rules, HIPAA with BAAs, PCI DSS card payments" },
   { name: "About Us", href: "/about", description: "How we work and what we believe" },
 ];

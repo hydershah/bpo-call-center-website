@@ -29,8 +29,8 @@ const phases = [
   },
   {
     title: "Optimize & scale",
-    text: "Weekly performance reviews, A/B-tested scripts and AI-scored QA drive continuous improvement. We add agents, hours or locations as results justify it.",
-    items: ["Weekly business reviews", "Script and list optimization", "QA scoring on every call", "Capacity planning for growth"],
+    text: "Weekly performance reviews and A/B-tested scripts drive continuous improvement, and a program can add AI-assisted QA scoring. We add agents, hours or locations as results justify it.",
+    items: ["Weekly business reviews", "Script and list optimization", "Call QA scoring and coaching", "Capacity planning for growth"],
   },
 ];
 
@@ -49,15 +49,15 @@ const faqs: FAQ[] = [
   },
   {
     q: "Do we need to provide scripts?",
-    a: "No. We write scripts, call flows and objection handling based on your offer and our experience in your industry. If you already have scripts that work, we start from them. Either way, your team approves final scripts and required disclosures before any calls are made.",
+    a: "No. We write scripts, call flows and objection handling based on your offer and your industry. If you already have scripts that work, we start from them. Either way, your team approves final scripts and required disclosures before any calls are made.",
   },
   {
     q: "How will we know how the program is performing?",
-    a: "You get real-time dashboards, call recordings and disposition data, plus a weekly review with your account manager. We report on the KPIs agreed during discovery, such as contact rate, conversion rate, cost per qualified lead or appointment, transfer rate and quality scores.",
+    a: "Reporting is set up during discovery and can include dashboards, call recordings and disposition data, plus a weekly review with your account manager. We report on the KPIs agreed during discovery, such as contact rate, conversion rate, cost per qualified lead or appointment, transfer rate and quality scores.",
   },
   {
     q: "Can we change the program after launch?",
-    a: "Yes. Programs evolve as data comes in. We regularly refine scripts, lists, call times and staffing, and we can add services, channels, hours or delivery locations as your needs change. Material changes to scope or pricing are agreed in writing.",
+    a: "Yes. Programs evolve as data comes in. We refine scripts, lists, call times and staffing, and we can add services, channels, hours or delivery locations as your needs change. Material changes to scope or pricing are agreed in writing.",
   },
 ];
 
@@ -69,7 +69,7 @@ export default function HowItWorksPage() {
         eyebrow="How it works"
         icon="rocket"
         title="How call center outsourcing works with us"
-        subtitle="A structured launch that de-risks outsourcing, followed by a weekly optimization rhythm that compounds results."
+        subtitle="A structured launch with a pilot before you scale, followed by a weekly optimization rhythm."
       />
       <Section>
         <ol className="relative space-y-6 before:absolute before:top-0 before:bottom-0 before:left-[27px] before:w-px before:bg-slate-200 md:before:left-[31px]">
@@ -105,8 +105,8 @@ export default function HowItWorksPage() {
         <div className="mt-12">
           <FeatureGrid
             items={[
-              { icon: "bar-chart", title: "Live dashboards", text: "Dials, contacts, conversions, transfers and appointments as they happen." },
-              { icon: "clipboard-check", title: "QA & coaching", text: "AI-assisted scoring of every call plus human calibration and targeted coaching." },
+              { icon: "bar-chart", title: "Program reporting", text: "Dials, contacts, conversions, transfers and appointments, reported in the format agreed in discovery." },
+              { icon: "clipboard-check", title: "QA & coaching", text: "Call scoring (AI-assisted if the program includes it) plus human calibration and targeted coaching." },
               { icon: "line-chart", title: "Business reviews", text: "Weekly reviews of results, insights from calls and the next experiments to run." },
             ]}
           />

@@ -96,20 +96,16 @@ export function Header() {
       <Container className="flex h-[72px] items-center justify-between gap-6">
         <Logo />
         <nav aria-label="Main" className="hidden h-full items-center lg:flex">
-          <div className="group flex h-full items-center">
-            <NavTrigger label="Services" href="/services" />
-            <MegaPanel columns={services} footer={{ label: "View all services", href: "/services" }} promo />
-          </div>
+          <Link
+            href="/services/lead-generation"
+            className="rounded-full px-3.5 py-2 text-[15px] font-medium text-slate-700 hover:text-ink"
+          >
+            Lead Generation
+          </Link>
           <div className="group flex h-full items-center">
             <NavTrigger label="Industries" href="/industries" />
             <MegaPanel columns={industries} footer={{ label: "View all industries", href: "/industries" }} />
           </div>
-          <Link
-            href="/technology"
-            className="rounded-full px-3.5 py-2 text-[15px] font-medium text-slate-700 hover:text-ink"
-          >
-            AI & Technology
-          </Link>
           <Link href="/pricing" className="rounded-full px-3.5 py-2 text-[15px] font-medium text-slate-700 hover:text-ink">
             Pricing
           </Link>

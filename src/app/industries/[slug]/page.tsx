@@ -16,6 +16,7 @@ export async function generateMetadata({ params }: PageProps<"/industries/[slug]
     title: i.metaTitle,
     description: i.metaDescription,
     path: `/industries/${i.slug}`,
+    ownImage: true,
     keywords: [i.primaryKeyword, ...i.secondaryKeywords],
   });
 }

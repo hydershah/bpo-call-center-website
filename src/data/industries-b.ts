@@ -120,7 +120,7 @@ export const industriesB: Industry[] = [
       "We separate insurance-claim jobs from retail replacements on the first call, then book inspections your estimators can actually reach.",
     intro: [
       "Roofing leads are homeowners who need a roof repair, replacement or inspection and have asked to be contacted. The most useful ones are qualified by job type, whether storm damage with a possible insurance claim or a retail replacement paid directly, and booked straight into an inspection slot that fits your crews and territory.",
-      "Our roofing call center team answers inbound calls after hail and wind events, calls back web leads quickly and, between storms, works aged estimates and older roofs for retail replacement. We capture roof age, material, damage, storm date and claim status, so estimators know what conversation they are walking into.",
+      "Our roofing call center team can answer inbound calls after hail and wind events, call back web leads quickly and, between storms, work aged estimates and older roofs for retail replacement. We capture roof age, material, damage, storm date and claim status, so estimators know what conversation they are walking into.",
     ],
     challenges: [
       {
@@ -157,7 +157,7 @@ export const industriesB: Industry[] = [
     compliance: [
       "Many states restrict contractors from negotiating insurance claims for homeowners or from waiving or rebating deductibles. Agents do not discuss claim negotiation, deductible offers or what an insurer will pay.",
       "Some states and cities regulate post-storm solicitation and require contractor registration or licensing; we follow the rules you confirm for each market before calling.",
-      "Outbound lists are scrubbed against the National DNC Registry, state lists and your internal list, and autodialed or prerecorded marketing to cell phones runs only with documented prior express written consent.",
+      "Our standard procedure is to scrub outbound lists against the National DNC Registry, state lists and your internal list before dialing. Prerecorded or artificial-voice marketing calls, and marketing calls or texts sent with an autodialer as the TCPA defines it, require prior express written consent, and we work only from documented written consent.",
       "Calls stay within permitted local hours, with narrower state calling windows applied where they exist.",
     ],
     relatedServices: [
@@ -174,7 +174,7 @@ export const industriesB: Industry[] = [
       },
       {
         q: "Can a call center handle roofing calls after a hailstorm?",
-        a: "Yes. Storm response is one of the main reasons roofers outsource calls. We add agents as volume rises, answer overflow and after-hours calls, and book inspections by ZIP code into the slots you open. Because agents follow your script, homeowners get consistent answers while your office staff focus on crews, materials and adjuster meetings.",
+        a: "Yes. Storm response is a common reason roofers outsource calls. We add agents as volume rises, answer overflow and after-hours calls, and book inspections by ZIP code into the slots you open. Because agents follow your script, homeowners get consistent answers while your office staff focus on crews, materials and adjuster meetings.",
       },
       {
         q: "Do your agents talk to homeowners about insurance claims?",
@@ -182,7 +182,7 @@ export const industriesB: Industry[] = [
       },
       {
         q: "How is roofing appointment setting usually priced?",
-        a: "Many roofers choose per-agent-hour pricing for storm surges and inbound coverage, or pay per qualified inspection appointment for steady outbound campaigns. Hybrid models combine a lower hourly rate with a per-appointment fee. We agree on the qualification definition in writing first, so everyone knows what counts as a billable appointment.",
+        a: "Roofing programs can be priced per agent hour for storm surges and inbound coverage, or per qualified inspection appointment for steady outbound campaigns. Hybrid models combine a lower hourly rate with a per-appointment fee. We agree on the qualification definition in writing first, so everyone knows what counts as a billable appointment.",
       },
     ],
   },
@@ -206,7 +206,7 @@ export const industriesB: Industry[] = [
     ],
     h1: "HVAC Leads, Service Booking and Dispatch Support That Scale With the Weather",
     heroSubtitle:
-      "Answer every no-heat and no-cool call, book replacement consultations and keep maintenance agreements renewing all year.",
+      "Cover no-heat and no-cool calls, book replacement consultations and work maintenance agreement renewals all year.",
     intro: [
       "HVAC leads are homeowners and businesses that need heating or cooling repair, replacement or maintenance and have contacted you or agreed to be contacted. Converting them depends on speed: answering during seasonal spikes, sorting emergencies from routine service, and booking the right technician or comfort advisor before the customer calls the next company.",
       "We provide an HVAC answering service for overflow and after-hours calls, emergency dispatch support, outbound replacement campaigns and maintenance-plan renewals. Agents work in your field service software where access allows, follow your on-call rules and flag aging equipment so repairs can become replacement conversations.",
@@ -236,7 +236,7 @@ export const industriesB: Industry[] = [
       },
       {
         title: "Maintenance-plan renewals",
-        text: "We call members before expiration, book spring and fall tune-ups and offer plan upgrades, filling shoulder-season schedules.",
+        text: "Agents can call members before expiration, book spring and fall tune-ups and offer plan upgrades to help fill shoulder-season schedules.",
       },
       {
         title: "Replacement consultations",
@@ -248,8 +248,8 @@ export const industriesB: Industry[] = [
       },
     ],
     compliance: [
-      "Existing customers may fall under the established business relationship exception to the National DNC Registry for a limited time, but TCPA consent rules for autodialed or prerecorded calls and texts to cell phones still apply.",
-      "Outbound replacement and renewal lists are scrubbed against the National DNC Registry, state lists and your internal do-not-call list.",
+      "Existing customers may fall under the established business relationship exception to the National DNC Registry for a limited time, but TCPA consent rules for prerecorded or artificial-voice calls, and for calls or texts sent with an autodialer as the TCPA defines it, still apply.",
+      "Our standard procedure is to scrub outbound replacement and renewal lists against the National DNC Registry, state lists and your internal do-not-call list before dialing.",
       "Maintenance plans that renew automatically may be subject to state automatic-renewal laws, so agents read renewal terms exactly as you approve them.",
       "Card payments for plans or deposits use PCI DSS-aligned handling, such as pausing call recording while card details are captured.",
     ],
@@ -263,7 +263,7 @@ export const industriesB: Industry[] = [
     faqs: [
       {
         q: "How can HVAC companies get more leads in the off-season?",
-        a: "Shoulder seasons are the time to work the customers you already have. Calling maintenance members before expiration, booking spring and fall tune-ups, following up with repair customers who have older equipment and reworking aged replacement quotes all produce HVAC leads without new ad spend. We run these campaigns so technicians stay busy between peaks.",
+        a: "Shoulder seasons are the time to work the customers you already have. Calling maintenance members before expiration, booking spring and fall tune-ups, following up with repair customers who have older equipment and reworking aged replacement quotes can all produce HVAC leads without new ad spend. We can run these campaigns to help keep technicians busy between peaks.",
       },
       {
         q: "Can an answering service dispatch HVAC emergency calls?",
@@ -275,7 +275,7 @@ export const industriesB: Industry[] = [
       },
       {
         q: "How do you handle HVAC maintenance agreement renewals?",
-        a: "We call members ahead of their expiration date, confirm contact details, review the benefits in your plan and process renewals or upgrades using your approved script and payment process. Members who decline are tagged with a reason, such as moving or price, and agents try to book a tune-up while the member is still on the phone.",
+        a: "We can call members ahead of their expiration date, confirm contact details, review the benefits in your plan and process renewals or upgrades using your approved script and payment process. Members who decline are tagged with a reason, such as moving or price, and agents try to book a tune-up while the member is still on the phone.",
       },
     ],
   },
@@ -302,7 +302,7 @@ export const industriesB: Industry[] = [
       "For plumbers, electricians, pest control, garage door, landscaping and cleaning companies that lose jobs when the phone goes unanswered.",
     intro: [
       "Home services leads are homeowners requesting help with plumbing, electrical, pest control, garage doors, landscaping, cleaning or similar work. Because many homeowners contact several providers at once, the company that responds first and books a firm time window usually has the best chance to win the job, which makes fast, consistent call handling essential.",
-      "Our home service call center answers inbound and overflow calls on your lines, calls back form fills and marketplace leads quickly, and books jobs by service type, ZIP code and technician skill. Agents also handle membership renewals, estimate follow-ups and reminder calls, so owners spend less time on the phone and more time running crews.",
+      "Our home service call center can answer inbound and overflow calls on your lines, call back form fills and marketplace leads quickly, and book jobs by service type, ZIP code and technician skill. Agents can also handle membership renewals, estimate follow-ups and reminder calls, so owners can spend less time on the phone and more time running crews.",
     ],
     challenges: [
       {
@@ -321,7 +321,7 @@ export const industriesB: Industry[] = [
     solutions: [
       {
         title: "Speed-to-lead callbacks",
-        text: "We call new web and marketplace leads promptly during calling hours and keep attempting on a defined cadence across calls and texts where consent allows.",
+        text: "Agents can call new web and marketplace leads promptly during calling hours and keep attempting on a defined cadence across calls and texts where consent allows.",
       },
       {
         title: "Service-specific booking scripts",
@@ -333,12 +333,12 @@ export const industriesB: Industry[] = [
       },
       {
         title: "Memberships and repeat work",
-        text: "We run renewal calls for maintenance memberships and seasonal reminders, such as quarterly pest treatments or sprinkler start-ups, to keep recurring revenue steady.",
+        text: "A program can include renewal calls for maintenance memberships and seasonal reminders, such as quarterly pest treatments or sprinkler start-ups, to help keep recurring revenue steady.",
       },
     ],
     compliance: [
-      "Outbound calls and texts are scrubbed against the National DNC Registry, state lists and your internal list, and opt-outs are honored across channels.",
-      "Purchased or shared leads should come with documented prior express written consent that authorizes your company to call; we review consent records before autodialed or prerecorded outreach to cell phones.",
+      "Our standard procedure is to scrub outbound calls and texts against the National DNC Registry, state lists and your internal list before dialing, and to process opt-outs well within the 10-business-day legal limit.",
+      "Purchased or shared leads should come with documented prior express written consent that authorizes your company to call; prerecorded or artificial-voice marketing calls, and marketing calls or texts sent with an autodialer as the TCPA defines it, require that consent, and we work only from documented written consent.",
       "Calls stay within permitted hours in the customer's local time zone, with narrower state windows applied where required.",
       "Payments taken by phone follow PCI DSS-aligned handling, and card numbers are never stored in notes or call recordings.",
     ],

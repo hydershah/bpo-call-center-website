@@ -29,17 +29,21 @@ html {
   -webkit-text-size-adjust: 100%;
 }
 
-body {
-  @apply bg-white text-slate-700 antialiased;
-  font-feature-settings: "ss01", "cv11";
-}
+/* In the base layer so color utilities (e.g. text-white on dark sections) win; unlayered, this
+   rule beat every utility and left headings near-black on dark backgrounds. */
+@layer base {
+  body {
+    @apply bg-white text-slate-700 antialiased;
+    font-feature-settings: "ss01", "cv11";
+  }
 
-h1,
-h2,
-h3,
-h4 {
-  @apply text-ink tracking-tight;
-  text-wrap: balance;
+  h1,
+  h2,
+  h3,
+  h4 {
+    @apply text-ink tracking-tight;
+    text-wrap: balance;
+  }
 }
 
 p {

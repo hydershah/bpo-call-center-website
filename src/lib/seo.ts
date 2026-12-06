@@ -1,11 +1,13 @@
 import type { Metadata } from "next";
 import { absoluteUrl, site } from "./site";
+import { ogSize, rootOgAlt } from "./og";
 import type { FAQ } from "./types";
 
 /**
  * Builds page metadata with a canonical URL and Open Graph / Twitter tags.
- * Open Graph images are intentionally not set here so file-based
- * `opengraph-image.tsx` files (root or per-segment) are used.
+ * Pages get the root `/opengraph-image` by default: setting `openGraph` here would otherwise drop it.
+ * Routes with their own `opengraph-image.tsx` pass `ownImage`, because an explicit `images`
+ * overrides even a same-segment image file in this Next version.
  */
 export function buildMetadata({
   title,
@@ -15,7 +17,10 @@ export function buildMetadata({
   absoluteTitle,
   publishedTime,
   keywords,
+  ownImage,
 }: {
+  /** True when the route has its own opengraph-image file. */
+  ownImage?: boolean;
   title: string;
   description: string;
   path: string;
@@ -40,6 +45,7 @@ export function buildMetadata({
       siteName: site.name,
       locale: "en_US",
       ...(publishedTime ? { publishedTime } : {}),
+      ...(ownImage ? {} : { images: [{ url: absoluteUrl("/opengraph-image"), ...ogSize, type: "image/png", alt: rootOgAlt }] }),
     },
     twitter: {
       card: "summary_large_image",

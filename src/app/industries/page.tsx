@@ -5,9 +5,9 @@ import { JsonLd, Section } from "@/components/ui";
 import { buildMetadata, itemListSchema } from "@/lib/seo";
 
 export const metadata: Metadata = buildMetadata({
-  title: "Industries We Serve: Lead Gen & Call Centers",
+  title: "Industries: Lead Gen & Call Center Programs",
   description:
-    "Call center and lead generation services for insurance, Medicare, mortgage, debt settlement, solar, roofing, HVAC, healthcare, legal, education and B2B.",
+    "Phone lead generation and call center programs for roofing, HVAC and home services, and mortgage.",
   path: "/industries",
 });
 
@@ -18,7 +18,7 @@ export default function IndustriesPage() {
       <JsonLd
         data={itemListSchema(
           industries.map((i) => ({ name: i.name, path: `/industries/${i.slug}` })),
-          "Industries served",
+          "Industries",
         )}
       />
       <PageHero
@@ -41,7 +41,7 @@ export default function IndustriesPage() {
           </Section>
         );
       })}
-      <CtaBand title="Don't see your industry?" description="We build custom programs for most consumer and B2B markets. Tell us who you sell to and we'll show you how we'd approach it." />
+      <CtaBand title="Don't see your industry?" description="Tell us who you sell to and we'll tell you whether we can help and how we'd approach it." />
     </>
   );
 }

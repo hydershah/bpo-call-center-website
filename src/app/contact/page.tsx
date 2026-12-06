@@ -22,14 +22,14 @@ export default function ContactPage() {
           <Breadcrumbs items={[{ name: "Contact", path: "/contact" }]} />
           <h1 className="mt-8 text-4xl leading-[1.08] font-semibold md:text-[52px]">Get a free quote for your calling program</h1>
           <p className="mt-6 text-lg leading-8 text-slate-600">
-            Share a few details and a solutions specialist will come back within one business day with a recommended approach.
+            Share a few details and we will come back with a recommended approach.
           </p>
           <h2 className="mt-12 text-lg font-semibold">What happens next</h2>
           <ol className="mt-5 space-y-5">
             {[
               ["Discovery call", "A 20–30 minute conversation about your goals, customers and current funnel."],
               ["Tailored proposal", "Recommended services, delivery model, pricing structure and launch plan."],
-              ["Pilot & launch", "Scripts, compliance setup and agent training, then a pilot to prove results."],
+              ["Pilot & launch", "Scripts, compliance setup and agent training, then a pilot to test results before you scale."],
             ].map(([t, d], i) => (
               <li key={t} className="flex gap-4">
                 <span className="flex h-8 w-8 flex-none items-center justify-center rounded-full bg-brand-600 text-sm font-semibold text-white">

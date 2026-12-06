@@ -16,6 +16,7 @@ export async function generateMetadata({ params }: PageProps<"/services/[slug]">
     title: s.metaTitle,
     description: s.metaDescription,
     path: `/services/${s.slug}`,
+    ownImage: true,
     keywords: [s.primaryKeyword, ...s.secondaryKeywords],
   });
 }
@@ -29,7 +30,6 @@ export default async function ServicePage({ params }: PageProps<"/services/[slug
       offering={s}
       basePath="/services"
       crumbs={[
-        { name: "Services", path: "/services" },
         { name: s.name, path: `/services/${s.slug}` },
       ]}
     />

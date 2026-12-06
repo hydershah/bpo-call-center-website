@@ -2,6 +2,7 @@ import { ImageResponse } from "next/og";
 import { site } from "./site";
 
 export const ogSize = { width: 1200, height: 630 };
+export const rootOgAlt = "Call center outsourcing and lead generation services";
 
 /** Shared Open Graph card renderer used by every opengraph-image route. */
 export function renderOg({ title, eyebrow }: { title: string; eyebrow?: string }) {
