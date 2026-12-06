@@ -1,5 +1,4 @@
 import type { Metadata } from "next";
-import { industries, locations, services } from "@/data";
 import { CtaBand, FeatureGrid, PageHero } from "@/components/sections";
 import { Section, SectionHeader } from "@/components/ui";
 import { buildMetadata } from "@/lib/seo";
@@ -20,7 +19,7 @@ export default function AboutPage() {
         icon="users"
         title="Conversations are still the fastest path to revenue"
         subtitle={`${site.name} is an outsourced call center and lead generation partner. We help growing companies reach, qualify, convert and keep customers through people, process and practical AI.`}
-        secondaryCta={{ label: "Explore services", href: "/services" }}
+        secondaryCta={{ label: "Lead generation services", href: "/services/lead-generation" }}
       />
       <Section>
         <div className="grid gap-12 lg:grid-cols-2">
@@ -36,9 +35,8 @@ export default function AboutPage() {
               outcomes you care about.
             </p>
             <p>
-              Today we offer {services.length} services across {industries.length} industries, delivered from{" "}
-              {locations.length} delivery models (onshore, nearshore and offshore) so you can match quality, language,
-              coverage and cost to every program.
+              We focus on phone lead generation for roofing, HVAC and home services, and mortgage, delivered onshore,
+              nearshore or offshore so you can match quality, language, coverage and cost to every program.
             </p>
           </div>
         </div>

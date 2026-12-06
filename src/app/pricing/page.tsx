@@ -1,4 +1,3 @@
-import Link from "next/link";
 import type { Metadata } from "next";
 import { CtaBand, FaqSection, PageHero } from "@/components/sections";
 import { Icon, type IconName } from "@/components/icons";
@@ -47,9 +46,9 @@ const models: { icon: IconName; name: string; bestFor: string; how: string; poin
 ];
 
 const rates = [
-  { model: "Onshore", range: "$25 – $45", href: "/locations/united-states", note: "Native English, U.S. time zones, regulated programs" },
-  { model: "Nearshore", range: "$8 – $18", href: "/locations/latin-america", note: "Bilingual English/Spanish, U.S.-aligned hours" },
-  { model: "Offshore", range: "$6 – $14", href: "/locations/philippines", note: "High-volume, 24/7 and overnight coverage" },
+  { model: "Onshore", range: "$25 – $45", note: "Native English, U.S. time zones, regulated programs" },
+  { model: "Nearshore", range: "$8 – $18", note: "Bilingual English/Spanish, U.S.-aligned hours" },
+  { model: "Offshore", range: "$6 – $14", note: "High-volume, 24/7 and overnight coverage" },
 ];
 
 const drivers = [
@@ -167,9 +166,7 @@ export default function PricingPage() {
                 {rates.map((r) => (
                   <tr key={r.model}>
                     <td className="px-6 py-5">
-                      <Link href={r.href} className="font-semibold text-ink hover:text-brand-700">
-                        {r.model}
-                      </Link>
+                      <span className="font-semibold text-ink">{r.model}</span>
                       <p className="mt-1 text-sm text-slate-500">{r.note}</p>
                     </td>
                     <td className="px-6 py-5 text-lg font-semibold whitespace-nowrap text-ink">{r.range}</td>
@@ -193,13 +190,6 @@ export default function PricingPage() {
           <ButtonLink href="/contact" size="lg" arrow>
             Get your custom quote
           </ButtonLink>
-          <p className="mt-4 text-sm text-slate-500">
-            Want the details? Read our{" "}
-            <Link href="/blog/call-center-outsourcing-cost" className="font-medium text-brand-700 underline underline-offset-4">
-              call center outsourcing cost guide
-            </Link>
-            .
-          </p>
         </div>
       </Section>
 

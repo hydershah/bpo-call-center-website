@@ -1,6 +1,6 @@
 import Link from "next/link";
 import type { Metadata } from "next";
-import { industries, locations, serviceCategories, services, sortedPosts, technologies } from "@/data";
+import { industries, sortedPosts } from "@/data";
 import { DashboardMock } from "@/components/dashboard-mock";
 import { Icon } from "@/components/icons";
 import {
@@ -8,10 +8,9 @@ import {
   FaqSection,
   FeatureGrid,
   IndustryCard,
-  OfferingCard,
   ProcessSteps,
 } from "@/components/sections";
-import { ButtonLink, CheckList, Container, Eyebrow, Section, SectionHeader } from "@/components/ui";
+import { ButtonLink, Container, Eyebrow, Section, SectionHeader } from "@/components/ui";
 import { buildMetadata } from "@/lib/seo";
 import { site } from "@/lib/site";
 import type { FAQ } from "@/lib/types";
@@ -119,8 +118,6 @@ const featuredIndustrySlugs = [
 ];
 
 export default function HomePage() {
-  const sales = services.filter((s) => s.category === "sales").slice(0, 6);
-  const cx = services.filter((s) => s.category !== "sales");
   const featuredIndustries = featuredIndustrySlugs
     .map((slug) => industries.find((i) => i.slug === slug))
     .filter((i): i is NonNullable<typeof i> => Boolean(i));
@@ -133,15 +130,7 @@ export default function HomePage() {
         <div className="bg-grid pointer-events-none absolute inset-0" aria-hidden="true" />
         <Container className="relative grid items-center gap-16 pt-16 pb-24 md:pt-24 lg:grid-cols-[1.15fr_1fr] lg:pb-32">
           <div>
-            <Link
-              href="/technology"
-              className="inline-flex items-center gap-2 rounded-full border border-brand-200 bg-white/80 px-3 py-1.5 text-sm font-medium text-brand-700 shadow-sm hover:border-brand-300"
-            >
-              <span className="rounded-full bg-brand-600 px-2 py-0.5 text-xs font-semibold text-white">New</span>
-              AI-powered QA & voice agents
-              <span aria-hidden="true">→</span>
-            </Link>
-            <h1 className="mt-7 text-[42px] leading-[1.04] font-semibold tracking-[-0.03em] sm:text-6xl lg:text-[68px]">
+            <h1 className="text-[42px] leading-[1.04] font-semibold tracking-[-0.03em] sm:text-6xl lg:text-[68px]">
               Call center outsourcing that turns conversations into{" "}
               <span className="bg-gradient-to-r from-brand-600 to-brand-400 bg-clip-text text-transparent">revenue</span>
             </h1>
@@ -153,8 +142,8 @@ export default function HomePage() {
               <ButtonLink href="/contact" size="lg" arrow>
                 Get a Free Quote
               </ButtonLink>
-              <ButtonLink href="/services" size="lg" variant="secondary">
-                Explore services
+              <ButtonLink href="/services/lead-generation" size="lg" variant="secondary">
+                Lead generation services
               </ButtonLink>
             </div>
             <ul className="mt-10 flex flex-wrap gap-x-6 gap-y-3 text-sm font-medium text-slate-600">
@@ -169,62 +158,6 @@ export default function HomePage() {
           <DashboardMock />
         </Container>
       </section>
-
-      {/* Capability strip */}
-      <section className="border-y border-slate-200 bg-white">
-        <Container className="grid grid-cols-2 divide-slate-200 py-8 md:grid-cols-4 md:divide-x">
-          {[
-            { value: `${services.length}`, label: "Outsourced services" },
-            { value: `${industries.length}`, label: "Industries served" },
-            { value: `${locations.length}`, label: "Delivery models" },
-            { value: "24/7", label: "Coverage available" },
-          ].map((s) => (
-            <div key={s.label} className="px-4 py-3 text-center">
-              <p className="text-3xl font-semibold tracking-tight text-ink md:text-4xl">{s.value}</p>
-              <p className="mt-1 text-sm text-slate-500">{s.label}</p>
-            </div>
-          ))}
-        </Container>
-      </section>
-
-      {/* Services */}
-      <Section>
-        <SectionHeader
-          eyebrow="Services"
-          title="Outsourced call center services for every stage of the customer journey"
-          description="From the first cold call to the renewal conversation, one accountable partner for acquisition, conversion and retention."
-        />
-        <div className="mt-16">
-          <div className="flex items-end justify-between gap-6">
-            <div>
-              <h3 className="text-2xl font-semibold">{serviceCategories.sales.label}</h3>
-              <p className="mt-2 text-slate-600">{serviceCategories.sales.blurb}</p>
-            </div>
-            <Link href="/services" className="hidden text-sm font-semibold text-brand-600 hover:text-brand-700 sm:block">
-              All services →
-            </Link>
-          </div>
-          <div className="mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
-            {sales.map((s) => (
-              <OfferingCard key={s.slug} offering={s} href={`/services/${s.slug}`} />
-            ))}
-          </div>
-        </div>
-        <div className="mt-16">
-          <h3 className="text-2xl font-semibold">{serviceCategories.cx.label}</h3>
-          <p className="mt-2 text-slate-600">{serviceCategories.cx.blurb}</p>
-          <div className="mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
-            {cx.map((s) => (
-              <OfferingCard key={s.slug} offering={s} href={`/services/${s.slug}`} />
-            ))}
-          </div>
-        </div>
-        <div className="mt-12 text-center">
-          <ButtonLink href="/services" variant="secondary" arrow>
-            View all {services.length} services
-          </ButtonLink>
-        </div>
-      </Section>
 
       {/* Why us */}
       <Section tone="muted">
@@ -255,53 +188,12 @@ export default function HomePage() {
         </div>
       </Section>
 
-      {/* AI */}
-      <Section tone="dark" className="relative overflow-hidden">
-        <div className="grid items-center gap-14 lg:grid-cols-[1fr_1.2fr]">
-          <div>
-            <Eyebrow dark>AI & Technology</Eyebrow>
-            <h2 className="mt-3 text-3xl font-semibold text-white md:text-[42px] md:leading-[1.1]">
-              Human agents, amplified by AI
-            </h2>
-            <p className="mt-5 text-lg leading-8 text-slate-400">
-              We pair experienced people with practical AI: clearer conversations, faster qualification, every call scored for
-              quality, and always-on coverage with a human one step away.
-            </p>
-            <CheckList
-              dark
-              className="mt-8"
-              items={[
-                "AI voice agents & chatbots with live-agent escalation",
-                "Real-time accent harmonization for clearer calls",
-                "Automated QA scoring on 100% of conversations",
-              ]}
-            />
-            <ButtonLink href="/technology" variant="white" className="mt-9" arrow>
-              Explore our technology
-            </ButtonLink>
-          </div>
-          <div className="grid gap-4 sm:grid-cols-2">
-            {technologies.map((t) => (
-              <Link
-                key={t.slug}
-                href={`/technology/${t.slug}`}
-                className="group rounded-2xl border border-white/10 bg-white/[0.03] p-6 transition-colors hover:border-brand-400/50 hover:bg-white/[0.06]"
-              >
-                <Icon name={t.icon} className="h-6 w-6 text-brand-300" />
-                <h3 className="mt-4 font-semibold text-white">{t.name}</h3>
-                <p className="mt-2 text-sm leading-6 text-slate-400">{t.shortDescription}</p>
-              </Link>
-            ))}
-          </div>
-        </div>
-      </Section>
-
       {/* Industries */}
       <Section>
         <SectionHeader
           eyebrow="Industries"
           title="Specialists in high-intent, regulated markets"
-          description="Industry-specific scripts, qualification criteria and compliance controls for insurance, lending, home services, healthcare and more."
+          description="Industry-specific scripts, qualification criteria and compliance controls for roofing, HVAC and home services, and mortgage."
         />
         <div className="mt-14 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
           {featuredIndustries.map((i) => (
@@ -310,14 +202,14 @@ export default function HomePage() {
         </div>
         <div className="mt-10 text-center">
           <ButtonLink href="/industries" variant="secondary" arrow>
-            All {industries.length} industries
+            View industries
           </ButtonLink>
         </div>
       </Section>
 
-      {/* Pricing + locations */}
+      {/* Pricing */}
       <Section tone="muted">
-        <div className="grid gap-6 lg:grid-cols-2">
+        <div className="grid gap-6">
           <div className="rounded-3xl border border-slate-200 bg-white p-8 md:p-10">
             <Eyebrow>Pricing</Eyebrow>
             <h2 className="mt-3 text-3xl font-semibold">Pay for outcomes, hours or calls</h2>
@@ -340,34 +232,6 @@ export default function HomePage() {
             <ButtonLink href="/pricing" className="mt-8" arrow>
               See pricing models
             </ButtonLink>
-          </div>
-          <div className="rounded-3xl border border-slate-200 bg-white p-8 md:p-10">
-            <Eyebrow>Locations</Eyebrow>
-            <h2 className="mt-3 text-3xl font-semibold">Onshore, nearshore or offshore</h2>
-            <p className="mt-4 leading-7 text-slate-600">
-              Match the delivery model to your customers, compliance needs and budget, or blend them for 24/7 coverage.
-            </p>
-            <ul className="mt-8 space-y-3">
-              {locations.map((l) => (
-                <li key={l.slug}>
-                  <Link
-                    href={`/locations/${l.slug}`}
-                    className="group flex items-center justify-between rounded-xl border border-slate-200 p-4 hover:border-brand-300"
-                  >
-                    <span className="flex items-center gap-3">
-                      <Icon name={l.icon} className="h-5 w-5 text-brand-600" />
-                      <span>
-                        <span className="block font-semibold text-ink">
-                          {l.name} <span className="font-normal text-slate-500">· {l.model}</span>
-                        </span>
-                        <span className="block text-sm text-slate-500">{l.typicalRate}</span>
-                      </span>
-                    </span>
-                    <span className="text-brand-600 transition-transform group-hover:translate-x-0.5">→</span>
-                  </Link>
-                </li>
-              ))}
-            </ul>
           </div>
         </div>
       </Section>

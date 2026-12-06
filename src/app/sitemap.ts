@@ -12,16 +12,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   return [
     entry("/"),
-    entry("/services"),
     entry("/industries"),
     entry("/pricing"),
-    entry("/technology"),
-    entry("/locations"),
     entry("/how-it-works"),
     entry("/compliance"),
     entry("/about"),
     entry("/contact"),
-    entry("/blog"),
     ...services.map((s) => entry(`/services/${s.slug}`)),
     ...industries.map((i) => entry(`/industries/${i.slug}`)),
     ...technologies.map((t) => entry(`/technology/${t.slug}`)),

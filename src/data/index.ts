@@ -1,13 +1,19 @@
 import type { Industry, Offering } from "@/lib/types";
-import { services } from "./services";
-import { technologies } from "./technology";
+import { services as allServices } from "./services";
+import { technologies as allTechnologies } from "./technology";
 import { industriesA } from "./industries-a";
 import { industriesB } from "./industries-b";
-import { locations } from "./locations";
-import { posts } from "./posts";
+import { locations as allLocations } from "./locations";
+import { posts as allPosts } from "./posts";
+import { LAUNCH } from "./launch";
 
-export const industries: Industry[] = [...industriesA, ...industriesB];
-export { services, technologies, locations, posts };
+const only = <T extends { slug: string }>(items: T[], keep: string[]) => items.filter((i) => keep.includes(i.slug));
+
+export const services = only(allServices, LAUNCH.services);
+export const industries: Industry[] = only([...industriesA, ...industriesB], LAUNCH.industries);
+export const technologies = only(allTechnologies, LAUNCH.technologies);
+export const locations = only(allLocations, LAUNCH.locations);
+export const posts = only(allPosts, LAUNCH.posts);
 
 export const serviceCategories: Record<Offering["category"], { label: string; blurb: string }> = {
   sales: {

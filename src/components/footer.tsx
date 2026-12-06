@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { industries, services, technologies } from "@/data";
+import { industries, services } from "@/data";
 import { site } from "@/lib/site";
 import { Logo } from "./logo";
 import { ButtonLink, Container } from "./ui";
@@ -26,26 +26,8 @@ function FooterColumn({ title, links }: { title: string; links: { name: string; 
   );
 }
 
-const featuredIndustrySlugs = [
-  "medicare",
-  "final-expense",
-  "auto-insurance",
-  "mortgage",
-  "debt-settlement",
-  "solar",
-  "roofing",
-  "hvac",
-  "home-services",
-  "healthcare",
-  "legal",
-  "b2b-technology",
-];
 
 export function Footer() {
-  const featuredIndustries = featuredIndustrySlugs
-    .map((slug) => industries.find((i) => i.slug === slug))
-    .filter((i): i is NonNullable<typeof i> => Boolean(i));
-
   return (
     <footer className="bg-ink text-slate-400">
       <Container className="py-16 md:py-20">
@@ -71,7 +53,7 @@ export function Footer() {
               </div>
             )}
           </div>
-          <div className="grid grid-cols-2 gap-10 md:grid-cols-4">
+          <div className="grid grid-cols-2 gap-10 md:grid-cols-3">
             <FooterColumn
               title="Services"
               links={services.map((s) => ({ name: s.name, href: `/services/${s.slug}` }))}
@@ -79,17 +61,8 @@ export function Footer() {
             <FooterColumn
               title="Industries"
               links={[
-                ...featuredIndustries.map((i) => ({ name: i.name, href: `/industries/${i.slug}` })),
+                ...industries.map((i) => ({ name: i.name, href: `/industries/${i.slug}` })),
                 { name: "All industries →", href: "/industries" },
-              ]}
-            />
-            <FooterColumn
-              title="AI & Technology"
-              links={[
-                ...technologies.map((t) => ({ name: t.name, href: `/technology/${t.slug}` })),
-                { name: "Onshore", href: "/locations/united-states" },
-                { name: "Nearshore", href: "/locations/latin-america" },
-                { name: "Offshore", href: "/locations/philippines" },
               ]}
             />
             <FooterColumn
@@ -98,8 +71,6 @@ export function Footer() {
                 { name: "How It Works", href: "/how-it-works" },
                 { name: "Pricing", href: "/pricing" },
                 { name: "Compliance & Security", href: "/compliance" },
-                { name: "Locations", href: "/locations" },
-                { name: "Blog", href: "/blog" },
                 { name: "About Us", href: "/about" },
                 { name: "Contact", href: "/contact" },
               ]}

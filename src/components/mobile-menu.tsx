@@ -87,11 +87,6 @@ export function MobileMenu({
                   </Link>
                 </li>
               ))}
-              <li>
-                <Link href="/technology" className="block border-b border-slate-100 py-3.5 text-base font-semibold text-ink">
-                  AI & Technology
-                </Link>
-              </li>
             </ul>
             <Link
               href="/contact"
