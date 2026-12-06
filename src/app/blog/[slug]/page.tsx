@@ -20,6 +20,7 @@ export async function generateMetadata({ params }: PageProps<"/blog/[slug]">): P
     title: p.metaTitle,
     description: p.metaDescription,
     path: `/blog/${p.slug}`,
+    ownImage: true,
     type: "article",
     publishedTime: p.date,
     keywords: [p.primaryKeyword],

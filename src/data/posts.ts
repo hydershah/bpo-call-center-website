@@ -9,7 +9,7 @@ export const posts: Post[] = [
       "What does call center outsourcing cost? Compare pricing models, typical onshore, nearshore and offshore hourly rates, hidden fees and true in-house costs.",
     excerpt:
       "A practical breakdown of call center outsourcing cost: how vendors price their work, typical hourly ranges by location, the fees that rarely appear on page one of a proposal, and how to compare against an in-house team.",
-    date: "2026-12-04",
+    date: "2026-12-05",
     category: "Pricing",
     primaryKeyword: "call center outsourcing cost",
     body: `Call center outsourcing cost is what you pay a third-party contact center to handle calls for you, usually billed per agent hour, per minute, per call or per qualified outcome. Typical market rates run roughly $25–$45 per agent hour onshore in the U.S., $8–$18 nearshore and $6–$14 offshore, before setup, technology and minimums.
@@ -162,7 +162,7 @@ The cheapest hourly rate rarely produces the lowest cost per result. Start from 
       "Inbound vs outbound call center: how the two differ in use cases, KPIs, staffing and compliance, plus when a blended call center model makes sense.",
     excerpt:
       "Inbound and outbound call centers run on different metrics, staffing models and compliance rules. Here is how they compare and when a blended team makes sense.",
-    date: "2026-11-30",
+    date: "2026-12-05",
     category: "Guides",
     primaryKeyword: "inbound vs outbound call center",
     body: `The difference between an inbound vs outbound call center is who starts the call. An inbound call center answers calls that customers place, such as support requests, orders and inquiries. An outbound call center places calls to prospects or customers for sales, lead follow-up, appointment setting, renewals or surveys. Many operations run both.
@@ -315,7 +315,7 @@ Start with the outcome. If you need to absorb demand and keep customers satisfie
       "What is pay per call? Learn how pay-per-call leads work, who the players are, how billable calls are defined, and how buyers control fraud and TCPA risk.",
     excerpt:
       "Pay per call lets advertisers pay only for qualified inbound phone calls. Here is how the model works, where it performs best, and how buyers protect themselves from low-quality traffic.",
-    date: "2026-11-25",
+    date: "2026-12-05",
     category: "Lead Generation",
     primaryKeyword: "pay per call",
     body: `Pay per call is a performance marketing model in which an advertiser pays for qualified inbound phone calls instead of clicks or form fills. A call becomes billable when it meets agreed criteria, typically a minimum call duration, an approved geography and time window, and sometimes answers to IVR qualifying questions.
@@ -449,7 +449,7 @@ Price per billable call varies widely by vertical, geography, buffer length and 
       "How much does appointment setting cost? Compare retainer, hourly, per-appointment and hybrid pricing, the factors that drive cost and red flags to avoid.",
     excerpt:
       "Appointment setting pricing varies more than almost any outsourced sales service. Here is how the main pricing models work, what actually drives cost, and how to judge a quote.",
-    date: "2026-11-20",
+    date: "2026-12-05",
     category: "Pricing",
     primaryKeyword: "appointment setting services cost",
     body: `Appointment setting services cost depends mostly on the pricing model and how hard your buyers are to reach. Vendors charge a monthly retainer, an hourly rate per agent, a fee per qualified appointment, or a hybrid of base fee plus performance pay. The number that matters is your cost per held, qualified appointment, not the headline rate.
@@ -594,7 +594,7 @@ If your offer, ICP and qualification criteria are proven, pay per appointment or
       "A step-by-step lead qualification process: BANT, CHAMP and MEDDIC frameworks, call scripts, speed-to-lead, disposition codes, lead scoring and handoffs.",
     excerpt:
       "A repeatable lead qualification process decides which leads deserve your closers' time. Here is how to build one, from frameworks and scripts to dispositions, scoring and handoff.",
-    date: "2026-11-15",
+    date: "2026-12-05",
     category: "Lead Generation",
     primaryKeyword: "lead qualification process",
     body: `A lead qualification process is the repeatable set of steps a sales team uses to decide whether a lead is worth pursuing. It checks fit (does this lead match your ideal customer?) and intent (is there a real need, authority and timeline to buy?), then routes qualified leads to sales and everyone else to nurture or disqualification.
@@ -752,7 +752,7 @@ A lead qualification process is never finished. It improves every time the feedb
       "Compare call center outsourcing companies with 12 key questions, an RFP checklist, a pilot plan, SLA definitions, compliance due diligence and red flags.",
     excerpt:
       "A practical framework for evaluating call center outsourcing companies: what to define first, 12 questions to ask, how to run an RFP and pilot, and the red flags that should end a conversation.",
-    date: "2026-11-10",
+    date: "2026-12-05",
     category: "Guides",
     primaryKeyword: "how to choose a call center outsourcing company",
     body: `To choose a call center outsourcing company, define your scope and success metrics first, then compare vendors on relevant experience, agent hiring and training, quality assurance, technology, compliance practices, reporting and pricing transparency. Validate their claims by listening to real calls and running a paid pilot with written success criteria before signing a long-term contract.
