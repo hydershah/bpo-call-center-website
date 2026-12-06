@@ -1,6 +1,6 @@
 "use client";
 
-import { useActionState } from "react";
+import { startTransition, useActionState } from "react";
 import { CheckCircle2, Loader2 } from "lucide-react";
 
 type State = { status: "idle" | "success" | "error"; message?: string };
@@ -14,6 +14,12 @@ async function submit(_prev: State, formData: FormData): Promise<State> {
     });
     const data = (await res.json().catch(() => ({}))) as { ok?: boolean; error?: string };
     if (!res.ok || !data.ok) return { status: "error", message: data.error ?? "Something went wrong. Please try again." };
+    // GA4 lead event, only after the server confirmed delivery.
+    (window as { gtag?: (...a: unknown[]) => void }).gtag?.("event", "generate_lead", {
+      form: "contact",
+      service: formData.get("service") || "not set",
+      heard_about: formData.get("heard") || "not set",
+    });
     return { status: "success" };
   } catch {
     return { status: "error", message: "Network error. Please try again." };
@@ -40,7 +46,17 @@ export function ContactForm({ serviceOptions }: { serviceOptions: string[] }) {
   }
 
   return (
-    <form action={action} className="space-y-5" noValidate={false}>
+    <form
+      // Not `action={action}`: React resets an action form after every submit, which wiped the visitor's
+      // input whenever the server returned an error. onSubmit + startTransition keeps it.
+      onSubmit={(e) => {
+        e.preventDefault();
+        const data = new FormData(e.currentTarget);
+        startTransition(() => action(data));
+      }}
+      className="space-y-5"
+      noValidate={false}
+    >
       <div className="grid gap-5 sm:grid-cols-2">
         <div>
           <label htmlFor="name" className={labelCls}>
@@ -90,6 +106,20 @@ export function ContactForm({ serviceOptions }: { serviceOptions: string[] }) {
             <option>21–50 agents</option>
             <option>50+ agents</option>
             <option>Pay-per-result only</option>
+          </select>
+        </div>
+        <div className="sm:col-span-2">
+          <label htmlFor="heard" className={labelCls}>
+            How did you hear about us?
+          </label>
+          <select id="heard" name="heard" className={inputCls} defaultValue="">
+            <option value="">Select one</option>
+            <option>Google search</option>
+            <option>Bing search</option>
+            <option>ChatGPT or another AI assistant</option>
+            <option>LinkedIn</option>
+            <option>Referral</option>
+            <option>Other</option>
           </select>
         </div>
       </div>

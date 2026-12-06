@@ -9,7 +9,7 @@ import { NextResponse } from "next/server";
  * If neither is configured, the lead is logged to the server logs so nothing is silently lost.
  */
 
-const MAX = { name: 120, company: 160, email: 200, phone: 40, service: 120, volume: 60, message: 5000 };
+const MAX = { name: 120, company: 160, email: 200, phone: 40, service: 120, volume: 60, heard: 80, message: 5000 };
 type Field = keyof typeof MAX;
 
 const clean = (v: unknown, max: number) => (typeof v === "string" ? v.trim().slice(0, max) : "");
