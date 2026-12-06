@@ -87,9 +87,9 @@ export function Footer() {
               title="AI & Technology"
               links={[
                 ...technologies.map((t) => ({ name: t.name, href: `/technology/${t.slug}` })),
-                { name: "Onshore (U.S.)", href: "/locations/united-states" },
-                { name: "Nearshore (LatAm)", href: "/locations/latin-america" },
-                { name: "Offshore (Philippines)", href: "/locations/philippines" },
+                { name: "Onshore", href: "/locations/united-states" },
+                { name: "Nearshore", href: "/locations/latin-america" },
+                { name: "Offshore", href: "/locations/philippines" },
               ]}
             />
             <FooterColumn

@@ -59,9 +59,9 @@ Location is the single largest driver of outsourced call center pricing, mostly 
 
 | Delivery model | Typical rate per agent hour | Strengths | Consider |
 |---|---|---|---|
-| Onshore (U.S.) | Roughly $25–$45 | Native English, local market knowledge, licensed and regulated roles | Highest labor cost |
-| Nearshore (Latin America) | Roughly $8–$18 | Bilingual English and Spanish, U.S.-aligned time zones, cultural proximity | English fluency varies with hiring standards |
-| Offshore (Philippines) | Roughly $6–$14 | Large English-speaking talent pool, strong service culture, 24/7 coverage | U.S. daytime coverage means overnight local shifts |
+| Onshore | Roughly $25–$45 | Native English, local market knowledge, licensed and regulated roles | Highest labor cost |
+| Nearshore | Roughly $8–$18 | Bilingual English and Spanish, U.S.-aligned time zones, cultural proximity | English fluency varies with hiring standards |
+| Offshore | Roughly $6–$14 | Large English-speaking talent pool, strong service culture, 24/7 coverage | U.S. daytime coverage means overnight local shifts |
 
 Within any location, rates move based on:
 

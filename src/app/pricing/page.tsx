@@ -47,9 +47,9 @@ const models: { icon: IconName; name: string; bestFor: string; how: string; poin
 ];
 
 const rates = [
-  { model: "Onshore (United States)", range: "$25 – $45", href: "/locations/united-states", note: "Native English, U.S. time zones, regulated programs" },
-  { model: "Nearshore (Latin America)", range: "$8 – $18", href: "/locations/latin-america", note: "Bilingual English/Spanish, U.S.-aligned hours" },
-  { model: "Offshore (Philippines)", range: "$6 – $14", href: "/locations/philippines", note: "High-volume, 24/7 and overnight coverage" },
+  { model: "Onshore", range: "$25 – $45", href: "/locations/united-states", note: "Native English, U.S. time zones, regulated programs" },
+  { model: "Nearshore", range: "$8 – $18", href: "/locations/latin-america", note: "Bilingual English/Spanish, U.S.-aligned hours" },
+  { model: "Offshore", range: "$6 – $14", href: "/locations/philippines", note: "High-volume, 24/7 and overnight coverage" },
 ];
 
 const drivers = [
