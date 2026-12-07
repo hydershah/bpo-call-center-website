@@ -64,7 +64,7 @@ export function MobileMenu({
       <button
         type="button"
         onClick={() => setOpen((v) => !v)}
-        className="inline-flex h-11 w-11 items-center justify-center rounded-full text-ink hover:bg-slate-100"
+        className="inline-flex h-11 w-11 items-center justify-center rounded-md text-white hover:bg-ink-line"
         aria-expanded={open}
         aria-controls="mobile-menu"
         aria-label={open ? "Close menu" : "Open menu"}
@@ -90,9 +90,9 @@ export function MobileMenu({
             </ul>
             <Link
               href="/contact"
-              className="mt-6 flex h-12 items-center justify-center rounded-full bg-brand-600 font-semibold text-white"
+              className="mt-6 flex h-12 items-center justify-center rounded-md bg-brand-600 font-semibold text-white"
             >
-              Get a Free Quote
+              Get a quote
             </Link>
           </nav>
         </div>

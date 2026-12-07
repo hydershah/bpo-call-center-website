@@ -15,12 +15,11 @@ export const metadata: Metadata = buildMetadata({
 
 export default function ContactPage() {
   return (
-    <section className="relative overflow-hidden bg-gradient-to-b from-brand-50/70 to-white">
-      <div className="bg-grid pointer-events-none absolute inset-0" aria-hidden="true" />
-      <Container className="relative grid gap-14 py-14 md:py-20 lg:grid-cols-[1fr_1.2fr]">
+    <section className="bg-white">
+      <Container className="grid gap-14 pt-6 pb-16 md:pt-8 md:pb-24 lg:grid-cols-[1fr_1.2fr]">
         <div>
           <Breadcrumbs items={[{ name: "Contact", path: "/contact" }]} />
-          <h1 className="mt-8 text-4xl leading-[1.08] font-semibold md:text-[52px]">Get a free quote for your calling program</h1>
+          <h1 className="mt-8 text-[40px] leading-[44px] font-normal md:text-[56px] md:leading-[60px]">Get a free quote for your calling program</h1>
           <p className="mt-6 text-lg leading-8 text-slate-600">
             Share a few details and we will come back with a recommended approach.
           </p>
@@ -42,7 +41,7 @@ export default function ContactPage() {
               </li>
             ))}
           </ol>
-          <div className="mt-12 rounded-2xl border border-slate-200 bg-white p-6">
+          <div className="mt-12 rounded-xl border border-slate-200 bg-slate-50 p-6">
             <CheckList items={site.trustPoints} />
             {(site.phone || site.email) && (
               <div className="mt-6 space-y-1 border-t border-slate-100 pt-5 text-sm">
@@ -60,7 +59,7 @@ export default function ContactPage() {
             )}
           </div>
         </div>
-        <div className="rounded-3xl border border-slate-200 bg-white p-6 shadow-[0_30px_70px_-35px_rgb(15_23_42/0.35)] md:p-10">
+        <div className="self-start rounded-xl border border-slate-200 bg-white p-6 md:p-10">
           <ContactForm serviceOptions={services.map((s) => s.name)} />
         </div>
       </Container>

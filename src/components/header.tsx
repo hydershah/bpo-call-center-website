@@ -1,7 +1,8 @@
 import Link from "next/link";
-import { ChevronDown } from "lucide-react";
+import { ArrowRight, ChevronDown } from "lucide-react";
 import { Logo } from "./logo";
 import { ButtonLink, Container } from "./ui";
+import { site } from "@/lib/site";
 import { Icon } from "./icons";
 import { MobileMenu } from "./mobile-menu";
 import { companyLinks, industryColumns, serviceColumns, type NavColumn } from "./nav-data";
@@ -56,7 +57,7 @@ function MegaPanel({
                 </div>
                 <Link
                   href="/contact"
-                  className="mt-5 inline-flex h-10 items-center justify-center rounded-full bg-brand-600 text-sm font-semibold text-white hover:bg-brand-500"
+                  className="mt-5 inline-flex h-11 items-center justify-center rounded-md bg-brand-600 text-sm font-semibold text-white hover:bg-brand-500"
                 >
                   Book a discovery call
                 </Link>
@@ -80,7 +81,7 @@ function NavTrigger({ label, href }: { label: string; href: string }) {
   return (
     <Link
       href={href}
-      className="inline-flex items-center gap-1 rounded-full px-3.5 py-2 text-[15px] font-medium text-slate-700 transition-colors hover:text-ink group-hover:text-ink"
+      className="inline-flex min-h-11 items-center gap-1 px-3.5 text-[15px] font-medium text-slate-300 transition-colors hover:text-white group-hover:text-white"
     >
       {label}
       <ChevronDown className="h-4 w-4 text-slate-400 transition-transform group-hover:rotate-180" aria-hidden="true" />
@@ -92,13 +93,13 @@ export function Header() {
   const services = serviceColumns();
   const industries = industryColumns();
   return (
-    <header className="sticky top-0 z-40 border-b border-slate-200/70 bg-white/85 backdrop-blur-xl">
+    <header className="sticky top-0 z-40 border-b border-ink-line bg-ink">
       <Container className="flex h-[72px] items-center justify-between gap-6">
-        <Logo />
+        <Logo dark />
         <nav aria-label="Main" className="hidden h-full items-center lg:flex">
           <Link
             href="/services/lead-generation"
-            className="rounded-full px-3.5 py-2 text-[15px] font-medium text-slate-700 hover:text-ink"
+            className="inline-flex min-h-11 items-center px-3.5 text-[15px] font-medium text-slate-300 hover:text-white"
           >
             Lead Generation
           </Link>
@@ -106,7 +107,7 @@ export function Header() {
             <NavTrigger label="Industries" href="/industries" />
             <MegaPanel columns={industries} footer={{ label: "View all industries", href: "/industries" }} />
           </div>
-          <Link href="/pricing" className="rounded-full px-3.5 py-2 text-[15px] font-medium text-slate-700 hover:text-ink">
+          <Link href="/pricing" className="inline-flex min-h-11 items-center px-3.5 text-[15px] font-medium text-slate-300 hover:text-white">
             Pricing
           </Link>
           <div className="group relative flex h-full items-center">
@@ -125,12 +126,19 @@ export function Header() {
             </div>
           </div>
         </nav>
-        <div className="flex items-center gap-2">
-          <div className="hidden sm:block">
-            <ButtonLink href="/contact" arrow>
-              Get a Free Quote
-            </ButtonLink>
-          </div>
+        <div className="flex items-center gap-2 sm:gap-5">
+          {site.phone && (
+            <a href={`tel:${site.phone.replace(/[^+\d]/g, "")}`} className="hidden min-h-11 items-center text-[15px] font-medium text-white xl:flex">
+              {site.phone}
+            </a>
+          )}
+          <Link href="/contact" className="hidden min-h-11 items-center gap-2 text-[15px] font-medium text-white hover:text-brand-300 xl:flex">
+            <ArrowRight className="h-4 w-4" aria-hidden="true" />
+            Contact us
+          </Link>
+          <ButtonLink href="/contact" className="px-4 sm:px-5">
+            Get a quote
+          </ButtonLink>
           <MobileMenu services={services} industries={industries} company={companyLinks} />
         </div>
       </Container>

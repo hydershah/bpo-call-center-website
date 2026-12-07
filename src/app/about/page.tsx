@@ -16,7 +16,6 @@ export default function AboutPage() {
       <PageHero
         crumbs={[{ name: "About", path: "/about" }]}
         eyebrow="About us"
-        icon="users"
         title="Conversations are still the fastest path to revenue"
         subtitle={`${site.name} is an outsourced call center and lead generation partner. We build phone programs that help growing companies reach and qualify customers through people and process.`}
         secondaryCta={{ label: "Lead generation services", href: "/services/lead-generation" }}
