@@ -358,12 +358,12 @@ export const services: Offering[] = [
     icon: "calendar-check",
     shortDescription:
       "Trained appointment setters book qualified sales meetings directly on your reps' calendars, with confirmations and reminders that protect show rates.",
-    metaTitle: "Appointment Setting Services, B2B and B2C",
+    metaTitle: "Appointment Setting Services for Sales Teams",
     metaDescription:
-      "Appointment setting services and B2B appointment setting that book qualified prospects on your calendar, with reminders to cut no-shows. Pay per appointment.",
+      "Appointment setting services that book qualified prospects on your reps' calendars, with confirmations and reminders to cut no-shows. Pay per appointment.",
     primaryKeyword: "appointment setting services",
     secondaryKeywords: [
-      "b2b appointment setting",
+      "appointment setting company",
       "outsourced appointment setting",
       "appointment setters",
       "sales appointment setting",
@@ -716,23 +716,23 @@ export const services: Offering[] = [
   },
   {
     slug: "telesales",
-    name: "Telesales & Telemarketing",
+    name: "Telesales",
     category: "sales",
     icon: "megaphone",
     shortDescription:
       "Outsourced telesales teams that sell, renew and upgrade over the phone, with compliant scripts, verification recordings and payment handling built in.",
-    metaTitle: "Telemarketing Services and Telesales Outsourcing",
+    metaTitle: "Outsourced Telesales Teams That Close by Phone",
     metaDescription:
-      "Telemarketing services and outsourced telemarketing teams that close sales by phone, with TSR-aware scripts, sale verification and PCI DSS-aligned payments.",
-    primaryKeyword: "telemarketing services",
+      "Outsourced telesales teams that close, renew and upgrade customers by phone, with TSR-aware scripts, sale verification and PCI DSS-aligned payments.",
+    primaryKeyword: "telesales outsourcing",
     secondaryKeywords: [
-      "outsourced telemarketing",
-      "telesales outsourcing",
-      "telemarketing company",
+      "outsourced telesales",
+      "phone sales outsourcing",
+      "sales verification calls",
       "outbound telesales",
       "inbound telesales",
     ],
-    h1: "Telemarketing Services and Telesales Outsourcing That Close on the Call",
+    h1: "Outsourced Telesales Teams That Close on the Call",
     heroSubtitle:
       "Our telesales agents sell your product start to finish over the phone, from pitch and objection handling to verification, payment and order entry.",
     intro: [
