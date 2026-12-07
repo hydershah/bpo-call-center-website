@@ -1,23 +1,43 @@
 @import "tailwindcss";
 
+/* Concept v2 tokens (design-research/concept.md §2): Helpware base, Belkins + Smith.ai accents.
+   brand-* is now the orange scale and slate-* the neutral greys, so every template inherits the look. */
 @theme {
-  --font-sans: var(--font-geist-sans), ui-sans-serif, system-ui, sans-serif;
-  --font-mono: var(--font-geist-mono), ui-monospace, monospace;
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-serif: var(--font-stix), Georgia, serif;
 
-  --color-brand-50: #eef4ff;
-  --color-brand-100: #dae6ff;
-  --color-brand-200: #bdd3ff;
-  --color-brand-300: #90b6ff;
-  --color-brand-400: #5c8dff;
-  --color-brand-500: #3a66fb;
-  --color-brand-600: #2447f0;
-  --color-brand-700: #1c35dc;
-  --color-brand-800: #1d2eb2;
-  --color-brand-900: #1e2d8c;
-  --color-brand-950: #171e55;
+  /* Orange: 600 = Smith.ai button (#c64110, white text 5.0:1), 500 = Belkins accent (#ff5e00, decoration
+     and accents on dark only; 3.1:1 on white). */
+  --color-brand-50: #fff4ed;
+  --color-brand-100: #ffe6d5;
+  --color-brand-200: #ffc9a8;
+  --color-brand-300: #ffa36f;
+  --color-brand-400: #ff7a33;
+  --color-brand-500: #ff5e00;
+  --color-brand-600: #c64110;
+  --color-brand-700: #a3350e;
+  --color-brand-800: #842d10;
+  --color-brand-900: #6b2810;
+  --color-brand-950: #3a1206;
 
-  --color-ink: #0b1020;
-  --color-ink-soft: #141a33;
+  /* Neutral greys sampled from Belkins / Helpware (replaces Tailwind's blue-tinted slate). */
+  --color-slate-50: #f5f5f5;
+  --color-slate-100: #f0f0f0;
+  --color-slate-200: #e8e8e8;
+  --color-slate-300: #d4d4d4;
+  --color-slate-400: #999999;
+  --color-slate-500: #737373;
+  --color-slate-600: #666666;
+  --color-slate-700: #3d3d3d;
+  --color-slate-800: #292929;
+  --color-slate-900: #1c1c1c;
+  --color-slate-950: #101010;
+
+  --color-ink: #101010;
+  --color-ink-soft: #1c1c1c;
+  --color-ink-line: #282828;
+  /* Smith.ai highlighter: behind dark text only. */
+  --color-highlight: #ecf09a;
 }
 
 :root {
@@ -26,6 +46,7 @@
 
 html {
   scroll-behavior: smooth;
+  scroll-padding-top: 88px;
   -webkit-text-size-adjust: 100%;
 }
 
@@ -44,6 +65,12 @@ html {
     @apply text-ink tracking-tight;
     text-wrap: balance;
   }
+
+  /* Helpware / Smith.ai: display headings in the serif. */
+  h1,
+  h2 {
+    @apply font-serif tracking-[-0.01em];
+  }
 }
 
 p {
@@ -58,23 +85,6 @@ p {
   @apply outline-2 outline-offset-2 outline-brand-500;
 }
 
-/* Subtle grid backdrop used in hero sections */
-.bg-grid {
-  background-image:
-    linear-gradient(to right, rgb(15 23 42 / 0.05) 1px, transparent 1px),
-    linear-gradient(to bottom, rgb(15 23 42 / 0.05) 1px, transparent 1px);
-  background-size: 44px 44px;
-  mask-image: radial-gradient(ellipse 80% 70% at 50% 0%, #000 40%, transparent 100%);
-}
-
-.bg-grid-dark {
-  background-image:
-    linear-gradient(to right, rgb(255 255 255 / 0.06) 1px, transparent 1px),
-    linear-gradient(to bottom, rgb(255 255 255 / 0.06) 1px, transparent 1px);
-  background-size: 44px 44px;
-  mask-image: radial-gradient(ellipse 70% 70% at 50% 30%, #000 30%, transparent 100%);
-}
-
 /* Long-form article typography (blog posts) */
 .prose-article {
   @apply text-[17px] leading-8 text-slate-700;
@@ -83,7 +93,7 @@ p {
   @apply mt-5;
 }
 .prose-article h2 {
-  @apply mt-12 scroll-mt-28 text-2xl font-semibold md:text-[28px];
+  @apply mt-12 scroll-mt-28 text-[28px] leading-8 font-normal md:text-[32px] md:leading-9;
 }
 .prose-article h3 {
   @apply mt-8 scroll-mt-28 text-xl font-semibold;
@@ -130,6 +140,13 @@ details > summary::-webkit-details-marker {
   display: none;
 }
 
+/* Smith.ai highlighter phrase: italic on a band, dark text. */
+.mark-phrase {
+  @apply -mx-[0.15em] bg-highlight px-[0.15em] text-ink italic;
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
+}
+
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
@@ -142,15 +159,3 @@ details > summary::-webkit-details-marker {
   }
 }
 
-@keyframes pulse-dot {
-  0%,
-  100% {
-    opacity: 1;
-  }
-  50% {
-    opacity: 0.35;
-  }
-}
-.animate-pulse-dot {
-  animation: pulse-dot 1.6s ease-in-out infinite;
-}

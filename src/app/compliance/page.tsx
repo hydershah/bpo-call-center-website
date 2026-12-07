@@ -36,7 +36,6 @@ export default function CompliancePage() {
       <PageHero
         crumbs={[{ name: "Compliance & Security", path: "/compliance" }]}
         eyebrow="Compliance & Security"
-        icon="shield-check"
         title="Compliance-first calling programs"
         subtitle="Consent, Do Not Call, disclosures, recording and data protection are designed into our workflows, not bolted on."
         secondaryCta={{ label: "How it works", href: "/how-it-works" }}

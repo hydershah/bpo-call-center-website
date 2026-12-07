@@ -20,11 +20,11 @@ export function Breadcrumbs({ items, dark }: { items: Crumb[]; dark?: boolean })
             <li key={c.path} className="flex items-center gap-1.5">
               {i > 0 && <ChevronRight className="h-3.5 w-3.5 opacity-60" aria-hidden="true" />}
               {i === all.length - 1 ? (
-                <span aria-current="page" className={dark ? "text-slate-200" : "text-slate-700"}>
+                <span aria-current="page" className={cn("inline-flex min-h-11 items-center", dark ? "text-slate-200" : "text-slate-700")}>
                   {c.name}
                 </span>
               ) : (
-                <Link href={c.path} className={dark ? "hover:text-white" : "hover:text-brand-700"}>
+                <Link href={c.path} className={cn("inline-flex min-h-11 items-center", dark ? "hover:text-white" : "hover:text-brand-700")}>
                   {c.name}
                 </Link>
               )}
@@ -36,50 +36,46 @@ export function Breadcrumbs({ items, dark }: { items: Crumb[]; dark?: boolean })
   );
 }
 
+// Inner-page hero: the homepage's dark Helpware fold (serif H1, orange button, underlined text link).
 export function PageHero({
   crumbs,
   eyebrow,
   title,
   subtitle,
-  icon,
   aside,
-  primaryCta = { label: "Get a Free Quote", href: "/contact" },
+  primaryCta = { label: "Get a free quote", href: "/contact" },
   secondaryCta = { label: "See pricing", href: "/pricing" },
 }: {
   crumbs: Crumb[];
   eyebrow?: string;
   title: string;
   subtitle: string;
-  icon?: IconName;
   aside?: ReactNode;
   primaryCta?: { label: string; href: string };
   secondaryCta?: { label: string; href: string } | null;
 }) {
   return (
-    <section className="relative overflow-hidden border-b border-slate-200 bg-gradient-to-b from-brand-50/70 to-white">
-      <div className="bg-grid pointer-events-none absolute inset-0" aria-hidden="true" />
-      <Container className="relative py-14 md:py-20">
-        <Breadcrumbs items={crumbs} />
-        <div className={cn("mt-8 grid items-center gap-12", aside ? "lg:grid-cols-[1.25fr_1fr]" : undefined)}>
-          <div className="max-w-3xl">
-            <div className="flex items-center gap-3">
-              {icon && (
-                <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-brand-600 text-white shadow-lg shadow-brand-600/25">
-                  <Icon name={icon} className="h-5 w-5" />
-                </span>
-              )}
-              {eyebrow && <Eyebrow>{eyebrow}</Eyebrow>}
-            </div>
-            <h1 className="mt-5 text-4xl leading-[1.08] font-semibold md:text-[56px]">{title}</h1>
-            <p className="mt-6 text-lg leading-8 text-slate-600 md:text-xl md:leading-9">{subtitle}</p>
-            <div className="mt-9 flex flex-wrap gap-3">
-              <ButtonLink href={primaryCta.href} size="lg" arrow>
+    <section className="bg-ink text-slate-300">
+      <Container className="pt-6 pb-16 md:pt-8 md:pb-24">
+        <Breadcrumbs items={crumbs} dark />
+        <div className={cn("mt-10 grid items-center gap-12 md:mt-14", aside ? "lg:grid-cols-[1.25fr_1fr]" : undefined)}>
+          <div className="max-w-4xl">
+            {eyebrow && <Eyebrow dark>{eyebrow}</Eyebrow>}
+            <h1 className="mt-4 text-[40px] leading-[44px] font-normal text-white md:text-[56px] md:leading-[60px] lg:text-[64px] lg:leading-[68px]">
+              {title}
+            </h1>
+            <p className="mt-6 max-w-2xl text-lg leading-8 text-slate-400">{subtitle}</p>
+            <div className="mt-9 flex flex-col gap-4 sm:flex-row sm:items-center sm:gap-6">
+              <ButtonLink href={primaryCta.href} size="lg" className="w-full sm:w-auto">
                 {primaryCta.label}
               </ButtonLink>
               {secondaryCta && (
-                <ButtonLink href={secondaryCta.href} size="lg" variant="secondary">
+                <Link
+                  href={secondaryCta.href}
+                  className="inline-flex min-h-11 items-center font-medium text-white underline underline-offset-[5px] hover:text-brand-300"
+                >
                   {secondaryCta.label}
-                </ButtonLink>
+                </Link>
               )}
             </div>
           </div>
@@ -90,6 +86,28 @@ export function PageHero({
   );
 }
 
+// "On this page" jump links under the hero: one anchor per H2 section (SEO protocol TOC; Google can show them as
+// jump links). Every id must exist on a <Section id> below it.
+export function OnThisPage({ items }: { items: { id: string; label: string }[] }) {
+  if (items.length < 3) return null;
+  return (
+    <nav aria-label="On this page" className="border-b border-slate-200 bg-white">
+      <Container className="flex items-center gap-x-6 overflow-x-auto py-2 whitespace-nowrap">
+        <span className="text-xs font-semibold tracking-[0.08em] text-slate-600 uppercase">On this page</span>
+        <ul className="flex gap-x-5">
+          {items.map((i) => (
+            <li key={i.id}>
+              <a href={`#${i.id}`} className="inline-flex min-h-11 items-center text-sm font-medium text-slate-700 hover:text-brand-600">
+                {i.label}
+              </a>
+            </li>
+          ))}
+        </ul>
+      </Container>
+    </nav>
+  );
+}
+
 export function FaqSection({
   faqs,
   title = "Frequently asked questions",
@@ -97,7 +115,7 @@ export function FaqSection({
   tone = "white",
 }: {
   faqs: FAQ[];
-  title?: string;
+  title?: ReactNode;
   description?: string;
   tone?: "white" | "muted";
 }) {
@@ -107,9 +125,9 @@ export function FaqSection({
       <JsonLd data={faqSchema(faqs)} />
       <div className="grid gap-12 lg:grid-cols-[1fr_1.6fr]">
         <SectionHeader align="left" eyebrow="FAQ" title={title} description={description} />
-        <div className="divide-y divide-slate-200 rounded-2xl border border-slate-200 bg-white">
+        <div className="divide-y divide-slate-200 border-y border-slate-200">
           {faqs.map((f, i) => (
-            <details key={f.q} className="group px-6 py-1" open={i === 0}>
+            <details key={f.q} className="group py-1" open={i === 0}>
               <summary className="flex cursor-pointer items-start justify-between gap-6 py-5 text-left">
                 <h3 className="text-[17px] leading-7 font-semibold">{f.q}</h3>
                 <Plus
@@ -135,19 +153,14 @@ export function CtaBand({
 }) {
   return (
     <section className="px-5 py-16 sm:px-6 md:py-24 lg:px-8">
-      <div className="relative mx-auto max-w-7xl overflow-hidden rounded-3xl bg-ink px-6 py-14 md:px-16 md:py-20">
-        <div className="bg-grid-dark pointer-events-none absolute inset-0" aria-hidden="true" />
-        <div
-          className="pointer-events-none absolute -top-32 -right-24 h-96 w-96 rounded-full bg-brand-600/40 blur-3xl"
-          aria-hidden="true"
-        />
+      <div className="relative mx-auto max-w-7xl overflow-hidden rounded-[20px] bg-ink px-6 py-14 md:px-16 md:py-20">
         <div className="relative grid items-center gap-10 lg:grid-cols-[1.4fr_1fr]">
           <div>
-            <h2 className="text-3xl font-semibold text-white md:text-[42px] md:leading-[1.1]">{title}</h2>
+            <h2 className="text-[32px] leading-9 text-white md:text-5xl md:leading-[52px]">{title}</h2>
             <p className="mt-5 max-w-2xl text-lg leading-8 text-slate-400">{description}</p>
             <div className="mt-8 flex flex-wrap gap-3">
-              <ButtonLink href="/contact" size="lg" arrow>
-                Get a Free Quote
+              <ButtonLink href="/contact" size="lg">
+                Get a free quote
               </ButtonLink>
               <ButtonLink href="/how-it-works" size="lg" variant="white">
                 How it works
@@ -171,25 +184,25 @@ export function FeatureGrid({
   dark?: boolean;
 }) {
   return (
-    <div className={cn("grid gap-5 sm:grid-cols-2", columns === 3 && "lg:grid-cols-3")}>
+    <div className={cn("grid gap-5 sm:grid-cols-2", columns === 3 && (items.length === 4 ? "lg:grid-cols-4" : "lg:grid-cols-3"))}>
       {items.map((b, i) => (
         <div
           key={b.title}
           className={cn(
-            "rounded-2xl border p-7 transition-colors",
-            dark ? "border-white/10 bg-white/[0.03] hover:bg-white/[0.06]" : "border-slate-200 bg-white hover:border-brand-200",
+            "rounded-xl border p-7",
+            dark ? "border-ink-line bg-ink-soft" : "border-slate-200 bg-white",
           )}
         >
           <span
             className={cn(
-              "flex h-10 w-10 items-center justify-center rounded-xl text-sm font-semibold",
-              dark ? "bg-brand-500/15 text-brand-300" : "bg-brand-50 text-brand-700",
+              "flex h-6 items-center text-sm font-semibold",
+              dark ? "text-brand-500" : "text-brand-600",
             )}
           >
             {b.icon ? <Icon name={b.icon} className="h-5 w-5" /> : String(i + 1).padStart(2, "0")}
           </span>
-          <h3 className={cn("mt-5 text-lg font-semibold", dark && "text-white")}>{b.title}</h3>
-          <p className={cn("mt-2.5 leading-7", dark ? "text-slate-400" : "text-slate-600")}>{b.text}</p>
+          <h3 className={cn("mt-4 text-lg font-semibold", dark && "text-white")}>{b.title}</h3>
+          <p className={cn("mt-2.5 text-base leading-7", dark ? "text-slate-400" : "text-slate-600")}>{b.text}</p>
         </div>
       ))}
     </div>
@@ -200,10 +213,10 @@ export function ProcessSteps({ steps }: { steps: TitledText[] }) {
   return (
     <ol className="grid gap-6 md:grid-cols-2 lg:grid-cols-4">
       {steps.map((s, i) => (
-        <li key={s.title} className="relative rounded-2xl border border-slate-200 bg-white p-7">
-          <span className="text-sm font-semibold text-brand-600">Step {i + 1}</span>
+        <li key={s.title} className="relative rounded-xl border border-slate-200 bg-white p-7">
+          <span className="text-xs font-semibold tracking-[0.08em] text-brand-600 uppercase">Step {i + 1}</span>
           <h3 className="mt-2 text-lg font-semibold">{s.title}</h3>
-          <p className="mt-2.5 leading-7 text-slate-600">{s.text}</p>
+          <p className="mt-2.5 text-base leading-7 text-slate-600">{s.text}</p>
           {i < steps.length - 1 && (
             <span
               className="absolute top-1/2 -right-4 hidden h-px w-6 bg-slate-300 lg:block"
@@ -220,14 +233,14 @@ export function OfferingCard({ offering, href }: { offering: Offering; href: str
   return (
     <Link
       href={href}
-      className="group flex h-full gap-4 rounded-2xl border border-slate-200 bg-white p-5 transition-all hover:-translate-y-0.5 hover:border-brand-300 hover:shadow-[0_18px_40px_-20px_rgb(36_71_240/0.35)] sm:flex-col sm:gap-0 sm:p-6"
+      className="group flex h-full gap-4 rounded-xl border border-slate-200 bg-white p-5 transition-colors hover:border-ink sm:flex-col sm:gap-0 sm:p-6"
     >
-      <span className="flex h-10 w-10 flex-none items-center justify-center rounded-xl bg-brand-50 text-brand-600 transition-colors group-hover:bg-brand-600 group-hover:text-white sm:h-11 sm:w-11">
+      <span className="flex h-10 w-10 flex-none items-center justify-center rounded-md bg-slate-100 text-ink transition-colors group-hover:bg-brand-600 group-hover:text-white sm:h-11 sm:w-11">
         <Icon name={offering.icon} className="h-5 w-5" />
       </span>
       <div className="flex flex-1 flex-col">
         <h3 className="text-lg font-semibold sm:mt-5">{offering.name}</h3>
-        <p className="mt-1.5 flex-1 text-[15px] leading-7 text-slate-600 sm:mt-2">{offering.shortDescription}</p>
+        <p className="mt-1.5 flex-1 text-base leading-7 text-slate-600 sm:mt-2">{offering.shortDescription}</p>
         <span className="mt-5 hidden text-sm font-semibold text-brand-600 sm:block">
           Learn more <span className="inline-block transition-transform group-hover:translate-x-0.5">→</span>
         </span>
@@ -240,14 +253,14 @@ export function IndustryCard({ industry }: { industry: Industry }) {
   return (
     <Link
       href={`/industries/${industry.slug}`}
-      className="group flex items-start gap-4 rounded-2xl border border-slate-200 bg-white p-5 transition-all hover:border-brand-300 hover:shadow-[0_18px_40px_-24px_rgb(36_71_240/0.35)]"
+      className="group flex items-start gap-4 rounded-xl border border-slate-200 bg-white p-5 transition-colors hover:border-ink"
     >
-      <span className="flex h-10 w-10 flex-none items-center justify-center rounded-xl bg-slate-100 text-slate-700 transition-colors group-hover:bg-brand-600 group-hover:text-white">
+      <span className="flex h-10 w-10 flex-none items-center justify-center rounded-md bg-slate-100 text-ink transition-colors group-hover:bg-brand-600 group-hover:text-white">
         <Icon name={industry.icon} className="h-5 w-5" />
       </span>
       <span>
         <span className="block font-semibold text-ink">{industry.name}</span>
-        <span className="mt-1 line-clamp-2 block text-sm leading-6 text-slate-500">{industry.shortDescription}</span>
+        <span className="mt-1 line-clamp-2 block text-sm leading-6 text-slate-600">{industry.shortDescription}</span>
       </span>
     </Link>
   );
@@ -263,7 +276,7 @@ export function LinkPills({ links, title }: { links: { name: string; href: strin
           <Link
             key={l.href}
             href={l.href}
-            className="rounded-full border border-slate-200 bg-white px-3.5 py-1.5 text-sm font-medium text-slate-700 hover:border-brand-300 hover:text-brand-700"
+            className="inline-flex min-h-11 items-center rounded-full border border-slate-300 bg-white px-4 text-sm font-medium text-slate-700 hover:border-ink hover:text-ink"
           >
             {l.name}
           </Link>

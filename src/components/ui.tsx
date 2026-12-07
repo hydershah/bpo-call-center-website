@@ -25,7 +25,7 @@ export function Section({
     <section
       id={id}
       className={cn(
-        "py-20 md:py-28",
+        "py-[72px] md:py-[120px]",
         tone === "muted" && "bg-slate-50",
         tone === "dark" && "bg-ink text-slate-300",
         className,
@@ -40,11 +40,10 @@ export function Eyebrow({ children, dark }: { children: ReactNode; dark?: boolea
   return (
     <p
       className={cn(
-        "inline-flex items-center gap-2 text-sm font-semibold tracking-wide uppercase",
-        dark ? "text-brand-300" : "text-brand-600",
+        "text-xs leading-4 font-semibold tracking-[0.08em] uppercase",
+        dark ? "text-brand-500" : "text-brand-600",
       )}
     >
-      <span className={cn("h-1.5 w-1.5 rounded-full", dark ? "bg-brand-300" : "bg-brand-500")} />
       {children}
     </p>
   );
@@ -70,7 +69,7 @@ export function SectionHeader({
       {eyebrow && <Eyebrow dark={dark}>{eyebrow}</Eyebrow>}
       <Heading
         className={cn(
-          "mt-3 text-3xl font-semibold md:text-[42px] md:leading-[1.1]",
+          "mt-3 text-[32px] leading-9 font-normal md:text-5xl md:leading-[52px]",
           dark && "text-white",
         )}
       >
@@ -96,10 +95,9 @@ export function ButtonLink({ variant = "primary", size = "md", arrow, className,
     <Link
       {...props}
       className={cn(
-        "group inline-flex items-center justify-center gap-2 rounded-full font-semibold whitespace-nowrap transition-all duration-200",
-        size === "md" ? "h-11 px-5 text-sm" : "h-13 px-7 text-base",
-        variant === "primary" &&
-          "bg-brand-600 text-white shadow-[0_8px_24px_-8px_rgb(36_71_240/0.6)] hover:bg-brand-700 hover:shadow-[0_10px_28px_-8px_rgb(36_71_240/0.7)]",
+        "group inline-flex items-center justify-center gap-2 rounded-md font-semibold whitespace-nowrap transition-colors duration-200",
+        size === "md" ? "h-11 px-5 text-[15px]" : "h-12 px-6 text-base",
+        variant === "primary" && "bg-brand-600 text-white hover:bg-brand-700",
         variant === "secondary" && "border border-slate-300 bg-white text-ink hover:border-slate-400 hover:bg-slate-50",
         variant === "ghost" && "text-ink hover:bg-slate-100",
         variant === "white" && "bg-white text-ink hover:bg-slate-100",
@@ -120,7 +118,7 @@ export function CheckList({ items, dark, className }: { items: readonly string[]
           <span
             className={cn(
               "mt-0.5 flex h-5 w-5 flex-none items-center justify-center rounded-full",
-              dark ? "bg-brand-500/20 text-brand-300" : "bg-brand-50 text-brand-600",
+              dark ? "bg-brand-500 text-ink" : "bg-brand-600 text-white",
             )}
           >
             <Check className="h-3.5 w-3.5" strokeWidth={2.5} aria-hidden="true" />

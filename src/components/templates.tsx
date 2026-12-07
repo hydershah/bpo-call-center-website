@@ -10,6 +10,7 @@ import {
   IndustryCard,
   LinkPills,
   OfferingCard,
+  OnThisPage,
   PageHero,
   ProcessSteps,
   Prose,
@@ -19,10 +20,10 @@ import { ButtonLink, CheckList, JsonLd, Section, SectionHeader } from "./ui";
 
 function IncludedCard({ title, items }: { title: string; items: string[] }) {
   return (
-    <div className="rounded-3xl border border-slate-200 bg-white p-7 shadow-[0_24px_60px_-32px_rgb(15_23_42/0.35)] lg:sticky lg:top-28">
+    <div className="rounded-xl border border-slate-200 bg-white p-7 lg:sticky lg:top-28">
       <p className="text-lg font-semibold text-ink">{title}</p>
-      <CheckList items={items} className="mt-5 text-[15px]" />
-      <ButtonLink href="/contact" className="mt-7 w-full" arrow>
+      <CheckList items={items} className="mt-5 text-base" />
+      <ButtonLink href="/contact" className="mt-7 w-full">
         Get a custom quote
       </ButtonLink>
       <p className="mt-3 text-center text-xs text-slate-500">Free consultation · No obligation</p>
@@ -62,18 +63,26 @@ export function OfferingPage({
       <PageHero
         crumbs={crumbs}
         eyebrow={serviceCategories[offering.category].label}
-        icon={offering.icon}
         title={offering.h1}
         subtitle={offering.heroSubtitle}
       />
+      <OnThisPage
+        items={[
+          { id: "overview", label: "Overview" },
+          { id: "benefits", label: "Benefits" },
+          { id: "process", label: "Process" },
+          ...(relatedIndustries.length ? [{ id: "industries", label: "Industries" }] : []),
+          ...(offering.faqs.length ? [{ id: "faq", label: "FAQ" }] : []),
+        ]}
+      />
 
-      <Section>
+      <Section id="overview">
         <div className="grid gap-14 lg:grid-cols-[1.5fr_1fr]">
           <div>
-            <h2 className="text-3xl font-semibold md:text-4xl">What is {lower}?</h2>
+            <h2 className="text-[32px] leading-9 font-normal md:text-[40px] md:leading-[44px]">What is {lower}?</h2>
             <Prose paragraphs={offering.intro} className="mt-6" />
             <div className="mt-12">
-              <h2 className="text-2xl font-semibold md:text-3xl">KPIs we report on</h2>
+              <h2 className="text-2xl leading-8 font-normal md:text-[28px] md:leading-9">KPIs we report on</h2>
               <p className="mt-3 text-slate-600">
                 Every program comes with transparent reporting, call recordings and a weekly performance review.
               </p>
@@ -81,7 +90,7 @@ export function OfferingPage({
                 {offering.metrics.map((m) => (
                   <li
                     key={m}
-                    className="flex items-center gap-3 rounded-xl border border-slate-200 bg-slate-50/60 px-4 py-3 text-[15px] font-medium text-slate-800"
+                    className="flex items-center gap-3 rounded-md border border-slate-200 bg-slate-50 px-4 py-3 text-base font-medium text-slate-800"
                   >
                     <Icon name="bar-chart" className="h-4 w-4 flex-none text-brand-600" />
                     {m}
@@ -96,7 +105,7 @@ export function OfferingPage({
         </div>
       </Section>
 
-      <Section tone="muted">
+      <Section tone="muted" id="benefits">
         <SectionHeader
           eyebrow="Benefits"
           title={isAi ? `Benefits of ${lower}` : `Why outsource ${lower} to us`}
@@ -107,7 +116,7 @@ export function OfferingPage({
         </div>
       </Section>
 
-      <Section>
+      <Section id="process">
         <SectionHeader
           eyebrow="Process"
           title={isAi ? `How we deploy ${lower}` : `How our ${lower} program works`}
@@ -119,7 +128,7 @@ export function OfferingPage({
       </Section>
 
       {relatedIndustries.length > 0 && (
-        <Section tone="muted">
+        <Section tone="muted" id="industries">
           <SectionHeader
             eyebrow="Industries"
             title={`${offering.name} for your industry`}
@@ -131,7 +140,7 @@ export function OfferingPage({
             ))}
           </div>
           <div className="mt-8 text-center">
-            <Link href="/industries" className="text-sm font-semibold text-brand-600 hover:text-brand-700">
+            <Link href="/industries" className="inline-flex min-h-11 items-center text-sm font-semibold text-brand-600 hover:text-brand-700">
               See all industries →
             </Link>
           </div>
@@ -179,15 +188,24 @@ export function IndustryPage({ industry }: { industry: Industry }) {
           { name: industry.name, path },
         ]}
         eyebrow={industryGroups[industry.group]}
-        icon={industry.icon}
         title={industry.h1}
         subtitle={industry.heroSubtitle}
       />
+      <OnThisPage
+        items={[
+          { id: "overview", label: "Overview" },
+          { id: "challenges", label: "Challenges" },
+          { id: "approach", label: "Our approach" },
+          { id: "compliance", label: "Compliance" },
+          ...(related.length ? [{ id: "services", label: "Services" }] : []),
+          ...(industry.faqs.length ? [{ id: "faq", label: "FAQ" }] : []),
+        ]}
+      />
 
-      <Section>
+      <Section id="overview">
         <div className="grid gap-14 lg:grid-cols-[1.5fr_1fr]">
           <div>
-            <h2 className="text-3xl font-semibold md:text-4xl">
+            <h2 className="text-[32px] leading-9 font-normal md:text-[40px] md:leading-[44px]">
               {industry.name} call center & lead generation services
             </h2>
             <Prose paragraphs={industry.intro} className="mt-6" />
@@ -199,23 +217,23 @@ export function IndustryPage({ industry }: { industry: Industry }) {
         </div>
       </Section>
 
-      <Section tone="muted">
+      <Section tone="muted" id="challenges">
         <SectionHeader
           eyebrow="The challenge"
           title={`What makes ${industry.name.toLowerCase()} outreach hard`}
         />
         <div className="mt-12 grid gap-5 md:grid-cols-3">
           {industry.challenges.map((c, i) => (
-            <div key={c.title} className="rounded-2xl border border-slate-200 bg-white p-7">
-              <span className="text-sm font-semibold text-rose-600">Challenge {i + 1}</span>
+            <div key={c.title} className="rounded-xl border border-slate-200 bg-white p-7">
+              <span className="text-xs font-semibold tracking-[0.08em] text-slate-600 uppercase">Challenge {i + 1}</span>
               <h3 className="mt-2 text-lg font-semibold">{c.title}</h3>
-              <p className="mt-2.5 leading-7 text-slate-600">{c.text}</p>
+              <p className="mt-2.5 text-base leading-7 text-slate-600">{c.text}</p>
             </div>
           ))}
         </div>
       </Section>
 
-      <Section>
+      <Section id="approach">
         <SectionHeader
           eyebrow="Our approach"
           title={`How we help ${industry.name.toLowerCase()} teams`}
@@ -225,7 +243,7 @@ export function IndustryPage({ industry }: { industry: Industry }) {
         </div>
       </Section>
 
-      <Section tone="dark">
+      <Section tone="dark" id="compliance">
         <div className="grid items-start gap-12 lg:grid-cols-[1fr_1.3fr]">
           <SectionHeader
             dark
@@ -234,12 +252,12 @@ export function IndustryPage({ industry }: { industry: Industry }) {
             title="Compliance built into every call"
             description="Our workflows are designed around the rules that govern your market. We follow your legal team's guidance."
           />
-          <CheckList dark items={industry.compliance} className="text-[16px] leading-7" />
+          <CheckList dark items={industry.compliance} className="text-base leading-7" />
         </div>
       </Section>
 
       {related.length > 0 && (
-        <Section>
+        <Section id="services">
           <SectionHeader eyebrow="Services" title={`Services for ${industry.name.toLowerCase()} companies`} />
           <div className="mt-12 grid gap-5 md:grid-cols-2 lg:grid-cols-3">
             {related.map((r) => (
@@ -281,16 +299,15 @@ export function LocationPage({ location }: { location: Location }) {
           { name: location.name, path },
         ]}
         eyebrow={`${location.model} delivery`}
-        icon={location.icon}
         title={location.h1}
         subtitle={location.heroSubtitle}
       />
       <Section>
         <div className="grid gap-14 lg:grid-cols-[1.5fr_1fr]">
           <div>
-            <h2 className="text-3xl font-semibold md:text-4xl">Why choose {location.model.toLowerCase()} delivery?</h2>
+            <h2 className="text-[32px] leading-9 font-normal md:text-[40px] md:leading-[44px]">Why choose {location.model.toLowerCase()} delivery?</h2>
             <Prose paragraphs={location.intro} className="mt-6" />
-            <h3 className="mt-12 text-2xl font-semibold">Best for</h3>
+            <h3 className="mt-12 text-xl font-semibold">Best for</h3>
             <CheckList items={location.bestFor} className="mt-5" />
           </div>
           <div className="space-y-4 lg:sticky lg:top-28 lg:self-start">
@@ -299,7 +316,7 @@ export function LocationPage({ location }: { location: Location }) {
               { label: "Time zone coverage", value: location.timeZones },
               { label: "Languages", value: location.languages.join(", ") },
             ].map((f) => (
-              <div key={f.label} className="rounded-2xl border border-slate-200 bg-white p-6">
+              <div key={f.label} className="rounded-xl border border-slate-200 bg-white p-6">
                 <p className="text-sm font-medium text-slate-500">{f.label}</p>
                 <p className="mt-1.5 text-lg font-semibold text-ink">{f.value}</p>
               </div>

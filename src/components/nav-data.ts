@@ -34,8 +34,8 @@ export function industryColumns(): NavColumn[] {
 }
 
 export const companyLinks: NavLink[] = [
-  { name: "How It Works", href: "/how-it-works", description: "From discovery call to pilot to full program" },
+  { name: "How it works", href: "/how-it-works", description: "From discovery call to pilot to full program" },
   { name: "Pricing", href: "/pricing", description: "Hourly, per-lead, pay-per-call and hybrid models" },
-  { name: "Compliance & Security", href: "/compliance", description: "TCPA and Do Not Call rules, HIPAA with BAAs, PCI DSS card payments" },
-  { name: "About Us", href: "/about", description: "How we work and what we believe" },
+  { name: "Compliance & security", href: "/compliance", description: "TCPA and Do Not Call rules, HIPAA with BAAs, PCI DSS card payments" },
+  { name: "About us", href: "/about", description: "How we work and what we believe" },
 ];
