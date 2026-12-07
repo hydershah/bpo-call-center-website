@@ -39,6 +39,8 @@ export type Offering = {
   relatedServices: string[];
   /** 5-6 FAQs phrased like Google "People also ask" questions. Answers 40-80 words. */
   faqs: FAQ[];
+  /** Optional long-form buyer guide (markdown, ## sections). Rendered with a table of contents. */
+  guide?: string;
 };
 
 export type Industry = {
@@ -53,6 +55,11 @@ export type Industry = {
   secondaryKeywords: string[];
   h1: string;
   heroSubtitle: string;
+  /** Optional intro H2; defaults to "<name> lead generation by phone". */
+  introTitle?: string;
+  /** Optional compliance-section heading and description; override the default Dialora-practice wording. */
+  complianceTitle?: string;
+  complianceDescription?: string;
   /** 2 paragraphs. Paragraph 1 is a direct definition/answer, 40-60 words. */
   intro: string[];
   /** Exactly 3 pain points this industry has with lead gen / contact centers. */
@@ -65,6 +72,8 @@ export type Industry = {
   relatedServices: string[];
   /** 4 FAQs. */
   faqs: FAQ[];
+  /** Optional long-form buyer guide (markdown, ## sections). Rendered with a table of contents. */
+  guide?: string;
 };
 
 export type Location = {

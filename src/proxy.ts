@@ -6,6 +6,7 @@ import { LAUNCH } from "@/data/launch";
 const allowed = new Set([
   ...LAUNCH.industries.map((s) => `/industries/${s}`),
   ...LAUNCH.services.map((s) => `/services/${s}`),
+  ...LAUNCH.posts.map((s) => `/blog/${s}`),
 ]);
 
 export function proxy(request: NextRequest) {
@@ -14,4 +15,4 @@ export function proxy(request: NextRequest) {
   return NextResponse.rewrite(new URL("/_held", request.url), { status: 404 });
 }
 
-export const config = { matcher: ["/industries/:slug", "/services/:slug"] };
+export const config = { matcher: ["/industries/:slug", "/services/:slug", "/blog/:slug"] };

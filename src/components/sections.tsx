@@ -2,7 +2,7 @@ import Link from "next/link";
 import type { ReactNode } from "react";
 import { ChevronRight, Plus } from "lucide-react";
 import { site } from "@/lib/site";
-import { breadcrumbSchema, faqSchema } from "@/lib/seo";
+import { breadcrumbSchema } from "@/lib/seo";
 import type { FAQ, Industry, Offering, TitledText } from "@/lib/types";
 import { Icon, type IconName } from "./icons";
 import { ButtonLink, CheckList, Container, Eyebrow, JsonLd, Section, SectionHeader, cn } from "./ui";
@@ -122,7 +122,6 @@ export function FaqSection({
   if (!faqs.length) return null;
   return (
     <Section tone={tone} id="faq">
-      <JsonLd data={faqSchema(faqs)} />
       <div className="grid gap-12 lg:grid-cols-[1fr_1.6fr]">
         <SectionHeader align="left" eyebrow="FAQ" title={title} description={description} />
         <div className="divide-y divide-slate-200 border-y border-slate-200">

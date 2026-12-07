@@ -1,4 +1,4 @@
-import { industries, industryGroups, serviceCategories, services, technologies } from "@/data";
+import { industries, industryGroups, posts, serviceCategories, services, technologies } from "@/data";
 import type { IconName } from "./icons";
 
 export type NavLink = { name: string; href: string; icon?: IconName; description?: string };
@@ -38,4 +38,5 @@ export const companyLinks: NavLink[] = [
   { name: "Pricing", href: "/pricing", description: "Hourly, per-lead, pay-per-call and hybrid models" },
   { name: "Compliance & security", href: "/compliance", description: "TCPA and Do Not Call rules, HIPAA with BAAs, PCI DSS card payments" },
   { name: "About us", href: "/about", description: "How we work and what we believe" },
+  ...(posts.length ? [{ name: "Guides", href: "/blog", description: "Lead generation guides for roofing, HVAC and mortgage teams" }] : []),
 ];

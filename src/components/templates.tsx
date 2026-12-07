@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { getIndustry, getOfferingLink, industries, industryGroups, serviceCategories } from "@/data";
+import { renderMarkdown } from "@/lib/markdown";
 import { serviceSchema } from "@/lib/seo";
 import type { Industry, Location, Offering } from "@/lib/types";
 import { Icon } from "./icons";
@@ -26,8 +27,37 @@ function IncludedCard({ title, items }: { title: string; items: string[] }) {
       <ButtonLink href="/contact" className="mt-7 w-full">
         Get a custom quote
       </ButtonLink>
-      <p className="mt-3 text-center text-xs text-slate-500">Free consultation · No obligation</p>
     </div>
+  );
+}
+
+/** Long-form buyer guide: markdown body with a sticky table of contents built from its ## headings. */
+function GuideSection({ md, title }: { md: string; title: string }) {
+  const { html, toc } = renderMarkdown(md);
+  return (
+    <Section id="guide">
+      <h2 className="text-[32px] leading-9 font-normal md:text-[40px] md:leading-[44px]">{title}</h2>
+      <div className="mt-10 grid gap-12 lg:grid-cols-[240px_minmax(0,1fr)]">
+        <aside className="hidden lg:block">
+          <nav aria-label="Guide contents" className="sticky top-28">
+            <p className="text-xs font-semibold tracking-wider text-slate-400 uppercase">In this guide</p>
+            <ol className="mt-4 space-y-2.5 border-l border-slate-200">
+              {toc.map((t) => (
+                <li key={t.id}>
+                  <a
+                    href={`#${t.id}`}
+                    className="-ml-px block border-l border-transparent pl-4 text-sm leading-6 text-slate-600 hover:border-brand-500 hover:text-brand-700"
+                  >
+                    {t.text}
+                  </a>
+                </li>
+              ))}
+            </ol>
+          </nav>
+        </aside>
+        <article className="prose-article min-w-0 max-w-3xl" dangerouslySetInnerHTML={{ __html: html }} />
+      </div>
+    </Section>
   );
 }
 
@@ -69,6 +99,7 @@ export function OfferingPage({
       <OnThisPage
         items={[
           { id: "overview", label: "Overview" },
+          ...(offering.guide ? [{ id: "guide", label: "Guide" }] : []),
           { id: "benefits", label: "Benefits" },
           { id: "process", label: "Process" },
           ...(relatedIndustries.length ? [{ id: "industries", label: "Industries" }] : []),
@@ -82,9 +113,9 @@ export function OfferingPage({
             <h2 className="text-[32px] leading-9 font-normal md:text-[40px] md:leading-[44px]">What is {lower}?</h2>
             <Prose paragraphs={offering.intro} className="mt-6" />
             <div className="mt-12">
-              <h2 className="text-2xl leading-8 font-normal md:text-[28px] md:leading-9">KPIs we report on</h2>
+              <h2 className="text-2xl leading-8 font-normal md:text-[28px] md:leading-9">Measures to agree for your program</h2>
               <p className="mt-3 text-slate-600">
-                Every program comes with transparent reporting, call recordings and a weekly performance review.
+                The measures a program can track for you, agreed before the pilot starts.
               </p>
               <ul className="mt-6 grid gap-3 sm:grid-cols-2">
                 {offering.metrics.map((m) => (
@@ -105,11 +136,13 @@ export function OfferingPage({
         </div>
       </Section>
 
+      {offering.guide && <GuideSection md={offering.guide} title={`${offering.name}: the buyer's guide`} />}
+
       <Section tone="muted" id="benefits">
         <SectionHeader
           eyebrow="Benefits"
           title={isAi ? `Benefits of ${lower}` : `Why outsource ${lower} to us`}
-          description="Trained people, a clear process and the right technology — accountable to the metrics that matter to your business."
+          description="What a Dialora program gives your team."
         />
         <div className="mt-14">
           <FeatureGrid items={offering.benefits} />
@@ -120,7 +153,7 @@ export function OfferingPage({
         <SectionHeader
           eyebrow="Process"
           title={isAi ? `How we deploy ${lower}` : `How our ${lower} program works`}
-          description="A structured launch that gets you live quickly, then a weekly optimization rhythm aimed at improving results."
+          description="How a program starts, from criteria to a pilot decision."
         />
         <div className="mt-14">
           <ProcessSteps steps={offering.process} />
@@ -132,7 +165,7 @@ export function OfferingPage({
           <SectionHeader
             eyebrow="Industries"
             title={`${offering.name} for your industry`}
-            description="Scripts, qualification criteria and compliance controls tailored to how your market buys."
+            description="Scripts and qualification criteria differ by vertical; each page explains how."
           />
           <div className="mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
             {relatedIndustries.map((i) => (
@@ -194,6 +227,7 @@ export function IndustryPage({ industry }: { industry: Industry }) {
       <OnThisPage
         items={[
           { id: "overview", label: "Overview" },
+          ...(industry.guide ? [{ id: "guide", label: "Guide" }] : []),
           { id: "challenges", label: "Challenges" },
           { id: "approach", label: "Our approach" },
           { id: "compliance", label: "Compliance" },
@@ -206,7 +240,7 @@ export function IndustryPage({ industry }: { industry: Industry }) {
         <div className="grid gap-14 lg:grid-cols-[1.5fr_1fr]">
           <div>
             <h2 className="text-[32px] leading-9 font-normal md:text-[40px] md:leading-[44px]">
-              {industry.name} call center & lead generation services
+              {industry.introTitle ?? `${industry.name} lead generation by phone`}
             </h2>
             <Prose paragraphs={industry.intro} className="mt-6" />
           </div>
@@ -216,6 +250,8 @@ export function IndustryPage({ industry }: { industry: Industry }) {
           />
         </div>
       </Section>
+
+      {industry.guide && <GuideSection md={industry.guide} title={`${industry.name} leads: the buyer's guide`} />}
 
       <Section tone="muted" id="challenges">
         <SectionHeader
@@ -249,8 +285,11 @@ export function IndustryPage({ industry }: { industry: Industry }) {
             dark
             align="left"
             eyebrow="Compliance"
-            title="Compliance built into every call"
-            description="Our workflows are designed around the rules that govern your market. We follow your legal team's guidance."
+            title={industry.complianceTitle ?? "Calling rules to know (not legal advice)"}
+            description={
+              industry.complianceDescription ??
+              "What the rules say and what a program can include. Your counsel reviews scripts, disclosures and consent language before calling starts."
+            }
           />
           <CheckList dark items={industry.compliance} className="text-base leading-7" />
         </div>
