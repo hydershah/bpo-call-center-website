@@ -142,7 +142,7 @@ export function OfferingPage({
         <SectionHeader
           eyebrow="Benefits"
           title={isAi ? `Benefits of ${lower}` : `Why outsource ${lower} to us`}
-          description="What a Dialora program gives your team."
+          description="What a Callbrisk program gives your team."
         />
         <div className="mt-14">
           <FeatureGrid items={offering.benefits} />

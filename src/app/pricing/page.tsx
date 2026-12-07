@@ -10,7 +10,7 @@ import type { FAQ } from "@/lib/types";
 export const metadata: Metadata = buildMetadata({
   title: "Call Center Pricing & Outsourcing Costs",
   description:
-    "How call center outsourcing is priced: per agent hour, per qualified lead, per appointment, pay-per-call and hybrid models, plus Dialora's per-hour rates.",
+    "How call center outsourcing is priced: per agent hour, per qualified lead, per appointment, pay-per-call and hybrid models, plus Callbrisk's per-hour rates.",
   path: "/pricing",
 });
 
@@ -75,7 +75,7 @@ const included = [
 const pricingFaqs: FAQ[] = [
   {
     q: "How much does call center outsourcing cost per hour?",
-    a: "Dialora's rates are roughly $25–$45 per agent hour for U.S.-based agents, $8–$18 for nearshore agents and $6–$14 for offshore agents. Your rate depends on language, regulation, script complexity, coverage hours and whether agents are dedicated or shared. We confirm exact pricing in a written proposal.",
+    a: "Callbrisk's rates are roughly $25–$45 per agent hour for U.S.-based agents, $8–$18 for nearshore agents and $6–$14 for offshore agents. Your rate depends on language, regulation, script complexity, coverage hours and whether agents are dedicated or shared. We confirm exact pricing in a written proposal.",
   },
   {
     q: "Is it cheaper to outsource than to hire in-house agents?",
@@ -151,15 +151,15 @@ export default function PricingPage() {
             align="left"
             eyebrow="Our rates"
             title="How much does call center outsourcing cost?"
-            description="Dialora's per-agent-hour ranges by delivery model. These are ranges, not a quote: your price depends on the factors below."
+            description="Callbrisk's per-agent-hour ranges by delivery model. These are ranges, not a quote: your price depends on the factors below."
           />
           <div className="overflow-hidden rounded-xl border border-slate-200 bg-white">
             <table className="w-full text-left">
-              <caption className="sr-only">Dialora rates per agent hour by delivery model</caption>
+              <caption className="sr-only">Callbrisk rates per agent hour by delivery model</caption>
               <thead className="bg-slate-50 text-sm text-slate-500">
                 <tr>
                   <th scope="col" className="px-6 py-4 font-semibold">Delivery model</th>
-                  <th scope="col" className="px-6 py-4 font-semibold">Dialora rate / hour</th>
+                  <th scope="col" className="px-6 py-4 font-semibold">Callbrisk rate / hour</th>
                 </tr>
               </thead>
               <tbody className="divide-y divide-slate-200">

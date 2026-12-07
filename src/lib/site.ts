@@ -13,8 +13,8 @@ function resolveSiteUrl() {
 }
 
 export const site = {
-  name: "Dialora",
-  legalName: "Dialora",
+  name: "Callbrisk",
+  legalName: "Callbrisk",
   tagline: "Call center outsourcing that turns conversations into revenue",
   description:
     "Outsourced call center services for lead generation, appointment setting, live transfers, pay-per-call and customer support. Trained human agents, with AI tools available, delivered onshore, nearshore or offshore.",
