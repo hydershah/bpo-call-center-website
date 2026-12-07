@@ -1,15 +1,12 @@
+import Image from "next/image";
 import Link from "next/link";
 import type { Metadata } from "next";
-import { industries, sortedPosts } from "@/data";
-import { DashboardMock } from "@/components/dashboard-mock";
-import { Icon } from "@/components/icons";
-import {
-  CtaBand,
-  FaqSection,
-  FeatureGrid,
-  IndustryCard,
-  ProcessSteps,
-} from "@/components/sections";
+import type { ReactNode } from "react";
+import { ArrowRight, Check } from "lucide-react";
+import { getService, industries, services } from "@/data";
+import { ContactForm } from "@/components/contact-form";
+import { IndustryTabs } from "@/components/industry-tabs";
+import { FaqSection } from "@/components/sections";
 import { ButtonLink, Container, Eyebrow, Section, SectionHeader } from "@/components/ui";
 import { buildMetadata } from "@/lib/seo";
 import { site } from "@/lib/site";
@@ -30,7 +27,7 @@ const homeFaqs: FAQ[] = [
   },
   {
     q: "How much does it cost to outsource a call center?",
-    a: "Cost depends on the pricing model, delivery location and complexity. Dialora's per-agent-hour rates run roughly $25–$45 for U.S.-based agents, $8–$18 for nearshore and $6–$14 for offshore delivery. Performance models such as per qualified lead, per appointment or pay-per-call shift more risk to the provider. We quote every program after a short discovery call.",
+    a: "Cost depends on the pricing model, team model and complexity. Typical per-agent-hour ranges run roughly $25–$45 for onshore agents, $8–$18 for nearshore and $6–$14 for offshore teams. Performance models such as per qualified lead, per appointment or pay-per-call shift more risk to the provider. We quote every program after a short discovery call.",
   },
   {
     q: "Which pricing models do you offer?",
@@ -74,7 +71,7 @@ const differentiators = [
   {
     icon: "globe" as const,
     title: "Onshore, nearshore, offshore",
-    text: "Choose U.S., Latin American or Philippine delivery, or blend them for coverage, cost and language needs.",
+    text: "Choose an onshore, nearshore or offshore team, or blend them for cost and language needs.",
   },
   {
     icon: "rocket" as const,
@@ -86,184 +83,498 @@ const differentiators = [
 const homeProcess = [
   {
     title: "Discovery & goals",
+    sample: { title: "Discovery summary", rows: [["Offer", "Roof replacement"], ["Ideal customer", "Homeowner, older roof"], ["KPI", "Booked inspections"], ["Model", "Per appointment"]] },
     text: "We learn your offer, ideal customer, current funnel and targets, then define the KPIs and pricing model together.",
   },
   {
     title: "Scripts & compliance",
+    sample: { title: "Script and controls", rows: [["Opening question", "Do you own the home?"], ["Disqualifier", "Renter"], ["DNC scrub", "Before dialing"], ["Disclosure", "Your counsel signs off"]] },
     text: "We write call flows, rebuttals and qualification criteria, and configure consent, DNC and disclosure controls.",
   },
   {
     title: "Train & pilot",
+    sample: { title: "Pilot scorecard", rows: [["Contact rate", "Tracked daily"], ["Conversion rate", "Tracked daily"], ["Call quality", "Recordings reviewed"], ["Decision", "Scale, adjust or stop"]] },
     text: "Agents are trained on your product and systems, then a pilot validates contact, conversion and quality rates.",
   },
   {
     title: "Optimize & scale",
+    sample: { title: "Weekly review", rows: [["Script test", "Opening line B"], ["QA scoring", "Where included"], ["Seats", "Added as results justify"], ["Report", "Every week"]] },
     text: "Weekly reviews and script testing, with AI-assisted QA scoring where a program includes it, aim to improve results while we add capacity as you grow.",
   },
 ];
 
-const featuredIndustrySlugs = [
-  "medicare",
-  "final-expense",
-  "auto-insurance",
-  "aca-health-insurance",
-  "mortgage",
-  "debt-settlement",
-  "solar",
-  "roofing",
-  "hvac",
-  "home-services",
-  "healthcare",
-  "legal",
+// Services on the homepage: only Lead Generation has a live page (src/data/launch.ts); the rest are named,
+// never linked, until their pages launch.
+const outboundServices = ["Lead generation", "Appointment setting", "Live transfers", "Pay-per-call", "Cold calling & SDR"];
+const inboundServices = ["Inbound call center", "24/7 answering", "After-hours & overflow", "Customer service", "Customer retention"];
+const otherServices = [
+  "Appointment setting",
+  "Live transfers",
+  "Lead qualification",
+  "Pay-per-call",
+  "Telesales & telemarketing",
+  "Cold calling & outsourced SDR",
+  "Inbound call center",
+  "24/7 answering service",
+  "After-hours & overflow",
 ];
 
+const funnel = [
+  { title: "Your list, scrubbed", text: "DNC and consent checks before anyone dials." },
+  { title: "Conversations", text: "Trained agents on your script, with calls recorded where your program includes it." },
+  { title: "Qualified on your criteria", text: "Only people who pass your questions move on." },
+  { title: "Transferred or booked", text: "A live transfer to your team, or a meeting on your calendar." },
+];
+
+// ponytail: V252 (owner rule) — no delivery country, buyer markets or coverage hours anywhere on the page.
+const deliveryModels = [
+  { name: "Offshore", rate: "$6–14", text: "The lowest hourly cost, for high-volume programs." },
+  { name: "Nearshore", rate: "$8–18", text: "Bilingual English and Spanish agents." },
+  { name: "Onshore", rate: "$25–45", text: "For licensed, regulated and high-value conversations." },
+];
+
+const payModels = [
+  ["Per agent hour", "Predictable cost for steady programs"],
+  ["Per qualified lead", "Pay only for leads that meet your criteria"],
+  ["Per appointment", "Booked, confirmed meetings on your calendar"],
+  ["Pay-per-call", "Billable inbound calls over a set duration"],
+  ["Hybrid", "A lower hourly base with a per-result bonus"],
+  ["Pilot first", "Prove the economics before you add seats"],
+];
+
+/** Helpware division block: flat ghost word, photo left, dark panel right with chips. */
+function Division({
+  ghost,
+  label,
+  title,
+  cta,
+  chips,
+  image,
+  alt,
+}: {
+  ghost: [string, string];
+  label: string;
+  title: string;
+  cta: { label: string; href: string };
+  chips: string[];
+  image: string;
+  alt: string;
+}) {
+  return (
+    <div className="overflow-hidden">
+      <Container>
+        <p
+          aria-hidden="true"
+          className="relative z-10 -mb-5 pt-10 text-[48px] leading-[0.9] font-extrabold tracking-[-0.03em] text-white/[0.09] uppercase select-none sm:text-[64px] md:-mb-14 md:pt-14 md:text-[168px] md:leading-[0.85]"
+        >
+          {ghost[0]}
+          <span className="block text-right">{ghost[1]}</span>
+        </p>
+      </Container>
+      <div className="grid border-t border-ink-line md:grid-cols-2">
+        <div className="relative min-h-[260px] md:min-h-[560px]">
+          <Image src={image} alt={alt} fill sizes="(min-width: 768px) 50vw, 100vw" className="object-cover" />
+        </div>
+        <div className="flex flex-col px-5 py-8 md:border-l md:border-ink-line md:px-10 md:py-10">
+          <p className="text-[26px] leading-none font-extrabold tracking-[-0.02em] text-white uppercase">
+            Dialora<span className="text-brand-500">.</span>
+            <span className="font-medium normal-case text-brand-500">{label}</span>
+          </p>
+          <h2 className="mt-7 text-[32px] leading-9 text-white md:text-5xl md:leading-[52px]">{title}</h2>
+          <Link
+            href={cta.href}
+            className="mt-7 inline-flex items-center gap-3 self-start border border-ink-line py-1.5 pr-4 pl-1.5 text-base font-semibold text-white hover:border-slate-500"
+          >
+            <span className="grid h-8 w-8 place-items-center bg-brand-500 text-ink">
+              <ArrowRight className="h-4 w-4" aria-hidden="true" />
+            </span>
+            {cta.label}
+          </Link>
+          <ul className="mt-auto flex flex-wrap gap-2 pt-12 md:pt-16" aria-label={`${label} services`}>
+            {chips.map((c) => (
+              <li key={c} className="rounded-full border border-ink-line px-3.5 py-1.5 text-sm text-slate-300">
+                {c}
+              </li>
+            ))}
+            <li className="px-1 py-1.5 text-sm text-slate-400">…and more</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  );
+}
+
+/** Belkins "What sets us apart" header: H2 left, lede in the right column. */
+function SplitHeader({ eyebrow, title, description }: { eyebrow: string; title: string; description: string }) {
+  return (
+    <div className="grid gap-6 lg:grid-cols-[5fr_7fr] lg:items-end">
+      <div>
+        <Eyebrow>{eyebrow}</Eyebrow>
+        <h2 className="mt-3 text-[32px] leading-9 md:text-5xl md:leading-[52px]">{title}</h2>
+      </div>
+      <p className="max-w-[52ch] text-lg leading-7 text-slate-600 lg:justify-self-end">{description}</p>
+    </div>
+  );
+}
+
+function Mark({ children }: { children: ReactNode }) {
+  return <em className="mark-phrase">{children}</em>;
+}
+
 export default function HomePage() {
-  const featuredIndustries = featuredIndustrySlugs
-    .map((slug) => industries.find((i) => i.slug === slug))
-    .filter((i): i is NonNullable<typeof i> => Boolean(i));
-  const latestPosts = sortedPosts().slice(0, 3);
+  const leadGen = getService("lead-generation");
+  const industryTabs = industries.map((i) => ({
+    slug: i.slug,
+    name: i.name,
+    shortDescription: i.shortDescription,
+    challenges: i.challenges.slice(0, 4).map((c) => c.title),
+    solutions: i.solutions.slice(0, 4).map((c) => c.title),
+  }));
 
   return (
     <>
-      {/* Hero */}
-      <section className="relative overflow-hidden bg-gradient-to-b from-brand-50/80 via-white to-white">
-        <div className="bg-grid pointer-events-none absolute inset-0" aria-hidden="true" />
-        <Container className="relative grid items-center gap-16 pt-16 pb-24 md:pt-24 lg:grid-cols-[1.15fr_1fr] lg:pb-32">
-          <div>
-            <h1 className="text-[42px] leading-[1.04] font-semibold tracking-[-0.03em] sm:text-6xl lg:text-[68px]">
-              Call center outsourcing that turns conversations into{" "}
-              <span className="bg-gradient-to-r from-brand-600 to-brand-400 bg-clip-text text-transparent">revenue</span>
-            </h1>
-            <p className="mt-7 max-w-xl text-lg leading-8 text-slate-600 md:text-xl md:leading-9">
-              Outbound lead generation, appointment setting, live transfers and customer support, delivered by trained
-              agents, with AI tools available where a program calls for them. Billed by the hour, the lead or the call.
-            </p>
-            <div className="mt-10 flex flex-wrap gap-3">
-              <ButtonLink href="/contact" size="lg" arrow>
-                Get a Free Quote
-              </ButtonLink>
-              <ButtonLink href="/services/lead-generation" size="lg" variant="secondary">
+      {/* 1. Hero: Helpware centred serif on black, Smith.ai highlighter, Belkins button */}
+      <section className="bg-ink">
+        <Container className="pt-14 pb-10 text-center md:pt-20 md:pb-12">
+          <h1 className="mx-auto max-w-[24ch] text-[40px] leading-[44px] text-white md:text-[72px] md:leading-[72px]">
+            Call center outsourcing that sends you calls <Mark>already qualified.</Mark>
+          </h1>
+          <p className="mx-auto mt-7 max-w-[60ch] text-lg leading-7 text-slate-300">
+            Lead generation, appointment setting, live transfers and inbound answering, run by trained agents and billed
+            by the hour, the lead or the call.
+          </p>
+          <div className="mt-9 flex flex-col items-center justify-center gap-4 sm:flex-row sm:gap-7">
+            <ButtonLink href="/contact" size="lg" className="w-full sm:w-auto">
+              Get a free quote
+            </ButtonLink>
+            <Link href="/pricing" className="inline-flex min-h-11 items-center font-medium text-white underline underline-offset-[5px] hover:text-brand-300">
+              See pricing
+            </Link>
+          </div>
+        </Container>
+      </section>
+
+      {/* 2. Trust line in the Belkins / Smith.ai "trusted by" slot, kept on black so the opening stays continuous */}
+      <section className="bg-ink">
+        <Container>
+          <ul className="flex flex-col items-center gap-2 border-y border-ink-line py-5 text-sm text-slate-400 md:flex-row md:justify-center md:gap-0 md:divide-x md:divide-ink-line">
+            {["TCPA-aware calling workflows", "Onshore, nearshore & offshore teams", "Pilot programs available"].map((t) => (
+              <li key={t} className="md:px-8">
+                {t}
+              </li>
+            ))}
+          </ul>
+        </Container>
+      </section>
+
+      {/* 3. Helpware divisions, toned down: real-work photos, no glow, one accent */}
+      <section className="bg-ink" aria-label="What we do">
+        <Division
+          ghost={["Outbound", "calling"]}
+          label="Outbound"
+          title="Qualified conversations, handed to your closers."
+          cta={{ label: "Explore lead generation", href: "/services/lead-generation" }}
+          chips={outboundServices}
+          image="/images/home/outbound.jpg"
+          alt="A team lead reads an agent's screen while he listens on a headset during an outbound call"
+        />
+        <Division
+          ghost={["Inbound", "answering"]}
+          label="Inbound"
+          title="Inbound calls answered on your script."
+          cta={{ label: "Ask about inbound", href: "/contact" }}
+          chips={inboundServices}
+          image="/images/home/inbound.jpg"
+          alt="An agent on a headset answers an inbound call at her desk during an evening shift"
+        />
+      </section>
+
+      {/* 4. Belkins services index */}
+      <Section tone="muted">
+        <SplitHeader
+          eyebrow="What we run for you"
+          title="A calling team, set up and managed for you"
+          description="Every program is staffed, scripted and reported by us. You choose the services and the billing model."
+        />
+        <div className="mt-14 grid gap-6 lg:grid-cols-[420px_1fr]">
+          {leadGen && (
+            <div className="rounded-xl border border-slate-200 bg-white p-5">
+              <div className="relative h-52 overflow-hidden rounded-lg">
+                <Image src="/images/home/floor.jpg" alt="A row of call agents on headsets mid-shift" fill sizes="420px" className="object-cover" />
+              </div>
+              <h3 className="mt-5 text-xl leading-7 font-semibold">{leadGen.name}</h3>
+              <p className="mt-2 text-base leading-6 text-slate-600">{leadGen.shortDescription}</p>
+              <ul className="mt-4 grid gap-y-1.5 text-base leading-6 text-slate-600">
+                {leadGen.included.slice(0, 6).map((i) => (
+                  <li key={i} className="flex gap-2">
+                    <Check className="mt-1 h-4 w-4 flex-none text-brand-600" aria-hidden="true" />
+                    {i}
+                  </li>
+                ))}
+              </ul>
+              <ButtonLink href={`/services/${leadGen.slug}`} variant="secondary" className="mt-6" arrow>
                 Lead generation services
               </ButtonLink>
             </div>
-            <ul className="mt-10 flex flex-wrap gap-x-6 gap-y-3 text-sm font-medium text-slate-600">
-              {site.trustPoints.map((t) => (
-                <li key={t} className="flex items-center gap-2">
-                  <Icon name="shield-check" className="h-4 w-4 text-brand-600" />
-                  {t}
+          )}
+          <div>
+            <ul className="grid h-full auto-rows-fr gap-3 sm:grid-cols-2">
+              {otherServices.map((s) => (
+                <li key={s}>
+                  <Link
+                    href="/contact"
+                    className="flex h-full min-h-14 items-center justify-between rounded-lg border border-slate-200 bg-white px-5 text-base font-medium text-ink hover:border-slate-400"
+                  >
+                    {s}
+                    <ArrowRight className="h-4 w-4 text-brand-600" aria-hidden="true" />
+                  </Link>
+                </li>
+              ))}
+              <li>
+                <Link
+                  href="/contact"
+                  className="flex h-full min-h-14 items-center justify-between rounded-lg bg-ink px-5 text-base font-semibold text-white hover:bg-ink-soft"
+                >
+                  Ask for any of these in your quote
+                  <ArrowRight className="h-4 w-4 text-brand-500" aria-hidden="true" />
+                </Link>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </Section>
+
+      {/* 5. Smith.ai tinted flow panels */}
+      <Section>
+        <SectionHeader
+          eyebrow="How it works"
+          title="From discovery call to a live program"
+          description="A four-step launch, the same for every program: discovery, scripting, a pilot, then scale-up."
+        />
+        <ol className="mt-14 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+          {homeProcess.map((step, i) => (
+            <li key={step.title} className="flex flex-col rounded-xl bg-slate-50 p-6">
+              <p className="flex items-center gap-2.5 font-semibold text-ink">
+                <span className="grid h-7 w-7 place-items-center rounded-full bg-ink text-sm text-white">{i + 1}</span>
+                {step.title}
+              </p>
+              <p className="mt-3 flex-1 text-base leading-6 text-slate-600">{step.text}</p>
+              <figure className="mt-6 rounded-lg border border-slate-200 bg-white p-3 text-sm leading-5">
+                <figcaption className="mb-2 flex justify-between text-xs font-semibold tracking-[0.06em] text-slate-600 uppercase">
+                  {step.sample.title}
+                  <span className="rounded bg-highlight px-1.5 text-ink">Sample</span>
+                </figcaption>
+                <dl>
+                  {step.sample.rows.map(([k, v]) => (
+                    <div key={k} className="flex justify-between gap-3 border-t border-slate-200 py-1.5">
+                      <dt className="text-slate-600">{k}</dt>
+                      <dd className="text-right font-medium text-ink">{v}</dd>
+                    </div>
+                  ))}
+                </dl>
+              </figure>
+            </li>
+          ))}
+        </ol>
+        <p className="mt-10 text-center">
+          <Link href="/how-it-works" className="inline-flex min-h-11 items-center text-base font-semibold text-brand-600 hover:text-brand-700">
+            See the full onboarding process →
+          </Link>
+        </p>
+      </Section>
+
+      {/* 6. Belkins pipeline funnel, stages only (no numbers on file) */}
+      <section className="px-5 pb-16 sm:px-6 md:pb-24 lg:px-8">
+        <div className="mx-auto grid max-w-7xl gap-10 rounded-[20px] bg-ink p-6 text-white md:p-16 lg:grid-cols-[1fr_1.1fr] lg:gap-14">
+          <div>
+            <h2 className="text-[32px] leading-9 text-white md:text-5xl md:leading-[52px]">How your pipeline looks with Dialora</h2>
+            <p className="mt-3 text-slate-400">We run the calls. You close the deals.</p>
+            <ul className="mt-8 space-y-2.5">
+              {funnel.map((f) => (
+                <li key={f.title} className="rounded-[10px] border border-ink-line bg-[#181818] px-5 py-4">
+                  <p className="font-semibold">{f.title}</p>
+                  <p className="mt-1 text-sm leading-[22px] text-slate-400">{f.text}</p>
+                </li>
+              ))}
+            </ul>
+            <p className="mt-6 text-sm tracking-[0.06em] text-slate-400 uppercase">Your part in the process</p>
+            <p className="mt-2 rounded-[10px] border border-brand-500/40 bg-[#181818] px-5 py-4 font-semibold">Closed by your team</p>
+          </div>
+          <ol className="flex flex-col items-center gap-1.5 self-center" aria-label="Pipeline stages">
+            {[...funnel.map((f) => f.title), "Closed by your team"].map((t, i) => (
+              <li
+                key={t}
+                style={{ width: `max(240px, ${100 - i * 13}%)`, clipPath: "polygon(0 0, 100% 0, 94% 100%, 6% 100%)" }}
+                className={
+                  i === 0
+                    ? "grid h-16 place-items-center bg-brand-500 px-8 text-center font-semibold text-ink"
+                    : i === 4
+                      ? "grid h-16 place-items-center bg-white px-8 text-center font-semibold text-ink"
+                      : "grid h-16 place-items-center bg-[#3a3a3a] px-8 text-center font-semibold text-white"
+                }
+              >
+                {t}
+              </li>
+            ))}
+          </ol>
+        </div>
+      </section>
+
+      {/* 7. Belkins "What sets us apart": copy left, stacked dark cards right */}
+      <Section tone="muted">
+        <div className="grid gap-12 lg:grid-cols-[1fr_1.5fr]">
+          <div className="lg:sticky lg:top-28 lg:self-start">
+            <Eyebrow>Why Dialora</Eyebrow>
+            <h2 className="mt-3 text-[32px] leading-9 md:text-5xl md:leading-[52px]">A calling partner built for accountability</h2>
+            <p className="mt-5 text-lg leading-7 text-slate-600">
+              The best outsourcing relationships are transparent, measurable and flexible. That is how we scope each
+              program, from the first discovery call.
+            </p>
+            <ButtonLink href="/contact" className="mt-8">
+              Get a quote
+            </ButtonLink>
+          </div>
+          <ul className="grid gap-4 sm:grid-cols-2">
+            {differentiators.map((d) => (
+              <li key={d.title} className="rounded-xl bg-ink p-6 text-white">
+                <h3 className="text-lg leading-7 font-semibold text-white">{d.title}</h3>
+                <p className="mt-2 text-base leading-6 text-slate-400">{d.text}</p>
+              </li>
+            ))}
+          </ul>
+        </div>
+      </Section>
+
+      {/* 8. Smith.ai industry tabs */}
+      <Section>
+        <div className="max-w-3xl">
+          <Eyebrow>Industries</Eyebrow>
+          <h2 className="mt-3 text-[32px] leading-9 md:text-5xl md:leading-[52px]">
+            Tailored to your industry, <Mark>not a generic script.</Mark>
+          </h2>
+        </div>
+        <div className="mt-10">
+          <IndustryTabs items={industryTabs} />
+        </div>
+      </Section>
+
+      {/* 9. Smith.ai human + AI */}
+      <Section tone="muted">
+        <div className="grid items-center gap-12 lg:grid-cols-2">
+          <div className="relative order-2 mx-auto aspect-[23/15] w-full max-w-[460px] lg:order-none" aria-hidden="true">
+            <div className="absolute top-0 left-0 flex h-full w-[64%] items-center rounded-full border border-slate-300 bg-white pl-[9%]">
+              <span className="font-serif text-xl leading-6 md:text-2xl">
+                Human
+                <br />
+                agents
+              </span>
+            </div>
+            <div className="absolute top-0 right-0 flex h-full w-[64%] items-center justify-end rounded-full border border-slate-300 bg-white/60 pr-[11%]">
+              <span className="text-right font-serif text-xl leading-6 md:text-2xl">
+                AI
+                <br />
+                support
+              </span>
+            </div>
+            <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 rounded-full bg-ink px-3 py-1.5 text-sm font-semibold whitespace-nowrap text-white">
+              Your program
+            </div>
+          </div>
+          <div>
+            <Eyebrow>Human + AI</Eyebrow>
+            <h2 className="mt-3 text-[32px] leading-9 md:text-5xl md:leading-[52px]">
+              People for judgment. AI where it helps.
+            </h2>
+            <ul className="mt-8 divide-y divide-slate-200 border-y border-slate-200">
+              {[
+                ["Human-led calls", "Trained agents handle conversations that need judgment, empathy and persuasion."],
+                ["AI-assisted QA", "A program can add quality scoring of recorded calls."],
+                ["AI for routine work", "Chatbots or voice agents for routine or after-hours tasks, with escalation to a live person whenever it's needed."],
+              ].map(([t, d]) => (
+                <li key={t} className="py-4">
+                  <p className="font-semibold text-ink">{t}</p>
+                  <p className="mt-1 text-base leading-6 text-slate-600">{d}</p>
                 </li>
               ))}
             </ul>
           </div>
-          <DashboardMock />
-        </Container>
-      </section>
-
-      {/* Why us */}
-      <Section tone="muted">
-        <SectionHeader
-          eyebrow="Why us"
-          title="A calling partner built for accountability"
-          description="The best outsourcing relationships are transparent, measurable and flexible. That is how we scope each program, from the first discovery call."
-        />
-        <div className="mt-14">
-          <FeatureGrid items={differentiators} />
         </div>
       </Section>
 
-      {/* Process */}
+      {/* 10. Smith.ai pricing cards + included grid */}
       <Section>
-        <SectionHeader
-          eyebrow="How it works"
-          title="From discovery call to live program"
-          description="A four-step launch process, from discovery call to a pilot, then scale-up."
+        <SplitHeader
+          eyebrow="Pricing"
+          title="Pick the team model that fits your calls"
+          description="Typical per-agent-hour ranges by team model. Every program is quoted after a short discovery call."
         />
-        <div className="mt-14">
-          <ProcessSteps steps={homeProcess} />
+        <div className="mt-14 grid gap-5 lg:grid-cols-3">
+          {deliveryModels.map((m, i) => {
+            const featured = i === 1;
+            return (
+              <div key={m.name} className={featured ? "rounded-xl bg-ink p-7 text-white" : "rounded-xl border border-slate-200 bg-white p-7"}>
+                <p className="text-sm font-semibold">{m.name}</p>
+                <p className={featured ? "mt-5 font-serif text-[44px] leading-[48px] text-white" : "mt-5 font-serif text-[44px] leading-[48px] text-ink"}>
+                  {m.rate}
+                  <span className={featured ? "font-sans text-base text-slate-400" : "font-sans text-base text-slate-600"}> / agent hour</span>
+                </p>
+                <p className={featured ? "mt-1 text-sm text-slate-400" : "mt-1 text-sm text-slate-600"}>Typical range, not a quote</p>
+                <p className={featured ? "mt-3 text-base leading-6 text-slate-300" : "mt-3 text-base leading-6 text-slate-600"}>{m.text}</p>
+                <Link
+                  href="/contact"
+                  className={
+                    featured
+                      ? "mt-6 inline-flex h-11 items-center rounded-md border border-brand-500 px-4 text-base font-semibold text-brand-500 hover:bg-white/5"
+                      : "mt-6 inline-flex h-11 items-center rounded-md border border-brand-600 px-4 text-base font-semibold text-brand-600 hover:bg-brand-50"
+                  }
+                >
+                  Get a quote
+                </Link>
+              </div>
+            );
+          })}
         </div>
-        <div className="mt-10 text-center">
-          <Link href="/how-it-works" className="text-sm font-semibold text-brand-600 hover:text-brand-700">
-            See the full onboarding process →
-          </Link>
-        </div>
-      </Section>
-
-      {/* Industries */}
-      <Section>
-        <SectionHeader
-          eyebrow="Industries"
-          title="Built for roofing, HVAC, home services and mortgage"
-          description="Industry-specific scripts, qualification criteria and compliance controls for roofing, HVAC and home services, and mortgage."
-        />
-        <div className="mt-14 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-          {featuredIndustries.map((i) => (
-            <IndustryCard key={i.slug} industry={i} />
+        <p className="mt-12 text-center text-sm font-semibold text-ink">Ways to pay, on any location</p>
+        <dl className="mt-5 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+          {payModels.map(([t, d]) => (
+            <div key={t} className="rounded-lg border border-slate-200 p-4">
+              <dt className="font-semibold text-ink">{t}</dt>
+              <dd className="mt-1 text-sm leading-6 text-slate-600">{d}</dd>
+            </div>
           ))}
-        </div>
-        <div className="mt-10 text-center">
-          <ButtonLink href="/industries" variant="secondary" arrow>
-            View industries
-          </ButtonLink>
-        </div>
+        </dl>
+        <p className="mt-8 text-center">
+          <Link href="/pricing" className="inline-flex min-h-11 items-center text-base font-semibold text-brand-600 hover:text-brand-700">
+            See pricing models →
+          </Link>
+        </p>
       </Section>
 
-      {/* Pricing */}
-      <Section tone="muted">
-        <div className="grid gap-6">
-          <div className="rounded-3xl border border-slate-200 bg-white p-8 md:p-10">
-            <Eyebrow>Pricing</Eyebrow>
-            <h2 className="mt-3 text-3xl font-semibold">Pay for outcomes, hours or calls</h2>
-            <p className="mt-4 leading-7 text-slate-600">
-              Choose the commercial model that matches your economics, and change it as your program matures.
+      {/* 11. Smith.ai FAQ */}
+      <FaqSection faqs={homeFaqs} tone="muted" title={<>Questions buyers <Mark>ask us first</Mark></>} />
+
+      {/* 12. Smith.ai closing statement + form */}
+      <Section>
+        <div className="grid gap-12 lg:grid-cols-[1fr_1.1fr]">
+          <div>
+            <h2 className="text-[40px] leading-[44px] md:text-[64px] md:leading-[68px]">
+              Tell us what a qualified call means to you.
+            </h2>
+            <p className="mt-6 max-w-[48ch] text-lg leading-7 text-slate-600">
+              Tell us about your goals, volumes and target customers. Our reply covers three things:
             </p>
-            <dl className="mt-8 grid gap-4 sm:grid-cols-2">
-              {[
-                ["Per agent hour", "Predictable cost for steady programs"],
-                ["Per qualified lead", "Pay only for leads that meet your criteria"],
-                ["Per appointment", "Booked, confirmed meetings on your calendar"],
-                ["Pay-per-call", "Billable inbound calls over a set duration"],
-              ].map(([t, d]) => (
-                <div key={t} className="rounded-xl bg-slate-50 p-4">
-                  <dt className="font-semibold text-ink">{t}</dt>
-                  <dd className="mt-1 text-sm text-slate-600">{d}</dd>
-                </div>
+            <ol className="mt-6 max-w-md divide-y divide-slate-200 border-y border-slate-200">
+              {["A staffing plan", "A pricing model that fits", "A launch timeline"].map((t, i) => (
+                <li key={t} className="flex items-center gap-4 py-4 text-lg text-ink">
+                  <span className="font-serif text-2xl text-brand-600">0{i + 1}</span>
+                  {t}
+                </li>
               ))}
-            </dl>
-            <ButtonLink href="/pricing" className="mt-8" arrow>
-              See pricing models
-            </ButtonLink>
+            </ol>
           </div>
+          <ContactForm serviceOptions={services.map((s) => s.name)} />
         </div>
       </Section>
-
-      {/* Resources */}
-      {latestPosts.length > 0 && (
-        <Section>
-          <div className="flex flex-wrap items-end justify-between gap-6">
-            <SectionHeader align="left" eyebrow="Resources" title="Guides for smarter outsourcing" />
-            <Link href="/blog" className="text-sm font-semibold text-brand-600 hover:text-brand-700">
-              Visit the blog →
-            </Link>
-          </div>
-          <div className="mt-12 grid gap-6 md:grid-cols-3">
-            {latestPosts.map((p) => (
-              <Link
-                key={p.slug}
-                href={`/blog/${p.slug}`}
-                className="group flex flex-col rounded-2xl border border-slate-200 bg-white p-7 transition-all hover:border-brand-300 hover:shadow-[0_18px_40px_-24px_rgb(36_71_240/0.35)]"
-              >
-                <span className="text-xs font-semibold tracking-wider text-brand-600 uppercase">{p.category}</span>
-                <h3 className="mt-3 text-lg leading-7 font-semibold group-hover:text-brand-700">{p.title}</h3>
-                <p className="mt-3 flex-1 text-[15px] leading-7 text-slate-600">{p.excerpt}</p>
-                <span className="mt-5 text-sm font-semibold text-brand-600">Read guide →</span>
-              </Link>
-            ))}
-          </div>
-        </Section>
-      )}
-
-      <FaqSection faqs={homeFaqs} tone="muted" title="Call center outsourcing FAQs" />
-      <CtaBand />
     </>
   );
 }

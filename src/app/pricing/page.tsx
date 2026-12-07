@@ -108,7 +108,6 @@ export default function PricingPage() {
       <PageHero
         crumbs={[{ name: "Pricing", path: "/pricing" }]}
         eyebrow="Pricing"
-        icon="badge-dollar"
         title="Call center pricing that fits your business model"
         subtitle="Pay by the hour, by the result or by the call. We recommend the model that matches your economics, then itemize the costs in your proposal."
         secondaryCta={{ label: "How it works", href: "/how-it-works" }}
@@ -126,8 +125,8 @@ export default function PricingPage() {
               key={m.name}
               className={
                 m.featured
-                  ? "relative flex flex-col rounded-3xl bg-ink p-7 text-slate-300 shadow-[0_30px_60px_-30px_rgb(11_16_32/0.7)]"
-                  : "flex flex-col rounded-3xl border border-slate-200 bg-white p-7"
+                  ? "relative flex flex-col rounded-xl bg-ink p-7 text-slate-300"
+                  : "flex flex-col rounded-xl border border-slate-200 bg-white p-7"
               }
             >
               {m.featured && (
@@ -153,7 +152,7 @@ export default function PricingPage() {
             title="How much does call center outsourcing cost?"
             description="Dialora's per-agent-hour ranges by delivery model. These are ranges, not a quote: your price depends on the factors below."
           />
-          <div className="overflow-hidden rounded-2xl border border-slate-200 bg-white">
+          <div className="overflow-hidden rounded-xl border border-slate-200 bg-white">
             <table className="w-full text-left">
               <caption className="sr-only">Dialora rates per agent hour by delivery model</caption>
               <thead className="bg-slate-50 text-sm text-slate-500">
@@ -177,11 +176,11 @@ export default function PricingPage() {
           </div>
         </div>
         <div className="mt-16 grid gap-6 lg:grid-cols-2">
-          <div className="rounded-3xl border border-slate-200 bg-white p-8">
+          <div className="rounded-xl border border-slate-200 bg-white p-8">
             <h3 className="text-xl font-semibold">What affects your price</h3>
             <CheckList items={drivers} className="mt-6" />
           </div>
-          <div className="rounded-3xl border border-slate-200 bg-white p-8">
+          <div className="rounded-xl border border-slate-200 bg-white p-8">
             <h3 className="text-xl font-semibold">What a program can include</h3>
             <CheckList items={included} className="mt-6" />
           </div>

@@ -142,7 +142,6 @@ export function serviceSchema({
     serviceType,
     url: absoluteUrl(path),
     provider: { "@id": orgId() },
-    areaServed: { "@type": "Country", name: "United States" },
     ...(audience ? { audience: { "@type": "BusinessAudience", audienceType: audience } } : {}),
   };
 }

@@ -32,7 +32,7 @@ export default function IndustriesPage() {
         if (!items.length) return null;
         return (
           <Section key={g} tone={idx % 2 ? "muted" : "white"} className="!py-14 md:!py-16">
-            <h2 className="text-2xl font-semibold md:text-3xl">{industryGroups[g]}</h2>
+            <h2 className="text-[28px] leading-8 font-normal md:text-[32px] md:leading-9">{industryGroups[g]}</h2>
             <div className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
               {items.map((i) => (
                 <IndustryCard key={i.slug} industry={i} />

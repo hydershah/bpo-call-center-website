@@ -67,7 +67,6 @@ export default function HowItWorksPage() {
       <PageHero
         crumbs={[{ name: "How It Works", path: "/how-it-works" }]}
         eyebrow="How it works"
-        icon="rocket"
         title="How call center outsourcing works with us"
         subtitle="A structured launch with a pilot before you scale, followed by a weekly optimization rhythm."
       />
@@ -75,14 +74,14 @@ export default function HowItWorksPage() {
         <ol className="relative space-y-6 before:absolute before:top-0 before:bottom-0 before:left-[27px] before:w-px before:bg-slate-200 md:before:left-[31px]">
           {phases.map((p, i) => (
             <li key={p.title} className="relative grid gap-6 pl-20 md:grid-cols-[1.2fr_1fr] md:pl-24">
-              <span className="absolute top-0 left-0 flex h-14 w-14 items-center justify-center rounded-2xl bg-brand-600 text-lg font-semibold text-white shadow-lg shadow-brand-600/30 md:h-16 md:w-16">
+              <span className="absolute top-0 left-0 flex h-14 w-14 items-center justify-center rounded-md bg-ink text-lg font-semibold text-white md:h-16 md:w-16">
                 {String(i + 1).padStart(2, "0")}
               </span>
               <div className="pt-2">
-                <h2 className="text-2xl font-semibold">{p.title}</h2>
+                <h2 className="text-[28px] leading-8 font-normal">{p.title}</h2>
                 <p className="mt-3 text-lg leading-8 text-slate-600">{p.text}</p>
               </div>
-              <div className="rounded-2xl border border-slate-200 bg-slate-50/60 p-6">
+              <div className="rounded-xl border border-slate-200 bg-slate-50 p-6">
                 <CheckList items={p.items} className="text-[15px]" />
               </div>
             </li>
