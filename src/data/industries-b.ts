@@ -167,7 +167,7 @@ export const industriesB: Industry[] = [
       "A program can include Do Not Call scrubbing and keeping a consent record for each lead.",
       "A program can limit calls to homes to 8:00 a.m. to 9:00 p.m. at the homeowner's location, the Telemarketing Sales Rule's window without prior consent; your counsel confirms any state calling-hour rules.",
     ],
-    relatedServices: ["lead-generation"],
+    relatedServices: ["lead-generation", "answering-services/contractors"],
     faqs: [
       {
         q: "Can you call the roofing leads we already pay for?",
@@ -267,7 +267,7 @@ export const industriesB: Industry[] = [
       "Consent: prerecorded or artificial-voice marketing calls, and marketing calls or texts sent with an autodialer as the TCPA defines it, require the consumer's prior express written consent (47 CFR 64.1200(a)(2)-(3)).",
       'Opt-out requests: the FCC rule currently requires a residential subscriber\'s do-not-call request to be honored within a reasonable time, which "may not exceed ten (10) business days from the receipt of such request" (47 CFR 64.1200(d)(3)).',
     ],
-    relatedServices: ["lead-generation"],
+    relatedServices: ["lead-generation", "answering-services/hvac"],
     faqs: [
       {
         q: "How much do HVAC leads cost?",
@@ -364,7 +364,7 @@ export const industriesB: Industry[] = [
       "Sales calls to a residence stay between 8 a.m. and 9 p.m. at the called person's local time (16 CFR 310.4(c); 47 CFR 64.1200(c)(1)). Both rules allow calls at other times with the person's prior consent or permission; ask counsel before relying on that.",
       "Sellers and telemarketers keep consent and do-not-call records for 5 years (16 CFR 310.5(a)). A program can include DNC scrubbing and consent-record keeping; ask counsel how these rules apply to your leads.",
     ],
-    relatedServices: ["lead-generation"],
+    relatedServices: ["lead-generation", "answering-services/plumbing", "answering-services/contractors"],
     faqs: [
       {
         q: "How much do home improvement leads cost?",
@@ -808,6 +808,7 @@ export const industriesB: Industry[] = [
     ],
     relatedServices: [
       "telesales",
+      "telemarketing",
       "appointment-setting",
       "upselling-cross-selling",
       "customer-retention",
@@ -1267,6 +1268,7 @@ export const industriesB: Industry[] = [
       "Autodialed or prerecorded calls and texts to cell phones still require consent under the TCPA, and card gifts are processed with PCI DSS-aligned handling.",
     ],
     relatedServices: [
+      "telemarketing",
       "outbound-call-center",
       "customer-retention",
       "upselling-cross-selling",
@@ -1453,7 +1455,7 @@ export const industriesB: Industry[] = [
     ],
     relatedServices: [
       "cold-calling",
-      "appointment-setting",
+      "b2b-appointment-setting",
       "lead-qualification",
       "lead-generation",
       "customer-acquisition",

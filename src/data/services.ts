@@ -1,4 +1,5 @@
 import type { Offering } from "@/lib/types";
+import { b2bAppointmentSetting, telemarketing } from "./telemarketing-b2b";
 
 export const services: Offering[] = [
   {
@@ -443,9 +444,9 @@ export const services: Offering[] = [
       "legal",
     ],
     relatedServices: [
+      "b2b-appointment-setting",
       "lead-qualification",
       "cold-calling",
-      "outbound-call-center",
     ],
     faqs: [
       {
@@ -470,6 +471,7 @@ export const services: Offering[] = [
       },
     ],
   },
+  b2bAppointmentSetting,
   {
     slug: "live-transfers",
     name: "Live Transfers",
@@ -805,9 +807,9 @@ export const services: Offering[] = [
       "auto-insurance",
     ],
     relatedServices: [
+      "telemarketing",
       "outbound-call-center",
       "upselling-cross-selling",
-      "customer-acquisition",
     ],
     faqs: [
       {
@@ -832,6 +834,7 @@ export const services: Offering[] = [
       },
     ],
   },
+  telemarketing,
   {
     slug: "cold-calling",
     name: "Cold Calling & Outsourced SDR",

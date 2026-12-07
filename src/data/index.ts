@@ -5,6 +5,7 @@ import { industriesA } from "./industries-a";
 import { industriesB } from "./industries-b";
 import { locations as allLocations } from "./locations";
 import { posts as allPosts } from "./posts";
+import { answeringTrades as allAnsweringTrades } from "./answering-trades";
 
 // Every record is published: 16 services, 5 technology pages, 29 industries, 3 locations and all posts.
 export const services = allServices;
@@ -12,6 +13,10 @@ export const industries: Industry[] = [...industriesA, ...industriesB];
 export const technologies = allTechnologies;
 export const locations = allLocations;
 export const posts = allPosts;
+/** Trade-specific answering service pages, nested under /services/answering-services/<slug>. */
+export const answeringTrades: Offering[] = allAnsweringTrades;
+export const answeringTradesParent = "answering-services";
+export const answeringTradePath = (slug: string) => `/services/${answeringTradesParent}/${slug}`;
 
 export const serviceCategories: Record<Offering["category"], { label: string; blurb: string }> = {
   sales: {
@@ -45,9 +50,17 @@ export const getTechnology = (slug: string) => technologies.find((t) => t.slug =
 export const getIndustry = (slug: string) => industries.find((i) => i.slug === slug);
 export const getLocation = (slug: string) => locations.find((l) => l.slug === slug);
 export const getPost = (slug: string) => posts.find((p) => p.slug === slug);
+export const getAnsweringTrade = (slug: string) => answeringTrades.find((t) => t.slug === slug);
 
-/** Resolve a slug that may be a service or a technology page. */
+/**
+ * Resolve a slug that may be a service, a technology page, or a trade answering page
+ * written as "answering-services/<trade>".
+ */
 export function getOfferingLink(slug: string): { name: string; href: string; offering: Offering } | null {
+  if (slug.startsWith(`${answeringTradesParent}/`)) {
+    const trade = getAnsweringTrade(slug.slice(answeringTradesParent.length + 1));
+    return trade ? { name: trade.name, href: answeringTradePath(trade.slug), offering: trade } : null;
+  }
   const s = getService(slug);
   if (s) return { name: s.name, href: `/services/${s.slug}`, offering: s };
   const t = getTechnology(slug);
