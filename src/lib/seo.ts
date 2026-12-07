@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import { absoluteUrl, site } from "./site";
 import { ogSize, rootOgAlt } from "./og";
-import type { FAQ } from "./types";
 
 /**
  * Builds page metadata with a canonical URL and Open Graph / Twitter tags.
@@ -104,18 +103,6 @@ export function breadcrumbSchema(items: { name: string; path: string }[]) {
       position: i + 1,
       name: item.name,
       item: absoluteUrl(item.path),
-    })),
-  };
-}
-
-export function faqSchema(faqs: FAQ[]) {
-  return {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    mainEntity: faqs.map((f) => ({
-      "@type": "Question",
-      name: f.q,
-      acceptedAnswer: { "@type": "Answer", text: f.a },
     })),
   };
 }

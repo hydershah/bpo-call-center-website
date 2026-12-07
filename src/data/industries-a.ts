@@ -689,93 +689,98 @@ export const industriesA: Industry[] = [
     group: "financial",
     icon: "landmark",
     shortDescription:
-      "Purchase and refinance mortgage leads screened on loan goals, property and timeline, then warm-transferred to your licensed loan officers.",
-    metaTitle: "Mortgage Leads & Loan Officer Live Transfers",
+      "Mortgage leads and borrower inquiries called and qualified by phone, then booked or transferred to your licensed loan officers.",
+    metaTitle: "Mortgage Leads: Calling Rules, Costs, Qualifying",
     metaDescription:
-      "Mortgage leads for purchase and refinance, screened on property, loan goals and timeline, then warm-transferred to licensed loan officers with notes attached.",
+      "Mortgage leads worked by phone: which leads you may call, purchase vs refinance calls, TCPA and DNC rules, RESPA and SAFE Act limits, per-agent-hour pricing.",
     primaryKeyword: "mortgage leads",
     secondaryKeywords: [
-      "mortgage live transfers",
-      "refinance leads",
+      "mortgage lead generation",
       "purchase mortgage leads",
-      "mortgage call center",
-      "loan officer appointment setting",
+      "refinance leads",
+      "exclusive vs shared mortgage leads",
     ],
-    h1: "Mortgage Leads and Live Transfers for Loan Officers",
+    h1: "Mortgage Leads Called, Qualified and Handed to Your Loan Officers",
     heroSubtitle:
-      "We separate purchase from refinance demand, screen borrowers on property and timeline, and hand ready conversations to your licensed loan officers.",
+      "Dialora agents call the mortgage leads and inquiries you provide, qualify each borrower against your criteria, then book an appointment or transfer a live call to your licensed loan officers. Start with a pilot.",
+    introTitle: "Mortgage lead generation by phone",
     intro: [
-      "Mortgage leads are consumers looking to buy a home, refinance an existing loan or tap home equity. We contact and pre-screen them by phone on loan purpose, property type and occupancy, estimated value and balance, self-reported credit range and timeline, then warm-transfer ready borrowers to your licensed loan officers without discussing rates or terms.",
-      "Purchase and refinance are different businesses. Refinance demand rises and falls with rates and needs instant capacity when a window opens; purchase borrowers move on a real estate timeline and need patient nurturing, pre-approval follow-up and coordination with buyers' agents. We build separate call flows and cadences for each.",
+      "Mortgage leads are people who have asked about, or may want, a home purchase loan, a refinance or a home-equity loan. A lead is worth what your team can lawfully and quickly do with it: whether you hold a consent record for the way you call, whether the borrower is buying or refinancing, and whether a licensed loan officer gets the conversation. Dialora agents call the lead lists and inbound inquiries you provide, qualify each borrower against your criteria, then book an appointment or transfer a live call to your licensed loan officers. They collect information and transfer a live call; they do not take applications, quote rates, negotiate terms or steer borrowers to a lender.",
+      "This fits lenders and brokers who already have leads or inquiry volume and licensed loan officers to receive appointments and transfers. It does not fit a program that needs the calling team to take applications, quote rates or negotiate terms, or a buyer who wants a list of leads without a calling program. To start, we need your qualifying criteria, your lead lists or inbound call routing, your compliance team's approval of the scripts and disclosures, and access to your loan officers' calendars. Programs are priced per agent hour, and you can start with a pilot.",
     ],
     challenges: [
       {
-        title: "Rate-driven volume swings",
-        text: "A drop in rates can flood a refinance pipeline almost overnight, while a rise can empty it, leaving in-house staffing either too thin or too expensive.",
+        title: "Leads you cannot prove you may call",
+        text: "A purchased or aged lead on the Do Not Call registry, or one you plan to call with a prerecorded voice or an autodialer as the TCPA defines it, is only as usable as its consent record, and the federal rules reach the company a call is made for, not only the caller.",
       },
       {
-        title: "Loan officer time on unready borrowers",
-        text: "LOs spend hours on shoppers with no property, too little equity or no timeline, while warm purchase borrowers wait for callbacks.",
+        title: "Licensed time spent screening",
+        text: "Every call a licensed loan officer spends finding out whether a borrower has a property, a timeline or a reason to talk is time not spent with borrowers ready for an application.",
       },
       {
-        title: "Heavily regulated conversations",
-        text: "Under the SAFE Act, TILA advertising rules, RESPA and fair lending laws, an untrained caller who quotes a rate or steers a borrower creates real exposure.",
+        title: "Calls that drift into origination or referral pay",
+        text: "A caller who quotes rates, negotiates terms or steers a borrower to a lender drifts toward loan-originator work under the SAFE Act and state licensing laws, and a lead deal paid by the referral creates exposure under RESPA Section 8.",
       },
     ],
     solutions: [
       {
-        title: "Purchase vs. refinance segmentation",
-        text: "Scripts branch at the first question: purchase price, down payment and agent status for buyers; current rate, balance and cash-out goals for refinances.",
+        title: "Purchase and refinance call flows",
+        text: "Separate qualifying questions for purchase, refinance and home-equity borrowers. A program can include scripts written for your program.",
       },
       {
-        title: "Licensed LO handoff",
-        text: "Screeners warm-transfer with a verbal summary and push notes to your LOS or CRM, so loan officers never restart the conversation.",
+        title: "Qualify against your criteria",
+        text: "Agents check each borrower against the criteria you set, such as loan purpose, property, timeline and agent status, so the borrowers passed to your loan officers are the ones who meet those criteria.",
       },
       {
-        title: "Pre-approval nurturing",
-        text: "We stay in touch with purchase borrowers during the home search with scheduled check-ins and book LO appointments when they go under contract.",
+        title: "Book an appointment on your loan officers' calendars",
+        text: "Qualified borrowers who want a later conversation get a set time on the calendar of the loan officer you choose.",
       },
       {
-        title: "Refinance surge capacity",
-        text: "Trained screeners scale up when rates move, working your past-client and inquiry lists within consent and DNC rules.",
+        title: "Transfer a live call to a licensed loan officer",
+        text: "For borrowers ready to talk now, the agent transfers a live call to your loan officer and passes the qualifying answers on the handoff. A program can include posting notes to your CRM.",
       },
       {
-        title: "Application abandonment recovery",
-        text: "We call borrowers who started an online application but stopped, identify the obstacle and route them back to a loan officer.",
+        title: "Inbound inquiry handling",
+        text: "Agents answer calls from your ads, website and mailers, qualify the caller and route them the same way as outbound leads.",
+      },
+      {
+        title:
+          "Spanish-speaking agents and onshore, nearshore or offshore teams",
+        text: "Spanish-speaking agents are available, and teams can sit onshore, nearshore or offshore. Every agent is background-checked.",
       },
     ],
     compliance: [
       "Under the SAFE Act and state licensing laws, anyone who takes a mortgage application and offers or negotiates loan terms for pay must be a licensed or registered loan originator; our screeners collect information and transfer borrowers, and do not quote rates, negotiate terms or steer borrowers to a lender.",
-      "Scripts avoid TILA and Regulation Z advertising trigger terms, such as payment amounts or down payment figures, unless your compliance team supplies the required disclosures.",
-      "RESPA Section 8 restricts referral fees and kickbacks for settlement services, so pricing models for mortgage programs are reviewed with your counsel before launch.",
-      "Fair lending and ECOA principles shape every script: consistent questions for every caller, no prohibited-basis inquiries and no discouraging statements.",
-      "Borrower data is protected with encryption and access reviews, and outbound dialing is built around TCPA consent and DNC scrubbing requirements.",
+      "A program can require your approval of scripts and disclosures before any calls are made.",
+      "A program's scripts can leave out Regulation Z triggering terms, such as payment amounts or down payment figures, unless your compliance team supplies the required disclosures.",
+      "Dialora prices programs per agent hour, and we recommend your counsel review the agreement under RESPA Section 8 before launch.",
+      "A program can ask every borrower the same qualifying questions, with no questions on a prohibited basis.",
     ],
-    relatedServices: [
-      "live-transfers",
-      "lead-qualification",
-      "appointment-setting",
-      "outbound-call-center",
-      "lead-generation",
-    ],
+    relatedServices: ["lead-generation"],
     faqs: [
       {
-        q: "How are mortgage leads qualified before transfer?",
-        a: "Screeners confirm loan purpose, property type and occupancy, estimated value and current balance, self-reported credit range, employment status and timeline. Purchase borrowers are also asked about pre-approval status and whether they're working with a real estate agent. Our team never quotes rates or terms; the answers simply help your licensed loan officer decide how to open the conversation.",
+        q: "Is buying mortgage leads worth it?",
+        a: "Only if two things hold. First, you can show a consent record that covers the way you call each lead, and either the number is off the Do Not Call registry or you hold a written agreement that covers it. Second, the source's cost per funded loan beats your other sources: divide what you spend on the leads and the calling by the loans funded from them. Run the same sum for your own inquiries and past clients.",
       },
       {
-        q: "Are purchase mortgage leads or refinance leads better?",
-        a: "It depends on the rate environment and your sales model. Refinance leads can close quickly when rates fall, but volume disappears when rates rise. Purchase leads take longer and need nurturing through the home search, but they're steadier and build referral relationships with real estate agents. Many lenders run both, with separate scripts and cadences for each.",
+        q: "What does a mortgage calling program cost?",
+        a: "Dialora's quoted ranges are $25-$45 per agent hour onshore, $8-$18 nearshore and $6-$14 offshore; they are ranges, not a quote. Dialora prices programs per agent hour, and we recommend your counsel review any mortgage lead or calling agreement under RESPA Section 8 before launch.",
       },
       {
-        q: "Can call center agents talk about mortgage rates?",
-        a: "Unlicensed call center agents should not offer or negotiate rates or loan terms; under the SAFE Act and state licensing laws, anyone who takes a mortgage application and offers or negotiates loan terms for pay must be a licensed or registered loan originator. Mentioning specific payment amounts or terms in marketing can also trigger TILA disclosure requirements. Our screeners collect information, set expectations and transfer borrowers to licensed loan officers for any rate conversation.",
+        q: "Can you call the inquiries and past clients we already have?",
+        a: "Yes, a program can work the leads you already own: inquiries from your website, ads and phone line, and your past clients. The established business relationship windows exempt them from the Do Not Call registry for a limited time, which makes them the simplest leads to call by hand. Our guide to generating mortgage leads covers how to build each source.",
       },
       {
-        q: "What are mortgage live transfers?",
-        a: "Mortgage live transfers are real-time calls where a screener confirms a borrower's goals and basic eligibility, then connects them directly to a licensed loan officer while the borrower is still on the line. Compared with data leads, live transfers remove the contact-rate problem and arrive with notes attached, so the loan officer can start the application conversation immediately.",
+        q: "Do you sell mortgage lead lists?",
+        a: "No. Dialora runs calling programs on the leads and inquiries you provide: our agents call, qualify, book appointments and transfer live calls to your licensed loan officers. A lender who only wants records to work in-house should look to a lead seller instead.",
+      },
+      {
+        q: "What happens after I ask about a pilot?",
+        a: "Tell us your lead sources, how many leads you get each month and what makes a borrower qualified for your team. We reply with a suggested program and its per-agent-hour range. We agree the pilot's scope with you before it starts, and calls begin after your compliance team signs off.",
       },
     ],
+    guide:
+      '## What counts as a mortgage lead\n\nA mortgage lead is a person who has asked about, or may want, a home purchase loan, a refinance or a home-equity loan, together with the contact details that let your team call them. Here "lead" never means a RESPA "referral", which is a separate legal term with its own section below.\n\nMortgage leads arrive in five forms, each with a different permission to call:\n\n- **An inbound call** to your number.\n- **A web inquiry to you** from your own site or landing page.\n- **A past client** whose loan you funded or whose application you handled.\n- **A purchased lead** bought from a lead seller, as the inquiry happens or later as an aged lead.\n- **A prescreened, or "trigger", list** a credit bureau furnishes after a consumer\'s mortgage credit inquiry, now narrowed by federal law (last section).\n\nThe first three are your own; the last two come from someone else, and that split decides most of what follows. [Where loan officers find mortgage leads](/blog/how-to-generate-mortgage-leads) covers how to build the first three sources.\n\n## Aged, real-time, shared or exclusive: which leads a phone team can work\n\nLead sellers label purchased mortgage leads on two axes. **Real-time** leads arrive as the borrower submits the inquiry; **aged** leads are sold days or months later. **Exclusive** leads go to one buyer; **shared** leads are sold to more than one buyer, so several lenders may call the same borrower. These labels say how many buyers get the lead and when, not whether you may call the number. Check that first.\n\n| Lead source | Where the permission to call comes from | What to check before the first call | Rule |\n|---|---|---|---|\n| Inbound call | The borrower placed the call | A later callback rests on the inquiry window or written consent | 47 CFR 64.1200(f)(5) |\n| Your own web inquiry | The borrower\'s inquiry to you, plus the consent wording on your form | Inquiry date: 3 months (FCC), 90 days (TSR). Whether your form\'s consent covers autodialed (made with an automatic telephone dialing system as the TCPA defines it after Facebook v. Duguid) or prerecorded calls | 47 CFR 64.1200(a)(2), (f)(5); 16 CFR 310.2(q) |\n| Your past client | A purchase or transaction with you | Transaction date: 18 months (FCC), 540 days (TSR). Any request not to be called. The window covers Do Not Call only; autodialed or prerecorded calls to a cell phone still need prior express written consent (64.1200(a)(2)) | 47 CFR 64.1200(a)(2), (f)(5); 16 CFR 310.2(q) |\n| Purchased lead (real-time or aged, shared or exclusive) | A signed written agreement, captured by the lead seller, that clearly authorizes your company to call that number. Federal rules require one for autodialed or prerecorded calls (64.1200(a)(2), (f)(9)) and for numbers on the DNC registry (64.1200(c)(2)(ii); 310.4(b)(1)(iii)(B)); state laws may require more | The consent record (wording naming your company, the number, the signature) and the Do Not Call registry | 47 CFR 64.1200(a)(2), (c)(2)(ii), (f)(9); 16 CFR 310.4(b)(1)(iii)(B) |\n| Prescreened (trigger) list | A credit bureau\'s permission to furnish the list, now limited | Whether you qualify under amended FCRA section 604(c); then the usual consent and DNC checks | 15 USC 1681b(c), as amended by Public Law 119-36 |\n\nThe purchased-lead row needs the most checking. The FCC defines prior express written consent as a signed written agreement that "[clearly authorizes the seller](https://www.ecfr.gov/current/title-47/section-64.1200)" to deliver telemarketing calls using an autodialer or a prerecorded voice, naming the number (64.1200(f)(9)). "Seller" is the rule\'s term for the company the calls are made for, here your company (64.1200(f)(10)).\n\nThe Telemarketing Sales Rule\'s Do Not Call exception likewise needs authorization that "[calls made by or on behalf of a specific party](https://www.ecfr.gov/current/title-16/section-310.4) may be placed" (310.4(b)(1)(iii)(B)). A form naming only a lead seller\'s unnamed partners may not meet those tests for your company. Ask for the consent record behind each lead (form wording, date and time, number) and have your counsel decide whether it covers your calls.\n\n## Purchase vs refinance leads: what the call has to find out\n\nPurchase mortgage leads and refinance leads answer different questions, so a program can include a separate call flow for each, branching on loan purpose: purchase, refinance or home equity. Both flows collect what a licensed loan officer needs before an application: property type and location, and an estimated loan amount.\n\n### Purchase\n\nHas the borrower found a property or are they still looking? When do they plan to buy? Are they working with a real estate agent, and do they already hold a pre-approval? The answers show how close the borrower is to an application and who else is in the conversation.\n\n### Refinance\n\nThe current loan (its type, the approximate balance and who services it), the property\'s estimated value and the borrower\'s goal: a lower payment, a shorter term or cash out. The goal decides which of your loan officers should take the call.\n\nNeither flow tells the borrower what rate they might get or what they will qualify for. Both end with the agent booking an appointment or transferring a live call, and passing the answers to the loan officer on the handoff. [The lead qualification process by phone](/blog/lead-qualification-process) lays out the knockout questions and hand-off rules a screener follows, with a mortgage column.\n\n## What mortgage leads cost, and the math that tells you if they pay\n\nThis page does not repeat published per-lead prices. Two numbers tell you whether a source pays for your branch:\n\n- **Cost per booked appointment** = hourly rate × hours billed ÷ appointments booked.\n- **Cost per funded loan** = what you spend on a source (the leads plus the calling) ÷ loans funded from that source.\n\nRun the second for every source, your own inquiries and past clients included. Dialora\'s quoted ranges are $25-$45 per agent hour onshore, $8-$18 nearshore and $6-$14 offshore; they are ranges, not a quote.\n\n**Illustrative example, not client data.** One onshore agent working 40 hours costs 40 × $25-$45 = $1,000-$1,800. Divide that by the appointments booked in those hours for your cost per booked appointment. Add what you paid for the leads called, wait until those loans fund or fall out, and divide the total by loans funded: the program\'s cost per funded loan, to set beside your other sources.\n\nThe [pricing page sets out Dialora\'s per-agent-hour ranges](/pricing) and what moves a rate within them, and [what a pilot looks like from kickoff to first calls](/how-it-works) shows what you supply before anyone dials. When the numbers are worth testing, [ask about a mortgage pilot](/contact).\n\n## Can you call this lead? Consent, Do Not Call and calling hours\n\nThe FCC\'s TCPA rules ([47 CFR 64.1200](https://www.ecfr.gov/current/title-47/section-64.1200)) and the FTC\'s Telemarketing Sales Rule ([16 CFR 310](https://www.ecfr.gov/current/title-16/section-310.4)) can both reach an outbound mortgage call, and state laws may be stricter. This summarizes the federal text and is not legal advice.\n\n**The lender is in scope, not only the caller.** The FCC\'s registry rule speaks to anyone "making telephone solicitations (or on whose behalf telephone solicitations are made)" (64.1200(c)(2)). The TSR covers a seller who causes "a telemarketer to engage in" a barred practice (310.4(b)(1)). Their registry safe harbors are a defense, not a separate duty: ask your calling team for its written procedures, staff training and registry dates (64.1200(c)(2)(i); 310.4(b)(3)).\n\n**A purchased lead brings no relationship of its own.** The table\'s windows run from a purchase, transaction or inquiry "with the entity" making the call (64.1200(f)(5)), so a bought lead gives you none. A call with the person\'s "prior express invitation or permission" is not a telephone solicitation (64.1200(f)(15)). To rely on that permission for a number on the registry, the FCC rule requires it to be "evidenced by a signed, written agreement" that names the seller and the number (64.1200(c)(2)(ii)).\n\n**Opt-outs.** A revocation of consent "must be honored within a reasonable time not to exceed ten business days from receipt" (64.1200(a)(10)).\n\n**The rest, in brief.** Solicitations are barred before 8 a.m. and after 9 p.m. at the borrower\'s location (64.1200(c)(1); 310.4(c)). Courts narrowed the autodialer definition ([Facebook v. Duguid](https://www.supremecourt.gov/opinions/20pdf/19-511_p86b.pdf), 2021) and vacated the FCC\'s one-to-one consent rule ([IMC v. FCC](https://media.ca11.uscourts.gov/opinions/pub/files/202410277.pdf), 2025); prerecorded calls stay covered. The TSR also limits abandoned calls (310.4(b)(1)(iv), with a safe harbor in (b)(4)). A program can include DNC scrubbing and consent records; [how Dialora handles consent records and call data](/compliance) covers the detail.\n\n## What a calling team may say: the SAFE Act and Regulation Z\n\nUnder the SAFE Act and state licensing laws, anyone who takes a mortgage application and offers or negotiates loan terms for pay must be a licensed or registered loan originator. The SAFE Act defines a mortgage loan originator (MLO) as an individual who "takes a residential mortgage loan application" and "offers or negotiates terms of a residential mortgage loan for compensation or gain" ([12 USC 5102(4)](https://www.govinfo.gov/content/pkg/USCODE-2023-title12/html/USCODE-2023-title12-chap51-sec5102.htm)). "Purely administrative or clerical tasks" are left out. This page calls MLOs licensed loan officers.\n\nSteering can count too. Regulation H treats offering or negotiating as including when a person "[recommends, refers, or steers a borrower or prospective borrower to a particular lender or set of residential mortgage loan terms](https://www.ecfr.gov/current/title-12/section-1008.103)" for a duty to or incentive from someone other than the borrower (12 CFR 1008.103(c)(2)(i)(C)). State MLO definitions may be broader, so your counsel should set the line for each state you lend in.\n\n### What the call can cover\n\nCollecting facts (loan purpose, property, timeline, agent status, the current loan), confirming the borrower wants a loan officer, then booking an appointment or transferring a live call.\n\n### What we leave to your licensed loan officer\n\nTaking an application, quoting rates, offering or negotiating terms, and recommending a lender or a loan product.\n\nRegulation Z limits what a mortgage advertisement may say: only terms "that actually are or will be arranged or offered by the creditor" ([12 CFR 1026.24(a)](https://www.ecfr.gov/current/title-12/section-1026.24)). A down payment, number of payments, payment amount or finance charge triggers the disclosures in 1026.24(d)(2). Whether a phone script is an advertisement is for counsel; a script that states none of those terms avoids the question.\n\nRegulation B bars any statement to prospective applicants that "would cause a reasonable person to believe that the creditor would deny" an application because of a prohibited basis characteristic ([12 CFR 1002.4(b)](https://www.ecfr.gov/current/title-12/section-1002.4)), one reason to ask every borrower the same qualifying questions. That is the line Dialora agents stay behind in our [phone-based lead generation programs](/services/lead-generation).\n\n## Paying for leads and referrals: RESPA Section 8\n\nRESPA bars paying for referrals of settlement business. Section 8(a) says "no person shall give and no person shall accept any fee, kickback, or thing of value" under an agreement to refer business on a federally related mortgage loan ([12 USC 2607(a)](https://www.govinfo.gov/content/pkg/USCODE-2023-title12/html/USCODE-2023-title12-chap27-sec2607.htm)). Payment "for services actually performed" is allowed (2607(c)(2); [12 CFR 1024.14(g)(1)(iv)](https://www.ecfr.gov/current/title-12/section-1024.14)).\n\nUnder Regulation X, a thing of value received repeatedly and "connected in any way with the volume or value of the business referred" is evidence of an agreement to refer (1024.14(e)), and if a payment "bears no reasonable relationship to the market value of the goods or services provided", the excess is not for services actually performed (1024.14(g)(2)).\n\nThe [CFPB\'s RESPA FAQs](https://www.consumerfinance.gov/compliance/compliance-resources/mortgage-resources/real-estate-settlement-procedures-act/real-estate-settlement-procedures-act-faqs/) (updated Oct. 7, 2020) list among prohibited marketing deals "agreements structured or implemented to provide payments based on the number of referrals received".\n\n### A real enforcement example\n\nIn a 2017 consent order (2017-CFPB-0009), the CFPB stated that RGC Services, under certain lead agreements and desk license agreements with a mortgage lender, "accepted payments from that mortgage lender in exchange for referrals in violation of the Real Estate Settlement Procedures Act". The lender would pay "a variable fee based on the number of consumers whose information Respondent shared" ([consent order](https://files.consumerfinance.gov/f/documents/201701_cfpb_RGCServices-consent-order.pdf)). RGC consented to the order without admitting or denying the findings.\n\nDialora prices programs per agent hour. Whatever shape a lead or calling agreement takes, ours included, have your counsel review it under Section 8 before launch.\n\n## Trigger leads after the Homebuyers Privacy Protection Act\n\nThe [Homebuyers Privacy Protection Act](https://www.govinfo.gov/content/pkg/PLAW-119publ36/html/PLAW-119publ36.htm) (Public Law 119-36, approved September 5, 2025) amends section 604(c) of the Fair Credit Reporting Act (15 USC 1681b(c)) to limit who can receive a mortgage trigger list.\n\nIn short, a bureau may now furnish a report based on a mortgage credit request only for a firm offer of credit or insurance, and only to a company that has the borrower\'s authorization, originated or services the borrower\'s current mortgage, or is a bank or credit union holding a current account for the borrower. The change took effect "180 days after the date of enactment" (Sec. 3), so it is in force now. A lender with no existing relationship now needs the borrower\'s authorization, which moves the work back to the sources in the table. [What the trigger-lead law changed for lenders](/blog/mortgage-trigger-leads) covers each route, the open questions for counsel and how to rebuild a pipeline without bought lists.\n',
   },
 
   // ---------------------------------------------------------------------------

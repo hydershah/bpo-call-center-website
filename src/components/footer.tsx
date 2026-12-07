@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { industries, services } from "@/data";
+import { industries, posts, services } from "@/data";
 import { site } from "@/lib/site";
 import { Logo } from "./logo";
 import { ButtonLink, Container } from "./ui";
@@ -72,6 +72,7 @@ export function Footer() {
                 { name: "Pricing", href: "/pricing" },
                 { name: "Compliance & Security", href: "/compliance" },
                 { name: "About Us", href: "/about" },
+                ...(posts.length ? [{ name: "Guides", href: "/blog" }] : []),
                 { name: "Contact", href: "/contact" },
               ]}
             />

@@ -10,5 +10,11 @@ export const LAUNCH = {
   industries: ["home-services", "roofing", "hvac", "mortgage"],
   technologies: [] as string[],
   locations: [] as string[],
-  posts: [] as string[],
+  posts: [
+    "how-to-generate-mortgage-leads",
+    "how-to-get-hvac-leads",
+    "how-to-get-roofing-leads",
+    "lead-qualification-process",
+    "mortgage-trigger-leads",
+  ],
 };

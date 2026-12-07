@@ -3,7 +3,7 @@
 SEO-first marketing site for an outsourced call center / BPO offering outbound and inbound calling, lead generation, lead qualification, appointment setting, live transfers, pay-per-call, answering services, customer service, retention, upsell, data annotation and AI contact-center technology.
 
 - **~70 static pages**: 16 services · 5 AI/technology · 29 industries · 3 delivery locations · pricing · how it works · compliance · about · contact · 6 pillar blog guides · legal
-- **SEO**: per-page titles/descriptions/canonicals, keyword-mapped H1s, FAQ blocks, JSON-LD (Organization, WebSite, Service, BreadcrumbList, FAQPage, BlogPosting, ItemList), XML sitemap, robots.txt, `llms.txt`, per-page Open Graph images
+- **SEO**: per-page titles/descriptions/canonicals, keyword-mapped H1s, FAQ blocks, JSON-LD (Organization, WebSite, Service, BreadcrumbList, BlogPosting, ItemList), XML sitemap, robots.txt, per-page Open Graph images
 - **Stack**: Next.js 16 (App Router, Cache Components, fully pre-rendered), React 19, Tailwind CSS v4, TypeScript, lucide-react, marked
 
 See [`docs/SEO-COMPETITOR-RESEARCH.md`](docs/SEO-COMPETITOR-RESEARCH.md) for the competitor and keyword research behind the site structure.
