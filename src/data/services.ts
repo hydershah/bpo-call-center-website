@@ -10,7 +10,7 @@ export const services: Offering[] = [
       "Trained outbound agents who run compliant calling campaigns for sales, lead follow-up, renewals and surveys, with transparent reporting on every dial.",
     metaTitle: "Outbound Call Center Services, Fully Managed",
     metaDescription:
-      "Outbound call center services with trained agents, DNC scrubbing and TCPA-aware scripts. Onshore, nearshore or offshore teams with a custom campaign plan.",
+      "Outbound call center services with trained agents, DNC scrubbing and compliance-reviewed scripts. Onshore, nearshore or offshore teams with a custom plan.",
     primaryKeyword: "outbound call center services",
     secondaryKeywords: [
       "outbound calling services",
@@ -100,7 +100,7 @@ export const services: Offering[] = [
       },
       {
         q: "How much does an outbound call center cost?",
-        a: "Pricing depends on location, campaign complexity and pricing model. Typical market rates run roughly $25 to $45 per agent hour for onshore U.S. agents, $8 to $18 nearshore and $6 to $14 offshore in the Philippines. Many programs also use per-appointment or per-sale pricing, or a hybrid with a lower hourly rate plus a performance bonus.",
+        a: "Pricing depends on location, campaign complexity and pricing model. Our rates run roughly $25 to $45 per agent hour for onshore U.S. agents, $8 to $18 nearshore and $6 to $14 offshore in the Philippines. Many programs also use per-appointment or per-sale pricing, or a hybrid with a lower hourly rate plus a performance bonus.",
       },
       {
         q: "Is outbound calling legal under the TCPA?",
@@ -816,7 +816,7 @@ export const services: Offering[] = [
       },
       {
         q: "How much do outsourced telemarketing services cost?",
-        a: "Telemarketing is usually priced per agent hour, per sale or a hybrid. Typical market rates run roughly $25 to $45 per agent hour onshore, $8 to $18 nearshore and $6 to $14 offshore. Commission-only arrangements exist but are less common for complex offers. The right model depends on your margins, sales cycle and how predictable conversion rates are.",
+        a: "Telemarketing is usually priced per agent hour, per sale or a hybrid. Our rates run roughly $25 to $45 per agent hour onshore, $8 to $18 nearshore and $6 to $14 offshore. Commission-only arrangements exist but are less common for complex offers. The right model depends on your margins, sales cycle and how predictable conversion rates are.",
       },
       {
         q: "Is telemarketing still effective?",
@@ -1285,7 +1285,7 @@ export const services: Offering[] = [
       },
       {
         q: "How much do inbound call center services cost?",
-        a: "Inbound pricing is most often per agent hour for dedicated teams or per minute for shared agents handling lower volumes. Typical market rates run roughly $25 to $45 per agent hour onshore, $8 to $18 nearshore and $6 to $14 offshore. Cost also depends on call complexity, required languages, hours of coverage and the systems agents must use.",
+        a: "Inbound pricing is most often per agent hour for dedicated teams or per minute for shared agents handling lower volumes. Our rates run roughly $25 to $45 per agent hour onshore, $8 to $18 nearshore and $6 to $14 offshore. Cost also depends on call complexity, required languages, hours of coverage and the systems agents must use.",
       },
       {
         q: "What is a good service level for an inbound call center?",
@@ -1405,7 +1405,7 @@ export const services: Offering[] = [
       },
       {
         q: "How much does customer service outsourcing cost?",
-        a: "Most providers charge per agent hour for dedicated teams, while some price per contact or per minute for smaller or variable volumes. Typical market rates run roughly $25 to $45 per agent hour onshore, $8 to $18 nearshore and $6 to $14 offshore in the Philippines. Complexity, channel mix, language requirements and coverage hours all affect the final price.",
+        a: "Most providers charge per agent hour for dedicated teams, while some price per contact or per minute for smaller or variable volumes. Our rates run roughly $25 to $45 per agent hour onshore, $8 to $18 nearshore and $6 to $14 offshore in the Philippines. Complexity, channel mix, language requirements and coverage hours all affect the final price.",
       },
       {
         q: "What customer service tasks can be outsourced?",

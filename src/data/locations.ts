@@ -49,7 +49,7 @@ export const locations: Location[] = [
       "Brands whose customers or contracts expect a domestic experience",
       "Closing and escalation teams in a blended onshore and offshore model",
     ],
-    typicalRate: "$25-$45 per agent hour (typical U.S. market range)",
+    typicalRate: "$25–$45 per agent hour",
     timeZones:
       "All U.S. time zones (Eastern, Central, Mountain and Pacific), with extended-hours and 24/7 scheduling available",
     languages: ["English", "Spanish (bilingual agents)"],
@@ -120,7 +120,7 @@ export const locations: Location[] = [
       "Overflow and extended-hours coverage alongside an onshore team",
       "Companies that want frequent, real-time collaboration with their agents",
     ],
-    typicalRate: "$8-$18 per agent hour (typical nearshore market range)",
+    typicalRate: "$8–$18 per agent hour",
     timeZones:
       "UTC-6 to UTC-4 depending on country, within about two hours of U.S. Eastern time and overlapping most U.S. business hours",
     languages: ["English", "Spanish", "Bilingual English/Spanish"],
@@ -191,7 +191,7 @@ export const locations: Location[] = [
       "Scripted qualification ahead of transfers to licensed U.S. agents",
       "Cost-sensitive programs that need to scale quickly",
     ],
-    typicalRate: "$6-$14 per agent hour (typical Philippines offshore market range)",
+    typicalRate: "$6–$14 per agent hour",
     timeZones:
       "Philippine Time (UTC+8, 12 to 16 hours ahead of U.S. time zones); agents commonly work night shifts to cover U.S. business hours",
     languages: ["English", "Filipino (Tagalog)"],

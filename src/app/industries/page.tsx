@@ -7,7 +7,7 @@ import { buildMetadata, itemListSchema } from "@/lib/seo";
 export const metadata: Metadata = buildMetadata({
   title: "Industries: Lead Gen & Call Center Programs",
   description:
-    "Phone lead generation and call center programs for roofing, HVAC and home services, and mortgage.",
+    "Call center and lead generation programs for insurance, Medicare, mortgage, lending, solar, roofing, HVAC, home services, healthcare, legal, education and B2B.",
   path: "/industries",
 });
 

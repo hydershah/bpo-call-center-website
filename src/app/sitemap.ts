@@ -12,7 +12,10 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   return [
     entry("/"),
+    entry("/services"),
     entry("/industries"),
+    entry("/technology"),
+    entry("/locations"),
     entry("/pricing"),
     entry("/how-it-works"),
     entry("/compliance"),
@@ -22,7 +25,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...industries.map((i) => entry(`/industries/${i.slug}`)),
     ...technologies.map((t) => entry(`/technology/${t.slug}`)),
     ...locations.map((l) => entry(`/locations/${l.slug}`)),
-    ...(posts.length ? [entry("/blog")] : []),
+    entry("/blog"),
     ...posts.map((p) => entry(`/blog/${p.slug}`, p.date)),
     entry("/privacy-policy"),
     entry("/terms"),

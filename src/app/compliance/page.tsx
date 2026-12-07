@@ -7,7 +7,7 @@ import type { FAQ } from "@/lib/types";
 export const metadata: Metadata = buildMetadata({
   title: "Call Center Compliance & Data Security",
   description:
-    "How we build calling programs around TCPA and Telemarketing Sales Rule requirements: DNC scrubbing, consent capture, HIPAA workflows with business associate agreements, and data security.",
+    "How we build calling programs around TCPA and Telemarketing Sales Rule rules: DNC scrubbing, consent capture, HIPAA workflows with BAAs and data security.",
   path: "/compliance",
 });
 

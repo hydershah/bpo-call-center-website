@@ -30,6 +30,7 @@ export default async function ServicePage({ params }: PageProps<"/services/[slug
       offering={s}
       basePath="/services"
       crumbs={[
+        { name: "Services", path: "/services" },
         { name: s.name, path: `/services/${s.slug}` },
       ]}
     />

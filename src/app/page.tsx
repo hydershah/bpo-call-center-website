@@ -103,21 +103,37 @@ const homeProcess = [
   },
 ];
 
-// Services on the homepage: only Lead Generation has a live page (src/data/launch.ts); the rest are named,
-// never linked, until their pages launch.
-const outboundServices = ["Lead generation", "Appointment setting", "Live transfers", "Pay-per-call", "Cold calling & SDR"];
-const inboundServices = ["Inbound call center", "24/7 answering", "After-hours & overflow", "Customer service", "Customer retention"];
-const otherServices = [
-  "Appointment setting",
-  "Live transfers",
-  "Lead qualification",
-  "Pay-per-call",
-  "Telesales & telemarketing",
-  "Cold calling & outsourced SDR",
-  "Inbound call center",
-  "24/7 answering service",
-  "After-hours & overflow",
+// Services on the homepage, each linked to its page.
+type ServiceLink = { name: string; href: string };
+const svc = (slug: string, name: string): ServiceLink => ({ name, href: `/services/${slug}` });
+const outboundServices = [
+  svc("lead-generation", "Lead generation"),
+  svc("appointment-setting", "Appointment setting"),
+  svc("live-transfers", "Live transfers"),
+  svc("pay-per-call", "Pay-per-call"),
+  svc("cold-calling", "Cold calling & SDR"),
 ];
+const inboundServices = [
+  svc("inbound-call-center", "Inbound call center"),
+  svc("answering-services", "Answering service"),
+  svc("after-hours-overflow", "After-hours & overflow"),
+  svc("customer-service", "Customer service"),
+  svc("customer-retention", "Customer retention"),
+];
+const otherServices = [
+  svc("appointment-setting", "Appointment setting"),
+  svc("live-transfers", "Live transfers"),
+  svc("lead-qualification", "Lead qualification"),
+  svc("pay-per-call", "Pay-per-call"),
+  svc("telesales", "Telesales & telemarketing"),
+  svc("cold-calling", "Cold calling & outsourced SDR"),
+  svc("inbound-call-center", "Inbound call center"),
+  svc("answering-services", "Answering service"),
+  svc("after-hours-overflow", "After-hours & overflow"),
+];
+
+// Industry tabs: a featured set; the full list lives on /industries.
+const featuredIndustrySlugs = ["roofing", "hvac", "home-services", "mortgage", "solar", "medicare", "final-expense", "healthcare"];
 
 const funnel = [
   { title: "Your list, scrubbed", text: "DNC and consent checks before anyone dials." },
@@ -156,7 +172,7 @@ function Division({
   label: string;
   title: string;
   cta: { label: string; href: string };
-  chips: string[];
+  chips: ServiceLink[];
   image: string;
   alt: string;
 }) {
@@ -192,11 +208,20 @@ function Division({
           </Link>
           <ul className="mt-auto flex flex-wrap gap-2 pt-12 md:pt-16" aria-label={`${label} services`}>
             {chips.map((c) => (
-              <li key={c} className="rounded-full border border-ink-line px-3.5 py-1.5 text-sm text-slate-300">
-                {c}
+              <li key={c.href}>
+                <Link
+                  href={c.href}
+                  className="inline-flex min-h-11 items-center rounded-full border border-ink-line px-3.5 text-sm text-slate-300 hover:border-slate-500 hover:text-white"
+                >
+                  {c.name}
+                </Link>
               </li>
             ))}
-            <li className="px-1 py-1.5 text-sm text-slate-400">…and more</li>
+            <li>
+              <Link href="/services" className="inline-flex min-h-11 items-center px-1 text-sm text-slate-400 hover:text-white">
+                …and more
+              </Link>
+            </li>
           </ul>
         </div>
       </div>
@@ -223,7 +248,10 @@ function Mark({ children }: { children: ReactNode }) {
 
 export default function HomePage() {
   const leadGen = getService("lead-generation");
-  const industryTabs = industries.map((i) => ({
+  const industryTabs = featuredIndustrySlugs
+    .map((slug) => industries.find((i) => i.slug === slug))
+    .filter((i): i is NonNullable<typeof i> => Boolean(i))
+    .map((i) => ({
     slug: i.slug,
     name: i.name,
     shortDescription: i.shortDescription,
@@ -258,7 +286,7 @@ export default function HomePage() {
       <section className="bg-ink">
         <Container>
           <ul className="flex flex-col items-center gap-2 border-y border-ink-line py-5 text-sm text-slate-400 md:flex-row md:justify-center md:gap-0 md:divide-x md:divide-ink-line">
-            {["TCPA-aware calling workflows", "Onshore, nearshore & offshore teams", "Pilot programs available"].map((t) => (
+            {site.trustPoints.map((t) => (
               <li key={t} className="md:px-8">
                 {t}
               </li>
@@ -282,7 +310,7 @@ export default function HomePage() {
           ghost={["Inbound", "answering"]}
           label="Inbound"
           title="Inbound calls answered on your script."
-          cta={{ label: "Ask about inbound", href: "/contact" }}
+          cta={{ label: "Explore inbound services", href: "/services/inbound-call-center" }}
           chips={inboundServices}
           image="/images/home/inbound.jpg"
           alt="An agent on a headset answers an inbound call at her desk during an evening shift"
@@ -320,22 +348,22 @@ export default function HomePage() {
           <div>
             <ul className="grid h-full auto-rows-fr gap-3 sm:grid-cols-2">
               {otherServices.map((s) => (
-                <li key={s}>
+                <li key={s.href}>
                   <Link
-                    href="/contact"
+                    href={s.href}
                     className="flex h-full min-h-14 items-center justify-between rounded-lg border border-slate-200 bg-white px-5 text-base font-medium text-ink hover:border-slate-400"
                   >
-                    {s}
+                    {s.name}
                     <ArrowRight className="h-4 w-4 text-brand-600" aria-hidden="true" />
                   </Link>
                 </li>
               ))}
               <li>
                 <Link
-                  href="/contact"
+                  href="/services"
                   className="flex h-full min-h-14 items-center justify-between rounded-lg bg-ink px-5 text-base font-semibold text-white hover:bg-ink-soft"
                 >
-                  Ask for any of these in your quote
+                  View all {services.length} services
                   <ArrowRight className="h-4 w-4 text-brand-500" aria-hidden="true" />
                 </Link>
               </li>
@@ -456,6 +484,9 @@ export default function HomePage() {
         <div className="mt-10">
           <IndustryTabs items={industryTabs} />
         </div>
+        <Link href="/industries" className="mt-8 inline-flex min-h-11 items-center font-semibold text-brand-600 hover:text-brand-700">
+          See all {industries.length} industries →
+        </Link>
       </Section>
 
       {/* 9. Smith.ai human + AI */}

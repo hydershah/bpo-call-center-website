@@ -18,7 +18,7 @@ export default function AboutPage() {
         eyebrow="About us"
         title="Conversations are still the fastest path to revenue"
         subtitle={`${site.name} is an outsourced call center and lead generation partner. We build phone programs that help growing companies reach and qualify customers through people and process.`}
-        secondaryCta={{ label: "Lead generation services", href: "/services/lead-generation" }}
+        secondaryCta={{ label: "Explore services", href: "/services" }}
       />
       <Section>
         <div className="grid gap-12 lg:grid-cols-2">
@@ -34,7 +34,8 @@ export default function AboutPage() {
               outcomes you care about.
             </p>
             <p>
-              We focus on phone lead generation for roofing, HVAC and home services, and mortgage, delivered onshore,
+              We run outbound and inbound phone programs, from lead generation and appointment setting to customer service
+              and answering, for insurance, lending, home services, healthcare, B2B and more. Teams can be onshore,
               nearshore or offshore so you can match quality, language, coverage and cost to every program.
             </p>
           </div>

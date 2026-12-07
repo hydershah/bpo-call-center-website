@@ -12,8 +12,8 @@ export default function NotFound() {
         <ButtonLink href="/" arrow>
           Go home
         </ButtonLink>
-        <ButtonLink href="/services/lead-generation" variant="secondary">
-          Lead generation
+        <ButtonLink href="/services" variant="secondary">
+          Services
         </ButtonLink>
         <ButtonLink href="/contact" variant="secondary">
           Contact us

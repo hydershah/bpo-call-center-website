@@ -5,15 +5,13 @@ import { industriesA } from "./industries-a";
 import { industriesB } from "./industries-b";
 import { locations as allLocations } from "./locations";
 import { posts as allPosts } from "./posts";
-import { LAUNCH } from "./launch";
 
-const only = <T extends { slug: string }>(items: T[], keep: string[]) => items.filter((i) => keep.includes(i.slug));
-
-export const services = only(allServices, LAUNCH.services);
-export const industries: Industry[] = only([...industriesA, ...industriesB], LAUNCH.industries);
-export const technologies = only(allTechnologies, LAUNCH.technologies);
-export const locations = only(allLocations, LAUNCH.locations);
-export const posts = only(allPosts, LAUNCH.posts);
+// Every record is published: 16 services, 5 technology pages, 29 industries, 3 locations and all posts.
+export const services = allServices;
+export const industries: Industry[] = [...industriesA, ...industriesB];
+export const technologies = allTechnologies;
+export const locations = allLocations;
+export const posts = allPosts;
 
 export const serviceCategories: Record<Offering["category"], { label: string; blurb: string }> = {
   sales: {
@@ -30,7 +28,7 @@ export const serviceCategories: Record<Offering["category"], { label: string; bl
   },
   ai: {
     label: "AI & Technology",
-    blurb: "Human agents amplified by AI for speed, clarity and 100% QA coverage.",
+    blurb: "Human agents supported by AI for speed, clarity and broader QA coverage.",
   },
 };
 

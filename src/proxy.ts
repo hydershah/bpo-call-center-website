@@ -1,12 +1,14 @@
 import { NextResponse, type NextRequest } from "next/server";
-import { LAUNCH } from "@/data/launch";
+import { industries, locations, posts, services, technologies } from "@/data";
 
-// Unknown and held slugs must get a real 404. With Cache Components a page's notFound() runs after the static
+// Unknown slugs must get a real 404. With Cache Components a page's notFound() runs after the static
 // shell has streamed with a 200 on the first request, so the check happens here, before rendering.
 const allowed = new Set([
-  ...LAUNCH.industries.map((s) => `/industries/${s}`),
-  ...LAUNCH.services.map((s) => `/services/${s}`),
-  ...LAUNCH.posts.map((s) => `/blog/${s}`),
+  ...services.map((s) => `/services/${s.slug}`),
+  ...technologies.map((t) => `/technology/${t.slug}`),
+  ...industries.map((i) => `/industries/${i.slug}`),
+  ...locations.map((l) => `/locations/${l.slug}`),
+  ...posts.map((p) => `/blog/${p.slug}`),
 ]);
 
 export function proxy(request: NextRequest) {
@@ -15,4 +17,6 @@ export function proxy(request: NextRequest) {
   return NextResponse.rewrite(new URL("/_held", request.url), { status: 404 });
 }
 
-export const config = { matcher: ["/industries/:slug", "/services/:slug", "/blog/:slug"] };
+export const config = {
+  matcher: ["/services/:slug", "/technology/:slug", "/industries/:slug", "/locations/:slug", "/blog/:slug"],
+};

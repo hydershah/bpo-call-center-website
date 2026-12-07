@@ -7,9 +7,9 @@ import { readingMinutes } from "@/lib/markdown";
 import { buildMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = buildMetadata({
-  title: "Lead Generation Guides: Roofing, HVAC, Mortgage",
+  title: "Call Center & Lead Generation Guides",
   description:
-    "Guides for roofing, HVAC and mortgage teams: where leads come from, how to qualify and call them, and the calling rules that apply, with every source linked.",
+    "Guides on call center outsourcing costs, pay-per-call, appointment setting and lead qualification, plus lead playbooks for roofing, HVAC and mortgage teams.",
   path: "/blog",
 });
 
@@ -26,8 +26,8 @@ export default function BlogIndex() {
       <PageHero
         crumbs={[{ name: "Blog", path: "/blog" }]}
         eyebrow="Resources"
-        title="Lead generation guides for roofing, HVAC and mortgage teams"
-        subtitle="Where leads come from, how to qualify and call them, and the rules that apply. Every figure links to its source."
+        title="Call center and lead generation guides"
+        subtitle="Straight answers on pricing, outsourcing models and lead qualification, plus playbooks for roofing, HVAC and mortgage teams."
         secondaryCta={null}
       />
       <Section>

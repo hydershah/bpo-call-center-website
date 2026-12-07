@@ -1,4 +1,4 @@
-import { industries, industryGroups, posts, serviceCategories, services, technologies } from "@/data";
+import { industries, industryGroups, serviceCategories, services, technologies } from "@/data";
 import type { IconName } from "./icons";
 
 export type NavLink = { name: string; href: string; icon?: IconName; description?: string };
@@ -18,7 +18,7 @@ export function serviceColumns(): NavColumn[] {
       links: technologies.map((t) => ({ name: t.name, href: `/technology/${t.slug}`, icon: t.icon })),
     },
   ];
-  // Held families (launch set in src/data/index.ts) leave empty columns; never render or link them.
+  // Skip any empty column.
   return columns.filter((c) => c.links.length > 0);
 }
 
@@ -37,6 +37,7 @@ export const companyLinks: NavLink[] = [
   { name: "How it works", href: "/how-it-works", description: "From discovery call to pilot to full program" },
   { name: "Pricing", href: "/pricing", description: "Hourly, per-lead, pay-per-call and hybrid models" },
   { name: "Compliance & security", href: "/compliance", description: "TCPA and Do Not Call rules, HIPAA with BAAs, PCI DSS card payments" },
+  { name: "Locations", href: "/locations", description: "Onshore, nearshore and offshore delivery models" },
   { name: "About us", href: "/about", description: "How we work and what we believe" },
-  ...(posts.length ? [{ name: "Guides", href: "/blog", description: "Lead generation guides for roofing, HVAC and mortgage teams" }] : []),
+  { name: "Blog & guides", href: "/blog", description: "Pricing, lead generation and call center outsourcing guides" },
 ];

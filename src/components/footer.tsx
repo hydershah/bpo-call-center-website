@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { industries, posts, services } from "@/data";
+import { industries, locations, services, technologies } from "@/data";
 import { site } from "@/lib/site";
 import { Logo } from "./logo";
 import { ButtonLink, Container } from "./ui";
@@ -26,9 +26,27 @@ function FooterColumn({ title, links }: { title: string; links: { name: string; 
   );
 }
 
+const featuredIndustrySlugs = [
+  "medicare",
+  "final-expense",
+  "auto-insurance",
+  "mortgage",
+  "debt-settlement",
+  "solar",
+  "roofing",
+  "hvac",
+  "home-services",
+  "healthcare",
+  "legal",
+  "b2b-technology",
+];
 
 // Belkins footer columns over Helpware's giant fading wordmark.
 export function Footer() {
+  const featuredIndustries = featuredIndustrySlugs
+    .map((slug) => industries.find((i) => i.slug === slug))
+    .filter((i): i is NonNullable<typeof i> => Boolean(i));
+
   return (
     <footer className="overflow-hidden bg-ink text-slate-400">
       <Container className="pt-16 pb-8 md:pt-24">
@@ -54,7 +72,7 @@ export function Footer() {
               </div>
             )}
           </div>
-          <div className="grid grid-cols-2 gap-10 md:grid-cols-3">
+          <div className="grid grid-cols-2 gap-10 md:grid-cols-4">
             <FooterColumn
               title="Services"
               links={services.map((s) => ({ name: s.name, href: `/services/${s.slug}` }))}
@@ -62,8 +80,15 @@ export function Footer() {
             <FooterColumn
               title="Industries"
               links={[
-                ...industries.map((i) => ({ name: i.name, href: `/industries/${i.slug}` })),
+                ...featuredIndustries.map((i) => ({ name: i.name, href: `/industries/${i.slug}` })),
                 { name: "All industries →", href: "/industries" },
+              ]}
+            />
+            <FooterColumn
+              title="AI & Technology"
+              links={[
+                ...technologies.map((t) => ({ name: t.name, href: `/technology/${t.slug}` })),
+                ...locations.map((l) => ({ name: `${l.model} delivery`, href: `/locations/${l.slug}` })),
               ]}
             />
             <FooterColumn
@@ -72,8 +97,9 @@ export function Footer() {
                 { name: "How it works", href: "/how-it-works" },
                 { name: "Pricing", href: "/pricing" },
                 { name: "Compliance & security", href: "/compliance" },
+                { name: "Locations", href: "/locations" },
+                { name: "Blog & guides", href: "/blog" },
                 { name: "About us", href: "/about" },
-                ...(posts.length ? [{ name: "Guides", href: "/blog" }] : []),
                 { name: "Contact", href: "/contact" },
               ]}
             />
