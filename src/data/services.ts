@@ -11,7 +11,7 @@ export const services: Offering[] = [
       "Trained outbound agents who run compliant calling campaigns for sales, lead follow-up, renewals and surveys, with transparent reporting on every dial.",
     metaTitle: "Outbound Call Center Services, Fully Managed",
     metaDescription:
-      "Outbound call center services with trained agents, DNC scrubbing and compliance-reviewed scripts. Onshore, nearshore or offshore teams with a custom plan.",
+      "Outbound call center services billed per agent hour: $25–$45 onshore, $8–$18 nearshore, $6–$14 offshore. DNC-scrubbed lists, written scripts, daily reports.",
     primaryKeyword: "outbound call center services",
     secondaryKeywords: [
       "outbound calling services",
@@ -21,9 +21,9 @@ export const services: Offering[] = [
     ],
     h1: "Outbound Call Center Services Built Around Your Pipeline",
     heroSubtitle:
-      "Dedicated or shared outbound agents who call your leads, customers and prospect lists with compliant scripts, clean data and daily reporting.",
+      "Dedicated or shared Callbrisk agents call your leads, customers and prospect lists with compliant scripts and daily reporting, billed per agent hour at published rates.",
     intro: [
-      "Outbound call center services are outsourced teams that place calls on your behalf to prospects, leads or existing customers. Agents work from your scripts and CRM to sell, qualify, book appointments, renew policies or gather feedback, while the provider manages hiring, training, dialer technology, quality assurance and compliance. Not sure outbound is the right fit? Our guide to [inbound vs outbound call centers](/blog/inbound-vs-outbound-call-center) sets out the differences.",
+      "Outbound call center services are outsourced teams that place calls on your behalf to prospects, leads or existing customers. Callbrisk bills them per agent hour: $25–$45 onshore, $8–$18 nearshore and $6–$14 offshore, with your exact rate in a written proposal. Agents work from your scripts and CRM to sell, qualify, book appointments, renew policies or gather feedback, while we manage hiring, training, dialer technology, quality assurance and compliance. Not sure outbound is the right fit? Our guide to [inbound vs outbound call centers](/blog/inbound-vs-outbound-call-center) sets out the differences.",
       "We run every outsourced outbound call center program around a specific outcome, such as sales closed, appointments kept or accounts reactivated, rather than raw dial volume. Lists are scrubbed against the National DNC Registry and your internal do-not-call list before any number is loaded, and dialer pacing is set to keep abandoned calls within Telemarketing Sales Rule limits.",
       "You choose the delivery model that fits your margins and buyer: onshore U.S. agents for regulated or high-ticket offers, nearshore bilingual teams in Latin America, or offshore teams in the Philippines for high-volume outbound telemarketing and outbound calling services. Pricing can be per agent hour, per result, or a hybrid of both.",
     ],
@@ -93,6 +93,53 @@ export const services: Offering[] = [
       "b2b-technology",
       "nonprofit",
     ],
+    guideTitle: "Outbound call center pricing: rate card, a monthly bill and billable time",
+    guide: `## Callbrisk's outbound rate card
+
+Outbound programs use the same per-agent-hour ranges as the rest of our work. They are ranges, not a quote: your proposal fixes one rate for your program.
+
+| Delivery model | Rate per agent hour | One agent, 20 hours a week (80 hours) | Two agents, 40 hours a week each (320 hours) |
+|---|---|---|---|
+| [Onshore](/locations/united-states) | $25–$45 | $2,000–$3,600 | $8,000–$14,400 |
+| [Nearshore](/locations/latin-america) | $8–$18 | $640–$1,440 | $2,560–$5,760 |
+| [Offshore](/locations/philippines) | $6–$14 | $480–$1,120 | $1,920–$4,480 |
+
+The hour totals assume four working weeks. A calendar month averages 4.33 weeks (52 ÷ 12), so a full month at 40 hours a week is about 173 hours per agent, roughly 8% more than the four-week figure. The totals leave out any setup fee or minimum, because both are set in your proposal; add them if your proposal includes them.
+
+Where your rate lands inside a range depends on the drivers listed on our [pricing page](/pricing): delivery location and language, dedicated or shared agents and coverage hours, script complexity and licensing, the quality of the lead data you provide, integrations, and volume and program length.
+
+## Turning an hourly bill into cost per result
+
+An hourly bill only means something next to what the hours produced. After the pilot, divide the month's bill by the results it delivered:
+
+- **Cost per appointment** = monthly bill ÷ appointments kept.
+- **Cost per sale** = monthly bill ÷ closed sales attributed to the calls.
+- **Cost per contact** = monthly bill ÷ right-party conversations.
+
+Do the same with any per-appointment or per-lead quote you hold, then compare like for like. If a per-result price comes out lower than your hourly cost per result, a [per-appointment or hybrid model](/pricing) may suit the program better; if it comes out higher, hourly billing keeps more of the upside with you.
+
+## What counts as a billable hour
+
+Our pricing page describes the hourly model as paying for productive agent time on your program. The exact definition goes in your proposal, and we settle it with you on the scoping call so the invoice holds no surprises. These are the points that call covers:
+
+1. **When the clock starts and stops.** Dialer login, first dial, or scheduled shift start and end.
+2. **Training before go-live.** Whether time spent learning your offer and script before the first live call is billed, and at what rate.
+3. **Coaching and QA.** Whether call reviews, coaching sessions and team meetings count as program time.
+4. **Time agents cannot control.** How dialer or CRM outages, an exhausted list or a campaign paused for your approval are treated.
+5. **Breaks and rounding.** How breaks are handled and how timesheet minutes are rounded.
+6. **The report you check against.** Which hours report you receive each week, so you can match it to the invoice line by line.
+
+## What you supply before the first dial
+
+- The offer, pricing rules and the outcome you will measure (sale, kept appointment, renewal or reactivation).
+- Your lead data or list source, with the consent language and source for each record where the program calls consumers.
+- CRM access for logging dispositions, or an agreed file format if agents work outside your CRM.
+- A named contact who approves scripts and answers product questions during the pilot.
+
+## Sources
+
+- Callbrisk rates, pricing models, cost drivers and setup-fee policy: [callbrisk.com/pricing](/pricing), read 8 Dec 2026.
+`,
     relatedServices: ["telesales", "cold-calling", "appointment-setting"],
     faqs: [
       {
@@ -926,6 +973,43 @@ export const services: Offering[] = [
       "healthcare",
       "education",
     ],
+    guideTitle: "Outsourced SDR or an in-house hire: cost and fit",
+    guide: `## How an outsourced SDR program works at Callbrisk
+
+An outsourced SDR program puts Callbrisk callers on your target accounts to open conversations and book meetings for your account executives. It is the same cold calling work described on this page, sold under the name buyers often use for it. You can pay per agent hour, per appointment, or a hybrid of a lower hourly base plus a per-meeting bonus, the models on our [pricing page](/pricing). For meetings booked against a fixed qualification standard, see [B2B appointment setting](/services/b2b-appointment-setting).
+
+You supply the ideal customer profile, the qualification criteria a meeting must meet, access to your account executives' calendars and a CRM login for each caller. We supply the callers, the research and sequences, call recording and coaching, and the weekly pipeline review.
+
+## Hiring an SDR versus outsourcing: one month compared
+
+The Bureau of Labor Statistics has no SDR job title. The closest national series is "sales representatives of services" (SOC 41-3091), whose May 2025 hourly wages were $22.92 at the 25th percentile and $33.65 at the median. Wages are 68.5% of what employers spend per hour worked on full-time private-industry staff; benefits make up the rest (BLS, June 2026). Dividing each wage by 0.685 gives the employer's hourly compensation cost.
+
+| | Hourly cost | 160 hours |
+|---|---|---|
+| In-house SDR, wage at the 25th percentile | $22.92 wage; $33.46 with benefits | $5,354 |
+| In-house SDR, median wage | $33.65 wage; $49.12 with benefits | $7,859 |
+| Callbrisk caller, onshore | $25–$45 | $4,000–$7,200 |
+| Callbrisk caller, nearshore | $8–$18 | $1,280–$2,880 |
+| Callbrisk caller, offshore | $6–$14 | $960–$2,240 |
+
+The two sides do not cover the same things:
+
+- **The in-house figures leave out** recruiting, the weeks before a new hire books meetings, manager time, and the dialer, contact data and desk a caller needs. None of those appear in BLS compensation data, so the true in-house cost is higher than the table shows.
+- **The Callbrisk figures leave out** any setup fee or minimum (itemized in your proposal), your account executives' time, and a CRM licence if your CRM charges per user.
+- **Neither side is a cost per meeting.** Divide each month's cost by the meetings held to compare the two on what you actually buy.
+
+Wages also vary by market and seniority: the 25th-to-median band is a starting point for an entry-level hire, not a quote for your city.
+
+## When hiring in-house is the better call
+
+Outsourcing is not always the right answer. Hire your own SDRs when the product takes months of technical training before a caller can hold a credible conversation, when you plan to promote SDRs into closing roles, or when calling volume is steady enough to keep a full-time seat busy all year. Outsource when you are testing a new segment or territory, covering the gap while you recruit, or want calling capacity without building a dialer, data and coaching setup first.
+
+## Sources
+
+- U.S. Bureau of Labor Statistics, [OEWS May 2025, national estimates for SOC 41-3091](https://data.bls.gov/oesprofile/?areas=INDUSTRY%2CSTATE%2CMSA&major_group=410000&measure=01&occupation=413091) (hourly wage percentiles), read 8 Dec 2026.
+- BLS employer-cost release (ECEC) with June 2026 data, published 9 Sep 2026: [news release summary](https://www.bls.gov/news.release/ecec.nr0.htm), full-time private-industry wage share 68.5%; read 8 Dec 2026.
+- Callbrisk rates and pricing models: [callbrisk.com/pricing](/pricing), read 8 Dec 2026.
+`,
     relatedServices: [
       "appointment-setting",
       "lead-qualification",
@@ -942,7 +1026,7 @@ export const services: Offering[] = [
       },
       {
         q: "How much do cold calling services cost?",
-        a: "Pricing usually follows one of three models: a monthly fee per dedicated SDR, a per-meeting fee for qualified meetings held, or a hybrid with a lower base plus a meeting bonus. Costs depend on deal size, target seniority and delivery location. Onshore SDRs cost more than nearshore or offshore teams but are often preferred for senior or highly technical buyers.",
+        a: "Callbrisk prices cold calling per agent hour at $25–$45 onshore, $8–$18 nearshore and $6–$14 offshore, per appointment, or as a hybrid of a lower hourly base plus a per-meeting bonus. One dedicated caller for 160 hours a month comes to $4,000–$7,200 onshore. Per-appointment prices are set in your proposal, and our [pricing page](/pricing) explains each model.",
       },
       {
         q: "Are B2B cold calls subject to the Do Not Call Registry?",
@@ -1533,7 +1617,7 @@ export const services: Offering[] = [
       },
       {
         q: "How much does an answering service cost?",
-        a: "Answering services are usually priced by the minute or by the call, often with a monthly plan that includes a set number of minutes. Dedicated agent teams for higher volumes are typically priced per agent hour. Cost depends on call volume, average call length, coverage hours and complexity, such as medical intake or scheduling inside your software.",
+        a: "Answering services are usually sold by the minute or by the call, often as a monthly bundle. Callbrisk prices programs per agent hour at the ranges on our [pricing page](/pricing); for a small answering line, your proposal states how time is counted and any monthly minimum before you commit. Cost depends on call volume, call length, coverage hours and how much agents do on each call.",
       },
       {
         q: "What is call patching in an answering service?",
@@ -1555,23 +1639,24 @@ export const services: Offering[] = [
     category: "cx",
     icon: "moon",
     shortDescription:
-      "Coverage for nights, weekends, holidays and peak-hour spillover, so calls your team cannot reach are answered by trained agents instead of voicemail.",
-    metaTitle: "After Hours Answering Service and Overflow",
+      "Live agents answer nights, weekends, holidays and peak-hour spillover, page your on-call staff for real emergencies and book the rest.",
+    metaTitle: "After Hours Answering Service and Overflow Calls",
     metaDescription:
-      "After hours answering service and overflow call center coverage for nights, weekends and peaks. Calls route automatically when your team is busy or closed.",
+      "After hours answering service and overflow coverage: live agents triage night calls, page your on-call staff and book jobs. Rates published per agent hour.",
     primaryKeyword: "after hours answering service",
     secondaryKeywords: [
+      "after hours call answering service",
+      "after hours phone answering service",
+      "after hours answering service cost",
       "overflow call center",
-      "overflow call handling",
-      "after hours call center",
-      "holiday call coverage",
-      "call overflow routing",
+      "call center overflow",
+      "24/7 answering service",
     ],
     h1: "After Hours Answering Service and Overflow Call Center Coverage",
     heroSubtitle:
-      "Keep your in-house team for the hours it works best and let us catch everything else: nights, weekends, holidays and the calls that spill over during peaks.",
+      "Live agents pick up when the office is closed or the queue is full, page whoever is on call for real emergencies and book the rest, following a rules sheet you approve.",
     intro: [
-      "An after hours answering service answers your calls when your office is closed, while an overflow call center picks up calls your in-house team cannot answer during busy periods. Together they give you complete phone coverage without staffing your own team for every hour or every spike in volume.",
+      "An after hours answering service is a group of live agents who answer your business line at night, on weekends and on holidays, sort emergencies from routine calls using your rules, and page whoever is on call. Callbrisk runs it for trades, property managers and small offices, priced per agent hour at the ranges on our [pricing page](/pricing).",
       "Call overflow routing works through rules in your phone system. Calls ring your team first, then roll to our agents when the queue passes a set wait time, when a set number of callers are waiting, or when no one is logged in. After-hours coverage uses a time-of-day schedule, with holiday call coverage and separate rules for unexpected closures such as storms or system outages.",
       "Unlike a message-only service, our overflow and after hours call center agents can be trained to do the same work as your team. They can book service calls, take orders, answer policy questions or start a claim, using your systems with limited permissions. That keeps the customer experience consistent at 2 p.m. on your busiest day and at 2 a.m. on a holiday.",
     ],
@@ -1600,11 +1685,12 @@ export const services: Offering[] = [
     included: [
       "Time-of-day, holiday and emergency routing schedules",
       "Overflow triggers based on wait time, queue depth or no agents available",
-      "Message taking, call patching and on-call escalation",
+      "A written rules sheet: which calls page someone now, which wait for morning, which get booked",
+      "Message taking, call patching and on-call escalation with a backup contact",
       "Full transactional handling such as booking, orders or claims intake",
       "Surge playbooks for storms, outages, launches and enrollment periods",
       "Next-morning summary reports for your team",
-      "Shared knowledge base kept in sync with your in-house team",
+      "Test calls for each rule before your number is forwarded",
     ],
     process: [
       {
@@ -1616,8 +1702,8 @@ export const services: Offering[] = [
         text: "We work with your phone system or carrier to configure after-hours schedules and overflow triggers, then test every path.",
       },
       {
-        title: "Train for consistency",
-        text: "Agents learn your call types, scripts and systems, so overflow and after-hours callers get the same experience as daytime callers.",
+        title: "Train and test",
+        text: "Agents learn your call types and rules, then we place test calls for an emergency, a routine booking and an out-of-area caller before any real call is forwarded.",
       },
       {
         title: "Hand off cleanly",
@@ -1632,19 +1718,8 @@ export const services: Offering[] = [
       "Urgent escalation response time",
       "Calls handled by hour and trigger type",
     ],
-    relatedIndustries: [
-      "hvac",
-      "roofing",
-      "home-services",
-      "healthcare",
-      "home-insurance",
-      "legal",
-    ],
-    relatedServices: [
-      "answering-services",
-      "inbound-call-center",
-      "customer-service",
-    ],
+    relatedIndustries: ["hvac", "roofing", "home-services", "home-warranty", "home-insurance", "healthcare"],
+    relatedServices: ["answering-services", "answering-services/property-management", "inbound-call-center"],
     faqs: [
       {
         q: "What is an overflow call center?",
@@ -1659,14 +1734,100 @@ export const services: Offering[] = [
         a: "Common triggers include a caller waiting longer than a set number of seconds, more than a certain number of callers in queue, or no agents logged in. Some businesses also route specific call types, such as new sales inquiries, straight to overflow during peaks. The right triggers balance customer wait time against keeping calls with your own team when possible.",
       },
       {
-        q: "How much does after hours call coverage cost?",
-        a: "After-hours and overflow coverage is often priced per minute or per call for lower volumes, and per agent hour for dedicated or high-volume programs. The price depends on how many calls you expect, how long they last, which hours need coverage, and whether agents only take messages or complete full transactions in your systems.",
+        q: "How much does after-hours call answering cost?",
+        a: "Callbrisk prices programs per agent hour: $25–$45 onshore, $8–$18 nearshore and $6–$14 offshore. For an after-hours or overflow line, your written proposal states how time is counted, any monthly minimum and whether nights or holidays are priced differently, before you commit. Compare that against per-minute and per-call plans using the table on this page.",
       },
       {
         q: "Can overflow agents use our CRM and scheduling software?",
         a: "Yes. Overflow and after-hours agents can work inside your CRM, help desk, field service or scheduling software with role-based access limited to what they need. This lets them book jobs, update records and create tickets instead of just taking messages. We align their training and knowledge base with your in-house team to keep answers consistent.",
       },
+      {
+        q: "Is an AI receptionist enough for after-hours calls?",
+        a: "It can be for simple, repeatable calls such as hours, directions or booking a standard slot. Calls that need judgment, such as a caller describing water coming through a ceiling or a tenant who cannot tell whether a smell is gas, are better handled by a person who can follow your escalation rules and stay calm with a stressed caller. A hybrid line sends the first kind to AI and the second to people.",
+      },
     ],
+    guideTitle: "After-hours calls: triage, cost and setup",
+    guide: `## After-hours calls by trade
+
+Every after-hours line starts with one decision per call type: page someone now, call back first thing, or book. The examples below are typical starting points; you set the final rules, and each trade page has the full version.
+
+| Business | Calls usually paged to on-call staff | Calls usually held for the morning or booked | Full rules |
+|---|---|---|---|
+| Plumbing | Water still running, sewage backing up into the home, the only toilet out of action (your rule) | Slow drains, dripping fixtures, water heater quotes | [Plumbing answering service](/services/answering-services/plumbing) |
+| HVAC | No heat in freezing weather, no cooling where the occupant is elderly or unwell (your rule) | Tune-ups, filter questions, replacement quotes | [HVAC answering service](/services/answering-services/hvac) |
+| Property management | Active leaks, no heat, lockouts you cover, fire or flood damage | Routine repair requests, noise complaints, leasing questions | [Property management answering service](/services/answering-services/property-management) |
+| Contractors and builders | Storm damage needing a tarp or board-up, job-site emergencies you list | New project enquiries (booked as estimates), supplier calls | [Contractor and construction answering](/services/answering-services/contractors) |
+| Real estate | Time-sensitive offers or showing changes you flag | New buyer and seller enquiries, general questions | [Real estate answering service](/services/answering-services/real-estate) |
+
+Two calls never wait for your rules. A caller who smells gas is told to leave the building on foot and call 911 from a safe place, following [federal pipeline-safety guidance](https://www.phmsa.dot.gov/safety-awareness/pipeline/pipeline-leak-recognition-and-what-do). A caller whose carbon monoxide alarm is sounding, or who has headache, dizziness or nausea at home, is told to get to fresh air and call 911, following [CPSC guidance](https://www.cpsc.gov/Safety-Education/Safety-Education-Centers/Carbon-Monoxide-Information-Center). Agents then page your on-call person or log the call, depending on your rules.
+
+## How after-hours answering is priced
+
+Answering services sell the same work in five different units. The unit decides who pays for long calls, short calls and spam.
+
+| Billing unit | How it works | Published examples (read 8 Dec 2026) | Watch for |
+|---|---|---|---|
+| Per minute, bundled | A monthly fee includes a set number of minutes; extra minutes cost more | AnswerConnect sells monthly minute plans and counts after-call work as billable time; ThePricer lists live-service overage rates of about $1.85–$2.60 a minute | Rounding up to the full minute; message write-up counted as talk time |
+| Per call | A monthly fee covers a set number of calls | Smith.ai human plans start at $300 including 30 calls, with each extra call at $11.50 (as listed by ThePricer) | Spam and wrong numbers counting as calls |
+| Low-volume monthly plan | A small flat fee with limited details taken per call | AnsweringService.com plans from $25 a month; ReceptionHQ from $25–$50 a month | After-hours surcharges: ReceptionHQ adds one outside 5am–7pm MST on weekdays; AnsweringService.com says it has none |
+| Per booked job | You pay only when a call becomes an appointment | PlumbLine Answers, a plumbing specialist, bills per booked call | Who decides what counts as booked |
+| Per agent hour | An hourly rate for agent time on your program | Callbrisk: $25–$45 onshore, $8–$18 nearshore, $6–$14 offshore ([full rates](/pricing)) | How time is counted and any minimum, which your proposal states |
+
+## What your Callbrisk proposal states
+
+An after-hours line is priced per agent hour at the ranges on our [pricing page](/pricing): $25–$45 onshore, $8–$18 nearshore and $6–$14 offshore. Before you commit, your written proposal sets out:
+
+- the agent location and hourly rate for your line;
+- how agent time on your calls is counted, and any monthly minimum;
+- any one-time setup cost, itemized;
+- whether nights, weekends or holidays are priced differently;
+- the length and success measures of a pilot, if you start with one.
+
+## Questions to settle before you forward your number
+
+Get these answered in writing by any answering service you are considering, us included:
+
+1. How is time or each call counted: by the second, rounded up to the minute, or per call? Is message write-up included?
+2. Is there a monthly minimum, and what happens in a month you use less?
+3. Do nights, weekends or holidays cost more?
+4. Are spam, robocalls and wrong numbers billed?
+5. Who updates the on-call schedule, how, and how quickly does a change take effect?
+6. What happens when the on-call person does not answer: how long before the backup is tried, and then the owner?
+7. How are messages delivered for urgent and non-urgent calls, and can you hear the recordings?
+8. How much notice ends the service, and do you keep your call records?
+
+## Live agents, an AI receptionist or both
+
+| | Live agents | AI receptionist | Both |
+|---|---|---|---|
+| Best at | Distressed callers, judgment calls, messy addresses, callers who ask for a person | High volumes of simple, repeatable requests | AI answers simple requests first, people take anything urgent or unclear |
+| Weak at | Very large spikes unless overflow capacity is planned | Calls that do not fit the script; callers who refuse to talk to a machine | Needs clear hand-off rules so urgent callers are not stuck in a loop |
+| Set up with | A rules sheet, on-call list and test calls | A script, a knowledge base and escalation triggers | Both, plus the hand-off rule |
+
+If you are weighing a hybrid line, see our [conversational AI options](/technology/conversational-ai).
+
+## Test the line before it goes live
+
+Before your number forwards, place these calls yourself or have us place them while you listen:
+
+- An emergency at 2 a.m. under your rules (a burst pipe, a no-heat call in a freeze, a tenant leak). Check that the right person is paged and that the backup is tried if they do not answer.
+- A routine booking. Check that it lands in the right slot or message format.
+- A caller outside your service area. Check that it is declined politely and not booked.
+- A caller who asks "Am I talking to a real person?" Check that the answer is honest and the call continues.
+- A wrong number or sales pitch. Check that it is ended quickly and not sent to you as a message.
+
+Fix the rules sheet after each failed test, then repeat it. Go through the first two weeks of messages with us, and adjust any question that sent a page out unnecessarily.
+
+## Sources
+
+- Callbrisk rates and pricing models: [callbrisk.com/pricing](/pricing), read 8 Dec 2026.
+- AnswerConnect, [after-hours answering service](https://www.answerconnect.com/services/answering-services/after-hours-answering) (monthly minute plans; after-call work counted), read 8 Dec 2026.
+- ReceptionHQ, [after-hours virtual receptionist](https://www.receptionhq.com/service/live-call-answering/after-hours-virtual-receptionist/) (plans from $25 to $50 a month; surcharge outside 5am–7pm MST weekdays), read 8 Dec 2026.
+- AnsweringService.com, [after-hours virtual reception](https://www.answeringservice.com/solutions/after-hours-virtual-reception/) (from $25 a month; "no after-hours surcharge"), read 8 Dec 2026.
+- ThePricer, [How Much Does After Hours Answering Service Cost?](https://thepricer.org/how-much-does-after-hours-answering-service-cost/) (updated 22 Aug 2026; overage range and Smith.ai per-call plan), read 8 Dec 2026.
+- PlumbLine Answers, [plumbing answering service](https://plumblineanswers.org/plumbing-answering-service/) (pay per booked call), read 8 Dec 2026.
+- PHMSA, [Pipeline Leak Recognition and What to Do](https://www.phmsa.dot.gov/safety-awareness/pipeline/pipeline-leak-recognition-and-what-do); CPSC, [Carbon Monoxide Information Center](https://www.cpsc.gov/Safety-Education/Safety-Education-Centers/Carbon-Monoxide-Information-Center); both read 8 Dec 2026.
+`,
   },
   {
     slug: "customer-retention",

@@ -75,7 +75,7 @@ export function organizationSchema() {
       "@type": "ContactPoint",
       contactType: "sales",
       url: absoluteUrl("/contact"),
-      availableLanguage: ["English", "Spanish"],
+      availableLanguage: ["English"],
       ...(site.phone ? { telephone: site.phone } : {}),
     },
   };

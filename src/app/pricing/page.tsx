@@ -6,6 +6,7 @@ import { ButtonLink, CheckList, Section, SectionHeader } from "@/components/ui";
 import { buildMetadata, serviceSchema } from "@/lib/seo";
 import { JsonLd } from "@/components/ui";
 import type { FAQ } from "@/lib/types";
+import { renderMarkdown } from "@/lib/markdown";
 
 export const metadata: Metadata = buildMetadata({
   title: "Call Center Pricing & Outsourcing Costs",
@@ -92,7 +93,7 @@ const pricingFaqs: FAQ[] = [
   },
   {
     q: "Is it cheaper to outsource than to hire in-house agents?",
-    a: "It can be, depending on volume and program. An in-house agent's fully loaded cost includes wages, payroll taxes, benefits, recruiting, training, management, QA, telephony, software, workspace and attrition. Outsourcing bundles those into one rate and lets you scale up or down without hiring or layoffs. Compare total cost per result, not just hourly rates.",
+    a: "It can be, depending on volume and program. An in-house agent's fully loaded cost includes wages, payroll taxes, benefits, recruiting, training, management, QA, telephony, software, workspace and attrition. Outsourcing bundles those into one rate and lets you scale up or down without hiring or layoffs. Compare total cost per result, not just hourly rates; our [in-house SDR versus outsourced cost comparison](/services/cold-calling) works one through with BLS wage data.",
   },
   {
     q: "Do you charge setup fees?",
@@ -107,6 +108,40 @@ const pricingFaqs: FAQ[] = [
     a: "Yes. A focused pilot with clear success metrics is the best way to validate contact rates, conversion and quality before scaling. We agree on the pilot's length, volume, KPIs and pricing up front, and use the results to recommend the right long-term model.",
   },
 ];
+
+const billingMd = `| Model | What you are billed for | What you are not billed for | What your proposal fixes |
+|---|---|---|---|
+| Per agent hour | Productive agent time on your program, at the hourly rate for your delivery location | Time shared agents spend on other clients' programs | The hourly rate, how productive time is counted, any minimum |
+| Per qualified lead | Leads that meet the qualification criteria agreed before calling starts | Leads that fail those criteria | The criteria and the price per lead |
+| Per appointment | Appointments booked and confirmed on your calendar | Appointments excluded under the show-rate and dispute rules you agree in writing | The price per appointment, the show-rate and dispute rules |
+| Pay-per-call and live transfers | Live transferred calls that last longer than the agreed billable duration | Transfers that end before that duration | The billable duration, the price per call |
+| Hybrid | Agent hours at a lower base rate, plus a bonus for each agreed result | Bonuses for results outside the agreed definition | The base rate, the bonus, the result definition |
+
+Under every model, any one-time setup cost is itemized in your proposal before you commit, and a pilot's length, volume, measures and pricing are agreed before it starts.`;
+
+const workedMd = `### Per agent hour
+
+Two common program sizes, priced at the published ranges. 160 hours is one agent at 40 hours a week for four weeks; a full calendar month at that pace is about 173 hours (40 × 52 ÷ 12), roughly 8% more.
+
+| Delivery model | Rate per agent hour | 40 hours (a small shared program) | 160 hours (one dedicated agent) |
+|---|---|---|---|
+| Onshore | $25–$45 | $1,000–$1,800 | $4,000–$7,200 |
+| Nearshore | $8–$18 | $320–$720 | $1,280–$2,880 |
+| Offshore | $6–$14 | $240–$560 | $960–$2,240 |
+
+These totals come before any setup fee or minimum in your proposal. Outbound buyers can see a two-agent example, and the billable-time questions we settle on the scoping call, on our [outbound call center services](/services/outbound-call-center) page; for an answering line, see [how an after-hours line is priced](/services/after-hours-overflow) and what the proposal states.
+
+### Per qualified lead or per appointment
+
+We do not publish a per-lead or per-appointment price; it depends on your criteria and is set in your proposal. The bill is a count multiplied by that price. As an illustration of the arithmetic, not a forecast: if 30 appointments are booked and confirmed in a month and 3 are excluded under your dispute rules, 27 are billed.
+
+### Pay-per-call and live transfers
+
+The bill counts transferred calls that pass the billable duration, multiplied by the price per call in your proposal. As an illustration of the arithmetic, not a forecast: of 100 transfers in a month, 18 end before the threshold, so 82 are billed.
+
+### Hybrid
+
+The bill has two lines: agent hours multiplied by the lower base rate, plus agreed results multiplied by the bonus. Both numbers are set in your proposal. To compare a hybrid quote with a straight hourly one, divide each month's total by the results it produced.`;
 
 export default function PricingPage() {
   return (
@@ -123,7 +158,7 @@ export default function PricingPage() {
         crumbs={[{ name: "Pricing", path: "/pricing" }]}
         eyebrow="Pricing"
         title="Call center pricing that fits your business model"
-        subtitle="Pay by the hour, by the result or by the call. We recommend the model that matches your economics, then itemize the costs in your proposal."
+        subtitle="Callbrisk bills per agent hour, from $6 to $45 depending on delivery model; per qualified lead or appointment; per transferred call; or as a hybrid. We recommend the model that matches your economics, then itemize the costs in your proposal."
         secondaryCta={{ label: "How it works", href: "/how-it-works" }}
       />
 
@@ -233,6 +268,32 @@ export default function PricingPage() {
             lists the questions to ask before you sign.
           </p>
         </div>
+      </Section>
+
+      <Section>
+        <SectionHeader
+          align="left"
+          eyebrow="Billing rules"
+          title="What each model bills, and what it doesn't"
+          description="Every pricing model has a billable unit and a set of things that do not count toward it. This is how each of our four models splits."
+        />
+        <div
+          className="prose-article mt-10 max-w-none"
+          dangerouslySetInnerHTML={{ __html: renderMarkdown(billingMd).html }}
+        />
+      </Section>
+
+      <Section tone="muted">
+        <SectionHeader
+          align="left"
+          eyebrow="Worked examples"
+          title="What a monthly bill looks like"
+          description="The arithmetic behind a month's invoice under each model, using only the rates published on this page."
+        />
+        <div
+          className="prose-article mt-10 max-w-3xl"
+          dangerouslySetInnerHTML={{ __html: renderMarkdown(workedMd).html }}
+        />
       </Section>
 
       <FaqSection faqs={pricingFaqs} title="Pricing FAQs" />
