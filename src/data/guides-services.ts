@@ -226,7 +226,7 @@ Calls can also be turned into same-call hand-offs; see how [live transfers](/ser
 
 ## Rules every outbound sales call follows
 
-The FTC's Telemarketing Sales Rule requires outbound sales callers to state promptly the seller's identity, that the call is a sales call and what is being sold ([16 CFR 310.4(d)](${TSR_310_4})). Calls to homes are limited to 8 a.m.–9 p.m. in the called person's time zone without prior consent, and numbers on the National Do Not Call Registry must be scrubbed using a registry copy no more than 31 days old ([47 CFR 64.1200](${TCPA_64_1200})). Sellers and telemarketers keep call records for five years ([16 CFR 310.5](${TSR_310_5})). Our [compliance page](/compliance) explains how programs are set up; your counsel approves the script.
+Under the FTC's Telemarketing Sales Rule, an outbound sales caller must tell the person, promptly, who the seller is, that the purpose is to sell, and what is on offer ([16 CFR 310.4(d)](${TSR_310_4})). Without prior consent, home calls are limited to the permitted window (from 8 in the morning until 9 at night in the called person's time zone), and listed numbers are removed using a Do Not Call download that is at most 31 days old ([47 CFR 64.1200](${TCPA_64_1200})). Sellers and telemarketers keep call records for five years ([16 CFR 310.5](${TSR_310_5})). Our [compliance page](/compliance) explains how programs are set up; your counsel approves the script.
 
 ## Cost per sale, worked through
 
@@ -286,7 +286,7 @@ Never offer during a complaint, a cancellation request (that is a [save-desk](/s
 
 ## The rules for calling existing customers
 
-An existing business relationship can exempt calls from the Do Not Call Registry for a limited time, but a customer who asks not to be called again must be added to your internal do-not-call list and honored ([47 CFR 64.1200](${TCPA_64_1200})). If the upsell changes what the customer pays, the Telemarketing Sales Rule applies its prompt sales disclosures to upsells as well ([16 CFR 310.4(d)](${TSR_310_4})). See our [compliance page](/compliance) for how scripts are reviewed.
+An existing business relationship can exempt calls from the Do Not Call Registry for a limited time, but once a customer asks for no more calls, that request goes onto your company-specific do-not-call list and is honored ([47 CFR 64.1200](${TCPA_64_1200})). If the upsell changes what the customer pays, the Telemarketing Sales Rule applies its prompt sales disclosures to upsells as well ([16 CFR 310.4(d)](${TSR_310_4})). See our [compliance page](/compliance) for how scripts are reviewed.
 
 ## Revenue per agent hour, worked through
 
@@ -395,6 +395,30 @@ Run a fixed batch with a measured gold set and agree three numbers before it sta
   },
 
   "lead-qualification": {
+    updated: "2026-12-08",
+  },
+
+  "live-chat-support": {
+    updated: "2026-12-08",
+  },
+
+  "cold-calling": {
+    updated: "2026-12-08",
+  },
+
+  "b2b-lead-generation": {
+    updated: "2026-12-08",
+  },
+
+  "b2b-appointment-setting": {
+    updated: "2026-12-08",
+  },
+
+  "lead-generation": {
+    updated: "2026-12-08",
+  },
+
+  "telemarketing": {
     updated: "2026-12-08",
   },
 

@@ -213,26 +213,27 @@ export const industriesA: Industry[] = [
     icon: "clipboard-check",
     shortDescription:
       "Inbound and outreach support for Medicaid managed care plans and program partners, from application questions to renewal reminders and member services.",
-    metaTitle: "Medicaid Enrollment Call Center Services",
+    metaTitle: "Medicaid Call Center Outsourcing for Health Plans",
     metaDescription:
-      "Medicaid enrollment call center support for managed care plans and partners: renewal outreach and member services in HIPAA-aligned workflows.",
-    primaryKeyword: "medicaid enrollment call center",
+      "Medicaid call center outsourcing for managed care plans: application help, renewal outreach and member services, billed per agent hour at published rates.",
+    primaryKeyword: "medicaid call center outsourcing",
     secondaryKeywords: [
+      "medicaid enrollment call center",
       "medicaid call center",
       "medicaid renewal outreach",
       "medicaid member services outsourcing",
       "medicaid managed care call center",
       "medicaid redetermination outreach",
     ],
-    h1: "Medicaid Enrollment Call Center and Member Support",
+    h1: "Medicaid Call Center Outsourcing for Managed Care Plans",
     heroSubtitle:
       "Agents help applicants and members with applications, renewals and plan questions, using HIPAA-aligned workflows and the scripts your program approves.",
-    introTitle: "What a Medicaid enrollment call center handles",
+    introTitle: "What a Medicaid call center program handles",
     challengesTitle: "What makes Medicaid member outreach hard",
     approachTitle: "How Callbrisk supports Medicaid programs",
     servicesTitle: "Call center services Medicaid programs use",
     intro: [
-      "A Medicaid enrollment call center helps applicants and members complete applications, understand eligibility, renew coverage on time and resolve plan questions. We provide that support for Medicaid managed care plans and program partners, handling inbound calls and approved outreach with HIPAA-aligned workflows and scripts that follow your state contract requirements.",
+      "Medicaid call center outsourcing gives managed care plans and program partners extra trained agents for application help, renewals and member questions. Callbrisk staffs these programs per agent hour, at $25–$45 onshore, $8–$18 nearshore or $6–$14 offshore, handling inbound calls and approved outreach with HIPAA-aligned workflows and the scripts your state contract requires.",
       "Medicaid volume is driven by renewals as much as new applications. Members who miss a renewal notice or a document request can lose coverage for procedural reasons, and federal changes enacted in 2025 add work-reporting requirements and more frequent eligibility checks for many expansion adults. Proactive, plain-language outreach helps eligible people stay covered.",
     ],
     challenges: [
