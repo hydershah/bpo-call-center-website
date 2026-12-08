@@ -101,6 +101,7 @@ export function OfferingPage({
         eyebrow={serviceCategories[offering.category].label}
         title={offering.h1}
         subtitle={offering.heroSubtitle}
+        updated={offering.updated}
       />
       <OnThisPage
         items={[
@@ -247,6 +248,7 @@ export function IndustryPage({ industry }: { industry: Industry }) {
         eyebrow={industryGroups[industry.group]}
         title={industry.h1}
         subtitle={industry.heroSubtitle}
+        updated={industry.updated}
       />
       <OnThisPage
         items={[
@@ -275,7 +277,9 @@ export function IndustryPage({ industry }: { industry: Industry }) {
         </div>
       </Section>
 
-      {industry.guide && <GuideSection md={industry.guide} title={`${industry.name} leads: the buyer's guide`} />}
+      {industry.guide && (
+        <GuideSection md={industry.guide} title={industry.guideTitle ?? `${industry.name} leads: the buyer's guide`} />
+      )}
 
       <Section tone="muted" id="challenges">
         <SectionHeader
@@ -364,6 +368,7 @@ export function LocationPage({ location }: { location: Location }) {
         eyebrow={`${location.model} delivery`}
         title={location.h1}
         subtitle={location.heroSubtitle}
+        updated={location.updated}
       />
       <Section>
         <div className="grid gap-14 lg:grid-cols-[1.5fr_1fr]">
@@ -396,6 +401,7 @@ export function LocationPage({ location }: { location: Location }) {
           <FeatureGrid items={location.benefits} />
         </div>
       </Section>
+      {location.guide && <GuideSection md={location.guide} title={location.guideTitle ?? `${location.model} delivery: the buyer's guide`} />}
       <FaqSection faqs={location.faqs} title={`${location.name} call center FAQs`} />
       <CtaBand />
     </>

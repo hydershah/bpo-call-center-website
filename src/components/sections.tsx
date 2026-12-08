@@ -9,6 +9,12 @@ import { ButtonLink, CheckList, Container, Eyebrow, JsonLd, Section, SectionHead
 
 export type Crumb = { name: string; path: string };
 
+/** "2026-12-08" -> "December 8, 2026" (UTC, so the date never shifts by time zone). */
+export const formatDate = (d: string) =>
+  new Intl.DateTimeFormat("en-US", { month: "long", day: "numeric", year: "numeric", timeZone: "UTC" }).format(
+    new Date(`${d}T00:00:00Z`),
+  );
+
 export function Breadcrumbs({ items, dark }: { items: Crumb[]; dark?: boolean }) {
   const all = [{ name: "Home", path: "/" }, ...items];
   return (
@@ -45,7 +51,10 @@ export function PageHero({
   aside,
   primaryCta = { label: "Get a free quote", href: "/contact" },
   secondaryCta = { label: "See pricing", href: "/pricing" },
+  updated,
 }: {
+  /** ISO date of the last content review; renders a visible "Updated" line. */
+  updated?: string;
   crumbs: Crumb[];
   eyebrow?: string;
   title: string;
@@ -78,6 +87,11 @@ export function PageHero({
                 </Link>
               )}
             </div>
+            {updated && (
+              <p className="mt-6 text-sm text-slate-400">
+                Updated <time dateTime={updated}>{formatDate(updated)}</time> by the {site.name} team
+              </p>
+            )}
           </div>
           {aside}
         </div>

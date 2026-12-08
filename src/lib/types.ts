@@ -46,6 +46,8 @@ export type Offering = {
   benefitsTitle?: string;
   processTitle?: string;
   guideTitle?: string;
+  /** ISO date of the last substantive content review, shown as "Updated <date>" and used as sitemap lastmod. */
+  updated?: string;
 };
 
 export type Industry = {
@@ -83,6 +85,10 @@ export type Industry = {
   faqs: FAQ[];
   /** Optional long-form buyer guide (markdown, ## sections). Rendered with a table of contents. */
   guide?: string;
+  /** Optional H2 for the guide; defaults to "<name> leads: the buyer's guide". */
+  guideTitle?: string;
+  /** ISO date of the last substantive content review. */
+  updated?: string;
 };
 
 export type Location = {
@@ -107,6 +113,11 @@ export type Location = {
   timeZones: string;
   languages: string[];
   faqs: FAQ[];
+  /** Optional long-form guide (markdown, ## sections). */
+  guide?: string;
+  guideTitle?: string;
+  /** ISO date of the last substantive content review. */
+  updated?: string;
 };
 
 export type Post = {
@@ -125,4 +136,6 @@ export type Post = {
   /** Service slugs to link at the end. */
   relatedServices: string[];
   faqs: FAQ[];
+  /** ISO date of the last substantive revision, when later than `date`. */
+  updated?: string;
 };

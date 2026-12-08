@@ -1,0 +1,400 @@
+import type { Offering } from "@/lib/types";
+
+/**
+ * Buyer guides and review dates for service pages, added in the December 2026 rank-readiness pass.
+ * Merged onto the records in ./services and ./services-b by ./index (guide, guideTitle, updated only).
+ * Every price here is arithmetic on the published per-agent-hour ranges on /pricing; nothing else is quoted.
+ */
+
+const BLS_CSR = "https://www.bls.gov/ooh/office-and-administrative-support/customer-service-representatives.htm";
+const BLS_ECEC = "https://www.bls.gov/news.release/ecec.nr0.htm";
+const TSR_310_4 = "https://www.ecfr.gov/current/title-16/chapter-I/subchapter-C/part-310/section-310.4";
+const TSR_310_5 = "https://www.ecfr.gov/current/title-16/chapter-I/subchapter-C/part-310/section-310.5";
+const TCPA_64_1200 = "https://www.ecfr.gov/current/title-47/chapter-I/subchapter-B/part-64/subpart-L/section-64.1200";
+
+export const serviceGuides: Record<string, Partial<Offering>> = {
+  "inbound-call-center": {
+    updated: "2026-12-08",
+    guideTitle: "Inbound call center services: scope, staffing and cost",
+    guide: `## Which inbound lines a program can cover
+
+Most inbound programs start with one line and add others once the first is stable. Each row links to the page that covers that line in depth.
+
+| Line | What agents handle | Read more |
+|---|---|---|
+| Sales and order lines | Ad-response calls, quote requests and orders taken on your script | [Outsourced telesales](/services/telesales) |
+| Customer service | Account questions, returns, scheduling and first-level troubleshooting from your knowledge base | [Customer service outsourcing](/services/customer-service) |
+| After-hours and overflow | Calls your office misses at night, at weekends or when every line is busy | [After-hours and overflow coverage](/services/after-hours-overflow) |
+| Website chat | The same rules, answered in writing | [Live chat agents](/services/live-chat-support) |
+| Small-business front desk | Messages, screening and bookings for an owner-run business | [Telephone answering service](/services/answering-services) |
+
+## From call volume to agent hours
+
+Inbound cost follows staffed agent time, so the first number to work out is how many hours of agent time your calls need. A simple way to estimate it from your own phone reports:
+
+1. **Workload.** Monthly calls × average handle time (talk + hold + after-call notes). Example: 1,200 calls × 6 minutes = 120 hours.
+2. **Occupancy.** Agents cannot be on a call every minute they are staffed, or callers wait. Dividing by an assumed 80% occupancy gives 150 staffed hours.
+3. **Coverage.** Check the result against the hours you need covered. One agent on Monday to Friday, 8 a.m. to 6 p.m. is 50 hours a week, about 217 hours a month.
+
+Those figures are an illustration of the method, not a staffing promise; your proposal sets the plan from your real call patterns.
+
+| One dedicated agent, 50 hours a week (about 217 hours a month) | Rate per agent hour | Monthly cost |
+|---|---|---|
+| Onshore | $25–$45 | $5,417–$9,750 |
+| Nearshore | $8–$18 | $1,733–$3,900 |
+| Offshore | $6–$14 | $1,300–$3,033 |
+
+Lower volumes usually suit shared agents rather than a dedicated seat. How shared time is counted, and any minimum, is written into the proposal; the [pricing page](/pricing) shows what each billing model charges for.
+
+## Measures to write into the agreement
+
+| Measure | What it tells you | How it is calculated |
+|---|---|---|
+| Service level | How fast calls are answered | Share of calls answered within the target time you set |
+| Abandonment rate | How many callers give up | Calls that hang up before an agent answers ÷ calls offered |
+| Average handle time | Workload per call | (Talk + hold + after-call work) ÷ calls handled |
+| First-contact resolution | Whether callers need to call back | Issues closed on the first call ÷ issues raised |
+| Conversion rate (sales lines) | Revenue from the line | Orders or bookings ÷ sales calls handled |
+
+## What to have ready before scoping
+
+- Last month's call volume by hour of day and day of week, from your phone system
+- Your average handle time, and the five most common reasons people call
+- Scripts, FAQs or a knowledge base, plus the answers agents must never give
+- The systems agents need (CRM, order or booking tool) and who grants access
+- Escalation contacts and the rules for urgent calls
+- The hours you need covered now, and the hours you want covered later
+
+## Inbound call center or answering service?
+
+| If your line... | Start with |
+|---|---|
+| Needs agents working inside your CRM or order system, with scripts per call type | An inbound program on this page |
+| Mostly takes messages, screens callers and books simple appointments | A [small-business answering service](/services/answering-services) |
+| Only needs cover when your own team is off or busy | [After-hours and overflow](/services/after-hours-overflow) |
+
+For the difference between taking calls and making them, see [inbound vs outbound call centers](/blog/inbound-vs-outbound-call-center).`,
+  },
+
+  "appointment-setting": {
+    updated: "2026-12-08",
+    guideTitle: "Appointment setting services: what you pay for and what you get",
+    guide: `## What counts as a billable appointment
+
+Arguments about appointment setting are almost always arguments about definitions. Agree these in writing before the first call.
+
+| Term | Meaning | Why it matters |
+|---|---|---|
+| Booked | A prospect agreed to a time and it is on your rep's calendar | Easy to inflate; says nothing about fit |
+| Confirmed | The prospect re-confirmed by message or reminder call | The first point where a slot is worth much |
+| Held | The meeting took place with the right person | The number your pipeline depends on |
+| Qualified | It met the written criteria, such as decision-maker role, homeownership or budget | Protects closers from wasted trips |
+| Disputed | Your rep flags it as outside the criteria within the agreed window | Removes it from the bill under per-appointment pricing |
+
+Callbrisk bills per-appointment programs on booked and confirmed appointments, less any excluded under the show-rate and dispute rules you agree; the [pricing page](/pricing) sets out exactly what each model charges for.
+
+## Two ways to buy, worked through
+
+**Per agent hour.** One dedicated setter at 40 hours a week is about 173 hours a month: $4,333–$7,800 onshore, $1,387–$3,120 nearshore or $1,040–$2,427 offshore. To compare with a per-appointment quote, divide the month's cost by held appointments. As arithmetic only, not a forecast: a $5,200 month that produces 26 held meetings costs $200 per meeting; the same month with 13 held costs $400.
+
+**Per appointment.** You pay a set price for each appointment that meets the criteria. We do not publish a per-appointment price because it depends on the market and the criteria; it is set in your proposal. Our [appointment setting cost guide](/blog/appointment-setting-cost) compares the models in more depth.
+
+## B2B and in-home appointments are different jobs
+
+| | B2B meetings | In-home appointments |
+|---|---|---|
+| Who agents reach | A named role at a target company, often past a gatekeeper | A homeowner who asked about a project |
+| What qualifies a booking | Role, company size, current tool or provider, timing | Ownership, address in your area, scope, every decision-maker present |
+| Meeting format | Video or phone discovery call | Estimate or design visit at the home |
+| Detailed page | [B2B appointment setting](/services/b2b-appointment-setting) | [Roofing](/industries/roofing), [solar](/industries/solar) and [HVAC](/industries/hvac) lead pages |
+
+## No-show checklist
+
+- State the meeting's purpose and length on the booking call, not just the time
+- Send a calendar invite or confirmation message where the prospect has agreed to receive one
+- Make a reminder call the day before, and again on the morning of an in-home visit
+- For in-home sales, confirm every decision-maker will be there before locking the slot
+- Call no-shows the same day to rebook; a missed slot cools fast
+- Review held-versus-booked weekly and tighten criteria where reps report poor fit
+
+Setters only book prospects who meet your criteria; how those criteria are written is covered in our guide to the [lead qualification process](/blog/lead-qualification-process).`,
+  },
+
+  "live-transfers": {
+    updated: "2026-12-08",
+    guideTitle: "Live transfer leads: how transfers work and how they are billed",
+    guide: `## How a live transfer works
+
+1. **Reach.** An agent calls a consented lead or answers an inbound response call.
+2. **Screen.** The agent asks your qualifying questions and confirms the person wants to speak with your team now.
+3. **Warm introduction.** The agent dials your closer, gives the prospect's name and key answers, then connects all three parties.
+4. **Hand-off.** Once your closer has the prospect, the agent drops off and logs the outcome.
+5. **Billing check.** The transfer counts only if it lasts longer than the billable duration agreed in writing.
+
+## Billable-transfer rules to agree before launch
+
+| Rule | Question the agreement must answer |
+|---|---|
+| Billable duration | How many seconds must a connected transfer last before it is billable? |
+| Duplicates | If the same person is transferred twice, within what window is the second one free? |
+| Out of criteria | Which answers (wrong area, wrong product, no consent) make a transfer non-billable, and how quickly must you flag it? |
+| Closer unavailable | What happens when no closer picks up: callback, voicemail, or the agent books a time? |
+| Hours | Which hours will closers take transfers, so agents stop transferring when nobody can answer? |
+
+Callbrisk bills transfers that pass the agreed billable duration; the price per transfer and the duration are set in your proposal, as the [pricing page](/pricing) explains.
+
+## Live transfer, appointment or pay per call?
+
+| You want... | Best fit | Why |
+|---|---|---|
+| Prospects on the phone with a closer now | Live transfers | Highest intent at the moment of contact, but needs closers waiting |
+| Meetings your reps attend later | [Appointment setting](/services/appointment-setting) | Works when reps are in the field or on other calls |
+| Calls from advertising, paid only when they qualify | [Pay per call](/services/pay-per-call) | The caller dialled in; you pay for qualifying calls |
+
+## The arithmetic behind a per-transfer price
+
+If you buy agent hours instead of transfers, divide the month's cost by billable transfers to compare. As arithmetic only, not a forecast: 160 onshore hours cost $4,000–$7,200; if they produce 120 billable transfers, each costs $33–$60.
+
+Insurance agencies, carriers and IMOs can see how transfer programs run by line on our [Medicare call center](/industries/medicare) and [final expense call center](/industries/final-expense) pages. For the consent and calling-hour rules behind outbound transfer programs, see [our compliance approach](/compliance).`,
+  },
+
+  "pay-per-call": {
+    updated: "2026-12-08",
+    guideTitle: "Pay per call: how buyers are billed and how to protect a campaign",
+    guide: `## Who is involved in a pay-per-call campaign
+
+| Party | Role |
+|---|---|
+| Buyer (advertiser) | The business that wants phone calls and pays for each one that qualifies |
+| Publisher or network | Runs the ads, listings or media that make the phone ring |
+| Call tracking platform | Assigns tracking numbers, routes calls and records duration and caller ID |
+| Call center | Answers, screens and transfers calls, or takes the sale itself |
+
+Callbrisk works as the call center layer: agents answer campaign calls on your script, screen them against your rules and transfer or book the ones that qualify. If you are new to the model, start with our explainer [what is pay per call](/blog/what-is-pay-per-call).
+
+Pay-per-call marketing is not the same as the "pay-per-call" 900-number information services that federal rules regulate separately; campaigns here use ordinary toll-free or local numbers and the buyer pays, not the caller.
+
+## The rules that decide whether a call is billable
+
+- **Minimum duration.** The call must last longer than an agreed number of seconds.
+- **Geography.** The caller must be inside the areas you serve.
+- **Hours.** Calls outside your accepted hours are not billable, or are routed elsewhere.
+- **Duplicates.** A repeat caller inside the agreed window does not count twice.
+- **Intent.** Wrong numbers, job seekers and existing-customer service calls are excluded.
+
+Write every rule down before launch, and agree how disputed calls are reviewed, usually by listening to the recording.
+
+## Per call or per agent hour?
+
+| Your situation | Usually better |
+|---|---|
+| Steady, predictable call flow from your own ads | Per agent hour: you own the media, so pay only for the people answering |
+| Calls bought from a network, quality uneven | Per call: cost follows qualifying calls, not total calls |
+| New vertical, volume unknown | A pilot on either model, then compare cost per qualified call |
+
+At published rates, 160 agent hours cost $4,000–$7,200 onshore, $1,280–$2,880 nearshore or $960–$2,240 offshore. Divide by qualifying calls handled to compare with a per-call price; the [pricing page](/pricing) shows how both models are billed.
+
+## Fraud and quality checks
+
+- Listen to a sample of short calls each week; a cluster just over the billable duration is a warning sign
+- Watch repeat caller IDs across days, not just within the duplicate window
+- Compare call times with ad schedules; calls when no ads ran need an explanation
+- Track conversion by publisher, not just by campaign
+
+Calls can also be turned into same-call hand-offs; see how [live transfers](/services/live-transfers) work.`,
+  },
+
+  telesales: {
+    updated: "2026-12-08",
+    guideTitle: "Telesales outsourcing: what agents do and what you must supply",
+    guide: `## Telesales, telemarketing and appointment setting compared
+
+| | Telesales | Telemarketing | Appointment setting |
+|---|---|---|---|
+| Goal of the call | Close the sale on the call | Promote an offer, generate interest or leads | Book a meeting for your rep |
+| Who closes | The agent | Usually your team, later | Your rep, at the meeting |
+| Typical offers | Renewals, subscriptions, simple products, add-ons | Broad outreach to lists | Considered purchases, B2B or in-home |
+| Read more | This page | [Telemarketing services](/services/telemarketing) | [Appointment setting services](/services/appointment-setting) |
+
+## What a telesales agent needs from you
+
+- A product sheet and price list agents can quote from, with the offers they may and may not make
+- Approved answers to the ten most common objections
+- How orders or payments are taken: your order system, a payment link, or transfer to your checkout team
+- Verification steps for the sale, such as a recorded confirmation where your program uses one
+- Refund, cancellation and delivery terms agents must state
+
+## Rules every outbound sales call follows
+
+The FTC's Telemarketing Sales Rule requires outbound sales callers to state promptly the seller's identity, that the call is a sales call and what is being sold ([16 CFR 310.4(d)](${TSR_310_4})). Calls to homes are limited to 8 a.m.–9 p.m. in the called person's time zone without prior consent, and numbers on the National Do Not Call Registry must be scrubbed using a registry copy no more than 31 days old ([47 CFR 64.1200](${TCPA_64_1200})). Sellers and telemarketers keep call records for five years ([16 CFR 310.5](${TSR_310_5})). Our [compliance page](/compliance) explains how programs are set up; your counsel approves the script.
+
+## Cost per sale, worked through
+
+At 40 hours a week, one agent works about 173 hours a month: $4,333–$7,800 onshore, $1,387–$3,120 nearshore or $1,040–$2,427 offshore. Cost per sale is that figure divided by closed sales. As arithmetic only: a $3,000 month with 60 sales is $50 a sale; with 30 sales it is $100. Programs can also be priced as a hybrid, a lower hourly base plus a per-sale bonus, as the [pricing page](/pricing) describes.
+
+Inbound order lines are covered on our [inbound call center services](/services/inbound-call-center) page.`,
+  },
+
+  "customer-acquisition": {
+    updated: "2026-12-08",
+    guideTitle: "Customer acquisition services: which stage to outsource",
+    guide: `## The acquisition funnel, stage by stage
+
+Few companies outsource the whole funnel on day one. Pick the stage where leads are leaking.
+
+| Stage | What the phone team does | Sign it is your bottleneck | Service page |
+|---|---|---|---|
+| Find | Build and call target lists, reach decision-makers | Reps spend more time prospecting than selling | [Cold calling services](/services/cold-calling) |
+| Respond | Call new form leads and ad responses within minutes | Leads sit uncalled for hours | [Lead generation services](/services/lead-generation) |
+| Qualify | Ask the screening questions before a rep's time is spent | Reps complain about lead quality | [Lead qualification process](/blog/lead-qualification-process) |
+| Convert | Book meetings or transfer live calls to closers | Interested leads never reach a closer | [Appointment setting](/services/appointment-setting), [live transfers](/services/live-transfers) |
+| Close | Take the order on the call for simpler offers | Your offer can be bought without a meeting | [Telesales](/services/telesales) |
+
+## Customer acquisition cost, worked through
+
+Customer acquisition cost (CAC) is what you spend to win one customer. For the phone stage alone: monthly program cost ÷ new customers it produced. As arithmetic only: two onshore agents for a month (about 347 hours at $25–$45) cost $8,667–$15,600; if that program produces 40 customers, the phone stage adds $217–$390 to each customer's CAC. Add your media and sales costs to get the full figure, and compare it with what a customer is worth to you over time.
+
+## Hand-off rules that keep accountability clear
+
+- One written definition of a qualified lead and of a won customer, shared by both teams
+- Every hand-off logged in your CRM with the answers that qualified it
+- A named owner on your side for leads that come back as poor fit
+- Weekly review of win rate by lead source, so the program can drop sources that do not convert
+
+Per-hour, per-result and hybrid options are compared on our [pricing page](/pricing).`,
+  },
+
+  "upselling-cross-selling": {
+    updated: "2026-12-08",
+    guideTitle: "Upselling and cross selling services: offers, timing and the rules",
+    guide: `## Upsell or cross-sell?
+
+| | Upsell | Cross-sell |
+|---|---|---|
+| What it offers | A higher tier, larger plan or premium version of what the customer already has | A related product: an add-on, accessory, bundle or second policy |
+| Example | Moving from a basic to a premium service plan | Adding a maintenance plan to an equipment purchase |
+| Works best when | The customer is outgrowing their current plan | The second product solves a problem the first creates |
+
+## When an offer belongs on the call
+
+- **Service calls that end well.** Offer only after the customer's reason for calling is resolved.
+- **Renewal and anniversary dates.** A planned review call has a natural reason to discuss options.
+- **Usage signals.** A customer near a plan limit, or buying the same add-on repeatedly.
+- **Onboarding.** A short call after purchase to confirm setup, with one relevant add-on.
+
+Never offer during a complaint, a cancellation request (that is a [save-desk](/services/customer-retention) conversation) or a billing dispute.
+
+## The rules for calling existing customers
+
+An existing business relationship can exempt calls from the Do Not Call Registry for a limited time, but a customer who asks not to be called again must be added to your internal do-not-call list and honored ([47 CFR 64.1200](${TCPA_64_1200})). If the upsell changes what the customer pays, the Telemarketing Sales Rule applies its prompt sales disclosures to upsells as well ([16 CFR 310.4(d)](${TSR_310_4})). See our [compliance page](/compliance) for how scripts are reviewed.
+
+## Revenue per agent hour, worked through
+
+The number that decides whether a program pays: added revenue ÷ agent hours. As arithmetic only: 173 onshore hours cost $4,333–$7,800 in a month. If agents make 600 offers and 9% are accepted, that is 54 upgrades. At $20 a month in added revenue each, that is $1,080 of new monthly revenue, about $12,960 over a year if the customers stay. Run the same sum with your own take rate and margin before you scale. Billing models are compared on the [pricing page](/pricing); inbound service teams that also make offers are covered under [customer service outsourcing](/services/customer-service).`,
+  },
+
+  "customer-retention": {
+    updated: "2026-12-08",
+    guideTitle: "Customer retention services: save desk, outreach and win-back",
+    guide: `## Three retention programs and when to use each
+
+| Program | Who agents call or answer | Trigger | Measure |
+|---|---|---|---|
+| Save desk | Customers who call or click to cancel | A cancellation request | Save rate: customers kept ÷ cancellation requests handled |
+| Proactive outreach | Customers showing risk signals | Falling usage, failed payment, a complaint, a contract end date ahead | Churn rate in the contacted group vs. a group not contacted |
+| Win-back | Former customers | Cancelled within a set window | Reactivations ÷ former customers reached |
+
+## Save-desk staffing and cost, worked through
+
+As an illustration of the method, not a forecast: 400 cancellation calls a month at 8 minutes each is about 53 hours of talk time. At an assumed 80% occupancy that is about 67 staffed hours, or $1,667–$3,000 a month at the published $25–$45 onshore rate. If the desk keeps 20% of those customers, that is 80 customers a month; at $50 a month each, $4,000 of monthly revenue retained. Replace each number with your own before deciding.
+
+## Rules that protect the customer and you
+
+- Never make cancelling harder than signing up; agents must process a firm cancellation request
+- Offer only what your policy allows, and record the offer and the answer
+- Payment-reminder calls about a debt can fall under debt-collection rules; tell us if your program involves them so counsel can review
+- Win-back calls to former customers follow the same Do Not Call and calling-hour rules as any outbound program; see our [compliance page](/compliance)
+
+## What to send before a retention program starts
+
+- Cancellation reasons from the last three months, with counts
+- The offers agents may make, in order, and their limits
+- Your churn and save numbers today, so the program has a baseline
+- The systems agents need to see plan, usage and billing history
+
+Retention calls pair naturally with [upselling and cross-selling](/services/upselling-cross-selling) and with [customer service outsourcing](/services/customer-service). Pricing for each billing model is on the [pricing page](/pricing).`,
+  },
+
+  "customer-service": {
+    updated: "2026-12-08",
+    guideTitle: "Customer service outsourcing: cost, channels and set-up",
+    guide: `## What in-house customer service costs per hour
+
+A fair comparison starts with what one in-house representative costs for each hour of work. The Bureau of Labor Statistics put the [median wage for customer service representatives](${BLS_CSR}) at $21.53 an hour in May 2025, with the lowest-paid tenth under $15.27 and the highest-paid tenth over $30.57. For full-time private-industry workers, wages are 68.5% of what employers spend per hour worked, and benefits make up the rest ([BLS employer costs release, June 2026 data](${BLS_ECEC})).
+
+| In-house wage level (May 2025) | Wage + benefits per hour (÷ 0.685) | Per month, 173 hours |
+|---|---|---|
+| Lowest-paid tenth, $15.27 | $22.29 | $3,864 |
+| Median, $21.53 | $31.43 | $5,448 |
+| Highest-paid tenth, $30.57 | $44.63 | $7,735 |
+
+Those figures leave out recruiting, training, supervision, quality checks, phones and software, desks and staff turnover. An outsourced rate covers the items your proposal includes from the list on our [pricing page](/pricing): $25–$45 per agent hour onshore, $8–$18 nearshore, $6–$14 offshore.
+
+## Channels and what each needs
+
+| Channel | What agents need from you | Read more |
+|---|---|---|
+| Phone | Call types, scripts, escalation rules, CRM access | [Inbound call center services](/services/inbound-call-center) |
+| Website chat | Approved replies, hand-off rules, chat tool access | [Live chat outsourcing](/services/live-chat-support) |
+| Email and messaging | Macros, response-time targets, refund limits | Scoped in your proposal |
+| After hours | Which issues wait and which escalate | [After-hours coverage](/services/after-hours-overflow) |
+
+## First four weeks, step by step
+
+1. **Discovery.** Contact reasons, volumes by hour, current response times and the systems involved.
+2. **Knowledge transfer.** Your knowledge base, policies and the answers agents must never give.
+3. **Pilot.** A defined slice of contacts, with targets agreed before it starts.
+4. **Review.** Pilot results against targets, then a decision to expand, adjust or stop.
+
+Agreements usually track first-contact resolution, response time by channel and customer satisfaction; the measures are listed above this guide. For retention calls and offers on service contacts, see [customer retention services](/services/customer-retention).`,
+  },
+
+  "data-annotation": {
+    updated: "2026-12-08",
+    guideTitle: "Data annotation services: task types, quality and a pilot",
+    guide: `## Annotation task types
+
+| Data | Common tasks | What a guideline must define |
+|---|---|---|
+| Text | Classification, entity tagging, intent labels, sentiment | Every label, with examples of edge cases and what to do when unsure |
+| Audio | Transcription, speaker labels, call-outcome tagging | Spelling rules, how to mark noise and overlap, time-stamp format |
+| Images | Boxes, polygons, key points, image-level tags | Minimum object size, occlusion rules, class hierarchy |
+| AI responses | Rating, ranking and rewriting model answers (RLHF-style feedback) | The rubric, with scored examples for each point on the scale |
+
+## How quality is measured
+
+- **Gold questions.** Items with known answers mixed into the work; accuracy on them is tracked per annotator.
+- **Consensus.** The same item labelled by two or more people; disagreements go to a reviewer.
+- **Agreement scores.** Inter-annotator agreement by label shows which parts of the guideline are unclear.
+- **Calibration.** Short sessions where annotators score the same examples and discuss differences, repeated when guidelines change.
+
+## What you supply
+
+- Written guidelines, or the raw notes we turn into them for your approval
+- A sample of 100–200 items you have labelled yourself, to use as the first gold set
+- The tool: your platform with accounts for our annotators, or an agreed export format
+- Data-handling rules: what may leave your systems, retention and deletion
+
+## A pilot that tells you something
+
+Run a fixed batch with a measured gold set and agree three numbers before it starts: accuracy on gold items, agreement between annotators and items completed per annotator hour. At the end, compare the batch with your own labels, then decide whether to scale, rewrite the guideline or stop. Pricing for annotation is set per project in your proposal, per annotator hour or per item; the [pricing page](/pricing) explains how hourly programs are billed. Teams that also need human review of AI conversations can read how we apply [AI quality assurance](/technology/qa-automation) and [conversational AI with live agents](/technology/conversational-ai).`,
+  },
+
+  "outbound-call-center": {
+    updated: "2026-12-08",
+  },
+
+  "lead-qualification": {
+    updated: "2026-12-08",
+  },
+};

@@ -138,11 +138,14 @@ export function articleSchema({
   description,
   path,
   date,
+  modified,
 }: {
   title: string;
   description: string;
   path: string;
   date: string;
+  /** Last substantive revision; defaults to the publish date. */
+  modified?: string;
 }) {
   return {
     "@context": "https://schema.org",
@@ -150,7 +153,7 @@ export function articleSchema({
     headline: title,
     description,
     datePublished: date,
-    dateModified: date,
+    dateModified: modified ?? date,
     mainEntityOfPage: absoluteUrl(path),
     url: absoluteUrl(path),
     image: absoluteUrl(`${path}/opengraph-image`),

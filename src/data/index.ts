@@ -8,9 +8,18 @@ import { locations as allLocations } from "./locations";
 import { posts as allPosts, relatedPostSlugs } from "./posts";
 import { answeringTrades as allAnsweringTrades } from "./answering-trades";
 import { answeringTradesB } from "./answering-trades-b";
+import { serviceGuides } from "./guides-services";
+
+/**
+ * Overlay review-pass additions (guide, guideTitle, updated) from ./guides-* onto the base records.
+ * Base records stay the source for everything else; check the guides file before editing a page's guide.
+ */
+function withPatches<T extends { slug: string }>(list: T[], patches: Record<string, Partial<T>>): T[] {
+  return list.map((x) => (patches[x.slug] ? { ...x, ...patches[x.slug] } : x));
+}
 
 // Every record is published: 17 services, 5 technology pages, 29 industries, 3 locations and all posts.
-export const services = [...allServices, ...servicesB];
+export const services = withPatches([...allServices, ...servicesB], serviceGuides);
 export const industries: Industry[] = [...industriesA, ...industriesB];
 export const technologies = allTechnologies;
 export const locations = allLocations;
