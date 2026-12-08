@@ -1,7 +1,27 @@
 import type { NextConfig } from "next";
 
+// Production only: any *.vercel.app host 308s to the custom domain, so only one host can be indexed.
+const customHost = (() => {
+  try {
+    return process.env.NEXT_PUBLIC_SITE_URL ? new URL(process.env.NEXT_PUBLIC_SITE_URL).host : "www.callbrisk.com";
+  } catch {
+    return "www.callbrisk.com";
+  }
+})();
+
 const nextConfig: NextConfig = {
   poweredByHeader: false,
+  async redirects() {
+    if (process.env.VERCEL_ENV !== "production") return [];
+    return [
+      {
+        source: "/:path*",
+        has: [{ type: "host" as const, value: "(?<sub>.+)\\.vercel\\.app" }],
+        destination: `https://${customHost}/:path*`,
+        permanent: true,
+      },
+    ];
+  },
   async headers() {
     return [
       {
