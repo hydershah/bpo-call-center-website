@@ -215,7 +215,7 @@ export const industriesA: Industry[] = [
       "Inbound and outreach support for Medicaid managed care plans and program partners, from application questions to renewal reminders and member services.",
     metaTitle: "Medicaid Enrollment Call Center Services",
     metaDescription:
-      "Medicaid enrollment call center support for managed care plans and partners: renewal outreach, member services and bilingual help in HIPAA-aligned workflows.",
+      "Medicaid enrollment call center support for managed care plans and partners: renewal outreach and member services in HIPAA-aligned workflows.",
     primaryKeyword: "medicaid enrollment call center",
     secondaryKeywords: [
       "medicaid call center",
@@ -226,13 +226,13 @@ export const industriesA: Industry[] = [
     ],
     h1: "Medicaid Enrollment Call Center and Member Support",
     heroSubtitle:
-      "Bilingual agents help applicants and members with applications, renewals and plan questions, using HIPAA-aligned workflows and the scripts your program approves.",
+      "Agents help applicants and members with applications, renewals and plan questions, using HIPAA-aligned workflows and the scripts your program approves.",
     introTitle: "What a Medicaid enrollment call center handles",
     challengesTitle: "What makes Medicaid member outreach hard",
     approachTitle: "How Callbrisk supports Medicaid programs",
     servicesTitle: "Call center services Medicaid programs use",
     intro: [
-      "A Medicaid enrollment call center helps applicants and members complete applications, understand eligibility, renew coverage on time and resolve plan questions. We provide that support for Medicaid managed care plans and program partners, handling inbound calls and approved outreach with bilingual agents, HIPAA-aligned workflows and scripts that follow your state contract requirements.",
+      "A Medicaid enrollment call center helps applicants and members complete applications, understand eligibility, renew coverage on time and resolve plan questions. We provide that support for Medicaid managed care plans and program partners, handling inbound calls and approved outreach with HIPAA-aligned workflows and scripts that follow your state contract requirements.",
       "Medicaid volume is driven by renewals as much as new applications. Members who miss a renewal notice or a document request can lose coverage for procedural reasons, and federal changes enacted in 2025 add work-reporting requirements and more frequent eligibility checks for many expansion adults. Proactive, plain-language outreach helps eligible people stay covered.",
     ],
     challenges: [
@@ -264,7 +264,7 @@ export const industriesA: Industry[] = [
       },
       {
         title: "Language access",
-        text: "English and Spanish agents handle calls directly, with interpreter-line escalation for other languages as your contract requires.",
+        text: "The languages agents handle directly, and how calls in other languages are routed, are written into your proposal against your contract's language-access terms.",
       },
       {
         title: "Surge and overflow coverage",
@@ -298,8 +298,8 @@ export const industriesA: Industry[] = [
         a: "Most procedural losses happen when members never see or answer renewal requests. Outreach calls before the renewal date confirm addresses, explain which documents are needed and direct members to the fastest submission channel. Follow-up calls after packets are mailed reach members who haven't responded, giving them a chance to complete renewal before their coverage ends.",
       },
       {
-        q: "Do you offer bilingual Medicaid member services?",
-        a: "Yes. We staff English and Spanish speaking agents for inbound member services and renewal outreach, and we connect calls in other languages through an interpreter line when your contract requires broader language access. Scripts and knowledge base articles are prepared in both languages, so members get consistent, plain-language answers whichever language they choose.",
+        q: "Which languages can Medicaid member services cover?",
+        a: "Tell us during scoping which languages your state contract requires. The proposal states which languages agents handle directly and how calls in any other language are routed, and scripts are prepared for each language the program covers.",
       },
     ],
   },
@@ -760,9 +760,8 @@ export const industriesA: Industry[] = [
         text: "Agents answer calls from your ads, website and mailers, qualify the caller and route them the same way as outbound leads.",
       },
       {
-        title:
-          "Spanish-speaking agents and onshore, nearshore or offshore teams",
-        text: "Spanish-speaking agents are available, and teams can sit onshore, nearshore or offshore. Every agent is background-checked.",
+        title: "Onshore, nearshore or offshore teams",
+        text: "Teams can sit onshore, nearshore or offshore. Every agent is background-checked.",
       },
     ],
     compliance: [

@@ -25,7 +25,7 @@ export const services: Offering[] = [
     intro: [
       "Outbound call center services are outsourced teams that place calls on your behalf to prospects, leads or existing customers. Callbrisk bills them per agent hour: $25–$45 onshore, $8–$18 nearshore and $6–$14 offshore, with your exact rate in a written proposal. Agents work from your scripts and CRM to sell, qualify, book appointments, renew policies or gather feedback, while we manage hiring, training, dialer technology, quality assurance and compliance. Not sure outbound is the right fit? Our guide to [inbound vs outbound call centers](/blog/inbound-vs-outbound-call-center) sets out the differences.",
       "We run every outsourced outbound call center program around a specific outcome, such as sales closed, appointments kept or accounts reactivated, rather than raw dial volume. Lists are scrubbed against the National DNC Registry and your internal do-not-call list before any number is loaded, and dialer pacing is set to keep abandoned calls within Telemarketing Sales Rule limits.",
-      "You choose the delivery model that fits your margins and buyer: onshore U.S. agents for regulated or high-ticket offers, nearshore bilingual teams in Latin America, or offshore teams in the Philippines for high-volume outbound telemarketing and outbound calling services. Pricing can be per agent hour, per result, or a hybrid of both.",
+      "You choose the delivery model that fits your margins and buyer: onshore U.S. agents for regulated or high-ticket offers, nearshore teams in Latin America, or offshore teams in the Philippines for high-volume outbound telemarketing and outbound calling services. Pricing can be per agent hour, per result, or a hybrid of both.",
     ],
     benefits: [
       {
@@ -1292,7 +1292,7 @@ Outsourcing is not always the right answer. Hire your own SDRs when the product 
     intro: [
       "Inbound call center services are outsourced teams that answer calls initiated by customers and prospects, such as sales inquiries, orders, support requests, billing questions and appointment bookings. The provider supplies trained agents, phone systems, routing, workforce management and reporting, and handles calls using your scripts, knowledge base and service standards. If you are weighing both models, our guide to [inbound vs outbound call centers](/blog/inbound-vs-outbound-call-center) compares them.",
       "Inbound calls are expensive to generate and easy to lose. A prospect who calls from an ad and waits on hold may simply call a competitor. We build staffing plans from your historical call data, intraday patterns and marketing calendar, then use workforce management to match agents to forecast volume so service levels hold during peaks.",
-      "Routing matters as much as headcount. We configure IVR menus and skills-based routing so inbound sales calls reach agents trained to convert, Spanish speakers reach bilingual agents and existing customers reach inbound customer support. Inbound call center outsourcing also gives you options for overflow, after-hours coverage and seasonal surges without hiring for your busiest week. If spikes are the main problem, [overflow call center coverage](/services/after-hours-overflow) may suit you better than a full team.",
+      "Routing matters as much as headcount. We configure IVR menus and skills-based routing so inbound sales calls reach agents trained to convert and existing customers reach inbound customer support. Inbound call center outsourcing also gives you options for overflow, after-hours coverage and seasonal surges without hiring for your busiest week. If spikes are the main problem, [overflow call center coverage](/services/after-hours-overflow) may suit you better than a full team.",
     ],
     benefits: [
       {
@@ -1301,7 +1301,7 @@ Outsourcing is not always the right answer. Hire your own SDRs when the product 
       },
       {
         title: "Skills-based routing",
-        text: "Callers reach the right agent group the first time, whether that is sales, billing, technical support or a bilingual team.",
+        text: "Callers reach the right agent group the first time, whether that is sales, billing or technical support.",
       },
       {
         title: "Sales-ready inbound agents",
@@ -1321,7 +1321,6 @@ Outsourcing is not always the right answer. Hire your own SDRs when the product 
       "IVR design and skills-based routing configuration",
       "Workforce management, forecasting and intraday staffing",
       "Inbound sales, order taking and support call handling",
-      "Bilingual English and Spanish coverage",
       "CRM, help desk and order system integration",
       "Call recording and QA scorecards",
       "Real-time and historical reporting by queue",

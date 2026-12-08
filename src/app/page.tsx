@@ -145,7 +145,7 @@ const funnel = [
 // ponytail: V252 (owner rule) — no delivery country, buyer markets or coverage hours anywhere on the page.
 const deliveryModels = [
   { name: "Offshore", rate: "$6–14", text: "The lowest hourly cost, for high-volume programs." },
-  { name: "Nearshore", rate: "$8–18", text: "Bilingual English and Spanish agents." },
+  { name: "Nearshore", rate: "$8–18", text: "U.S.-aligned time zones." },
   { name: "Onshore", rate: "$25–45", text: "For licensed, regulated and high-value conversations." },
 ];
 
