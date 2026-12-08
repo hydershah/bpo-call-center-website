@@ -8,7 +8,7 @@ export const technologies: Offering[] = [
     icon: "bot",
     shortDescription:
       "AI voice agents that answer, qualify and schedule around the clock, then warm-transfer callers to our live agents when a person is needed.",
-    metaTitle: "Conversational AI for Call Centers & Voice Agents",
+    metaTitle: "Conversational AI for Call Centers & Voice Bots",
     metaDescription:
       "Conversational AI for call centers that answers, qualifies and books 24/7, then hands callers to our live agents with full context. See how it works.",
     primaryKeyword: "conversational ai for call centers",

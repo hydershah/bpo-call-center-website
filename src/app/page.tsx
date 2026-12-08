@@ -13,7 +13,7 @@ import { site } from "@/lib/site";
 import type { FAQ } from "@/lib/types";
 
 export const metadata: Metadata = buildMetadata({
-  title: `Call Center Outsourcing & Lead Generation Services | ${site.name}`,
+  title: `Call Center Outsourcing & Lead Generation | ${site.name}`,
   absoluteTitle: true,
   description:
     "Outsourced call center services for lead generation, appointment setting, live transfers, pay-per-call and customer support. Flexible pricing and a free quote.",

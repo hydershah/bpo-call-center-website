@@ -171,7 +171,7 @@ Our pricing page describes the hourly model as paying for productive agent time 
     icon: "target",
     shortDescription:
       "Phone teams that call, qualify, book appointments and transfer live calls for US roofing, HVAC, home-services and mortgage companies, with a pilot available.",
-    metaTitle: "Lead Generation Services: Roofing, HVAC, Mortgage",
+    metaTitle: "Lead Generation Services: Roofing, HVAC, Lending",
     metaDescription:
       "Phone lead generation services for roofing, HVAC and mortgage companies: agents call, qualify, book and transfer. Quoted per agent hour; start with a pilot.",
     primaryKeyword: "lead generation services",
@@ -526,7 +526,7 @@ Our pricing page describes the hourly model as paying for productive agent time 
     icon: "phone-forwarded",
     shortDescription:
       "Pre-qualified prospects transferred live to your licensed agents or closers, with a warm introduction, verified details and billing tied to call duration.",
-    metaTitle: "Live Transfer Leads, Warm and Verified",
+    metaTitle: "Live Transfer Leads, Warm and Verified by Phone",
     metaDescription:
       "Live transfer leads qualified by our agents and warm transferred to your closers in real time. Verified details, recorded consent and duration-based billing.",
     primaryKeyword: "live transfer leads",
@@ -1160,7 +1160,7 @@ Outsourcing is not always the right answer. Hire your own SDRs when the product 
     icon: "trending-up",
     shortDescription:
       "Agents who turn service calls and account reviews into relevant upgrades, add-ons and renewals, growing revenue per customer without pushy tactics.",
-    metaTitle: "Upselling and Cross Selling Programs",
+    metaTitle: "Upselling and Cross Selling Call Center Programs",
     metaDescription:
       "Upselling and cross selling programs that grow revenue per customer through service-to-sales calls, account reviews and renewal outreach customers welcome.",
     primaryKeyword: "upselling and cross selling",
@@ -1712,30 +1712,30 @@ One seat open all week is 168 hours, about 4.2 times a 40-hour schedule, before 
   },
   {
     slug: "answering-services",
-    name: "24/7 Answering Service",
+    name: "Answering Service",
     category: "cx",
     icon: "clock",
     shortDescription:
-      "Live agents answer your business line around the clock to take messages, patch urgent calls, book appointments and handle intake using your instructions.",
-    metaTitle: "24/7 Answering Service With Live Agents",
+      "Live agents answer your business line in your company name, take complete messages, book appointments and reach on-call staff by your rules.",
+    metaTitle: "Telephone Answering Service for Small Business",
     metaDescription:
-      "24/7 answering service with live agents who take messages, patch urgent calls, book appointments and run HIPAA-aligned medical intake. Skip the voicemail.",
-    primaryKeyword: "24/7 answering service",
+      "Callbrisk's telephone answering service for small businesses: live agents take messages, book appointments and reach on-call staff. Priced per agent hour.",
+    primaryKeyword: "telephone answering service",
     secondaryKeywords: [
-      "answering service",
+      "answering service for small business",
+      "phone answering service",
       "live answering service",
-      "medical answering service",
-      "call patching",
+      "answering service",
+      "call answering service",
       "message taking",
-      "virtual receptionist",
     ],
-    h1: "24/7 Answering Service With Live Agents Who Follow Your Rules",
+    h1: "Telephone Answering Service for Small Businesses, With Live Agents",
     heroSubtitle:
-      "Real people answer your calls day and night, take accurate messages, reach your on-call staff when it matters and leave the rest for business hours.",
+      "Real people answer when you can't, in your company name: they take accurate messages, book the work you allow, reach whoever is on call when your rules say so and leave the rest for business hours.",
     intro: [
-      "A 24/7 answering service is a team of live agents who answer a business's phone calls at any hour, using that business's greeting and instructions. Agents take detailed messages, answer common questions, book appointments, and patch or escalate urgent calls to on-call staff, so callers reach a person instead of voicemail.",
-      "The value of a live answering service is in the call handling instructions. We document exactly how each call type is treated: which messages can wait until morning, which require an immediate call patch to the on-call provider or technician, who to try next if they do not answer, and how messages are delivered, whether by secure text, email, portal or a call to your office. If you only need nights, weekends and busy periods covered, see our [after-hours and overflow coverage](/services/after-hours-overflow).",
-      "Medical practices, home service contractors, property managers and law firms are among the most common users. For healthcare clients we run HIPAA-aligned medical intake: agents capture the patient's name, date of birth, callback number and reason for calling, follow escalation rules set by your clinicians, and never give medical advice. Calls are recorded and time-stamped for your records.",
+      "A telephone answering service puts live agents on a small business's phone line: they pick up in the company's name, take complete messages, book appointments and reach on-call staff when your rules say so. Callbrisk runs answering lines priced per agent hour at the ranges on our [pricing page](/pricing); your proposal states how time is counted and any monthly minimum.",
+      "The value of a live answering service is in the call handling instructions. We document exactly how each call type is treated: which messages can wait until morning, which require an immediate call patch to the on-call technician or manager, who to try next if they do not answer, and how messages are delivered, whether by text, email or a call to your office. If you only need nights, weekends and busy periods covered, see our [after-hours and overflow coverage](/services/after-hours-overflow).",
+      "Callbrisk builds answering lines for owner-run and small-team businesses where the people who answer the phone are also the people doing the work: plumbers, HVAC and electrical contractors, property managers, builders, real estate offices and IT providers. Each trade page below shows the call types, dispatch rules and setup for that business. To compare per-minute, per-call and hourly pricing before you talk to anyone, read our [answering service cost guide](/blog/answering-service-cost).",
     ],
     benefits: [
       {
@@ -1814,8 +1814,8 @@ One seat open all week is 168 hours, about 4.2 times a 40-hour schedule, before 
     ],
     faqs: [
       {
-        q: "What does a 24/7 answering service do?",
-        a: "A 24/7 answering service answers your calls at any hour with live agents who follow your instructions. Typical tasks include greeting callers in your company's name, taking messages, answering frequently asked questions, booking appointments, screening calls and connecting urgent callers to on-call staff. Messages are delivered by text, email or a secure portal according to your preferences.",
+        q: "What does a telephone answering service do?",
+        a: "A telephone answering service answers your calls with live agents who follow your instructions. Typical tasks include greeting callers in your company's name, taking messages, answering frequently asked questions, booking appointments, screening calls and connecting urgent callers to on-call staff. Messages are delivered by text, email or a secure portal according to your preferences.",
       },
       {
         q: "How much does an answering service cost?",

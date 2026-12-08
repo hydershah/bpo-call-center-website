@@ -5,7 +5,7 @@ import { buildMetadata } from "@/lib/seo";
 import type { FAQ } from "@/lib/types";
 
 export const metadata: Metadata = buildMetadata({
-  title: "Call Center Compliance & Data Security",
+  title: "Call Center Compliance, TCPA & Data Security",
   description:
     "How we build calling programs around TCPA and Telemarketing Sales Rule rules: DNC scrubbing, consent capture, HIPAA workflows with BAAs and data security.",
   path: "/compliance",

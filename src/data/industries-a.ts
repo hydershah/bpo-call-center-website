@@ -9,25 +9,27 @@ export const industriesA: Industry[] = [
     name: "Medicare",
     group: "insurance",
     icon: "shield-plus",
-    shortDescription:
-      "Permission-based Medicare leads, eligibility screening and licensed-agent transfers, staffed for AEP peaks and built around CMS TPMO marketing rules.",
-    metaTitle: "Medicare Leads & Enrollment Call Center",
-    metaDescription:
-      "Medicare leads and live transfers screened for Parts A and B, ZIP code and enrollment period, with TPMO disclaimers and call recording built into every script.",
-    primaryKeyword: "medicare leads",
+    shortDescription: "Medicare call center seats for carriers, FMOs and agencies: AEP ramp, beneficiary screening, response-ad calls and member follow-up, billed per agent hour.",
+    metaTitle: "Medicare Call Center Outsourcing for AEP",
+    metaDescription: "Callbrisk staffs Medicare call center programs for AEP, OEP and SEP volume: TPMO-scripted screening and handoffs to licensed agents, billed per agent hour.",
+    primaryKeyword: "medicare call center",
     secondaryKeywords: [
-      "medicare live transfers",
-      "medicare advantage leads",
-      "medicare supplement leads",
-      "medicare call center",
       "aep call center",
+      "medicare call center outsourcing",
+      "medicare enrollment call center",
+      "medicare inbound call center",
+      "tpmo call center",
     ],
-    h1: "Medicare Leads and Live Transfers for Licensed Agents",
-    heroSubtitle:
-      "Our agents screen beneficiaries, deliver the TPMO disclaimer and warm-transfer qualified callers to your licensed team, scaled for AEP and steady through SEP season.",
+    h1: "Medicare Call Center Outsourcing for AEP and Year-Round Volume",
+    heroSubtitle: "Callbrisk adds trained screeners and service agents to your Medicare operation for the Annual Enrollment Period and the months around it, billed per agent hour, with your TPMO disclaimer and licensed handoff written into every call flow.",
+    introTitle: "What a Medicare call center program covers",
+    challengesTitle: "Why Medicare teams add outside seats for AEP",
+    approachTitle: "What Callbrisk agents do on a Medicare program",
+    servicesTitle: "Call center services Medicare programs use",
     intro: [
-      "Medicare leads are Medicare-eligible consumers who have asked to hear about Medicare Advantage, Medicare Supplement or Part D options. We generate and screen those leads by phone, confirming Parts A and B, ZIP code, current coverage and enrollment period eligibility, then warm-transfer qualified beneficiaries to your licensed agents on a recorded line.",
-      "Medicare is a seasonal business. The Annual Enrollment Period (October 15 to December 7) compresses much of the year's sales into roughly eight weeks, the Medicare Advantage Open Enrollment Period runs January 1 to March 31, and Special Enrollment Periods and turning-65 prospects fill the rest of the year. We staff to that curve instead of a flat headcount.",
+      "Callbrisk runs Medicare call center programs for carriers, FMOs, agencies and call centers that need more seats than their own floor can staff. Agents answer response-ad calls, screen beneficiaries for Parts A and B, ZIP and enrollment period, and hand eligible callers to your licensed agents. Programs are billed per agent hour at the ranges on our [pricing page](/pricing).",
+      "Medicare volume follows the calendar. The Annual Enrollment Period (October 15 to December 7) compresses much of the year's sales into about eight weeks, the Medicare Advantage Open Enrollment Period runs January 1 to March 31, and Special Enrollment Periods and turning-65 prospects fill the rest of the year. A program is planned to that curve: seats added and trained before October 15, scheduled by interval through December 7, then reduced to the year-round team you need.",
+      "Plan conversations stay with your licensed agents. Callbrisk agents never discuss benefits or enroll anyone; they read your disclaimer on a recorded line, confirm eligibility facts and bring your licensed agent onto the call.",
     ],
     challenges: [
       {
@@ -46,23 +48,27 @@ export const industriesA: Industry[] = [
     solutions: [
       {
         title: "Eligibility screening",
-        text: "Screeners confirm Part A and Part B status, ZIP and county, current plan, Medicaid or Extra Help status, and which enrollment period applies before any transfer.",
+        text: "Screeners confirm Part A and Part B status, ZIP and county, current plan, Medicaid or Extra Help status, and which enrollment period applies before any handoff.",
       },
       {
         title: "TPMO-ready scripting",
         text: "Your disclaimer, consent language and recording notice open every call, and QA reviews check each agent's adherence on an ongoing basis.",
       },
       {
-        title: "Warm transfers to licensed agents",
-        text: "Our screeners never discuss plan benefits. They introduce the beneficiary, pass captured data to your CRM and stay on the line until your licensed agent connects.",
+        title: "Response-ad call handling",
+        text: "TV, mail and digital response calls are answered in your name, with the lead source captured and callers who have no valid election period logged rather than passed on.",
       },
       {
-        title: "AEP surge staffing",
-        text: "We ramp trained screeners before October 15, forecast by interval and day of week, and scale down after December 7 so you pay for capacity only when you need it.",
+        title: "Handoff to your licensed agents",
+        text: "Screeners never discuss plan benefits. They introduce the beneficiary, pass captured data to your CRM and remain on the call until your licensed agent picks up.",
+      },
+      {
+        title: "AEP seat ramp",
+        text: "Trained screeners are added before October 15, scheduled by interval and day of week, and released after December 7 so you are not paying for idle seats in January.",
       },
       {
         title: "Turning-65 and SEP follow-up",
-        text: "Between peaks, we work turning-65 requests, SEP inquiries and post-enrollment welcome calls for beneficiaries who asked to be contacted.",
+        text: "Between peaks, agents work turning-65 requests, SEP inquiries and post-enrollment welcome calls for beneficiaries who asked to be contacted.",
       },
     ],
     compliance: [
@@ -72,20 +78,20 @@ export const industriesA: Industry[] = [
       "CMS restricts unsolicited contact with beneficiaries, so we call only consumers who requested contact and scrub every list against the National DNC Registry, internal DNC lists and applicable state rules.",
     ],
     relatedServices: [
-      "live-transfers",
       "inbound-call-center",
+      "after-hours-overflow",
       "lead-qualification",
       "appointment-setting",
-      "after-hours-overflow",
+      "customer-service",
     ],
     faqs: [
       {
-        q: "How do you generate Medicare leads compliantly?",
-        a: "Compliant Medicare leads start with documented, permission-based contact: an inbound call, a web form with clear consent language or a direct request for information. We contact only those consumers, deliver the TPMO disclaimer, record every call in full and transfer to licensed agents. Lists are scrubbed against DNC databases, and scripts are reviewed with your compliance team before launch.",
+        q: "How is a Medicare call center program priced?",
+        a: "Callbrisk prices Medicare programs per agent hour: $25–$45 onshore, $8–$18 nearshore and $6–$14 offshore, as published on our [pricing page](/pricing). Your written proposal sets the seat count, hours and AEP ramp dates. Licensing, recording and script complexity move a program within those ranges, and any setup fee is itemized in the proposal before you commit.",
       },
       {
-        q: "What is the difference between Medicare live transfers and Medicare leads?",
-        a: "A Medicare lead is contact data for a beneficiary who showed interest, and your team still has to reach them. A live transfer is a real-time call: our screener confirms eligibility and enrollment period, then connects the beneficiary directly to your licensed agent. Transfers cost more per unit but remove the contact-rate problem that comes with aged or shared data.",
+        q: "How do you keep Medicare calls within CMS marketing rules?",
+        a: "Every call starts from permission-based contact: an inbound call, a web form with clear consent language or a direct request for information. Agents read your TPMO disclaimer, the full call is recorded, and plan discussion waits for your licensed agent. Lists are scrubbed against DNC databases, and scripts are reviewed with your compliance team before the first call.",
       },
       {
         q: "When is the busiest time for Medicare call centers?",
@@ -106,25 +112,27 @@ export const industriesA: Industry[] = [
     name: "ACA Health Insurance",
     group: "insurance",
     icon: "heart-pulse",
-    shortDescription:
-      "ACA leads and live transfers pre-screened for household size, income range and enrollment eligibility before they reach your licensed agents.",
-    metaTitle: "ACA Leads & Health Insurance Live Transfers",
-    metaDescription:
-      "ACA leads and live transfers pre-screened for household income, subsidy eligibility and enrollment window, so licensed agents focus on enrollable shoppers.",
-    primaryKeyword: "aca leads",
+    shortDescription: "Open Enrollment and SEP call center seats for health agencies and carriers: household screening, overflow coverage and licensed handoffs, billed per agent hour.",
+    metaTitle: "ACA Open Enrollment Call Center Outsourcing",
+    metaDescription: "Callbrisk staffs ACA Open Enrollment and SEP call center programs: household and income screening, overflow and handoffs to licensed agents, per agent hour.",
+    primaryKeyword: "open enrollment call center",
     secondaryKeywords: [
-      "aca live transfers",
-      "obamacare leads",
-      "health insurance leads",
-      "marketplace health insurance leads",
-      "open enrollment call center",
+      "aca call center",
+      "health insurance call center outsourcing",
+      "marketplace enrollment call center",
+      "special enrollment period call center",
+      "health insurance overflow calls",
     ],
-    h1: "ACA Leads and Health Insurance Live Transfers",
-    heroSubtitle:
-      "We pre-screen Marketplace shoppers for income, household size and enrollment eligibility, then transfer them to your licensed, Marketplace-registered agents.",
+    h1: "ACA Open Enrollment Call Center Outsourcing",
+    heroSubtitle: "Callbrisk adds screeners and overflow agents to your health insurance operation for Open Enrollment and Special Enrollment Periods, billed per agent hour, so your Marketplace-registered agents spend their time on enrollable shoppers.",
+    introTitle: "What an ACA enrollment call center program covers",
+    challengesTitle: "Why health agencies add seats for Open Enrollment",
+    approachTitle: "What Callbrisk agents do during enrollment season",
+    servicesTitle: "Call center services ACA programs use",
     intro: [
-      "ACA leads are consumers shopping for individual or family health coverage through the Affordable Care Act Marketplace. We contact and pre-screen them by phone, confirming household size, estimated income, ZIP code, current coverage and enrollment eligibility, then transfer subsidy-likely, enrollable shoppers to your licensed agents while their interest is still high.",
-      "Marketplace sales run on two clocks. Open Enrollment each fall brings the bulk of new business in a few weeks, while Special Enrollment Periods triggered by job loss, a move, marriage or a new baby create year-round opportunities with short deadlines. Our call flows identify which clock a shopper is on early in the conversation.",
+      "Callbrisk runs ACA call center programs for health insurance agencies, carriers and call centers that need extra seats for Open Enrollment and Special Enrollment Periods. Agents answer and place calls in your name, screen household size, income range, ZIP and coverage status, and hand enrollable shoppers to your licensed agents. Programs are billed per agent hour at our published [rates](/pricing).",
+      "Marketplace sales run on two clocks. Open Enrollment each fall brings the bulk of new business in a few weeks, while Special Enrollment Periods triggered by job loss, a move, marriage or a new baby create year-round opportunities with short deadlines. Seats are planned for both: a larger team ahead of November 1 with evening and weekend shifts, and a smaller team for SEP calls the rest of the year.",
+      "Plan recommendations, applications and consent capture stay with your registered agents. Callbrisk screeners gather the facts those agents need and never quote a premium.",
     ],
     challenges: [
       {
@@ -147,19 +155,19 @@ export const industriesA: Industry[] = [
       },
       {
         title: "SEP qualification",
-        text: "We ask about qualifying life events and their dates, such as lost coverage, a move or a new child, and flag shoppers whose window is about to close.",
+        text: "Agents ask about qualifying life events and their dates, such as lost coverage, a move or a new child, and flag shoppers whose window is about to close.",
       },
       {
-        title: "Open Enrollment surge staffing",
-        text: "Trained screeners ramp before November 1, with extended evening and weekend hours, overflow routing and bilingual English and Spanish coverage.",
+        title: "Open Enrollment seat ramp",
+        text: "Trained screeners are added before November 1, with extended evening and weekend hours and overflow routing when your own queue backs up.",
       },
       {
         title: "Licensed agent handoff",
-        text: "Warm transfers include a verbal introduction and a CRM data pass, so your Marketplace-registered agents never re-ask screening questions.",
+        text: "Handoffs include a verbal introduction and a CRM data pass, so your Marketplace-registered agents never re-ask screening questions.",
       },
       {
         title: "Retention and document follow-up",
-        text: "Off-season, we run renewal reminders, data-matching document follow-ups and payment reminders that help enrolled members keep coverage active.",
+        text: "Off-season, agents run renewal reminders, data-matching document follow-ups and payment reminders that help enrolled members keep coverage active.",
       },
     ],
     compliance: [
@@ -169,28 +177,28 @@ export const industriesA: Industry[] = [
       "Scripts avoid promises such as guaranteed $0 premiums; any price conversation belongs to your licensed agent after eligibility is reviewed.",
     ],
     relatedServices: [
-      "live-transfers",
-      "lead-qualification",
       "inbound-call-center",
       "after-hours-overflow",
+      "lead-qualification",
       "customer-retention",
+      "customer-service",
     ],
     faqs: [
       {
-        q: "What are ACA leads?",
-        a: "ACA leads are consumers who have shown interest in individual or family health insurance through the Affordable Care Act Marketplace, usually via a web form, inbound call or ad response. The best ACA leads are pre-screened for household size, income range and enrollment eligibility, so a licensed agent can quickly estimate subsidies and help them choose and enroll in a plan.",
+        q: "What does an ACA open enrollment call center do?",
+        a: "It answers and places calls for a health insurance agency or carrier during Open Enrollment and Special Enrollment Periods. Agents screen household size, income range, ZIP and current coverage, handle overflow when your queue backs up, and pass enrollable shoppers to licensed, Marketplace-registered agents. Callbrisk staffs these programs per agent hour and plans seats around the enrollment calendar.",
       },
       {
         q: "Can you sell ACA plans outside Open Enrollment?",
-        a: "Yes, if the consumer qualifies for a Special Enrollment Period. Common qualifying events include losing other health coverage, moving to a new area, getting married, or having or adopting a child, and the window is usually 60 days from the event. People eligible for Medicaid or CHIP can apply any time. Our screeners ask about these events and dates before transferring.",
+        a: "Yes, if the consumer qualifies for a Special Enrollment Period. Common qualifying events include losing other health coverage, moving to a new area, getting married, or having or adopting a child, and the window is usually 60 days from the event. People eligible for Medicaid or CHIP can apply any time. Our screeners ask about these events and dates before a handoff.",
       },
       {
         q: "How do you pre-screen for ACA subsidy eligibility?",
-        a: "Premium tax credits depend mainly on household size, projected annual income and whether the person has access to affordable employer coverage. Our agents collect those details, plus ZIP code and current coverage, without quoting plans or prices. Your licensed agent then runs the official eligibility estimate, which speeds up the conversation and avoids transferring shoppers who can't enroll.",
+        a: "Premium tax credits depend mainly on household size, projected annual income and whether the person has access to affordable employer coverage. Our agents collect those details, plus ZIP code and current coverage, without quoting plans or prices. Your licensed agent then runs the official eligibility estimate, which speeds up the conversation and avoids passing on shoppers who can't enroll.",
       },
       {
-        q: "Are ACA live transfers better than ACA data leads?",
-        a: "Live transfers connect a screened shopper to your agent in real time, so contact rates aren't an issue and intent is fresh. Data leads cost less per record but need fast, repeated dialing, especially during Open Enrollment when shoppers compare options quickly. Many agencies use both: transfers for core volume and data leads worked by an outbound calling team.",
+        q: "How is an ACA call center program priced?",
+        a: "Callbrisk bills enrollment-season programs per agent hour: $25–$45 onshore, $8–$18 nearshore and $6–$14 offshore, the ranges on our [pricing page](/pricing). Your proposal sets the seat count, shift pattern and ramp dates for Open Enrollment. Coverage hours, licensing needs and integrations move the rate within those ranges, and any setup fee is itemized before you commit.",
       },
     ],
   },
@@ -219,6 +227,10 @@ export const industriesA: Industry[] = [
     h1: "Medicaid Enrollment Call Center and Member Support",
     heroSubtitle:
       "Bilingual agents help applicants and members with applications, renewals and plan questions, using HIPAA-aligned workflows and the scripts your program approves.",
+    introTitle: "What a Medicaid enrollment call center handles",
+    challengesTitle: "What makes Medicaid member outreach hard",
+    approachTitle: "How Callbrisk supports Medicaid programs",
+    servicesTitle: "Call center services Medicaid programs use",
     intro: [
       "A Medicaid enrollment call center helps applicants and members complete applications, understand eligibility, renew coverage on time and resolve plan questions. We provide that support for Medicaid managed care plans and program partners, handling inbound calls and approved outreach with bilingual agents, HIPAA-aligned workflows and scripts that follow your state contract requirements.",
       "Medicaid volume is driven by renewals as much as new applications. Members who miss a renewal notice or a document request can lose coverage for procedural reasons, and federal changes enacted in 2025 add work-reporting requirements and more frequent eligibility checks for many expansion adults. Proactive, plain-language outreach helps eligible people stay covered.",
@@ -300,25 +312,26 @@ export const industriesA: Industry[] = [
     name: "Final Expense",
     group: "insurance",
     icon: "handshake",
-    shortDescription:
-      "Final expense leads and live transfers pre-qualified for age, health and budget, handled by patient agents trained to talk with seniors.",
-    metaTitle: "Final Expense Leads & Live Transfers",
-    metaDescription:
-      "Final expense leads and live transfers pre-qualified for age, health conditions and bank draft readiness, handled by patient agents trained for senior callers.",
-    primaryKeyword: "final expense leads",
+    shortDescription: "Final expense call center teams for carriers, agencies and IMOs: TV and mail response lines, senior-paced screening and policyholder calls, billed per agent hour.",
+    metaTitle: "Final Expense Call Center for TV and Mail Ads",
+    metaDescription: "Callbrisk runs final expense call center programs: TV and mail response lines, senior-paced screening and handoffs to licensed agents, billed per agent hour.",
+    primaryKeyword: "final expense call center",
     secondaryKeywords: [
-      "final expense live transfers",
-      "burial insurance leads",
-      "final expense telemarketing",
+      "final expense call center outsourcing",
       "final expense inbound calls",
-      "senior life insurance leads",
+      "burial insurance call center",
+      "final expense telemarketing",
+      "senior insurance call center",
     ],
-    h1: "Final Expense Leads and Live Transfers",
-    heroSubtitle:
-      "Patient, senior-friendly agents pre-qualify burial insurance prospects on age, health and budget, then warm-transfer them to your licensed agents.",
+    h1: "Final Expense Call Center for Response Lines and Outbound Programs",
+    heroSubtitle: "Callbrisk answers your final expense response lines and runs outbound programs on consented requests, billed per agent hour, with agents coached to talk with seniors at their pace and to hand off before any product talk.",
+    introTitle: "What a final expense call center program covers",
+    challengesTitle: "Why final expense calls need a dedicated team",
+    approachTitle: "What Callbrisk agents do on a final expense program",
+    servicesTitle: "Call center services final expense programs use",
     intro: [
-      "Final expense leads are older adults, typically ages 50 to 85, who want a small whole life policy to cover funeral, burial and end-of-life costs. We qualify those prospects by phone on age, key health questions, coverage goals and payment method, then transfer ready-to-quote callers to your licensed final expense agents in real time.",
-      "Final expense buyers respond to TV, direct mail and digital ads, but they rarely buy when they feel rushed. Our agents speak at a comfortable pace, check for understanding and identify the decision maker, whether that's the insured or an adult child, before handing off.",
+      "Callbrisk staffs final expense call center programs for carriers, agencies and IMOs that advertise on TV, radio, mail or the web. Agents answer response calls in your name, confirm age, key health answers, coverage goal and payment method, and bring your licensed agent onto the line. Programs are billed per agent hour at the ranges on our [pricing page](/pricing).",
+      "Final expense buyers are typically 50 to 85 and rarely buy when they feel rushed. Agents speak at a comfortable pace, check for understanding and find out who decides, the insured or an adult child, before the handoff. When a mail drop or TV flight lands, seats are scheduled to the expected call curve so callers are not left on hold.",
     ],
     challenges: [
       {
@@ -336,24 +349,24 @@ export const industriesA: Industry[] = [
     ],
     solutions: [
       {
-        title: "Health and age pre-qualification",
+        title: "Response-line answering",
+        text: "TV, radio and mail response calls are answered quickly in your name, the ad or mail code is captured, and overflow seats cover campaign drops.",
+      },
+      {
+        title: "Health and age screening",
         text: "Screeners ask your carrier-informed knockout questions, such as recent hospitalizations, oxygen use or cancer treatment, so agents know which product tier to expect.",
       },
       {
         title: "Payment readiness checks",
-        text: "We confirm a checking or savings account or other payment method for monthly premiums and a realistic coverage budget before transfer.",
+        text: "Agents confirm a checking or savings account or other payment method for monthly premiums and a realistic coverage budget before the handoff.",
       },
       {
         title: "Senior-friendly call handling",
         text: "Agents are coached to slow down, repeat key points, avoid jargon and welcome adult children or caregivers onto the call.",
       },
       {
-        title: "Inbound response for TV and mail",
-        text: "We answer response-ad calls quickly, capture the lead source and qualify on the spot, with overflow coverage during campaign drops.",
-      },
-      {
-        title: "Aged lead reactivation",
-        text: "Outbound teams rework consented, aged final expense leads with fresh scripts and DNC scrubs to surface prospects who are ready now.",
+        title: "Policyholder service calls",
+        text: "Welcome calls, draft-date questions and lapse-prevention reminders run from your approved scripts, with anything about coverage routed to a licensed agent.",
       },
     ],
     compliance: [
@@ -363,28 +376,28 @@ export const industriesA: Industry[] = [
       "Scripts never imply government affiliation or a 'free' burial benefit, and agents escalate calls where a senior seems confused or pressured.",
     ],
     relatedServices: [
-      "live-transfers",
       "inbound-call-center",
       "outbound-call-center",
       "lead-qualification",
-      "pay-per-call",
+      "customer-retention",
+      "after-hours-overflow",
     ],
     faqs: [
       {
-        q: "What are final expense leads?",
-        a: "Final expense leads are older adults, usually ages 50 to 85, interested in small whole life policies that pay for a funeral, burial or cremation and other end-of-life costs. They come from TV, direct mail, digital ads and inbound calls. The most valuable final expense leads are pre-qualified for age, health and payment method before a licensed agent speaks with them.",
+        q: "What does a final expense call center do?",
+        a: "A final expense call center answers the calls that TV, radio and mail campaigns generate, screens older callers on age, health questions, coverage goal and payment method, and connects them to licensed agents who quote and write the policy. It can also run outbound calls to consumers who requested information and service calls to new policyholders. Callbrisk staffs these programs per agent hour.",
       },
       {
-        q: "Are final expense live transfers worth the cost?",
-        a: "Live transfers cost more than raw data leads, but the prospect is on the line, has answered screening questions and expects to talk with an agent. For agencies with limited dialing capacity, that can make agent time far more productive. Results still depend on transfer criteria, agent skill and lead source, so we agree on qualification rules before launch.",
+        q: "How is a final expense call center program priced?",
+        a: "Callbrisk prices final expense programs per agent hour: $25–$45 onshore, $8–$18 nearshore and $6–$14 offshore, as listed on our [pricing page](/pricing). Your proposal sets seats, hours and how the team scales around campaign drops. Licensing requirements, script length and integrations move a program within those ranges, and any setup fee is itemized before you commit.",
       },
       {
         q: "What health questions pre-qualify final expense prospects?",
         a: "Screening usually covers age, tobacco use and a short list of knockout conditions your carriers care about, such as recent hospital stays, oxygen use, cancer treatment, kidney dialysis or heart failure. The goal isn't underwriting; it's helping your agent anticipate whether a level, graded or guaranteed-issue product fits. We use only the questions your team approves.",
       },
       {
-        q: "Can final expense leads come from inbound calls?",
-        a: "Yes. Many carriers and agencies run TV, radio and direct mail that prompt seniors to call a toll-free number. Inbound callers often show strong intent, but they need a fast, patient answer. We handle those calls in real time, qualify them and warm-transfer to your agents, or schedule a callback when no licensed agent is available.",
+        q: "Can a final expense program run on inbound calls?",
+        a: "Yes. Many carriers and agencies run TV, radio and direct mail that prompt seniors to call a toll-free number. Inbound callers often show strong intent, but they need a fast, patient answer. Agents handle those calls in real time, qualify them and bring in your licensed agent, or schedule a callback when no licensed agent is available.",
       },
     ],
   },
@@ -397,25 +410,26 @@ export const industriesA: Industry[] = [
     name: "Life Insurance",
     group: "insurance",
     icon: "shield-check",
-    shortDescription:
-      "Term, whole life and mortgage protection leads qualified on health, coverage goals and budget, delivered as live transfers or booked appointments.",
-    metaTitle: "Life Insurance Leads & Appointment Setting",
-    metaDescription:
-      "Life insurance leads qualified on age, tobacco use, health and coverage goals, delivered as live transfers or booked appointments for your licensed agents.",
-    primaryKeyword: "life insurance leads",
+    shortDescription: "Life insurance call center teams for carriers, agencies and IMOs: quote-line coverage, underwriting-aware screening, appointments and policy reviews, per agent hour.",
+    metaTitle: "Life Insurance Call Center for Agencies & IMOs",
+    metaDescription: "Callbrisk staffs life insurance call center teams: quote-line answering, underwriting-aware screening, appointments and policy reviews, billed per agent hour.",
+    primaryKeyword: "life insurance call center",
     secondaryKeywords: [
-      "life insurance live transfers",
-      "term life insurance leads",
-      "mortgage protection leads",
+      "life insurance call center outsourcing",
       "life insurance appointment setting",
       "life insurance telemarketing",
+      "mortgage protection call center",
+      "policy review calls",
     ],
-    h1: "Life Insurance Leads, Live Transfers and Appointments",
-    heroSubtitle:
-      "We qualify term, whole life and mortgage protection prospects, then connect them to your licensed agents live or on a confirmed calendar slot.",
+    h1: "Life Insurance Call Center Teams for Carriers, Agencies and IMOs",
+    heroSubtitle: "Callbrisk answers your quote lines, screens term, whole life and mortgage protection prospects and fills your producers' calendars, billed per agent hour, with every product conversation left to your licensed team.",
+    introTitle: "What a life insurance call center team handles",
+    challengesTitle: "Why life insurance producers hand off the phone work",
+    approachTitle: "What Callbrisk agents do on a life insurance program",
+    servicesTitle: "Call center services life insurance programs use",
     intro: [
-      "Life insurance leads are consumers actively looking for term, whole life, universal life or mortgage protection coverage. We turn them into sales conversations by calling quickly, confirming age, tobacco use, health basics, coverage amount and budget, and then either warm-transferring to a licensed agent or booking a confirmed appointment on their calendar.",
-      "Life insurance is rarely urgent until a trigger appears: a new baby, a home purchase, a marriage or a health scare. Buyers procrastinate, so speed to lead and disciplined follow-up decide who writes the policy. We work each lead through a defined cadence and pass along the trigger event so your agent opens with context.",
+      "Callbrisk staffs life insurance call center teams for carriers, agencies and IMOs that want producers selling instead of dialing and answering. Agents take quote-line and response calls, confirm age, tobacco use, health basics, coverage amount and budget, then bring in a licensed agent or book a confirmed appointment. Programs are billed per agent hour at our published [rates](/pricing).",
+      "Life insurance is rarely urgent until a trigger appears: a new baby, a home purchase, a marriage or a health scare. Buyers procrastinate, so the team works each consented request through the cadence you set and records the trigger event, so your producer opens the conversation with context instead of a cold question.",
     ],
     challenges: [
       {
@@ -433,8 +447,8 @@ export const industriesA: Industry[] = [
     ],
     solutions: [
       {
-        title: "Speed-to-lead dialing",
-        text: "Web leads are called within minutes, with follow-up attempts by phone, and text where permitted, spread across days and dayparts.",
+        title: "Quote-line coverage",
+        text: "Quote requests and response-ad calls are answered in your name during the hours you choose, with product interest and trigger event recorded before the handoff.",
       },
       {
         title: "Underwriting-aware screening",
@@ -442,15 +456,15 @@ export const industriesA: Industry[] = [
       },
       {
         title: "Product-based routing",
-        text: "We tag each prospect as term, permanent, final expense or mortgage protection and route them to the right agent or team.",
+        text: "Each prospect is tagged as term, permanent, final expense or mortgage protection and routed to the right agent or team.",
       },
       {
         title: "Appointments for field and virtual agents",
-        text: "We book phone, video or in-home appointments with confirmations and reminders, and we reschedule no-shows.",
+        text: "Agents book phone, video or in-home appointments with confirmations and reminders, and reschedule no-shows.",
       },
       {
         title: "Policy review campaigns",
-        text: "Our team calls your existing clients about annual reviews, beneficiary updates and coverage gaps, then books licensed follow-ups.",
+        text: "The team calls your existing clients about annual reviews, beneficiary updates and coverage gaps, then books licensed follow-ups.",
       },
     ],
     compliance: [
@@ -460,28 +474,28 @@ export const industriesA: Industry[] = [
       "A recording disclosure opens every call to account for states that require all-party consent.",
     ],
     relatedServices: [
-      "live-transfers",
+      "inbound-call-center",
       "appointment-setting",
-      "lead-qualification",
       "outbound-call-center",
+      "customer-retention",
       "upselling-cross-selling",
     ],
     faqs: [
       {
-        q: "How do you qualify life insurance leads?",
-        a: "We confirm the prospect's age, state, tobacco use, height and weight, major health conditions, desired coverage amount and monthly budget, plus the reason they're shopping, such as a new mortgage or child. Those answers help your licensed agent anticipate rate class and product fit. Prospects who don't meet your criteria are dispositioned and reported rather than transferred.",
+        q: "What does a life insurance call center team handle?",
+        a: "The work around the sale: answering quote lines and response calls, screening prospects on age, state, tobacco use, health basics, coverage amount and budget, routing by product, booking and confirming appointments, and calling existing clients for policy reviews. Licensed producers keep recommendations, quotes and applications. Callbrisk staffs that team per agent hour, with seats and hours set in your proposal.",
       },
       {
-        q: "What is the difference between term and mortgage protection leads?",
-        a: "Term life leads come from consumers shopping for coverage over a set period, usually for income replacement. Mortgage protection leads are homeowners, often recent buyers, who want coverage sized to pay off their mortgage if they die, commonly sold as term or return-of-premium term with optional riders. The two respond to different scripts and often to different agents.",
+        q: "What is the difference between term and mortgage protection prospects?",
+        a: "Term life prospects are shopping for coverage over a set period, usually for income replacement. Mortgage protection prospects are homeowners, often recent buyers, who want coverage sized to pay off their mortgage if they die, commonly sold as term or return-of-premium term with optional riders. The two respond to different scripts and often to different agents.",
       },
       {
-        q: "Should I buy life insurance live transfers or appointments?",
-        a: "Live transfers suit agents who sell by phone and can take calls during set hours. Appointments suit field agents or anyone who prefers scheduled video or in-home meetings, and they give more scheduling flexibility. Many agencies use both. We can deliver either model and confirm every appointment with reminders to reduce no-shows.",
+        q: "Live handoff or booked appointment: which fits your producers?",
+        a: "Live handoffs suit agents who sell by phone and can take calls during set hours. Booked appointments suit field agents or anyone who prefers scheduled video or in-home meetings, and they give more scheduling flexibility. Many agencies use both. A Callbrisk team can run either flow and confirms every appointment with reminders to reduce no-shows.",
       },
       {
         q: "Can a call center sell life insurance?",
-        a: "Only licensed, appointed agents can recommend specific policies, quote rates or take applications. An outsourced call center typically handles the work around the sale: contacting leads, pre-qualifying, setting appointments, transferring calls and following up. That division of labor frees your licensed producers to spend their hours on sales conversations instead of dialing.",
+        a: "Only licensed, appointed agents can recommend specific policies, quote rates or take applications. An outsourced call center typically handles the work around the sale: contacting prospects, pre-qualifying, setting appointments, connecting calls and following up. That division of labor frees your licensed producers to spend their hours on sales conversations instead of dialing.",
       },
     ],
   },
@@ -494,25 +508,26 @@ export const industriesA: Industry[] = [
     name: "Auto Insurance",
     group: "insurance",
     icon: "car",
-    shortDescription:
-      "Quote-ready auto insurance leads and live transfers, with drivers, vehicles, current carrier and coverage needs collected before your agent answers.",
-    metaTitle: "Auto Insurance Leads & Live Transfers",
-    metaDescription:
-      "Auto insurance leads and live transfers with driver, vehicle and current-carrier details captured up front, so licensed agents can quote on the first call.",
-    primaryKeyword: "auto insurance leads",
+    shortDescription: "Auto insurance call center support for agencies and carriers: quote and service lines, rater-ready intake, risk-tier routing and renewal calls, billed per agent hour.",
+    metaTitle: "Auto Insurance Call Center for P&C Agencies",
+    metaDescription: "Callbrisk staffs auto insurance call center teams: quote and service lines, rater-ready intake, renewal and retention calls, billed per agent hour.",
+    primaryKeyword: "auto insurance call center",
     secondaryKeywords: [
-      "auto insurance live transfers",
-      "car insurance leads",
-      "auto insurance call center",
-      "sr-22 insurance leads",
-      "auto and home bundle leads",
+      "auto insurance call center outsourcing",
+      "p&c insurance call center",
+      "insurance agency answering",
+      "auto insurance renewal calls",
+      "sr-22 call handling",
     ],
-    h1: "Auto Insurance Leads and Quote-Ready Live Transfers",
-    heroSubtitle:
-      "We reach shoppers fast, collect the details your rater needs and transfer quote-ready drivers to your licensed agents while they're still comparing.",
+    h1: "Auto Insurance Call Center Support for Agencies and Carriers",
+    heroSubtitle: "Callbrisk answers your quote and service lines, collects what your rater needs and runs renewal calls, billed per agent hour, while your licensed producers quote, bind and advise.",
+    introTitle: "What an auto insurance call center team handles",
+    challengesTitle: "Why P&C agencies outsource auto call volume",
+    approachTitle: "What Callbrisk agents do on an auto insurance program",
+    servicesTitle: "Call center services auto insurance programs use",
     intro: [
-      "Auto insurance leads are drivers shopping for a new car insurance policy, usually because of a renewal increase, a new vehicle or a move. We call them within minutes, collect drivers, vehicles, current carrier, coverage limits and driving history, and transfer quote-ready shoppers to licensed agents at captive agencies, independent agencies and carriers.",
-      "Auto shoppers request several quotes at once, so the first agent with an accurate, competitive number has the edge. Our screeners gather rating data in the order your comparative rater expects, flag bundling opportunities with home or renters coverage, and note SR-22 or non-standard needs so each call lands with the right agent.",
+      "Callbrisk staffs auto insurance call center teams for captive agencies, independent agencies and carriers. Agents answer quote and service lines in your name, collect drivers, vehicles, current carrier, limits and driving history in the order your rater expects, and pass quote-ready callers to licensed producers. Programs are billed per agent hour at the ranges on our [pricing page](/pricing).",
+      "Auto shoppers request several quotes at once, so the first agent with an accurate number has the edge, and service calls about ID cards, billing and policy changes keep arriving while producers are quoting. One team can take both: quote intake routed to producers by risk tier, and routine service calls handled from your scripts or logged for your staff.",
     ],
     challenges: [
       {
@@ -530,8 +545,8 @@ export const industriesA: Industry[] = [
     ],
     solutions: [
       {
-        title: "Real-time live transfers",
-        text: "We screen and transfer during your agents' hours and schedule callbacks when no licensed agent is available.",
+        title: "Quote and service lines",
+        text: "Quote requests, ID-card, billing and policy-change calls are answered in your name, with anything that needs a licensed producer handed off or booked.",
       },
       {
         title: "Rater-ready data capture",
@@ -539,15 +554,15 @@ export const industriesA: Industry[] = [
       },
       {
         title: "Risk-tier routing",
-        text: "Standard, preferred and non-standard shoppers, including SR-22 needs, go to the agents or carriers best positioned to write them.",
+        text: "Standard, preferred and non-standard callers, including SR-22 needs, go to the agents or carriers best positioned to write them.",
       },
       {
         title: "Bundle identification",
-        text: "Screeners ask about homeownership and renters coverage so your agents can quote auto with home or renters in one conversation.",
+        text: "Agents ask about homeownership and renters coverage so your producers can quote auto with home or renters in one conversation.",
       },
       {
         title: "Renewal and retention outreach",
-        text: "We contact policyholders before renewal, answer billing questions and route rate-shopping customers to a retention specialist.",
+        text: "The team contacts policyholders before renewal, answers billing questions from your scripts and routes rate-shopping customers to a retention specialist.",
       },
     ],
     compliance: [
@@ -557,28 +572,28 @@ export const industriesA: Industry[] = [
       "A recording disclosure opens every call to account for states that require all-party consent.",
     ],
     relatedServices: [
-      "live-transfers",
-      "lead-qualification",
       "inbound-call-center",
       "customer-retention",
+      "customer-service",
+      "after-hours-overflow",
       "upselling-cross-selling",
     ],
     faqs: [
       {
-        q: "What makes auto insurance leads quote-ready?",
-        a: "Quote-ready auto insurance leads include everything a comparative rater needs: each driver's date of birth and license status, each vehicle's year, make and model or VIN, current carrier and limits, continuous coverage history and recent accidents or violations. When that data arrives with the transfer, a licensed agent can quote in minutes instead of spending the call on data entry.",
+        q: "What details should reach your producer before an auto quote?",
+        a: "Everything a comparative rater needs: each driver's date of birth and license status, each vehicle's year, make and model or VIN, current carrier and limits, continuous coverage history and recent accidents or violations. When that data arrives with the handoff, a licensed agent can quote in minutes instead of spending the call on data entry.",
       },
       {
-        q: "Are exclusive auto insurance leads better than shared leads?",
-        a: "Exclusive leads go to one buyer, so you're not racing other agencies, but they cost more. Shared leads are cheaper but are sent to several buyers at once, which makes speed to lead critical. Either way, results depend on how fast and how persistently each lead is worked, which is where a dedicated outbound team helps.",
+        q: "How is an auto insurance call center team priced?",
+        a: "Callbrisk prices auto insurance programs per agent hour: $25–$45 onshore, $8–$18 nearshore and $6–$14 offshore, as published on our [pricing page](/pricing). Your proposal sets seats, coverage hours and which calls the team takes. Licensing needs, system access and integrations move a program within those ranges, and any setup fee is itemized before you commit.",
       },
       {
-        q: "How fast should you call an auto insurance lead?",
-        a: "As fast as possible. Auto shoppers often request quotes from several sources at once, and the first credible caller has an advantage. Many agencies aim to dial within the first few minutes, then follow up with several attempts over the next days at different times. We build that cadence into the dialer and report contact rates by attempt.",
+        q: "Can the same team cover renewals and service calls?",
+        a: "Yes. Many agencies pair quote intake with renewal outreach and routine service: ID cards, payment questions, mailing-address changes and requests for a policy change, which agents log for a licensed producer to complete. Scripts mark the point where a question turns into coverage advice, and agents hand off there.",
       },
       {
         q: "Can you handle SR-22 and non-standard auto insurance calls?",
-        a: "Yes. Our screeners ask whether the driver needs an SR-22 or FR-44 filing, has a lapse in coverage or has recent violations, then route the call to agents or carriers that write non-standard risks. That keeps preferred-risk agents focused and gives high-risk drivers a faster path to someone who can actually help them.",
+        a: "Yes. Agents ask whether the driver needs an SR-22 or FR-44 filing, has a lapse in coverage or has recent violations, then route the call to agents or carriers that write non-standard risks. That keeps preferred-risk agents focused and gives high-risk drivers a faster path to someone who can actually help them.",
       },
     ],
   },
@@ -591,25 +606,26 @@ export const industriesA: Industry[] = [
     name: "Home Insurance",
     group: "insurance",
     icon: "home",
-    shortDescription:
-      "Homeowners insurance leads qualified on property details, roof age, claims history and closing dates, with live transfers to your licensed agents.",
-    metaTitle: "Home Insurance Leads for Agencies & Carriers",
-    metaDescription:
-      "Home insurance leads screened on property details, roof age, claims history and closing dates, then transferred to licensed agents ready to quote and bundle.",
-    primaryKeyword: "home insurance leads",
+    shortDescription: "Home insurance call center teams for agencies and carriers: property intake, closing-date priority, renewal calls and storm or non-renewal overflow, per agent hour.",
+    metaTitle: "Home Insurance Call Center and Storm Overflow",
+    metaDescription: "Callbrisk staffs home insurance call center teams: property intake, closing-date priority, renewal calls and storm or non-renewal overflow, per agent hour.",
+    primaryKeyword: "home insurance call center",
     secondaryKeywords: [
-      "homeowners insurance leads",
-      "home insurance live transfers",
-      "new homeowner insurance leads",
-      "home and auto bundle leads",
+      "homeowners insurance call center",
       "property insurance call center",
+      "insurance storm overflow calls",
+      "non-renewal call handling",
+      "home insurance renewal calls",
     ],
-    h1: "Home Insurance Leads Qualified on Property and Timing",
-    heroSubtitle:
-      "We capture the property details underwriters ask for, prioritize buyers with closing deadlines and transfer quote-ready homeowners to your agents.",
+    h1: "Home Insurance Call Center for Closings, Renewals and Storm Overflow",
+    heroSubtitle: "Callbrisk takes your homeowners quote, renewal and overflow calls, captures the property details underwriters ask for and puts closing-date callers first, billed per agent hour.",
+    introTitle: "What a home insurance call center team handles",
+    challengesTitle: "Why property insurance teams need surge capacity",
+    approachTitle: "What Callbrisk agents do on a home insurance program",
+    servicesTitle: "Call center services home insurance programs use",
     intro: [
-      "Home insurance leads are property owners, buyers and renters looking for a new homeowners, condo, landlord or renters policy. We qualify them by phone on property type, year built, roof age, claims history, mortgage closing date and bundling interest, then transfer quote-ready prospects to your licensed agents or book a callback before their deadline.",
-      "Homeowners insurance demand has two engines: purchase transactions, where lenders require proof of coverage before closing, and renewal shoppers reacting to premium increases or non-renewal notices. In catastrophe-exposed markets, carrier appetite and binding restrictions can change week to week, so our routing rules change with them.",
+      "Callbrisk staffs home insurance call center teams for agencies and carriers. Agents answer homeowners, condo, landlord and renters calls in your name, collect property type, year built, roof age, claims history and closing date, and pass quote-ready callers to your licensed agents or book a callback before the deadline. Programs are billed per agent hour at our published [rates](/pricing).",
+      "Homeowners insurance demand has two engines: purchase transactions, where lenders require proof of coverage before closing, and renewal shoppers reacting to premium increases or non-renewal notices. In catastrophe-exposed markets, carrier appetite and binding restrictions can change week to week, so routing rules change with them, and overflow seats can be added when a storm or a carrier exit sends a wave of calls.",
     ],
     challenges: [
       {
@@ -654,28 +670,28 @@ export const industriesA: Industry[] = [
       "After declared disasters, some states issue emergency orders affecting cancellations and non-renewals; we follow the guidance your compliance team provides for affected areas.",
     ],
     relatedServices: [
-      "live-transfers",
-      "lead-qualification",
-      "after-hours-overflow",
       "inbound-call-center",
+      "after-hours-overflow",
+      "customer-retention",
+      "customer-service",
       "upselling-cross-selling",
     ],
     faqs: [
       {
-        q: "What information do you collect on home insurance leads?",
-        a: "We capture the property address, dwelling type, year built, approximate square footage, roof age and material, updates to plumbing, electrical and heating, prior claims, current carrier and premium, mortgage closing date and interest in bundling auto. That gives your licensed agent enough to run a quote immediately and see whether the property fits carrier appetite.",
+        q: "What information do agents collect on a home insurance call?",
+        a: "The property address, dwelling type, year built, approximate square footage, roof age and material, updates to plumbing, electrical and heating, prior claims, current carrier and premium, mortgage closing date and interest in bundling auto. That gives your licensed agent enough to run a quote immediately and see whether the property fits carrier appetite.",
       },
       {
-        q: "How do new homeowner insurance leads differ from renewal shoppers?",
-        a: "New homeowner leads are driven by a closing date, since lenders require proof of coverage before funding, so speed and reliability matter more than price shopping. Renewal shoppers are usually reacting to a premium increase or non-renewal notice and compare several options. We tag each lead type and route purchase leads first so no closing deadline is missed.",
+        q: "How do new homeowners differ from renewal shoppers on the phone?",
+        a: "New homeowners are driven by a closing date, since lenders require proof of coverage before funding, so speed and reliability matter more than price shopping. Renewal shoppers are usually reacting to a premium increase or non-renewal notice and compare several options. Agents tag each caller type and route purchase calls first so no closing deadline is missed.",
       },
       {
         q: "Can a call center help during homeowners insurance non-renewal waves?",
         a: "Yes. When a carrier non-renews policies across a region, agencies can be flooded with calls. An overflow team answers quickly, gathers property and policy details, explains next steps from your approved script and schedules licensed callbacks by priority. That keeps customers informed and lets your producers focus on remarketing accounts instead of answering phones.",
       },
       {
-        q: "Do home insurance leads include auto bundling opportunities?",
-        a: "They can. Many homeowners prefer to insure home and auto with one carrier, and bundled households tend to be more valuable accounts for an agency. Our screeners ask about vehicles, the current auto carrier and renewal dates, then pass that information along so your agent can quote both lines in the same conversation.",
+        q: "How is a home insurance call center team priced?",
+        a: "Callbrisk prices home insurance programs per agent hour: $25–$45 onshore, $8–$18 nearshore and $6–$14 offshore, the ranges on our [pricing page](/pricing). Your proposal sets seats, hours and how overflow capacity is added for storms or non-renewal waves. Licensing needs and system access move a program within those ranges, and any setup fee is itemized before you commit.",
       },
     ],
   },
@@ -793,7 +809,7 @@ export const industriesA: Industry[] = [
     icon: "building",
     shortDescription:
       "Commercial mortgage and business loan leads qualified on time in business, revenue, property type and loan size before they reach your originators.",
-    metaTitle: "Commercial Mortgage Leads for Lenders",
+    metaTitle: "Commercial Mortgage Leads for Lenders & Brokers",
     metaDescription:
       "Commercial mortgage leads and business loan appointments qualified on property type, loan size, time in business and revenue for lenders, brokers, SBA teams.",
     primaryKeyword: "commercial mortgage leads",
@@ -983,7 +999,7 @@ export const industriesA: Industry[] = [
     icon: "scale",
     shortDescription:
       "Debt settlement leads and live transfers pre-qualified on unsecured debt, hardship and state, using scripts built around Telemarketing Sales Rule requirements.",
-    metaTitle: "Debt Settlement Leads & Live Transfers",
+    metaTitle: "Debt Settlement Leads & Live Transfer Calls",
     metaDescription:
       "Debt settlement leads and live transfers pre-qualified on unsecured debt, creditors, hardship and state, using scripts built around TSR debt relief rules.",
     primaryKeyword: "debt settlement leads",
@@ -1081,7 +1097,7 @@ export const industriesA: Industry[] = [
     icon: "receipt",
     shortDescription:
       "Tax resolution leads pre-qualified on IRS or state balance, unfiled returns and enforcement status before transfer to your tax professionals.",
-    metaTitle: "Tax Leads for Tax Resolution Firms",
+    metaTitle: "Tax Leads for Tax Resolution and Relief Firms",
     metaDescription:
       "Tax leads for tax resolution firms, pre-qualified on IRS or state debt amount, unfiled returns, notices and levies, then live-transferred to your tax team.",
     primaryKeyword: "tax leads",

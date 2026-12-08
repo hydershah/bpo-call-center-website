@@ -25,7 +25,7 @@ export const metadata: Metadata = {
     other: { 'msvalidate.01': '3108D8FC24D6427912EAE7C5684F944C' },
   },
   title: {
-    default: `Call Center Outsourcing & Lead Generation Services | ${site.name}`,
+    default: `Call Center Outsourcing & Lead Generation | ${site.name}`,
     template: `%s | ${site.name}`,
   },
   description: site.description,
@@ -45,7 +45,7 @@ export const metadata: Metadata = {
     siteName: site.name,
     locale: "en_US",
     url: site.url,
-    title: `Call Center Outsourcing & Lead Generation Services | ${site.name}`,
+    title: `Call Center Outsourcing & Lead Generation | ${site.name}`,
     description: site.description,
   },
   twitter: { card: "summary_large_image" },

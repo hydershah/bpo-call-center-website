@@ -6,7 +6,7 @@ import { buildMetadata, itemListSchema } from "@/lib/seo";
 import type { Offering } from "@/lib/types";
 
 export const metadata: Metadata = buildMetadata({
-  title: "Outsourced Call Center Services",
+  title: "Outsourced Call Center Services for Sales & CX",
   description:
     "Explore outsourced call center services: outbound calling, lead generation, appointment setting, live transfers, pay-per-call, answering and customer service.",
   path: "/services",

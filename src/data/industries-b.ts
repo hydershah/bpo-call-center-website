@@ -11,7 +11,7 @@ export const industriesB: Industry[] = [
     icon: "sun",
     shortDescription:
       "Pre-qualified solar appointments and live transfers screened for homeownership, roof, shade, credit and utility bill before your reps arrive.",
-    metaTitle: "Solar Leads & Appointment Setting",
+    metaTitle: "Solar Leads & Appointment Setting for Installers",
     metaDescription:
       "Solar leads pre-qualified on homeownership, roof, shade, credit and utility bill, then booked with both decision-makers and confirmed to protect show rates.",
     primaryKeyword: "solar leads",
@@ -204,7 +204,7 @@ export const industriesB: Industry[] = [
     icon: "thermometer",
     shortDescription:
       "Calling teams that qualify HVAC repair, replacement and maintenance-agreement leads, book appointments and transfer live calls.",
-    metaTitle: "HVAC Leads: Repair, Replacement & Renewals Booked",
+    metaTitle: "HVAC Leads: Repair, Replacement & Renewal Calls",
     metaDescription:
       "HVAC lead generation by phone: agents qualify repair, replacement and maintenance-agreement leads, book appointments. Priced per agent hour; pilot first.",
     primaryKeyword: "hvac leads",
@@ -1300,7 +1300,7 @@ export const industriesB: Industry[] = [
     icon: "shopping-bag",
     shortDescription:
       "Omnichannel customer service for retail and eCommerce brands: order support, returns, product questions and peak-season staffing that scales with demand.",
-    metaTitle: "Retail Customer Service Outsourcing for eCommerce",
+    metaTitle: "Retail & eCommerce Customer Service Outsourcing",
     metaDescription:
       "Retail customer service outsourcing for order tracking, returns, product questions and peak-season surges, with agents across phone, chat, email and SMS.",
     primaryKeyword: "retail customer service outsourcing",

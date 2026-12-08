@@ -5,7 +5,7 @@ import { buildMetadata } from "@/lib/seo";
 import type { FAQ } from "@/lib/types";
 
 export const metadata: Metadata = buildMetadata({
-  title: "How Call Center Outsourcing Works",
+  title: "How Call Center Outsourcing Works, Step by Step",
   description:
     "See how we launch an outsourced call center program: discovery, scripting and compliance, agent training, pilot, and weekly optimization as you scale.",
   path: "/how-it-works",

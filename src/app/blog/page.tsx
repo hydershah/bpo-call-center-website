@@ -7,7 +7,7 @@ import { readingMinutes } from "@/lib/markdown";
 import { buildMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = buildMetadata({
-  title: "Call Center & Lead Generation Guides",
+  title: "Call Center Outsourcing & Lead Generation Guides",
   description:
     "Guides on call center outsourcing costs, pay-per-call, appointment setting and lead qualification, plus lead playbooks for roofing, HVAC and mortgage teams.",
   path: "/blog",
