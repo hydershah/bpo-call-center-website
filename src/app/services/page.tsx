@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { serviceCategories, services } from "@/data";
+import { answeringTradePath, answeringTrades, serviceCategories, services } from "@/data";
 import { CtaBand, OfferingCard, PageHero } from "@/components/sections";
 import { JsonLd, Section } from "@/components/ui";
 import { buildMetadata, itemListSchema } from "@/lib/seo";
@@ -18,7 +18,10 @@ export default function ServicesPage() {
     <>
       <JsonLd
         data={itemListSchema(
-          services.map((s) => ({ name: s.name, path: `/services/${s.slug}` })),
+          [
+            ...services.map((s) => ({ name: s.name, path: `/services/${s.slug}` })),
+            ...answeringTrades.map((t) => ({ name: t.name, path: answeringTradePath(t.slug) })),
+          ],
           "Outsourced call center services",
         )}
       />
@@ -43,6 +46,18 @@ export default function ServicesPage() {
           </Section>
         );
       })}
+      <Section tone="muted" className="!py-16 md:!py-20">
+        <h2 className="text-[28px] leading-8 font-normal md:text-[32px] md:leading-9">Answering services by trade</h2>
+        <p className="mt-3 max-w-2xl text-lg text-slate-600">
+          Emergency rules, dispatch and call flows for plumbers, HVAC companies, property managers, contractors and real
+          estate agents.
+        </p>
+        <div className="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+          {answeringTrades.map((t) => (
+            <OfferingCard key={t.slug} offering={t} href={answeringTradePath(t.slug)} />
+          ))}
+        </div>
+      </Section>
       <CtaBand />
     </>
   );

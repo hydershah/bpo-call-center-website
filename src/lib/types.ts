@@ -41,6 +41,11 @@ export type Offering = {
   faqs: FAQ[];
   /** Optional long-form buyer guide (markdown, ## sections). Rendered with a table of contents. */
   guide?: string;
+  /** Optional H2 overrides for pages where "What is <name>?" or "Why outsource <name> to us" read badly. */
+  overviewTitle?: string;
+  benefitsTitle?: string;
+  processTitle?: string;
+  guideTitle?: string;
 };
 
 export type Industry = {

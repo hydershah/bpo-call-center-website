@@ -854,7 +854,7 @@ export const industriesA: Industry[] = [
       "Business financials and personal guarantor details are handled as sensitive data, with access controls and secure transfer to your systems.",
     ],
     relatedServices: [
-      "appointment-setting",
+      "b2b-appointment-setting",
       "cold-calling",
       "lead-qualification",
       "lead-generation",
