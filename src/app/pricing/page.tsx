@@ -129,7 +129,7 @@ Two common program sizes, priced at the published ranges. 160 hours is one agent
 | Nearshore | $8–$18 | $320–$720 | $1,280–$2,880 |
 | Offshore | $6–$14 | $240–$560 | $960–$2,240 |
 
-These totals come before any setup fee or minimum in your proposal. Outbound buyers can see a two-agent example, and the billable-time questions we settle on the scoping call, on our [outbound call center services](/services/outbound-call-center) page; for an answering line, see [how an after-hours line is priced](/services/after-hours-overflow) and what the proposal states.
+These totals come before any setup fee or minimum in your proposal. Outbound buyers can see a two-agent example, and the billable-time questions we settle on the scoping call, on our [outbound call center services](/services/outbound-call-center) page; for an answering line, see [how an after-hours line is priced](/services/after-hours-overflow) and what the proposal states. To compare hourly pricing with per-minute, per-call and AI answering plans, see our [answering service cost guide](/blog/answering-service-cost).
 
 ### Per qualified lead or per appointment
 
