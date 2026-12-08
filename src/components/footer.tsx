@@ -49,6 +49,10 @@ const answeringByTrade = [
   { name: "Contractor answering", slug: "contractors" },
   { name: "Real estate answering", slug: "real-estate" },
   { name: "IT & MSP answering", slug: "it-msp" },
+  { name: "Electrician answering", slug: "electrician" },
+  { name: "Restoration answering", slug: "restoration" },
+  { name: "Roofing answering", slug: "roofing" },
+  { name: "Pest control answering", slug: "pest-control" },
 ].map((t) => ({ name: t.name, href: answeringTradePath(t.slug) }));
 
 // Belkins footer columns over Helpware's giant fading wordmark.
