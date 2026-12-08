@@ -2,23 +2,44 @@
 
 import { startTransition, useActionState } from "react";
 import { CheckCircle2, Loader2 } from "lucide-react";
+import { currentAttribution, type Attribution } from "@/lib/attribution";
 
 type State = { status: "idle" | "success" | "error"; message?: string };
 
 async function submit(_prev: State, formData: FormData): Promise<State> {
+  // Attribution is added here, not as hidden inputs, so it reflects storage at the moment of sending.
+  let attribution: Attribution = {};
+  try {
+    attribution = currentAttribution();
+  } catch {
+    /* never block a lead over attribution */
+  }
+  const body = { ...Object.fromEntries(formData.entries()), ...attribution };
   try {
     const res = await fetch("/api/contact", {
       method: "POST",
       headers: { "Content-Type": "application/json" },
-      body: JSON.stringify(Object.fromEntries(formData.entries())),
+      body: JSON.stringify(body),
     });
     const data = (await res.json().catch(() => ({}))) as { ok?: boolean; error?: string };
     if (!res.ok || !data.ok) return { status: "error", message: data.error ?? "Something went wrong. Please try again." };
-    // GA4 lead event, only after the server confirmed delivery.
+    // GA4 lead event, only after the server confirmed delivery. No personal data: no name, company,
+    // email, phone or message; paths without query strings, referrer as a host name only.
+    const short = (v: unknown) => (typeof v === "string" && v ? v.slice(0, 100) : "not set");
     (window as { gtag?: (...a: unknown[]) => void }).gtag?.("event", "generate_lead", {
       form: "contact",
-      service: formData.get("service") || "not set",
-      heard_about: formData.get("heard") || "not set",
+      service: short(formData.get("service")),
+      heard_about: short(formData.get("heard")),
+      volume: short(formData.get("volume")),
+      calls_per_month: short(formData.get("calls")),
+      form_page: short(attribution.page),
+      first_landing: short(attribution.first_landing),
+      session_landing: short(attribution.session_landing),
+      referrer_host: short(attribution.referrer),
+      first_referrer_host: short(attribution.first_referrer),
+      campaign_source: short(attribution.utm_source),
+      campaign_medium: short(attribution.utm_medium),
+      campaign_name: short(attribution.utm_campaign),
     });
     return { status: "success" };
   } catch {
@@ -47,6 +68,10 @@ export function ContactForm({ serviceOptions }: { serviceOptions: string[] }) {
 
   return (
     <form
+      // Without JavaScript the browser posts these fields to /api/contact, which answers with a plain
+      // HTML confirmation or error page. With JavaScript, onSubmit below takes over.
+      action="/api/contact"
+      method="post"
       // Not `action={action}`: React resets an action form after every submit, which wiped the visitor's
       // input whenever the server returned an error. onSubmit + startTransition keeps it.
       onSubmit={(e) => {
@@ -97,7 +122,7 @@ export function ContactForm({ serviceOptions }: { serviceOptions: string[] }) {
         </div>
         <div>
           <label htmlFor="volume" className={labelCls}>
-            Estimated volume
+            Team size (outbound or inbound programs)
           </label>
           <select id="volume" name="volume" className={inputCls} defaultValue="">
             <option value="">Select one</option>
@@ -108,7 +133,20 @@ export function ContactForm({ serviceOptions }: { serviceOptions: string[] }) {
             <option>Pay-per-result only</option>
           </select>
         </div>
-        <div className="sm:col-span-2">
+        <div>
+          <label htmlFor="calls" className={labelCls}>
+            Calls per month (answering and overflow)
+          </label>
+          <select id="calls" name="calls" className={inputCls} defaultValue="">
+            <option value="">Select one</option>
+            <option>Under 100 calls a month</option>
+            <option>100–500 calls a month</option>
+            <option>500–2,000 calls a month</option>
+            <option>More than 2,000 calls a month</option>
+            <option>Not sure yet</option>
+          </select>
+        </div>
+        <div>
           <label htmlFor="heard" className={labelCls}>
             How did you hear about us?
           </label>

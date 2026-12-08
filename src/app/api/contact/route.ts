@@ -1,4 +1,5 @@
 import { NextResponse } from "next/server";
+import { ATTRIBUTION_FIELDS, sanitizeAttribution } from "@/lib/attribution";
 
 /**
  * Lead capture endpoint for the contact form.
@@ -6,39 +7,91 @@ import { NextResponse } from "next/server";
  * Delivery (configure in Vercel → Project → Settings → Environment Variables):
  *  - CONTACT_WEBHOOK_URL: any webhook (Zapier, Make, Slack incoming webhook, CRM) receives the lead as JSON.
  *  - RESEND_API_KEY + CONTACT_TO_EMAIL (+ optional CONTACT_FROM_EMAIL): emails the lead via Resend.
- * If neither is configured, the lead is logged to the server logs so nothing is silently lost.
+ * If neither is configured, the lead is logged to the server logs; production fails closed (503).
+ *
+ * Two request types:
+ *  - JSON from the form's script: answers JSON.
+ *  - A plain form post (browser without JavaScript): answers a small HTML page with the same outcome
+ *    and status code, so a buyer is never told a request was sent when it was not.
  */
 
-const MAX = { name: 120, company: 160, email: 200, phone: 40, service: 120, volume: 60, heard: 80, message: 5000 };
+const MAX = { name: 120, company: 160, email: 200, phone: 40, service: 120, volume: 60, calls: 60, heard: 80, message: 5000 };
 type Field = keyof typeof MAX;
 
 const clean = (v: unknown, max: number) => (typeof v === "string" ? v.trim().slice(0, max) : "");
 
-export async function POST(request: Request) {
-  let body: Record<string, unknown>;
-  try {
-    body = await request.json();
-  } catch {
-    return NextResponse.json({ ok: false, error: "Invalid request." }, { status: 400 });
+type Outcome = { ok: boolean; status: number; error?: string };
+
+const esc = (s: string) =>
+  s.replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c] as string);
+
+function htmlPage({ ok, status, error }: Outcome) {
+  const title = ok ? "Thanks, we've got it" : "Your request was not sent";
+  const body = ok
+    ? "<p>Your request reached Callbrisk. We will review your goals and reply with next steps.</p>"
+    : `<p>${esc(error ?? "Something went wrong.")}</p><p>Your details were not delivered. Go back, check the form and send it again.</p>`;
+  const html = `<!doctype html><html lang="en-US"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>${esc(title)} | Callbrisk</title><style>body{font-family:system-ui,-apple-system,Segoe UI,sans-serif;max-width:40rem;margin:4rem auto;padding:0 1.25rem;line-height:1.6;color:#101010}a{color:#1d4ed8}</style></head><body><h1>${esc(title)}</h1>${body}<p><a href="/contact">Back to the contact form</a> · <a href="/">Callbrisk home</a></p></body></html>`;
+  return new NextResponse(html, {
+    status,
+    headers: { "Content-Type": "text/html; charset=utf-8", "Cache-Control": "no-store", "X-Robots-Tag": "noindex" },
+  });
+}
+
+async function readBody(request: Request): Promise<{ body: Record<string, unknown> | null; mode: "js" | "no-js" }> {
+  const type = request.headers.get("content-type") ?? "";
+  if (type.includes("application/x-www-form-urlencoded") || type.includes("multipart/form-data")) {
+    try {
+      const form = await request.formData();
+      const body: Record<string, unknown> = {};
+      for (const [k, v] of form.entries()) if (typeof v === "string") body[k] = v;
+      // No script ran, so the only page signal is the same-origin Referer (the page the form was on).
+      const referer = request.headers.get("referer");
+      if (referer) {
+        try {
+          const ref = new URL(referer);
+          if (ref.host === new URL(request.url).host) body.page = ref.pathname;
+        } catch {
+          /* ignore */
+        }
+      }
+      return { body, mode: "no-js" };
+    } catch {
+      return { body: null, mode: "no-js" };
+    }
   }
+  try {
+    return { body: (await request.json()) as Record<string, unknown>, mode: "js" };
+  } catch {
+    return { body: null, mode: "js" };
+  }
+}
+
+async function handle(body: Record<string, unknown> | null, mode: "js" | "no-js"): Promise<Outcome> {
+  if (!body) return { ok: false, status: 400, error: "Invalid request." };
 
   // Honeypot: real users never fill this hidden field.
-  if (typeof body.website === "string" && body.website.trim() !== "") {
-    return NextResponse.json({ ok: true });
-  }
+  if (typeof body.website === "string" && body.website.trim() !== "") return { ok: true, status: 200 };
 
   const lead = Object.fromEntries(
     (Object.keys(MAX) as Field[]).map((k) => [k, clean(body[k], MAX[k])]),
   ) as Record<Field, string>;
 
   if (!lead.name || !lead.company || !lead.message) {
-    return NextResponse.json({ ok: false, error: "Please fill in your name, company and goals." }, { status: 422 });
+    return { ok: false, status: 422, error: "Please fill in your name, company and goals." };
   }
   if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(lead.email)) {
-    return NextResponse.json({ ok: false, error: "Please enter a valid email address." }, { status: 422 });
+    return { ok: false, status: 422, error: "Please enter a valid email address." };
   }
 
-  const payload = { ...lead, source: "website-contact-form", receivedAt: new Date().toISOString() };
+  const attribution = sanitizeAttribution(body);
+  const payload = {
+    ...lead,
+    ...Object.fromEntries(ATTRIBUTION_FIELDS.map((k) => [k, attribution[k] ?? ""])),
+    form_mode: mode,
+    revision: (process.env.VERCEL_GIT_COMMIT_SHA ?? "").slice(0, 7),
+    source: "website-contact-form",
+    receivedAt: new Date().toISOString(),
+  };
   const deliveries: Promise<Response>[] = [];
 
   const webhook = process.env.CONTACT_WEBHOOK_URL;
@@ -71,22 +124,23 @@ export async function POST(request: Request) {
     console.error("[contact] No CONTACT_WEBHOOK_URL or RESEND_API_KEY + CONTACT_TO_EMAIL configured. Lead:", JSON.stringify(payload));
     // Production fails closed: never tell a buyer their request was sent when nothing can deliver it.
     if (process.env.VERCEL_ENV === "production") {
-      return NextResponse.json(
-        { ok: false, error: "Our form is temporarily unavailable. Please try again later today." },
-        { status: 503 },
-      );
+      return { ok: false, status: 503, error: "Our form is temporarily unavailable. Please try again later today." };
     }
-    return NextResponse.json({ ok: true });
+    return { ok: true, status: 200 };
   }
 
   const results = await Promise.allSettled(deliveries);
   const delivered = results.some((r) => r.status === "fulfilled" && r.value.ok);
   if (!delivered) {
     console.error("[contact] Lead delivery failed:", JSON.stringify(payload));
-    return NextResponse.json(
-      { ok: false, error: "We couldn't send your request. Please try again shortly." },
-      { status: 502 },
-    );
+    return { ok: false, status: 502, error: "We couldn't send your request. Please try again shortly." };
   }
-  return NextResponse.json({ ok: true });
+  return { ok: true, status: 200 };
+}
+
+export async function POST(request: Request) {
+  const { body, mode } = await readBody(request);
+  const outcome = await handle(body, mode);
+  if (mode === "no-js") return htmlPage(outcome);
+  return NextResponse.json(outcome.ok ? { ok: true } : { ok: false, error: outcome.error }, { status: outcome.status });
 }
