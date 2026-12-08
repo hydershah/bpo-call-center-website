@@ -1617,7 +1617,7 @@ Outsourcing is not always the right answer. Hire your own SDRs when the product 
       },
       {
         q: "How much does an answering service cost?",
-        a: "Answering services are usually sold by the minute or by the call, often as a monthly bundle. Callbrisk prices programs per agent hour at the ranges on our [pricing page](/pricing); for a small answering line, your proposal states how time is counted and any monthly minimum before you commit. Cost depends on call volume, call length, coverage hours and how much agents do on each call.",
+        a: "Answering services are usually sold by the minute or by the call, often as a monthly bundle. Callbrisk prices programs per agent hour at the ranges on our [pricing page](/pricing); for a small answering line, your proposal states how time is counted and any monthly minimum before you commit. Cost depends on call volume, call length, coverage hours and how much agents do on each call. Our [answering service cost guide](/blog/answering-service-cost) compares published prices by model.",
       },
       {
         q: "What is call patching in an answering service?",
@@ -1735,7 +1735,7 @@ Outsourcing is not always the right answer. Hire your own SDRs when the product 
       },
       {
         q: "How much does after-hours call answering cost?",
-        a: "Callbrisk prices programs per agent hour: $25–$45 onshore, $8–$18 nearshore and $6–$14 offshore. For an after-hours or overflow line, your written proposal states how time is counted, any monthly minimum and whether nights or holidays are priced differently, before you commit. Compare that against per-minute and per-call plans using the table on this page.",
+        a: "Callbrisk prices programs per agent hour: $25–$45 onshore, $8–$18 nearshore and $6–$14 offshore. For an after-hours or overflow line, your written proposal states how time is counted, any monthly minimum and whether nights or holidays are priced differently, before you commit. Compare that against per-minute and per-call plans using the table on this page, or the worked bills in our [answering service cost guide](/blog/answering-service-cost).",
       },
       {
         q: "Can overflow agents use our CRM and scheduling software?",
