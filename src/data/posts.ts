@@ -954,7 +954,7 @@ Score each vendor against weighted criteria (experience, people, quality, techno
     slug: "how-to-generate-mortgage-leads",
     title:
       "How to Generate Mortgage Leads in 2026: Sources, Consent and the Call Workflow",
-    metaTitle: "How to Generate Mortgage Leads: Sources & Consent",
+    metaTitle: "How to Generate Mortgage Leads: Sources, Consent",
     metaDescription:
       "How to get mortgage leads from referral partners, your own channels, purchased leads and past customers, and the consent check to run before each call.",
     excerpt:
@@ -1053,7 +1053,7 @@ Score each vendor against weighted criteria (experience, people, quality, techno
     slug: "mortgage-trigger-leads",
     title:
       "Mortgage Trigger Leads After the Homebuyers Privacy Protection Act: What Lenders Can Still Use",
-    metaTitle: "Mortgage Trigger Leads: What Lenders Can Still Use",
+    metaTitle: "Mortgage Trigger Leads: What Is Still Allowed",
     metaDescription:
       "Are trigger leads banned? Not quite. Who may still receive a mortgage trigger lead after the 2025 law, which calling rules still apply, and how to rebuild.",
     excerpt:

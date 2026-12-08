@@ -79,7 +79,7 @@ export const locations: Location[] = [
     icon: "globe",
     shortDescription:
       "Bilingual English and Spanish agents in U.S.-aligned time zones, balancing cost savings, cultural familiarity and real-time collaboration.",
-    metaTitle: "Nearshore Call Center in Latin America",
+    metaTitle: "Nearshore Call Center Services in Latin America",
     metaDescription:
       "A nearshore call center in Latin America gives you bilingual English and Spanish agents in U.S.-aligned time zones at typical rates well below onshore.",
     primaryKeyword: "nearshore call center",

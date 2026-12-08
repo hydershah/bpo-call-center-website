@@ -5,7 +5,7 @@ import { JsonLd, Section, SectionHeader } from "@/components/ui";
 import { buildMetadata, itemListSchema } from "@/lib/seo";
 
 export const metadata: Metadata = buildMetadata({
-  title: "AI Contact Center Technology",
+  title: "AI Contact Center Technology: Voice, QA and Chat",
   description:
     "Conversational AI voice agents, accent harmonization, AI quality assurance, agent soundboards and generative AI chatbots, paired with trained human agents.",
   path: "/technology",

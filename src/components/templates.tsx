@@ -280,7 +280,7 @@ export function IndustryPage({ industry }: { industry: Industry }) {
       <Section tone="muted" id="challenges">
         <SectionHeader
           eyebrow="The challenge"
-          title={`What makes ${industry.name.toLowerCase()} outreach hard`}
+          title={industry.challengesTitle ?? `What makes ${industry.name.toLowerCase()} outreach hard`}
         />
         <div className="mt-12 grid gap-5 md:grid-cols-3">
           {industry.challenges.map((c, i) => (
@@ -296,7 +296,7 @@ export function IndustryPage({ industry }: { industry: Industry }) {
       <Section id="approach">
         <SectionHeader
           eyebrow="Our approach"
-          title={`How we help ${industry.name.toLowerCase()} teams`}
+          title={industry.approachTitle ?? `How we help ${industry.name.toLowerCase()} teams`}
         />
         <div className="mt-12">
           <FeatureGrid items={industry.solutions} />
@@ -321,7 +321,7 @@ export function IndustryPage({ industry }: { industry: Industry }) {
 
       {related.length > 0 && (
         <Section id="services">
-          <SectionHeader eyebrow="Services" title={`Services for ${industry.name.toLowerCase()} companies`} />
+          <SectionHeader eyebrow="Services" title={industry.servicesTitle ?? `Services for ${industry.name.toLowerCase()} companies`} />
           <div className="mt-12 grid gap-5 md:grid-cols-2 lg:grid-cols-3">
             {related.map((r) => (
               <OfferingCard key={r.href} offering={r.offering} href={r.href} />

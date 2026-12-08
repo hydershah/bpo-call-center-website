@@ -62,6 +62,10 @@ export type Industry = {
   heroSubtitle: string;
   /** Optional intro H2; defaults to "<name> lead generation by phone". */
   introTitle?: string;
+  /** Optional H2 overrides for the challenge, approach and services sections. */
+  challengesTitle?: string;
+  approachTitle?: string;
+  servicesTitle?: string;
   /** Optional compliance-section heading and description; override the default Callbrisk-practice wording. */
   complianceTitle?: string;
   complianceDescription?: string;
