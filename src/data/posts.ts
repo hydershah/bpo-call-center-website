@@ -124,6 +124,8 @@ Get these answered in writing:
 
 Our [after-hours page](/services/after-hours-overflow) adds the operational questions: who updates the on-call schedule, and what happens when the on-call person does not answer.
 
+To compare eight named services on their own published prices and billing rules, see [the best answering services for small business](/blog/best-answering-services-small-business).
+
 ## Sources
 
 All read 8 December 2026.
@@ -1082,6 +1084,103 @@ Score each vendor against weighted criteria (experience, people, quality, techno
       },
     ],
   },
+  {
+    slug: "best-answering-services-small-business",
+    title: "Best Answering Services for Small Business: Eight Compared on Published Prices",
+    metaTitle: "Best Answering Services for Small Business",
+    metaDescription:
+      "Eight answering services for small business compared on their own published prices and billing rules, with one worked month and a fit guide. Read 8 Dec 2026.",
+    excerpt:
+      "Smith.ai, Posh, Abby Connect, PATLive, MAP Communications, Specialty Answering Service, AnswerMTI and AnswerFirst, compared on the prices and billing rules each one publishes, with the same 300-minute month priced on every plan.",
+    date: "2026-12-08",
+    category: "Buyer's guide",
+    primaryKeyword: "best answering service for small business",
+    body: `The best answering service for a small business is the one whose billing unit fits its calls. On prices each company publishes (read 8 December 2026), the same month of 100 three-minute calls costs about $458 to $946 across seven of the eight services below, depending mostly on the per-minute rate and what each one counts as billable time. This guide is published by Callbrisk, which sells answering lines per agent hour; Callbrisk is not ranked in the table, and the section on where it fits uses only its published facts.
+
+## How these eight were chosen and compared
+
+We included services that publish a price for live answering on their own website, so every number below can be checked. Each was read on 8 December 2026. We did not test call quality, so this guide does not rank services by how well they answer; it compares what each one charges and how.
+
+Four things decide what you actually pay:
+
+1. **The billing unit:** per minute, per call or shared minutes for people and AI.
+2. **The entry price:** the monthly fee before any calls.
+3. **Rounding and off-phone time:** whether a 20-second call is a full minute, and whether message-writing time is billed.
+4. **Add-ons:** appointment booking, bilingual answering or integrations priced per call or per month.
+
+## The eight services at a glance
+
+| Service | Billing unit | Published entry price | Who answers | Billing notes published |
+|---|---|---|---|---|
+| Smith.ai | Per call | $300 a month for 30 calls; $11.50 per extra call | Live receptionists (AI plans sold separately) | Spam and sales calls not charged; booking is a $1.50 per-call add-on |
+| Posh | Per minute | $65 a month plus $2.35 a minute | Live receptionists | Minutes include time completing a task for you; true monthly billing |
+| Abby Connect | Shared minutes | $164 a month for 50 minutes | Live receptionists, AI, or both | An AI minute uses half a minute; free trial, no setup fee |
+| PATLive | Per minute | $49 a month plus $2.99 a minute (pay as you go) | Live receptionists only, U.S.-based | Bills only time live on your calls; no night, weekend or bilingual fees; 14-day trial |
+| MAP Communications | Per minute | $49 a month (no minutes); $179 for 125 minutes | Live receptionists | Every plan lists 24/7 coverage, English and Spanish, HIPAA, PCI-DSS, HITRUST and SOC 2 |
+| Specialty Answering Service | Per minute | $44 a month plus $1.54 a minute (Economy) | Live receptionists | Billed by the second |
+| AnswerMTI | Per minute | $47 a month plus $1.37 a minute (Business) | Live receptionists | — |
+| AnswerFirst | Per minute | $30 a month plus $1.60–$1.95 a minute, by usage | Live receptionists | One-second billing; no night or holiday fee |
+
+## The same month on every plan
+
+**Assumption:** 100 calls a month averaging three minutes, so 300 billable minutes. This is arithmetic on published prices, before taxes, setup fees and add-ons.
+
+| Service | Plan used | Monthly cost |
+|---|---|---|
+| AnswerMTI | $47 + 300 × $1.37 | $458 |
+| Specialty Answering Service | $44 + 300 × $1.54 | $506 |
+| AnswerFirst | $30 + 300 × $1.60–$1.95 | $510–$615 |
+| Posh | 200-minute plan $435 + 100 × $2.15 | $650 |
+| Abby Connect | 200-minute plan $599 + 100 extra minutes at the plan rate (about $3.00) | About $899 |
+| Smith.ai | 90-call plan $810 + 10 × $10.50 | $915 |
+| PATLive | Pay as you go: $49 + 300 × $2.99 | $946 |
+| MAP Communications | 250-minute plan $339, plus 50 minutes at its overage rate | $339 plus overage (rate not shown on the pricing page) |
+
+PATLive also lists minute bundles that would lower its figure; we used the one price shown in full on the page we read. Rounding changes these totals: a service that bills by the second charges less for short calls than one that rounds every call up to a whole minute.
+
+## Which service fits which business
+
+- **Lowest published per-minute rate:** AnswerMTI at $1.37 a minute on its Business plan.
+- **Short calls and per-second billing:** Specialty Answering Service and AnswerFirst both publish second-by-second billing.
+- **Long intake calls:** Smith.ai charges per call, so a ten-minute intake costs the same as a two-minute one.
+- **A mix of AI and people on one bill:** Abby Connect counts an AI minute as half a minute.
+- **Human-only, U.S.-based answering with no off-phone billing:** PATLive states all three on its pricing page.
+- **A published compliance list on every plan:** MAP Communications lists HIPAA, PCI-DSS, HITRUST and SOC 2.
+- **Predictable bundles:** Posh sells plans from 50 to 1,000 minutes with a published overage for each.
+
+## Questions to ask any answering service before you sign
+
+1. Is a call rounded up to the whole minute, or billed by the second?
+2. Is time spent writing and sending your message billed?
+3. Are spam calls, hang-ups and wrong numbers billed?
+4. Are nights, weekends and holidays priced differently?
+5. What does appointment booking, bilingual answering or a CRM integration add per call?
+6. What notice does cancelling take, and is billing monthly or every 28 days?
+
+Our [answering service cost guide](/blog/answering-service-cost) shows how each of these changes a bill.
+
+## Where Callbrisk fits
+
+Callbrisk sells answering lines per agent hour rather than per minute or per call: $25–$45 onshore, $8–$18 nearshore and $6–$14 offshore, as published on its [pricing page](/pricing). Your written proposal states how time is counted and any monthly minimum before you commit.
+
+That model is built for lines with written call rules, such as trades that page an on-call technician at night: see the [plumbing](/services/answering-services/plumbing), [HVAC](/services/answering-services/hvac), [electrician](/services/answering-services/electrician) and [roofing](/services/answering-services/roofing) answering pages. It is not the cheapest choice for a business that gets a few calls a week; a per-minute plan from the table above will usually cost less for that. For front-desk work in business hours, see Callbrisk's [virtual receptionist service](/services/virtual-receptionist); for an AI first line with people behind it, see the [AI receptionist page](/services/ai-receptionist).
+
+## Sources
+
+All read 8 December 2026 on each company's own website:
+
+- Smith.ai, [receptionist pricing](https://smith.ai/pricing/receptionists)
+- Posh, [pricing](https://posh.com/pricing/)
+- Abby Connect, [AI Receptionist and plans](https://www.abby.com/products/ai-receptionist/)
+- PATLive, [pricing](https://www.patlive.com/pricing/)
+- MAP Communications, [pricing](https://www.mapcommunications.com/pricing/)
+- Specialty Answering Service, [pricing](https://specialtyansweringservice.net/pricing/)
+- AnswerMTI, [pricing](https://www.answermti.com/pricing/)
+- AnswerFirst, [pricing](https://answerfirst.com/pricing/)
+- Callbrisk, [pricing](/pricing)`,
+    relatedServices: ["answering-services", "virtual-receptionist", "ai-receptionist"],
+    faqs: [],
+  },
 ];
 
 /**
@@ -1089,7 +1188,13 @@ Score each vendor against weighted criteria (experience, people, quality, techno
  * Posts missing here (or with fewer than three valid slugs) are topped up by getRelatedPosts in ./index.ts.
  */
 export const relatedPostSlugs: Record<string, string[]> = {
+  "best-answering-services-small-business": [
+    "answering-service-cost",
+    "call-center-outsourcing-cost",
+    "how-to-choose-call-center-outsourcing-company",
+  ],
   "answering-service-cost": [
+    "best-answering-services-small-business",
     "call-center-outsourcing-cost",
     "how-to-choose-call-center-outsourcing-company",
     "inbound-vs-outbound-call-center",

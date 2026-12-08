@@ -105,6 +105,14 @@ export const telemarketing: Offering = {
   relatedServices: ["telesales", "cold-calling", "outbound-call-center"],
   faqs: [
     {
+      q: "What is telemarketing?",
+      a: "Telemarketing is selling, or setting up a sale, by phone. Under the FTC's Telemarketing Sales Rule, it means an organized calling effort, involving more than one interstate call, that aims to get people to buy something or give to charity. In practice it covers outbound calls to prospects and inbound calls prompted by ads. Callbrisk runs both, billed per agent hour.",
+    },
+    {
+      q: "What is the difference between inbound and outbound telemarketing?",
+      a: "In outbound telemarketing, agents place the calls to prospects or customers on a list. In inbound telemarketing, agents answer calls prompted by ads, mailers or a website, then qualify, sell or book. Outbound calls to consumers carry the strictest Do Not Call, calling-hour and consent rules. Our [inbound vs outbound guide](/blog/inbound-vs-outbound-call-center) covers when each fits.",
+    },
+    {
       q: "How much do outsourced telemarketing services cost?",
       a: "Callbrisk bills telemarketing per agent hour: $25–$45 onshore, $8–$18 nearshore and $6–$14 offshore. Where a rate lands inside those ranges depends on language, script complexity, regulation, coverage hours and whether agents are dedicated. Compare vendors on cost per conversation and cost per result, not the hourly rate alone, because a cheaper hour that produces fewer conversations can cost more per sale.",
     },
@@ -198,10 +206,22 @@ You pay for agent time spent on your program, dedicated or shared, at Callbrisk'
 | Delivery | Callbrisk rate per agent hour | Often chosen for |
 |---|---|---|
 | Onshore (U.S.) | $25–$45 | Regulated offers, U.S. accents, complex B2B conversations |
-| Nearshore (Latin America) | $8–$18 | Bilingual English/Spanish programs on U.S. hours |
+| Nearshore (Latin America) | $8–$18 | Programs on U.S. business hours at a lower rate |
 | Offshore (Philippines) | $6–$14 | High-volume, scripted programs |
 
 What moves a rate inside its range: language, regulation and licensing, script complexity, coverage hours, dedicated versus shared agents, and integrations. Setup costs, if your program needs any, are itemized in the proposal. The pricing page also describes per-result and hybrid models; ask for those if you would rather share risk on the outcome.
+
+### What one telemarketer costs per month
+
+Arithmetic on the published ranges for one dedicated agent at 40 hours a week for four weeks (160 hours), before any setup fee in your proposal:
+
+| Delivery | 160 hours | 80 hours (shared, half time) |
+|---|---|---|
+| Onshore | $4,000–$7,200 | $2,000–$3,600 |
+| Nearshore | $1,280–$2,880 | $640–$1,440 |
+| Offshore | $960–$2,240 | $480–$1,120 |
+
+If the outcome you want is a qualified lead for B2B reps rather than a sale on the call, see [B2B lead generation services](/services/b2b-lead-generation), which works the same hours through to a cost per qualified lead.
 
 ## Worked example: cost per conversation
 
@@ -321,7 +341,7 @@ export const b2bAppointmentSetting: Offering = {
     "Meeting-to-opportunity rate",
   ],
   relatedIndustries: ["b2b-technology", "commercial-lending", "financial-services"],
-  relatedServices: ["appointment-setting", "cold-calling", "lead-qualification"],
+  relatedServices: ["b2b-lead-generation", "cold-calling", "appointment-setting"],
   faqs: [
     {
       q: "How much does B2B appointment setting cost?",
@@ -430,6 +450,7 @@ Most business-to-business calls are exempt from the FTC's Telemarketing Sales Ru
 
 ## When B2B appointment setting is the wrong buy
 
+- **You need qualified leads, not only meetings.** If finding and qualifying the right accounts is the bigger gap, start with [B2B lead generation services](/services/b2b-lead-generation).
 - **Your ICP is still a guess.** Setters can test a hypothesis, but write it down and expect to change it.
 - **Your reps have no room on their calendars.** Meetings nobody can take turn into no-shows on your side.
 - **The sale is closed in one call.** A [telemarketing](/services/telemarketing) or [telesales](/services/telesales) program fits better than meetings.

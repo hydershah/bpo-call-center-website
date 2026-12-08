@@ -1,5 +1,6 @@
 import type { Industry, Offering, Post } from "@/lib/types";
 import { services as allServices } from "./services";
+import { servicesB } from "./services-b";
 import { technologies as allTechnologies } from "./technology";
 import { industriesA } from "./industries-a";
 import { industriesB } from "./industries-b";
@@ -9,7 +10,7 @@ import { answeringTrades as allAnsweringTrades } from "./answering-trades";
 import { answeringTradesB } from "./answering-trades-b";
 
 // Every record is published: 17 services, 5 technology pages, 29 industries, 3 locations and all posts.
-export const services = allServices;
+export const services = [...allServices, ...servicesB];
 export const industries: Industry[] = [...industriesA, ...industriesB];
 export const technologies = allTechnologies;
 export const locations = allLocations;
