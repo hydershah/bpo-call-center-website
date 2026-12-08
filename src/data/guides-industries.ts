@@ -487,4 +487,165 @@ As arithmetic only: one onshore agent for a month (about 173 hours) costs $4,333
 
 Related: [home warranty leads](/industries/home-warranty), [appointment setting](/services/appointment-setting) and [inbound call center services](/services/inbound-call-center).`,
   },
+  education: { updated: "2026-12-08" },
+
+  healthcare: {
+    updated: "2026-12-08",
+    guideTitle: "Patient acquisition by phone: from inquiry to first visit",
+    guide: `## Where new-patient inquiries leak
+
+| Stage | Common leak | What the phone team does |
+|---|---|---|
+| Inquiry | Web forms and ad calls wait hours for a callback | Call back within minutes during staffed hours |
+| Scheduling | Callers hang up while on hold | Book the first visit on the call, in your scheduling system |
+| Pre-visit | New patients forget or cancel | Reminder call and confirmation |
+| No-show | The slot is lost and nobody follows up | Same-day rebooking call |
+| Recall | Lapsed patients drift away | Recall campaigns from your list, on your schedule |
+
+## What agents do and do not do
+
+- They book, confirm, remind and recall using your scripts and scheduling rules
+- They never give medical advice, triage symptoms or discuss test results; those calls go to your licensed staff
+- They work only in the systems and with the patient data your practice grants
+
+## Arithmetic
+
+As arithmetic only: 30 hours a week of outbound follow-up for a month (about 130 hours) costs $3,250–$5,850 onshore or $1,040–$2,340 nearshore at the published ranges. If it books 70 first visits that would otherwise have been lost, each costs $46–$84 onshore.
+
+Related: [hearing aid lead generation](/industries/hearing-aids) for an older-patient program, [appointment setting services](/services/appointment-setting) and [after-hours coverage](/services/after-hours-overflow).`,
+  },
+
+  "hearing-aids": {
+    updated: "2026-12-08",
+    guideTitle: "Hearing aid lead generation: calls that book hearing tests",
+    guide: `## Where hearing aid leads come from
+
+| Source | What the person did | First call goal |
+|---|---|---|
+| Direct mail and newspaper ads | Called the number or returned a reply card | Book a hearing evaluation |
+| Web forms and online hearing screeners | Asked for a test or more information | Call back the same day and book |
+| Community events | Left details at a screening | Book a full evaluation |
+| Past patients | Hearing aids nearing the end of their usual life | Book a check and upgrade consultation |
+
+Since the FDA created a category of [over-the-counter hearing aids](https://www.fda.gov/medical-devices/hearing-aids/otc-hearing-aids-what-you-should-know) for adults with perceived mild to moderate hearing loss, some callers ask whether they need an appointment at all. Agents do not advise; they explain that a licensed provider can test their hearing and talk through options.
+
+## A booking checklist
+
+- Speak clearly and confirm the caller can hear you; offer to call a family member as well
+- Confirm who the appointment is for and invite the family member who helps with decisions
+- Book a time and location, and confirm by the method the caller prefers
+- Reminder call the day before; rebook same day if missed
+
+## Arithmetic
+
+As arithmetic only: one onshore agent for a month (about 173 hours) costs $4,333–$7,800 at the published range. If it books 45 evaluations held, each costs $96–$173.
+
+Related: [patient acquisition calls](/industries/healthcare), [walk-in tub leads](/industries/walk-in-tubs) and [appointment setting](/services/appointment-setting).`,
+  },
+
+  legal: {
+    updated: "2026-12-08",
+    guideTitle: "Law firm lead generation: the rules and the numbers",
+    guide: `## Professional-conduct rules a phone program must respect
+
+| ABA Model Rule | What it covers | What it means for calls |
+|---|---|---|
+| 7.3 Solicitation of clients | Live person-to-person solicitation for the lawyer's financial gain | Agents only call people who reached out first or requested a callback; no cold calls to prospects |
+| 7.2 Communications concerning a lawyer's services | Paying others for recommendations | Fee structures need ethics review before launch |
+| 5.3 Nonlawyer assistance | Supervising non-lawyers who work for the firm | The firm approves scripts and reviews calls |
+
+These are the American Bar Association's model rules; each state adopts its own version, so your ethics counsel approves the program.
+
+## Cost per signed case, worked through
+
+As arithmetic only: two onshore agents for a month (about 347 hours) cost $8,667–$15,600 at the published range. If they screen 600 inquiries, of which 90 meet your criteria and 30 sign, the phone cost per signed case is $289–$520. Compare that with your average fee per case.
+
+## What agents capture for attorney review
+
+- Incident or exposure date, location and what happened, in the caller's words
+- Injuries, treatment and providers seen
+- Other parties, insurers and employers, for your conflict check
+- Whether the caller already has a lawyer
+
+Related: [lead qualification process](/blog/lead-qualification-process), [live transfers to your intake team](/services/live-transfers) and [after-hours coverage](/services/after-hours-overflow).`,
+  },
+
+  nonprofit: {
+    updated: "2026-12-08",
+    guideTitle: "Nonprofit fundraising calls: disclosures, pledges and cost",
+    guide: `## What a charitable call must say
+
+When a telemarketer calls on a charity's behalf, the Telemarketing Sales Rule requires two prompt disclosures: the name of the charitable organization, and that the caller is asking for a donation ([16 CFR 310.4(e)](https://www.ecfr.gov/current/title-16/chapter-I/subchapter-C/part-310/section-310.4)). Donors who ask not to be called again by or for that charity are not called again. Many states also require professional fundraisers to register; check yours before launch.
+
+## Programs and when to run them
+
+| Program | Who agents call | Best timing |
+|---|---|---|
+| Thank-you calls | New and recent donors | Within days of the gift |
+| Lapsed-donor reactivation | Donors who gave before but not this year | Before year-end appeals |
+| Monthly-giving upgrades | Regular single-gift donors | After a thank-you call |
+| Pledge fulfilment | Donors who pledged by phone or at an event | Soon after the pledge, with a reminder before the due date |
+
+## Arithmetic
+
+As arithmetic only: 160 nearshore agent hours cost $1,280–$2,880 at the published range. If they secure 120 pledges averaging $60 and 80% are fulfilled, that is $5,760 raised for that month's calling. Use your own pledge rate and average gift before deciding.
+
+Related: [customer retention-style outreach](/services/customer-retention), [inbound lines for appeals](/services/inbound-call-center) and our [compliance page](/compliance).`,
+  },
+
+  "retail-ecommerce": {
+    updated: "2026-12-08",
+    guideTitle: "Retail and ecommerce support: peak-season staffing",
+    guide: `## Contacts a retail program covers
+
+| Contact | Channel | What agents need |
+|---|---|---|
+| Where is my order? | Phone, chat, email | Order lookup in your platform and carrier tracking |
+| Returns and exchanges | Phone, chat, email | Your policy, label process and limits |
+| Product questions before purchase | Chat, phone | Product data and approved answers |
+| Phone orders | Phone | Your order process; payment handled as your proposal sets out |
+
+## Peak-season arithmetic
+
+As arithmetic only: if contacts double from 3,000 to 6,000 a month in November and December at 5 minutes each, the extra workload is 250 hours; at an assumed 80% occupancy, about 313 staffed hours, or $1,875–$4,375 offshore and $7,813–$14,063 onshore at the published ranges. Seats are released when volume falls in January.
+
+## Before peak
+
+- Last year's contacts by day and reason, from your help desk
+- Return and refund limits agents can apply without approval
+- Macros for the ten most common questions
+- Escalation path for damaged, lost and fraud-flagged orders
+
+Related: [live chat outsourcing](/services/live-chat-support), [customer service outsourcing](/services/customer-service) and [upselling and cross-selling](/services/upselling-cross-selling).`,
+  },
+
+  "b2b-technology": {
+    updated: "2026-12-08",
+    guideTitle: "SaaS sales outsourcing: when it works and how to run it",
+    guide: `## Which part of the SaaS sales motion to outsource
+
+| Motion | Outsource? | Why |
+|---|---|---|
+| Outbound SDR prospecting | Often | Repeatable research, calling and booking; easy to measure in held meetings |
+| Inbound lead follow-up | Often | Speed matters and volume is uneven |
+| Account executive demos and closing | Rarely | Needs deep product knowledge and owns the relationship |
+| Customer success and renewals | Sometimes | Works for scripted renewal and expansion calls |
+
+The step-by-step version of an outsourced SDR program, including pricing, is on our [B2B appointment setting services](/services/b2b-appointment-setting) page; earlier stages are covered under [customer acquisition services](/services/customer-acquisition).
+
+## In-house SDR or outsourced?
+
+Our [cold calling page](/services/cold-calling) compares the cost of an in-house SDR, using BLS wage data, with an outsourced caller at the published hourly ranges. The rule of thumb: outsource to test a segment or message quickly; hire once a repeatable playbook exists.
+
+## Meeting arithmetic
+
+As arithmetic only: one onshore SDR for a month (about 173 hours) costs $4,333–$7,800 at the published range. If that month produces 15 held discovery meetings, each costs $289–$520. Compare with your average first-year contract value and your AE close rate.
+
+## What to give the team in week one
+
+- Ideal customer profile: industries, company size, roles and disqualifiers
+- Positioning and the three proof points reps actually use
+- CRM access rules and how a meeting is logged
+- Your definition of a held, qualified meeting`,
+  },
 };

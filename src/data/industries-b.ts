@@ -742,22 +742,22 @@ export const industriesB: Industry[] = [
     icon: "siren",
     shortDescription:
       "Inbound and outbound sales for alarm dealers and smart home security providers, from first install to monitoring upgrades and contract renewals.",
-    metaTitle: "Alarm System Leads & Security Sales Calls",
+    metaTitle: "Home Security Leads and Alarm System Sales Calls",
     metaDescription:
       "Alarm system leads qualified by agents who explain monitoring, equipment and contract terms clearly, plus renewal and upgrade campaigns for security dealers.",
-    primaryKeyword: "alarm system leads",
+    primaryKeyword: "home security leads",
     secondaryKeywords: [
-      "home security leads",
+      "alarm system leads",
       "security system appointment setting",
       "alarm monitoring upgrades",
       "home security telesales",
       "smart home security leads",
     ],
-    h1: "Alarm System Leads and Security Sales Calls Done the Right Way",
+    h1: "Home Security Leads and Alarm Sales Calls Done the Right Way",
     heroSubtitle:
       "Qualified installs, clear contract conversations and monitoring upgrades for alarm dealers and smart home security providers.",
     intro: [
-      "Alarm system leads are homeowners, renters and small businesses interested in a monitored security system, cameras or smart home devices. Converting them requires agents who can qualify the property, explain equipment and monitoring options, state contract length and cancellation terms accurately, and book the installation or in-home consultation without high-pressure tactics.",
+      "Home security leads, also called alarm system leads, are homeowners, renters and small businesses interested in a monitored security system, cameras or smart home devices. Converting them requires agents who can qualify the property, explain equipment and monitoring options, state contract length and cancellation terms accurately, and book the installation or in-home consultation without high-pressure tactics.",
       "We support dealers with inbound sales lines, outbound follow-up on home security leads from web and partner sources, and account-base campaigns that move customers from self-monitoring or aging communicators to professional cellular or video monitoring. Agents also run renewal outreach before contracts end and save calls for customers who are moving or considering a switch.",
     ],
     challenges: [
@@ -836,22 +836,24 @@ export const industriesB: Industry[] = [
     icon: "stethoscope",
     shortDescription:
       "Patient scheduling, reminders, new-patient intake and after-hours calls for practices, clinics and health systems, using HIPAA-aligned workflows.",
-    metaTitle: "Healthcare Call Center Services for Practices",
+    metaTitle: "Patient Acquisition Call Center for Practices",
     metaDescription:
-      "Healthcare call center services for patient scheduling, reminders, referrals and after-hours calls, delivered by trained agents using HIPAA-aligned workflows.",
-    primaryKeyword: "healthcare call center services",
+      "Patient acquisition calls for practices and clinics: new-patient inquiries followed up, first visits booked, reminders and recall calls, billed per agent hour.",
+    primaryKeyword: "patient acquisition call center",
     secondaryKeywords: [
+      "patient outreach call center",
+      "new patient scheduling",
       "patient scheduling services",
       "medical answering service",
       "patient access call center",
       "appointment reminder calls",
       "outsourced patient scheduling",
     ],
-    h1: "Healthcare Call Center Services for Patient Scheduling and Access",
+    h1: "Patient Acquisition Calls for Practices: Inquiries Followed Up, Visits Booked",
     heroSubtitle:
       "Answer patients quickly, fill open slots and cut avoidable no-shows for practices, clinics and health systems, with HIPAA-aligned workflows built in.",
     intro: [
-      "Healthcare call center services are outsourced phone and messaging support for providers, covering patient scheduling, appointment reminders, new-patient intake, referral follow-up, billing questions and after-hours calls. Agents work in the provider's systems under HIPAA-aligned workflows and route clinical questions to licensed staff rather than giving medical advice.",
+      "A patient acquisition call center follows up new-patient inquiries from ads, referrals and your website, books first visits and makes the reminder and recall calls that get booked patients through the door. Callbrisk runs these programs for practices and clinics per agent hour, at $25–$45 onshore, $8–$18 nearshore or $6–$14 offshore, and routes every clinical question to your licensed staff.",
       "We support physician groups, dental and specialty practices, imaging centers, urgent care and outpatient clinics. Agents book by provider, location, visit type and insurance rules, fill cancellations from waitlists, run recall campaigns for overdue preventive visits and act as a medical answering service after hours, so front-desk staff can focus on patients in the room.",
     ],
     challenges: [
@@ -929,22 +931,23 @@ export const industriesB: Industry[] = [
     icon: "ear",
     shortDescription:
       "Senior-friendly outreach and hearing test booking for hearing aid clinics and audiology practices, plus follow-up on trials, recalls and upgrades.",
-    metaTitle: "Hearing Aid Leads & Hearing Test Booking",
+    metaTitle: "Hearing Aid Lead Generation & Test Booking",
     metaDescription:
-      "Hearing aid leads contacted by patient, senior-friendly agents and booked for hearing tests, with reminder calls, trial follow-up and upgrade outreach.",
-    primaryKeyword: "hearing aid leads",
+      "Hearing aid lead generation by phone: patient, senior-friendly agents book hearing tests, make reminder calls and follow up trials. Billed per agent hour.",
+    primaryKeyword: "hearing aid lead generation",
     secondaryKeywords: [
+      "hearing aid leads",
       "hearing test appointment setting",
       "audiology call center",
       "hearing clinic scheduling",
       "hearing aid upgrade outreach",
       "hearing aid marketing calls",
     ],
-    h1: "Hearing Aid Leads Turned Into Booked Hearing Tests",
+    h1: "Hearing Aid Lead Generation That Books Hearing Tests",
     heroSubtitle:
       "Patient, clear-spoken agents who reach older adults and their families, schedule hearing evaluations and keep existing patients coming back.",
     intro: [
-      "Hearing aid leads are adults, often seniors, who have expressed interest in a hearing test or hearing aids through an ad, mailer, event or web form. The goal of the call is usually not a sale but a booked hearing evaluation with a licensed provider, followed by a reminder that helps the patient arrive on time.",
+      "Hearing aid lead generation by phone turns ad, mailer, event and web inquiries from adults, often seniors, into booked hearing evaluations with a licensed provider. Callbrisk's agents call each inquiry, book the test, remind the patient and follow up trials, billed per agent hour at $25–$45 onshore, $8–$18 nearshore or $6–$14 offshore.",
       "Calling people with hearing loss takes a different approach. Our agents speak slowly and clearly, confirm details by repeating them back and invite a spouse or adult child to join the appointment. We also run audiology call center campaigns for patients with aging devices, past trial patients who did not purchase and those due for annual hearing checks.",
     ],
     challenges: [
@@ -1021,9 +1024,9 @@ export const industriesB: Industry[] = [
     icon: "gavel",
     shortDescription:
       "Around-the-clock legal intake and lead qualification for personal injury, mass tort, employment and other practice areas, with conflict-check data captured.",
-    metaTitle: "Law Firm Lead Generation & Legal Intake",
+    metaTitle: "Law Firm Lead Generation for PI and Mass Torts",
     metaDescription:
-      "Law firm lead generation and 24/7 legal intake for PI, mass tort and more, with case criteria screening, conflict-check data and no legal advice from agents.",
+      "Law firm lead generation for PI, mass tort and more: inquiries answered and screened against your case criteria, conflict-check data captured, no legal advice.",
     primaryKeyword: "law firm lead generation",
     secondaryKeywords: [
       "legal lead generation",
@@ -1032,7 +1035,7 @@ export const industriesB: Industry[] = [
       "personal injury leads",
       "law firm answering service",
     ],
-    h1: "Law Firm Lead Generation and 24/7 Legal Intake",
+    h1: "Law Firm Lead Generation, With Every Inquiry Screened by Phone",
     heroSubtitle:
       "Live intake specialists answer around the clock, screen against your case criteria and hand your attorneys complete, conflict-ready files.",
     intro: [
@@ -1385,22 +1388,24 @@ export const industriesB: Industry[] = [
     icon: "cpu",
     shortDescription:
       "Outsourced SDR teams that research your ICP, run multichannel outreach and book qualified discovery meetings for B2B and SaaS sales teams.",
-    metaTitle: "B2B Appointment Setting & Outsourced SDRs",
+    metaTitle: "SaaS Sales Outsourcing & Outsourced SDR Teams",
     metaDescription:
-      "B2B appointment setting and outsourced SDR teams that target your ICP, book qualified discovery meetings for your AEs and keep your CRM clean and current.",
-    primaryKeyword: "b2b appointment setting",
+      "SaaS sales outsourcing with outsourced SDR teams that work your ICP, book qualified discovery meetings for your AEs and keep your CRM current. Per agent hour.",
+    primaryKeyword: "saas sales outsourcing",
     secondaryKeywords: [
+      "outsourced sdr for saas",
+      "tech sales outsourcing",
       "outsourced sdr",
       "saas appointment setting",
       "outsourced sales development",
       "b2b cold calling",
       "discovery call booking",
     ],
-    h1: "B2B Appointment Setting and Outsourced SDRs for SaaS and Tech Sales",
+    h1: "SaaS Sales Outsourcing: Outsourced SDRs for Software and Tech Companies",
     heroSubtitle:
       "Researched prospect lists, multichannel outreach and qualified discovery meetings on your account executives' calendars, logged cleanly in your CRM.",
     intro: [
-      "B2B appointment setting is outbound prospecting that books qualified meetings between your account executives and decision-makers at target companies. An outsourced SDR team handles the research, calls, emails and social touches, qualifies each prospect against your ideal customer profile, and hands off discovery calls with context your reps can use.",
+      "SaaS sales outsourcing means hiring an outside team to run part of your sales motion, most often the SDR work: researching accounts, calling and emailing prospects and booking discovery meetings for your account executives. Callbrisk runs outsourced SDR programs for software and tech companies per agent hour, at $25–$45 onshore, $8–$18 nearshore or $6–$14 offshore.",
       "We build target account and contact lists with you, write sequences around the pain points of each buyer persona, and work them by phone, email and professional social networks. SDRs follow your qualification framework, whether BANT, MEDDIC-style criteria or your own, log every touch in your CRM and report on meetings held, not just meetings booked.",
     ],
     challenges: [

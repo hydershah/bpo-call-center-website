@@ -8,7 +8,7 @@ import { locations as allLocations } from "./locations";
 import { posts as allPosts, relatedPostSlugs } from "./posts";
 import { answeringTrades as allAnsweringTrades } from "./answering-trades";
 import { answeringTradesB } from "./answering-trades-b";
-import { answeringHubGuide, serviceGuides, tradeReviews } from "./guides-services";
+import { answeringHubGuide, serviceGuides, technologyGuides, tradeReviews } from "./guides-services";
 import { industryGuides } from "./guides-industries";
 
 /**
@@ -22,7 +22,7 @@ function withPatches<T extends { slug: string }>(list: T[], patches: Record<stri
 // Every record is published: 17 services, 5 technology pages, 29 industries, 3 locations and all posts.
 export const services = withPatches([...allServices, ...servicesB], { ...serviceGuides, "answering-services": answeringHubGuide });
 export const industries: Industry[] = withPatches([...industriesA, ...industriesB], industryGuides);
-export const technologies = allTechnologies;
+export const technologies = withPatches(allTechnologies, technologyGuides);
 export const locations = allLocations;
 export const posts = allPosts;
 /** Trade-specific answering service pages, nested under /services/answering-services/<slug>. */
