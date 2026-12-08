@@ -61,9 +61,9 @@ const models: {
 ];
 
 const rates = [
-  { model: "Onshore", href: "/locations/united-states", range: "$25 – $45", note: "Native English, U.S. time zones, regulated programs" },
-  { model: "Nearshore", href: "/locations/latin-america", range: "$8 – $18", note: "U.S.-aligned hours" },
-  { model: "Offshore", href: "/locations/philippines", range: "$6 – $14", note: "Lowest hourly rates, suited to high-volume programs" },
+  { model: "Onshore", href: "/locations/united-states", range: "$25 – $45", min: 25, max: 45, note: "Native English, U.S. time zones, regulated programs" },
+  { model: "Nearshore", href: "/locations/latin-america", range: "$8 – $18", min: 8, max: 18, note: "U.S.-aligned hours" },
+  { model: "Offshore", href: "/locations/philippines", range: "$6 – $14", min: 6, max: 14, note: "Lowest hourly rates, suited to high-volume programs" },
 ];
 
 const drivers = [
@@ -119,6 +119,20 @@ const billingMd = `| Model | What you are billed for | What you are not billed f
 
 Under every model, any one-time setup cost is itemized in your proposal before you commit, and a pilot's length, volume, measures and pricing are agreed before it starts.`;
 
+
+const inhouseMd = `Comparing a vendor's hourly rate with an employee's hourly wage understates what the employee costs. Two public figures give a fairer starting point:
+
+- The Bureau of Labor Statistics reports a [median wage of $21.53 an hour](https://www.bls.gov/ooh/office-and-administrative-support/customer-service-representatives.htm) for customer service representatives (May 2025).
+- For full-time private-industry workers, wages are 68.5% of what employers spend per hour worked; benefits are the other 31.5% ([BLS employer costs for employee compensation, June 2026 data, released 9 September 2026](https://www.bls.gov/news.release/ecec.nr0.htm)).
+
+| Cost per hour | In-house representative at the median wage | Callbrisk, onshore | Callbrisk, nearshore | Callbrisk, offshore |
+|---|---|---|---|---|
+| Wages and benefits only | $31.43 ($21.53 ÷ 0.685) | — | — | — |
+| Published rate per agent hour | — | $25–$45 | $8–$18 | $6–$14 |
+| One full-time month (about 173 hours) | about $5,448 | $4,333–$7,800 | $1,387–$3,120 | $1,040–$2,427 |
+
+The in-house figure still leaves out recruiting, training, supervision, quality checks, phones and software, desks, idle time between calls and turnover. The outsourced figure covers the items your proposal includes from "What a program can include" above. The fair test is cost per result: divide each month's total by the sales, appointments or resolved contacts it produced. Sales roles cost more than service roles in-house; our [cold calling page](/services/cold-calling) runs the same comparison for SDRs.`;
+
 const workedMd = `### Per agent hour
 
 Two common program sizes, priced at the published ranges. 160 hours is one agent at 40 hours a week for four weeks; a full calendar month at that pace is about 173 hours (40 × 52 ÷ 12), roughly 8% more.
@@ -147,12 +161,26 @@ export default function PricingPage() {
   return (
     <>
       <JsonLd
-        data={serviceSchema({
-          name: "Call center outsourcing pricing",
-          description: "Per-hour, per-lead, per-appointment, pay-per-call and hybrid pricing for outsourced call center programs.",
-          path: "/pricing",
-          serviceType: "Call center outsourcing",
-        })}
+        data={{
+          ...serviceSchema({
+            name: "Call center outsourcing pricing",
+            description: "Per-hour, per-lead, per-appointment, pay-per-call and hybrid pricing for outsourced call center programs.",
+            path: "/pricing",
+            serviceType: "Call center outsourcing",
+          }),
+          // Published ranges only (the same numbers as the rate table); exact prices are set in a written proposal.
+          offers: rates.map((r) => ({
+            "@type": "Offer",
+            name: `${r.model} agent hour`,
+            priceSpecification: {
+              "@type": "UnitPriceSpecification",
+              priceCurrency: "USD",
+              minPrice: r.min,
+              maxPrice: r.max,
+              unitText: "agent hour",
+            },
+          })),
+        }}
       />
       <PageHero
         crumbs={[{ name: "Pricing", path: "/pricing" }]}
@@ -160,6 +188,7 @@ export default function PricingPage() {
         title="Call center pricing that fits your business model"
         subtitle="Callbrisk bills per agent hour, from $6 to $45 depending on delivery model; per qualified lead or appointment; per transferred call; or as a hybrid. We recommend the model that matches your economics, then itemize the costs in your proposal."
         secondaryCta={{ label: "How it works", href: "/how-it-works" }}
+        updated="2026-12-08"
       />
 
       <Section>
@@ -293,6 +322,19 @@ export default function PricingPage() {
         <div
           className="prose-article mt-10 max-w-3xl"
           dangerouslySetInnerHTML={{ __html: renderMarkdown(workedMd).html }}
+        />
+      </Section>
+
+      <Section>
+        <SectionHeader
+          align="left"
+          eyebrow="In-house vs. outsourced"
+          title="What an in-house agent costs per hour"
+          description="Public wage and benefit data next to the published rates, so you can compare like with like."
+        />
+        <div
+          className="prose-article mt-10 max-w-3xl"
+          dangerouslySetInnerHTML={{ __html: renderMarkdown(inhouseMd).html }}
         />
       </Section>
 

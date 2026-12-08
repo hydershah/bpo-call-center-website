@@ -8,17 +8,38 @@ import { ContactForm } from "@/components/contact-form";
 import { IndustryTabs } from "@/components/industry-tabs";
 import { FaqSection } from "@/components/sections";
 import { ButtonLink, Container, Eyebrow, Section, SectionHeader } from "@/components/ui";
+import { renderMarkdown } from "@/lib/markdown";
 import { buildMetadata } from "@/lib/seo";
 import { site } from "@/lib/site";
 import type { FAQ } from "@/lib/types";
 
 export const metadata: Metadata = buildMetadata({
-  title: `Call Center Outsourcing & Lead Generation | ${site.name}`,
+  title: `Contact Center Outsourcing, Priced per Agent Hour | ${site.name}`,
   absoluteTitle: true,
   description:
-    "Outsourced call center services for lead generation, appointment setting, live transfers, pay-per-call and customer support. Flexible pricing and a free quote.",
+    "Contact center outsourcing for lead generation, appointment setting, live transfers and inbound support, at published rates of $6–$45 per agent hour.",
   path: "/",
 });
+
+
+// Arithmetic on the published ranges only (A3); BLS figures read 8 Dec 2026.
+const monthMd = `| One full-time agent, about 173 hours a month (40 × 52 ÷ 12) | Rate per agent hour | Monthly cost |
+|---|---|---|
+| [Onshore](/locations/united-states) | $25–$45 | $4,333–$7,800 |
+| [Nearshore](/locations/latin-america) | $8–$18 | $1,387–$3,120 |
+| [Offshore](/locations/philippines) | $6–$14 | $1,040–$2,427 |
+
+For comparison, an in-house customer service representative at the [May 2025 median wage](https://www.bls.gov/ooh/office-and-administrative-support/customer-service-representatives.htm) of $21.53 an hour costs about $31.43 an hour once benefits are added (wages are 68.5% of full-time employer costs in the [BLS employer-cost release for June 2026](https://www.bls.gov/news.release/ecec.nr0.htm)), or about $5,448 a month before recruiting, supervision, software and turnover. The [call center outsourcing cost guide](/blog/call-center-outsourcing-cost) works through the full comparison, and [onshore, nearshore and offshore delivery](/locations) explains the trade-offs.`;
+
+const fitMd = `| Your goal | Program | Usually billed |
+|---|---|---|
+| Fill reps' calendars with qualified meetings | [Appointment setting services](/services/appointment-setting) or [B2B appointment setting](/services/b2b-appointment-setting) | Per agent hour or per appointment |
+| Hand interested prospects to closers in real time | [Live transfer leads](/services/live-transfers) | Per billable transfer or per hour |
+| Pay only for qualifying inbound calls from ads | [Pay per call campaigns](/services/pay-per-call) | Per qualifying call |
+| Call lists and build pipeline | [Outbound call center services](/services/outbound-call-center), [cold calling](/services/cold-calling), [telemarketing](/services/telemarketing) | Per agent hour |
+| Answer sales and support lines | [Inbound call center services](/services/inbound-call-center), [customer service outsourcing](/services/customer-service) | Per agent hour |
+| Stop missing calls at night or at peak | [After-hours answering and overflow](/services/after-hours-overflow) | Set in your proposal |
+| Keep and grow existing customers | [Customer retention](/services/customer-retention), [upselling and cross-selling](/services/upselling-cross-selling) | Per agent hour or hybrid |`;
 
 const homeFaqs: FAQ[] = [
   {
@@ -265,11 +286,12 @@ export default function HomePage() {
       <section className="bg-ink">
         <Container className="pt-14 pb-10 text-center md:pt-20 md:pb-12">
           <h1 className="mx-auto max-w-[24ch] text-[40px] leading-[44px] text-white md:text-[72px] md:leading-[72px]">
-            Call center outsourcing that sends you calls <Mark>already qualified.</Mark>
+            Contact center outsourcing that sends you calls <Mark>already qualified.</Mark>
           </h1>
           <p className="mx-auto mt-7 max-w-[60ch] text-lg leading-7 text-slate-300">
-            Lead generation, appointment setting, live transfers and inbound answering, run by trained agents and billed
-            by the hour, the lead or the call.
+            Callbrisk runs outbound and inbound phone programs, from lead generation and appointment setting to live
+            transfers and answering, billed per agent hour at $25–$45 onshore, $8–$18 nearshore or $6–$14 offshore, or
+            per lead, appointment or call.
           </p>
           <div className="mt-9 flex flex-col items-center justify-center gap-4 sm:flex-row sm:gap-7">
             <ButtonLink href="/contact" size="lg" className="w-full sm:w-auto">
@@ -578,6 +600,22 @@ export default function HomePage() {
           <Link href="/pricing" className="inline-flex min-h-11 items-center text-base font-semibold text-brand-600 hover:text-brand-700">
             See pricing models →
           </Link>
+        </p>
+      </Section>
+
+
+      {/* 10b. Worked monthly cost and a service-fit table (rank-readiness pass, 8 Dec 2026) */}
+      <Section tone="muted">
+        <SplitHeader
+          eyebrow="What it costs"
+          title="What one agent costs per month"
+          description="The published hourly ranges turned into a monthly figure, next to what an in-house hire costs. Rates updated December 8, 2026."
+        />
+        <div className="prose-article mt-10 max-w-4xl" dangerouslySetInnerHTML={{ __html: renderMarkdown(monthMd).html }} />
+        <h2 className="mt-16 text-[28px] leading-9 md:text-4xl md:leading-[44px]">Which program fits your goal?</h2>
+        <div className="prose-article mt-8 max-w-4xl" dangerouslySetInnerHTML={{ __html: renderMarkdown(fitMd).html }} />
+        <p className="mt-8">
+          <ButtonLink href="/contact">Get a written quote</ButtonLink>
         </p>
       </Section>
 
