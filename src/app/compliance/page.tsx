@@ -1,7 +1,8 @@
 import type { Metadata } from "next";
 import { CtaBand, FaqSection, FeatureGrid, PageHero } from "@/components/sections";
-import { Section, SectionHeader } from "@/components/ui";
-import { buildMetadata } from "@/lib/seo";
+import { JsonLd, Section, SectionHeader } from "@/components/ui";
+import { renderMarkdown } from "@/lib/markdown";
+import { buildMetadata, webPageSchema } from "@/lib/seo";
 import type { FAQ } from "@/lib/types";
 
 export const metadata: Metadata = buildMetadata({
@@ -30,6 +31,24 @@ const faqs: FAQ[] = [
   },
 ];
 
+
+const E310_4 = "https://www.ecfr.gov/current/title-16/chapter-I/subchapter-C/part-310/section-310.4";
+const E310_5 = "https://www.ecfr.gov/current/title-16/chapter-I/subchapter-C/part-310/section-310.5";
+const E64 = "https://www.ecfr.gov/current/title-47/chapter-I/subchapter-B/part-64/subpart-L/section-64.1200";
+// Read on eCFR and fcc.gov, 8 Dec 2026. Summaries, not legal advice.
+const rulesMd = `| Rule | What it requires, in short | Source |
+|---|---|---|
+| Calling hours | Telemarketing calls to homes only from 8 in the morning to 9 at night, the called person's local time, unless they agreed otherwise | [16 CFR 310.4(c)](${E310_4}); [47 CFR 64.1200(c)(1)](${E64}) |
+| Do Not Call Registry | Registered numbers are suppressed using a registry download no older than 31 days | [47 CFR 64.1200(c)(2)](${E64}) |
+| Company-specific opt-outs | A person who asks not to be called again by you is not called again | [47 CFR 64.1200(d)](${E64}) |
+| Abandoned calls | Once a person answers and finishes their greeting, a representative must be on the line within 2 seconds or the call is abandoned; the safe harbor caps abandonment at 3% of answered calls per campaign, measured per 30-day period | [16 CFR 310.4(b)(1)(iv), (b)(4)](${E310_4}) |
+| Opening disclosures | Sales calls name the seller, say the call is a sales call and say what is offered; charity calls name the charity and say a donation is being asked for | [16 CFR 310.4(d), (e)](${E310_4}) |
+| Record keeping | Sellers and telemarketers keep required call and consent records for five years | [16 CFR 310.5](${E310_5}) |
+| AI and prerecorded voices | The FCC treats voices made by AI as "artificial" for TCPA purposes, so prerecorded-call consent rules apply | [FCC 24-17](https://docs.fcc.gov/public/attachments/FCC-24-17A1.pdf) |
+| Debt relief fees | No fee until at least one debt is settled or changed under a signed agreement and a payment is made under it | [16 CFR 310.4(a)(5)](${E310_4}) |
+
+States add their own rules, such as shorter calling windows, attempt limits and registration for telemarketers, so programs load state rules per campaign. Industry pages cover sector rules, for example [Medicare TPMO requirements](/industries/medicare), the [debt relief fee rule](/industries/debt-settlement) and [charitable calling](/industries/nonprofit).`;
+
 export default function CompliancePage() {
   return (
     <>
@@ -37,9 +56,27 @@ export default function CompliancePage() {
         crumbs={[{ name: "Compliance & Security", path: "/compliance" }]}
         eyebrow="Compliance & Security"
         title="Compliance-first calling programs"
-        subtitle="Consent, Do Not Call, disclosures, recording and data protection are designed into our workflows, not bolted on."
+        subtitle="A TCPA-compliant call center builds consent, Do Not Call suppression, calling hours, disclosures and recording into every program. Callbrisk designs workflows around those rules, and your counsel approves the scripts."
         secondaryCta={{ label: "How it works", href: "/how-it-works" }}
+        updated="2026-12-08"
       />
+      <JsonLd
+        data={webPageSchema({
+          name: "Call center compliance: TCPA and Telemarketing Sales Rule",
+          description: "The federal calling rules a TCPA-compliant call center program is built around, with primary sources.",
+          path: "/compliance",
+          dateModified: "2026-12-08",
+        })}
+      />
+      <Section>
+        <SectionHeader
+          align="left"
+          eyebrow="The rules in numbers"
+          title="Federal rules every outbound program follows"
+          description="A plain-English summary with links to the regulation text. Not legal advice; your counsel approves scripts and consent language."
+        />
+        <div className="prose-article mt-10 max-w-4xl" dangerouslySetInnerHTML={{ __html: renderMarkdown(rulesMd).html }} />
+      </Section>
       <Section>
         <SectionHeader
           eyebrow="Calling compliance"

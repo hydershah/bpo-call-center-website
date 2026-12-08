@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { industries, industryGroups } from "@/data";
 import { CtaBand, IndustryCard, PageHero } from "@/components/sections";
 import { JsonLd, Section } from "@/components/ui";
+import { renderMarkdown } from "@/lib/markdown";
 import { buildMetadata, itemListSchema } from "@/lib/seo";
 
 export const metadata: Metadata = buildMetadata({
@@ -10,6 +11,17 @@ export const metadata: Metadata = buildMetadata({
     "Call center and lead generation programs for insurance, Medicare, mortgage, lending, solar, roofing, HVAC, home services, healthcare, legal, education and B2B.",
   path: "/industries",
 });
+
+
+const changesMd = `| Industry group | What changes on the call | Rules that shape the script | Example pages |
+|---|---|---|---|
+| Insurance | Screening before a licensed hand-off; seasonal peaks | CMS TPMO rules for Medicare, state licensing | [Medicare](/industries/medicare), [final expense](/industries/final-expense), [auto](/industries/auto-insurance) |
+| Lending and financial | Speed to contact on shared leads; licensed loan officers take over | TSR, TCPA consent, debt relief fee rule | [Lending hub](/industries/financial-services), [mortgage](/industries/mortgage), [debt settlement](/industries/debt-settlement) |
+| Home services | In-home appointments with every decision-maker present; storm and seasonal surges | TCPA consent, state calling windows | [Roofing](/industries/roofing), [HVAC](/industries/hvac), [solar](/industries/solar) |
+| Healthcare and hearing | Older callers, reminders and recall; no clinical advice | Privacy rules, practice-approved scripts | [Patient acquisition](/industries/healthcare), [hearing aids](/industries/hearing-aids) |
+| Other | B2B meetings, legal inquiries, donor calls, retail support | ABA model rules for law firms, TSR charitable disclosures | [SaaS sales outsourcing](/industries/b2b-technology), [law firms](/industries/legal), [nonprofits](/industries/nonprofit) |
+
+Programs are billed per agent hour at the published ranges or per result; see [pricing](/pricing) and the federal rules summary on our [compliance page](/compliance).`;
 
 export default function IndustriesPage() {
   const groups = Object.keys(industryGroups) as (keyof typeof industryGroups)[];
@@ -27,6 +39,10 @@ export default function IndustriesPage() {
         title="Call center & lead generation services by industry"
         subtitle="Every market buys differently. We build scripts, qualification criteria and compliance controls around how your customers decide, and the rules your industry plays by."
       />
+      <Section>
+        <h2 className="text-[28px] leading-8 font-normal md:text-[32px] md:leading-9">How delivery changes by industry</h2>
+        <div className="prose-article mt-8 max-w-4xl" dangerouslySetInnerHTML={{ __html: renderMarkdown(changesMd).html }} />
+      </Section>
       {groups.map((g, idx) => {
         const items = industries.filter((i) => i.group === g);
         if (!items.length) return null;
