@@ -22,7 +22,7 @@ export const answeringTrades: Offering[] = [
       "Live agents sort burst pipes and sewer backups from routine drain calls, page your on-call plumber and book the rest into your schedule.",
     metaTitle: "Plumbing Answering Service for Emergencies",
     metaDescription:
-      "Plumbing answering service with live agents who triage burst pipes, backups and no-water calls, page your on-call plumber and book routine jobs. Billed per agent hour.",
+      "Plumbing answering service: live agents triage burst pipes, backups and no-water calls, page your on-call plumber and book routine jobs. Billed per agent hour.",
     primaryKeyword: "plumbing answering service",
     secondaryKeywords: [
       "plumbing virtual receptionist",
@@ -212,7 +212,7 @@ If you also want daytime overflow while your dispatcher is on another line, a de
       "Live agents handle no-heat and no-cool calls, follow your carbon monoxide and vulnerable-occupant rules, and absorb heat-wave call spikes.",
     metaTitle: "HVAC Answering Service, After Hours and Peak",
     metaDescription:
-      "HVAC answering service for no-heat, no-cool and after-hours calls: priority rules for vulnerable occupants, CO alarm scripts and heat-wave overflow. Billed per agent hour.",
+      "HVAC answering service for no-heat, no-cool and after-hours calls, with priority rules, CO alarm scripts and heat-wave overflow. Billed per agent hour.",
     primaryKeyword: "hvac answering service",
     secondaryKeywords: [
       "hvac after hours answering service",
@@ -400,7 +400,7 @@ Our [HVAC leads page](/industries/hvac) covers outbound work such as calling rep
       "Live agents triage tenant maintenance calls by your emergency definitions, page on-call maintenance or vendors, and route leasing and owner calls.",
     metaTitle: "Property Management Answering Service & Triage",
     metaDescription:
-      "Property management answering service that triages tenant maintenance calls by your emergency rules, pages on-call maintenance and handles leasing calls. Billed per agent hour.",
+      "Property management answering service: tenant maintenance calls triaged by your rules, on-call staff paged and leasing calls handled. Billed per agent hour.",
     primaryKeyword: "property management answering service",
     secondaryKeywords: [
       "answering service property management",
@@ -603,7 +603,7 @@ If your company also handles sales of homes, the [real estate answering service]
       "Live agents answer while your crews are on site: estimate requests booked, subs and suppliers routed, job-site problems escalated to the right lead.",
     metaTitle: "Contractor & Construction Answering Service",
     metaDescription:
-      "Contractor and construction answering service: estimate requests booked, subcontractor and supplier calls routed, job-site problems escalated while you work. Billed hourly.",
+      "Contractor answering service: estimate requests booked, subcontractor and supplier calls routed, job-site problems escalated while you work. Billed hourly.",
     primaryKeyword: "contractor answering service",
     secondaryKeywords: [
       "construction answering service",
@@ -797,7 +797,7 @@ For roofing-specific lead and claim calls, see our [roofing page](/industries/ro
       "A virtual receptionist for agents and brokerages: showing requests, sign and listing calls captured, hot buyers routed to you, all on one script.",
     metaTitle: "Realtor Virtual Receptionist & Answering Service",
     metaDescription:
-      "Realtor virtual receptionist and real estate answering service: showing requests, sign and listing calls and buyer and seller leads captured and routed. Billed per agent hour.",
+      "Real estate answering service and realtor receptionist: showing requests, sign calls and buyer and seller leads captured and routed. Billed per agent hour.",
     primaryKeyword: "realtor virtual receptionist",
     secondaryKeywords: [
       "real estate answering service",
