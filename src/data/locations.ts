@@ -52,7 +52,7 @@ export const locations: Location[] = [
     typicalRate: "$25–$45 per agent hour",
     timeZones:
       "All U.S. time zones (Eastern, Central, Mountain and Pacific), with extended-hours and 24/7 scheduling available",
-    languages: ["English", "Spanish (bilingual agents)"],
+    languages: ["English", "Other languages where your proposal includes them"],
     faqs: [
       {
         q: "How much does a US based call center cost?",
@@ -78,22 +78,22 @@ export const locations: Location[] = [
     model: "Nearshore",
     icon: "globe",
     shortDescription:
-      "Bilingual English and Spanish agents in U.S.-aligned time zones, balancing cost savings, cultural familiarity and real-time collaboration.",
+      "Nearshore agents in U.S.-aligned time zones, balancing cost savings, cultural familiarity and real-time collaboration.",
     metaTitle: "Nearshore Call Center Services in Latin America",
     metaDescription:
-      "A nearshore call center in Latin America gives you bilingual English and Spanish agents in U.S.-aligned time zones at typical rates well below onshore.",
+      "A nearshore call center in Latin America gives you agents in U.S.-aligned time zones at typical rates of $8 to $18 per agent hour, well below onshore.",
     primaryKeyword: "nearshore call center",
     h1: "Nearshore Call Center Services in Latin America",
     heroSubtitle:
-      "Bilingual agents working your business day, combining meaningful savings with strong familiarity with U.S. customers.",
+      "Agents working your business day, combining meaningful savings with strong familiarity with U.S. customers.",
     intro: [
       "A nearshore call center is an outsourced contact center located in a country near its clients' home market, which for U.S. companies usually means Latin America or the Caribbean. Nearshore teams work in similar time zones, often provide bilingual English and Spanish support, and typically cost substantially less per hour than onshore U.S. teams.",
-      "Countries commonly used for nearshore delivery include El Salvador, Mexico, Colombia, Guatemala, Honduras and the Dominican Republic, each with established contact center talent and many English-speaking professionals. Our nearshore delivery model focuses on bilingual customer service, Spanish-language sales and qualification, and programs that need real-time collaboration with U.S. teams during the same business day.",
+      "Countries commonly used for nearshore delivery include El Salvador, Mexico, Colombia, Guatemala, Honduras and the Dominican Republic, each with established contact center talent and many English-speaking professionals. Our nearshore delivery model suits customer service, sales and qualification programs that need real-time collaboration with U.S. teams during the same business day. If your callers need Spanish, say so during scoping: the proposal states which languages the team handles.",
     ],
     benefits: [
       {
-        title: "Bilingual English and Spanish",
-        text: "Agents who switch between English and Spanish can serve the more than 40 million U.S. residents who speak Spanish at home, without a separate vendor.",
+        title: "A bilingual labor market",
+        text: "Many nearshore hubs have large English- and Spanish-speaking workforces, which matters if part of your audience prefers Spanish; which languages your team handles is set in the proposal.",
       },
       {
         title: "Overlapping time zones",
@@ -113,8 +113,7 @@ export const locations: Location[] = [
       },
     ],
     bestFor: [
-      "Bilingual English and Spanish customer service and sales",
-      "Lead qualification and appointment setting for Hispanic markets",
+      "Customer service and sales during U.S. business hours",
       "Programs that need U.S. business-hour coverage at a lower rate",
       "Inbound support, order taking and retail customer service",
       "Overflow and extended-hours coverage alongside an onshore team",
@@ -123,7 +122,7 @@ export const locations: Location[] = [
     typicalRate: "$8–$18 per agent hour",
     timeZones:
       "UTC-6 to UTC-4 depending on country, within about two hours of U.S. Eastern time and overlapping most U.S. business hours",
-    languages: ["English", "Spanish", "Bilingual English/Spanish"],
+    languages: ["English", "Spanish where your proposal includes it"],
     faqs: [
       {
         q: "What is a nearshore call center?",

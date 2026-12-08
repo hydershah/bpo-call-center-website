@@ -62,7 +62,7 @@ const models: {
 
 const rates = [
   { model: "Onshore", href: "/locations/united-states", range: "$25 – $45", note: "Native English, U.S. time zones, regulated programs" },
-  { model: "Nearshore", href: "/locations/latin-america", range: "$8 – $18", note: "Bilingual English/Spanish, U.S.-aligned hours" },
+  { model: "Nearshore", href: "/locations/latin-america", range: "$8 – $18", note: "U.S.-aligned hours" },
   { model: "Offshore", href: "/locations/philippines", range: "$6 – $14", note: "Lowest hourly rates, suited to high-volume programs" },
 ];
 
