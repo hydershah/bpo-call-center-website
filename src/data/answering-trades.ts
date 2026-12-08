@@ -975,4 +975,235 @@ Related pages: [mortgage](/industries/mortgage) for lender call programs and the
 
 [Tell us how many listings and calls you handle](/contact) for a suggested setup.`,
   },
+  {
+    slug: "it-msp",
+    name: "IT & MSP Answering Service",
+    category: "cx",
+    icon: "cpu",
+    shortDescription:
+      "Live agents verify who is calling, log the ticket the way your PSA expects, page your on-call engineer for a P1 and queue the rest for the morning.",
+    metaTitle: "IT Answering Service for MSP After-Hours Calls",
+    metaDescription:
+      "IT answering service for MSPs: live agents verify callers, log tickets by your P1–P4 rules and page your on-call engineer for a P1. Billed per agent hour.",
+    primaryKeyword: "it answering service",
+    secondaryKeywords: [
+      "msp answering service",
+      "after hours help desk answering service",
+      "it help desk answering service",
+      "answering service for it companies",
+    ],
+    h1: "IT Answering Service for MSP Ticket Intake and On-Call Paging",
+    heroSubtitle:
+      "Callbrisk picks up your support line after hours or when the desk is full: agents confirm the caller is on your contact list, write the ticket in the format your PSA expects, page the on-call engineer for a P1 and queue everything else. Programs are priced per agent hour at our published rates.",
+    overviewTitle: "What does an IT answering service do for an MSP?",
+    benefitsTitle: "Why MSPs hand their after-hours line to Callbrisk",
+    processTitle: "How an MSP answering line is set up",
+    guideTitle: "MSP calls: verification, priority, paging and cost",
+    intro: [
+      "An IT answering service puts live agents on a managed service provider's support line. They answer in the MSP's name, confirm the caller is an authorized contact, record the incident as a ticket and page the on-call engineer when your priority rules say so. Callbrisk runs it per agent hour at the ranges on our [pricing page](/pricing).",
+      "An MSP call turns on different questions from a home-service call. Which client is this, is this person allowed to ask for this, how many users are affected, and does the problem meet the P1 definition in that client's agreement? Agents ask in a fixed order and record the answers in the fields your engineers use, so a dead firewall at a 40-seat office and one user's frozen laptop never get the same treatment.",
+      "What the line does not do matters as much. Callbrisk agents do not troubleshoot, connect to client machines, reset passwords or change MFA. Those stay with your engineers. The job is narrower: a verified caller, a complete ticket, the right person paged, and nothing promised that your agreements do not cover.",
+    ],
+    benefits: [
+      {
+        title: "Callers checked against your contact list",
+        text: "Agents match the caller and company to the authorized contacts you supply. An unknown caller gets a ticket and a flag, not a page, unless your rules say otherwise.",
+      },
+      {
+        title: "Priority set by your matrix",
+        text: "Whole office down, security event, single user, how-to question: agents apply the P1 to P4 definitions you write and never decide on their own to wake someone.",
+      },
+      {
+        title: "Tickets your engineers can work from",
+        text: "Company, contact, callback number, affected system, user count, start time, what changed and the exact error text, written into the fields your board expects.",
+      },
+      {
+        title: "Your rotation, in order",
+        text: "Primary engineer by call and text, the backup after the wait you set, then the service manager. Every attempt is time-stamped in the ticket notes.",
+      },
+      {
+        title: "Out-of-agreement work flagged",
+        text: "If a client's agreement excludes after-hours response, agents read your billable-emergency wording and log the caller's yes or no before anyone is paged.",
+      },
+    ],
+    included: [
+      "Greeting in your company name and an intake script built from your ticket template",
+      "Caller verification against your authorized-contact list for each client",
+      "P1–P4 classification using your priority matrix",
+      "Ticket creation by email to your PSA, or inside it where a login is provided",
+      "On-call paging by call and text, with backup and manager escalation",
+      "A holding message for outages you have already posted to us",
+      "Billable after-hours work read in your wording, with agreement logged",
+      "Call recordings and a morning summary of every ticket and page",
+    ],
+    process: [
+      {
+        title: "Send the rules you already have",
+        text: "Your priority matrix, client list with authorized contacts and covered hours, and the on-call rotation. These usually live in your PSA and your service agreements.",
+      },
+      {
+        title: "Map calls to tickets",
+        text: "We agree the ticket fields, the board or queue for each priority, and whether tickets arrive by email-to-ticket or are entered in your PSA directly.",
+      },
+      {
+        title: "Run the test calls",
+        text: "A server-down P1, a one-user P3, an unknown caller asking for a password reset and a known-outage caller, all placed before your number forwards.",
+      },
+      {
+        title: "Review the first month",
+        text: "We go through tickets and recordings with your service manager and tighten any question that sent a page out that did not need one.",
+      },
+    ],
+    metrics: [
+      "Pages sent by priority and time to page",
+      "Pages acknowledged by the first engineer called",
+      "Tickets with every required field (QA audited)",
+      "Calls by client, priority and hour",
+      "Unverified callers logged without escalation",
+      "Calls answered with a known-outage message",
+    ],
+    relatedIndustries: ["b2b-technology"],
+    relatedServices: ["answering-services", "after-hours-overflow", "customer-service"],
+    faqs: [
+      {
+        q: "How much does an IT answering service cost?",
+        a: "Callbrisk prices programs per agent hour: $25–$45 onshore, $8–$18 nearshore and $6–$14 offshore. For an MSP line, your written proposal states how time is counted, any monthly minimum and whether nights or holidays are priced differently, before you commit. Per-minute answering services publish entry rates of about $1.37–$1.95 a minute; the guide on this page lists the sources.",
+      },
+      {
+        q: "Will your agents troubleshoot or fix the issue?",
+        a: "No. Agents gather the facts an engineer needs, set the priority from your matrix and page or queue the ticket. They do not walk callers through fixes, connect to devices, reset passwords or change accounts. If you want callers to hear a standard first step, such as checking whether the whole office has lost internet, you write that wording and agents read it as written.",
+      },
+      {
+        q: "Can agents create tickets in ConnectWise, Autotask or HaloPSA?",
+        a: "Where you give agents a login with limited permissions and your PSA allows it, they open the ticket directly under the right company and board. Where you would rather not, they send a structured email to your PSA's email-to-ticket address, which creates the ticket with the same fields. We confirm which route applies during setup and test it before the line goes live.",
+      },
+      {
+        q: "Will agents reset a password or move MFA for a caller at night?",
+        a: "Agents do not perform it. They confirm the caller against your contact list, log the request as a ticket and tell the caller when your team will act. Help desks are a known target: federal agencies have warned that attackers phone help desks posing as employees to get passwords reset and MFA moved to their own devices.",
+      },
+      {
+        q: "Do we need after-hours cover only, or daytime overflow as well?",
+        a: "Your PSA usually answers that. Pull 90 days of phone-sourced tickets and count them by hour and priority. If the problem is nights and weekends, start with after-hours cover. If tickets pile up at 9 a.m. or calls abandon while the desk is busy, add overflow for those hours.",
+      },
+    ],
+    guide: `## The calls an MSP line gets after hours
+
+MSP calls split by how many people are stopped and whether there is a security angle. A typical rule sheet looks like this; your priority matrix sets the final version.
+
+| Call | Usually treated as | Why |
+|---|---|---|
+| Whole office cannot reach email, files or its line-of-business app | P1: page on-call | Every user at the client is stopped |
+| Ransom note on screen, files renamed, or a user reports clicking a link and handing over a code | P1 security: page on-call and read your security wording | Minutes matter, and the caller may make it worse by acting alone |
+| Server, firewall or internet circuit down at one site | P1 or P2 by your matrix | Depends on the site's size and whether it trades at night |
+| One user cannot log in or a laptop will not start | P3: ticket for the morning | One person affected, no damage spreading |
+| Printer, slow PC, software install request | P4: ticket for the morning | Routine work |
+| Password reset, account unlock or MFA change | Ticket only, flagged; never actioned by the agent | Common social-engineering route (see below) |
+| Provider or vendor outage you have already posted | Holding message, logged | Paging an engineer for a known outage helps nobody |
+| A business asking about managed services | Message to your sales contact | A prospect, not a ticket |
+
+## Verify the caller before anything else
+
+A call that sounds urgent and comes from someone not on your list is the one to slow down. In a joint advisory from CISA, the FBI and partner agencies, the Scattered Spider group is described as one that ["targets large companies and their contracted information technology (IT) help desks"](https://www.cisa.gov/news-events/cybersecurity-advisories/aa23-320a). The same advisory says the actors have posed as employees to get help desk staff to reset passwords and move MFA to a device they control.
+
+That is why the after-hours line follows three rules:
+
+1. **Match the caller to your authorized-contact list** for that client. Names, direct numbers and roles come from you and are refreshed when you send changes.
+2. **Never action access changes.** Password resets, unlocks, MFA moves and new admin accounts become tickets for your engineers, who verify through your own process.
+3. **Call back on the number you hold**, not the one the caller gives, when your rules require it before a page.
+
+An unverified caller with a genuine emergency still gets a ticket and, if your matrix allows, a page marked "caller not on contact list", so the engineer decides.
+
+## What the agent may and may not do
+
+| Agents may | Agents may not |
+|---|---|
+| Ask how many users are affected, since when, and what changed | Diagnose the cause or suggest a fix |
+| Read first-step wording you approve, such as asking whether the internet router shows lights | Talk a caller through settings, commands or reinstalls |
+| Tell a client their agreement does not cover night work and read your billable-emergency terms | Waive or discount your rates |
+| Give a response time your on-call engineer has confirmed | Promise a time the engineer has not given |
+| Open or email tickets with the fields you define | Change any account, password, licence or device |
+| Read a holding message for an outage you have posted | Speculate about the cause of an outage |
+
+## What goes into each ticket
+
+Agree the field list once, then every ticket arrives the same way:
+
+- **Company and site**, matched to your client list
+- **Contact**, with callback number read back to the caller
+- **Verified or not verified** against the authorized-contact list
+- **Affected system or service**, in the caller's words
+- **Users affected** and whether work is stopped
+- **Start time and what changed** (an update, a power cut, a new device)
+- **Exact error text** or a description of what is on screen
+- **Priority** from your matrix, and the rule that set it
+- **Pages sent**, to whom and when, and who accepted
+
+If your PSA parses inbound email, agents use a subject line format you choose, so the ticket lands on the right board with the right priority. If you grant a login, they fill the same fields in the ticket form.
+
+## Paging and escalation rules
+
+The values below are an example; set your own.
+
+1. **P1 confirmed by the intake questions.** If the client's agreement does not include after-hours response, the agent reads your terms and logs agreement first.
+2. **Call and text the primary on-call engineer** with company, contact, issue, user count and ticket number.
+3. **No acknowledgement within your limit** (for example 10 minutes): call the backup engineer, then the service manager.
+4. **Engineer accepts:** the agent tells the caller the engineer will call them, or warm-transfers if you prefer.
+5. **P2 to P4 after hours:** ticket queued with the time your team will respond, read to the caller.
+6. **Morning summary:** every call, ticket and page in one email to your service desk.
+
+Questions to settle before launch: who updates the rotation and how, whether unverified callers can ever trigger a page, and what agents say when a client refuses billable after-hours terms.
+
+## Sample call: ransom note at 1:15 a.m.
+
+1. Agent answers in your company name and asks what is happening.
+2. Caller: the office manager at a client accounting firm, working late, sees a message demanding payment and file names have changed.
+3. Agent finds the caller on the client's contact list and confirms the callback number by reading it back.
+4. Agent reads your security wording word for word, for example asking the caller not to pay, reply or turn anything off until your engineer calls.
+5. Agent records which machines show the message, how many users are on site and when it started.
+6. Agent opens the ticket as P1 security and pages your on-call engineer, who accepts and gives a callback time.
+7. Agent passes that callback time to the caller and ends the call.
+8. Morning summary lists the call as "P1 security, verified caller, engineer paged and accepted".
+
+## After hours, overflow or both
+
+Use your own data rather than a guess. From the PSA, export 90 days of tickets created from phone calls and count them by hour of day and priority. Three patterns are common:
+
+- **Mostly nights and weekends, few P1s:** after-hours cover, with tickets queued and pages rare.
+- **A morning spike and abandoned calls while engineers are on other tickets:** daytime overflow for the busy hours, ringing your desk first.
+- **Both:** after-hours cover plus overflow on a schedule, through the same rules sheet.
+
+Our [after-hours and overflow page](/services/after-hours-overflow) explains how overflow triggers are set in your phone system.
+
+## How pricing works for an MSP line
+
+Callbrisk prices programs per agent hour at the [published rates](/pricing): $25–$45 onshore, $8–$18 nearshore and $6–$14 offshore. For an MSP line, your written proposal states how time is counted, any monthly minimum and whether nights, weekends or holidays are priced differently, before you commit. See [what the proposal states](/services/after-hours-overflow) for the full list.
+
+For comparison, here is what other answering services publish on their own pricing pages (read 8 Dec 2026):
+
+| Provider | Published price | Unit |
+|---|---|---|
+| Specialty Answering Service | $44 a month plus $1.54 a minute (Economy); billed by the second | Per minute |
+| AnswerMTI | $47 a month plus $1.37 a minute (Business) | Per minute |
+| AnswerFirst | $30 a month plus $1.60–$1.95 a minute, by usage | Per minute |
+| MSP Dispatch | $1,975–$2,450 a month, all-inclusive, MSP-only | Flat monthly |
+
+On per-minute plans, intake length drives the bill. As arithmetic only: a five-minute intake call costs $6.85 at $1.37 a minute and $9.75 at $1.95 a minute. Whatever the provider, ask how the time spent writing the ticket and paging engineers is billed.
+
+## When an IT answering service is the wrong fit
+
+- **You want calls resolved on the spot.** That is a staffed help desk with engineers, not an answering line.
+- **There is no on-call rotation.** If nobody will act on a P1 at night, a clear voicemail promise and an emailed ticket may be all you need.
+- **Your priority matrix is unwritten.** Write the P1 definition first; the line can only apply rules it has.
+
+[Tell us about your client count, call volume and on-call setup](/contact) and we will suggest coverage hours and a delivery option.
+
+## Sources
+
+- Callbrisk rates and pricing models: [callbrisk.com/pricing](/pricing), read 8 Dec 2026.
+- CISA, FBI and partners, [Scattered Spider advisory AA23-320A](https://www.cisa.gov/news-events/cybersecurity-advisories/aa23-320a) (last revised 29 Jul 2025), read 8 Dec 2026.
+- Specialty Answering Service, [pricing](https://specialtyansweringservice.net/pricing/), read 8 Dec 2026.
+- AnswerMTI, [pricing](https://www.answermti.com/pricing/), read 8 Dec 2026.
+- AnswerFirst, [pricing](https://answerfirst.com/pricing/), read 8 Dec 2026.
+- MSP Dispatch, [home page pricing section](https://msp-dispatch.com/), read 8 Dec 2026.`,
+  },
 ];
