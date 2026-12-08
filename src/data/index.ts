@@ -1,10 +1,10 @@
-import type { Industry, Offering } from "@/lib/types";
+import type { Industry, Offering, Post } from "@/lib/types";
 import { services as allServices } from "./services";
 import { technologies as allTechnologies } from "./technology";
 import { industriesA } from "./industries-a";
 import { industriesB } from "./industries-b";
 import { locations as allLocations } from "./locations";
-import { posts as allPosts } from "./posts";
+import { posts as allPosts, relatedPostSlugs } from "./posts";
 import { answeringTrades as allAnsweringTrades } from "./answering-trades";
 
 // Every record is published: 16 services, 5 technology pages, 29 industries, 3 locations and all posts.
@@ -69,3 +69,21 @@ export function getOfferingLink(slug: string): { name: string; href: string; off
 }
 
 export const sortedPosts = () => [...posts].sort((a, b) => b.date.localeCompare(a.date));
+
+/**
+ * Three topic-matched posts for a post's "Keep reading" block: the explicit list in ./posts first,
+ * then posts in the same category, then the newest posts. Never includes the post itself.
+ */
+export function getRelatedPosts(slug: string, count = 3): Post[] {
+  const current = getPost(slug);
+  const picked: Post[] = [];
+  const add = (p: Post | undefined) => {
+    if (p && p.slug !== slug && !picked.some((x) => x.slug === p.slug) && picked.length < count) picked.push(p);
+  };
+  (relatedPostSlugs[slug] ?? []).forEach((s) => add(getPost(s)));
+  sortedPosts()
+    .filter((p) => p.category === current?.category)
+    .forEach(add);
+  sortedPosts().forEach(add);
+  return picked;
+}

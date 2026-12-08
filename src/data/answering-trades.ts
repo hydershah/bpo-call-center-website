@@ -418,7 +418,7 @@ Our [HVAC leads page](/industries/hvac) covers outbound work such as calling rep
     intro: [
       "A property management answering service is a team of live agents who answer a management company's line in its name, mainly after hours, sort each tenant's maintenance request against the company's emergency definitions, page on-call maintenance or an approved vendor for true emergencies, and log routine work orders and leasing or owner calls for the office.",
       "The hard part of a property management line is saying no politely. Most after-hours tenant calls are real problems that can still wait until morning: a dishwasher that will not drain, a dripping tub, a noisy neighbor. Paging a maintenance tech for each of them burns out your team; ignoring the one flooding unit costs far more. Written triage rules fix that.",
-      "Callbrisk builds the line from your emergency definitions, property list, on-call rotation and approved vendor list, and agents follow them call by call.",
+      "Callbrisk builds the line from your emergency definitions, property list, on-call rotation and approved vendor list, and agents follow them call by call. If nights, weekends and holidays are all you need covered, our [after-hours answering service](/services/after-hours-overflow) page explains how that schedule works.",
     ],
     benefits: [
       {

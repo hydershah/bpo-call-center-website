@@ -14,13 +14,23 @@ export const metadata: Metadata = buildMetadata({
   path: "/pricing",
 });
 
-const models: { icon: IconName; name: string; bestFor: string; how: string; points: string[]; featured?: boolean }[] = [
+const models: {
+  icon: IconName;
+  name: string;
+  bestFor: string;
+  how: string;
+  points: string[];
+  /** The service page that most often uses this model. */
+  service: { href: string; anchor: string };
+  featured?: boolean;
+}[] = [
   {
     icon: "clock",
     name: "Per agent hour",
     bestFor: "Steady inbound or outbound programs",
     how: "You pay for productive agent time on your program, dedicated or shared. The most flexible model for complex scripts and changing priorities.",
     points: ["Dedicated or shared agents", "Full control of scripts and priorities", "Predictable monthly budget"],
+    service: { href: "/services/outbound-call-center", anchor: "outbound call center services" },
   },
   {
     icon: "target",
@@ -28,6 +38,7 @@ const models: { icon: IconName; name: string; bestFor: string; how: string; poin
     bestFor: "Sales teams that want to pay for outcomes",
     how: "You pay when a lead meets your agreed qualification criteria or an appointment is booked and confirmed on your calendar.",
     points: ["Qualification criteria defined up front", "Show-rate and dispute rules agreed in writing", "Aligns our incentives with your pipeline"],
+    service: { href: "/services/appointment-setting", anchor: "appointment setting services" },
     featured: true,
   },
   {
@@ -36,6 +47,7 @@ const models: { icon: IconName; name: string; bestFor: string; how: string; poin
     bestFor: "Insurance, home services, legal and lending",
     how: "You pay for live, pre-qualified calls transferred to your team that exceed an agreed billable duration.",
     points: ["Real-time warm transfers", "Billable duration thresholds", "Call recording on transfers where the program includes it"],
+    service: { href: "/services/pay-per-call", anchor: "pay-per-call programs" },
   },
   {
     icon: "layers",
@@ -43,6 +55,7 @@ const models: { icon: IconName; name: string; bestFor: string; how: string; poin
     bestFor: "Scaling programs that need both stability and upside",
     how: "A lower hourly base rate plus a per-result bonus. Shares risk while keeping agents focused on quality.",
     points: ["Lower base cost", "Performance bonus on results", "Easy to tune as data comes in"],
+    service: { href: "/services/telemarketing", anchor: "telemarketing services" },
   },
 ];
 
@@ -140,6 +153,19 @@ export default function PricingPage() {
               <p className={m.featured ? "mt-1 text-sm text-brand-200" : "mt-1 text-sm text-brand-700"}>{m.bestFor}</p>
               <p className={m.featured ? "mt-4 flex-1 leading-7 text-slate-400" : "mt-4 flex-1 leading-7 text-slate-600"}>{m.how}</p>
               <CheckList dark={m.featured} items={m.points} className="mt-6 text-sm" />
+              <p className={m.featured ? "mt-6 text-sm text-slate-400" : "mt-6 text-sm text-slate-600"}>
+                See the service:{" "}
+                <Link
+                  href={m.service.href}
+                  className={
+                    m.featured
+                      ? "font-medium text-white underline underline-offset-4 hover:text-brand-300"
+                      : "font-medium text-brand-700 underline underline-offset-4 hover:text-brand-600"
+                  }
+                >
+                  {m.service.anchor}
+                </Link>
+              </p>
             </div>
           ))}
         </div>
@@ -197,7 +223,14 @@ export default function PricingPage() {
             <Link href="/blog/call-center-outsourcing-cost" className="font-medium text-brand-700 underline underline-offset-4">
               call center outsourcing cost guide
             </Link>
-            .
+            . Comparing vendors? Our guide on{" "}
+            <Link
+              href="/blog/how-to-choose-call-center-outsourcing-company"
+              className="font-medium text-brand-700 underline underline-offset-4"
+            >
+              how to choose a call center outsourcing company
+            </Link>{" "}
+            lists the questions to ask before you sign.
           </p>
         </div>
       </Section>

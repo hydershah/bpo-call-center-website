@@ -1,7 +1,7 @@
 import Link from "next/link";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import { getOfferingLink, getPost, posts, sortedPosts } from "@/data";
+import { getOfferingLink, getPost, getRelatedPosts, posts } from "@/data";
 import { Breadcrumbs, CtaBand, FaqSection, OfferingCard } from "@/components/sections";
 import { ButtonLink, Container, JsonLd, Section, SectionHeader } from "@/components/ui";
 import { readingMinutes, renderMarkdown } from "@/lib/markdown";
@@ -42,9 +42,7 @@ export default async function PostPage({ params }: PageProps<"/blog/[slug]">) {
   const related = post.relatedServices
     .map(getOfferingLink)
     .filter((x): x is NonNullable<typeof x> => Boolean(x));
-  const more = sortedPosts()
-    .filter((p) => p.slug !== post.slug)
-    .slice(0, 3);
+  const more = getRelatedPosts(post.slug);
 
   return (
     <>

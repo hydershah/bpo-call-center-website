@@ -23,7 +23,7 @@ export const services: Offering[] = [
     heroSubtitle:
       "Dedicated or shared outbound agents who call your leads, customers and prospect lists with compliant scripts, clean data and daily reporting.",
     intro: [
-      "Outbound call center services are outsourced teams that place calls on your behalf to prospects, leads or existing customers. Agents work from your scripts and CRM to sell, qualify, book appointments, renew policies or gather feedback, while the provider manages hiring, training, dialer technology, quality assurance and compliance.",
+      "Outbound call center services are outsourced teams that place calls on your behalf to prospects, leads or existing customers. Agents work from your scripts and CRM to sell, qualify, book appointments, renew policies or gather feedback, while the provider manages hiring, training, dialer technology, quality assurance and compliance. Not sure outbound is the right fit? Our guide to [inbound vs outbound call centers](/blog/inbound-vs-outbound-call-center) sets out the differences.",
       "We run every outsourced outbound call center program around a specific outcome, such as sales closed, appointments kept or accounts reactivated, rather than raw dial volume. Lists are scrubbed against the National DNC Registry and your internal do-not-call list before any number is loaded, and dialer pacing is set to keep abandoned calls within Telemarketing Sales Rule limits.",
       "You choose the delivery model that fits your margins and buyer: onshore U.S. agents for regulated or high-ticket offers, nearshore bilingual teams in Latin America, or offshore teams in the Philippines for high-volume outbound telemarketing and outbound calling services. Pricing can be per agent hour, per result, or a hybrid of both.",
     ],
@@ -101,7 +101,7 @@ export const services: Offering[] = [
       },
       {
         q: "How much does an outbound call center cost?",
-        a: "Pricing depends on location, campaign complexity and pricing model. Our rates run roughly $25 to $45 per agent hour for onshore U.S. agents, $8 to $18 nearshore and $6 to $14 offshore in the Philippines. Many programs also use per-appointment or per-sale pricing, or a hybrid with a lower hourly rate plus a performance bonus.",
+        a: "Pricing depends on location, campaign complexity and pricing model. Our rates run roughly $25 to $45 per agent hour for onshore U.S. agents, $8 to $18 nearshore and $6 to $14 offshore in the Philippines. Many programs also use per-appointment or per-sale pricing, or a hybrid with a lower hourly rate plus a performance bonus. Our [call center outsourcing cost guide](/blog/call-center-outsourcing-cost) breaks the full cost down.",
       },
       {
         q: "Is outbound calling legal under the TCPA?",
@@ -455,7 +455,7 @@ export const services: Offering[] = [
       },
       {
         q: "How much do appointment setting services cost?",
-        a: "Most providers price appointment setting per agent hour, per qualified appointment or a hybrid. Per-appointment pricing varies widely by industry and difficulty, since a C-level B2B meeting is much harder to book than a home improvement estimate. Hourly pricing follows typical market ranges of roughly $25 to $45 onshore, $8 to $18 nearshore and $6 to $14 offshore.",
+        a: "Most providers price appointment setting per agent hour, per qualified appointment or a hybrid. Per-appointment pricing varies widely by industry and difficulty, since a C-level B2B meeting is much harder to book than a home improvement estimate. Hourly pricing follows typical market ranges of roughly $25 to $45 onshore, $8 to $18 nearshore and $6 to $14 offshore. Our [appointment setting cost guide](/blog/appointment-setting-cost) goes into more detail.",
       },
       {
         q: "How do you reduce appointment no-shows?",
@@ -690,7 +690,7 @@ export const services: Offering[] = [
     faqs: [
       {
         q: "How does pay per call work?",
-        a: "A publisher generates inbound calls through ads, content or outbound qualification and sends them to a tracking number. Call tracking software routes each call to a buyer based on rules such as location, time and capacity. If the call meets the billable criteria, usually a minimum duration, the buyer pays the agreed rate. Calls that fall short are not billed.",
+        a: "A publisher generates inbound calls through ads, content or outbound qualification and sends them to a tracking number. Call tracking software routes each call to a buyer based on rules such as location, time and capacity. If the call meets the billable criteria, usually a minimum duration, the buyer pays the agreed rate. Calls that fall short are not billed. For the longer version, see [what pay per call is and how buyers are billed](/blog/what-is-pay-per-call).",
       },
       {
         q: "What is a call duration threshold in pay per call?",
@@ -1206,9 +1206,9 @@ export const services: Offering[] = [
     heroSubtitle:
       "We staff, train and manage agents who handle your inbound sales and support calls, with routing and forecasting built around when your customers actually call.",
     intro: [
-      "Inbound call center services are outsourced teams that answer calls initiated by customers and prospects, such as sales inquiries, orders, support requests, billing questions and appointment bookings. The provider supplies trained agents, phone systems, routing, workforce management and reporting, and handles calls using your scripts, knowledge base and service standards.",
+      "Inbound call center services are outsourced teams that answer calls initiated by customers and prospects, such as sales inquiries, orders, support requests, billing questions and appointment bookings. The provider supplies trained agents, phone systems, routing, workforce management and reporting, and handles calls using your scripts, knowledge base and service standards. If you are weighing both models, our guide to [inbound vs outbound call centers](/blog/inbound-vs-outbound-call-center) compares them.",
       "Inbound calls are expensive to generate and easy to lose. A prospect who calls from an ad and waits on hold may simply call a competitor. We build staffing plans from your historical call data, intraday patterns and marketing calendar, then use workforce management to match agents to forecast volume so service levels hold during peaks.",
-      "Routing matters as much as headcount. We configure IVR menus and skills-based routing so inbound sales calls reach agents trained to convert, Spanish speakers reach bilingual agents and existing customers reach inbound customer support. Inbound call center outsourcing also gives you options for overflow, after-hours coverage and seasonal surges without hiring for your busiest week.",
+      "Routing matters as much as headcount. We configure IVR menus and skills-based routing so inbound sales calls reach agents trained to convert, Spanish speakers reach bilingual agents and existing customers reach inbound customer support. Inbound call center outsourcing also gives you options for overflow, after-hours coverage and seasonal surges without hiring for your busiest week. If spikes are the main problem, [overflow call center coverage](/services/after-hours-overflow) may suit you better than a full team.",
     ],
     benefits: [
       {
@@ -1448,7 +1448,7 @@ export const services: Offering[] = [
       "Real people answer your calls day and night, take accurate messages, reach your on-call staff when it matters and leave the rest for business hours.",
     intro: [
       "A 24/7 answering service is a team of live agents who answer a business's phone calls at any hour, using that business's greeting and instructions. Agents take detailed messages, answer common questions, book appointments, and patch or escalate urgent calls to on-call staff, so callers reach a person instead of voicemail.",
-      "The value of a live answering service is in the call handling instructions. We document exactly how each call type is treated: which messages can wait until morning, which require an immediate call patch to the on-call provider or technician, who to try next if they do not answer, and how messages are delivered, whether by secure text, email, portal or a call to your office.",
+      "The value of a live answering service is in the call handling instructions. We document exactly how each call type is treated: which messages can wait until morning, which require an immediate call patch to the on-call provider or technician, who to try next if they do not answer, and how messages are delivered, whether by secure text, email, portal or a call to your office. If you only need nights, weekends and busy periods covered, see our [after-hours and overflow coverage](/services/after-hours-overflow).",
       "Medical practices, home service contractors, property managers and law firms are among the most common users. For healthcare clients we run HIPAA-aligned medical intake: agents capture the patient's name, date of birth, callback number and reason for calling, follow escalation rules set by your clinicians, and never give medical advice. Calls are recorded and time-stamped for your records.",
     ],
     benefits: [

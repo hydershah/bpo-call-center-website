@@ -16,7 +16,7 @@ export const metadata: Metadata = buildMetadata({
   title: `Call Center Outsourcing & Lead Generation Services | ${site.name}`,
   absoluteTitle: true,
   description:
-    "Outsourced call center services for lead generation, appointment setting, live transfers, pay-per-call and customer support. Flexible pricing. Get a free quote.",
+    "Outsourced call center services for lead generation, appointment setting, live transfers, pay-per-call and customer support. Flexible pricing and a free quote.",
   path: "/",
 });
 
