@@ -110,7 +110,7 @@ export const industriesA: Industry[] = [
       "ACA leads and live transfers pre-screened for household size, income range and enrollment eligibility before they reach your licensed agents.",
     metaTitle: "ACA Leads & Health Insurance Live Transfers",
     metaDescription:
-      "ACA leads and live transfers pre-screened for household income, subsidy eligibility and enrollment window, so licensed agents spend time on enrollable shoppers.",
+      "ACA leads and live transfers pre-screened for household income, subsidy eligibility and enrollment window, so licensed agents focus on enrollable shoppers.",
     primaryKeyword: "aca leads",
     secondaryKeywords: [
       "aca live transfers",
@@ -401,7 +401,7 @@ export const industriesA: Industry[] = [
       "Term, whole life and mortgage protection leads qualified on health, coverage goals and budget, delivered as live transfers or booked appointments.",
     metaTitle: "Life Insurance Leads & Appointment Setting",
     metaDescription:
-      "Life insurance leads qualified on age, tobacco use, health and coverage goals, then delivered as live transfers or booked appointments for your licensed agents.",
+      "Life insurance leads qualified on age, tobacco use, health and coverage goals, delivered as live transfers or booked appointments for your licensed agents.",
     primaryKeyword: "life insurance leads",
     secondaryKeywords: [
       "life insurance live transfers",
@@ -498,7 +498,7 @@ export const industriesA: Industry[] = [
       "Quote-ready auto insurance leads and live transfers, with drivers, vehicles, current carrier and coverage needs collected before your agent answers.",
     metaTitle: "Auto Insurance Leads & Live Transfers",
     metaDescription:
-      "Auto insurance leads and live transfers with driver, vehicle and current-carrier details captured up front, so your licensed agents can quote on the first call.",
+      "Auto insurance leads and live transfers with driver, vehicle and current-carrier details captured up front, so licensed agents can quote on the first call.",
     primaryKeyword: "auto insurance leads",
     secondaryKeywords: [
       "auto insurance live transfers",
@@ -795,7 +795,7 @@ export const industriesA: Industry[] = [
       "Commercial mortgage and business loan leads qualified on time in business, revenue, property type and loan size before they reach your originators.",
     metaTitle: "Commercial Mortgage Leads for Lenders",
     metaDescription:
-      "Commercial mortgage leads and business loan appointments qualified on property type, loan size, time in business and revenue for lenders, brokers and SBA teams.",
+      "Commercial mortgage leads and business loan appointments qualified on property type, loan size, time in business and revenue for lenders, brokers, SBA teams.",
     primaryKeyword: "commercial mortgage leads",
     secondaryKeywords: [
       "commercial lending leads",

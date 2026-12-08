@@ -134,7 +134,9 @@ export function FaqSection({
                   aria-hidden="true"
                 />
               </summary>
-              <p className="pb-6 leading-7 text-slate-600">{f.a}</p>
+              <p className="pb-6 leading-7 text-slate-600">
+                <InlineLinks text={f.a} />
+              </p>
             </details>
           ))}
         </div>
@@ -285,11 +287,36 @@ export function LinkPills({ links, title }: { links: { name: string; href: strin
   );
 }
 
+/**
+ * Renders plain copy that may contain internal markdown-style links, e.g. "see [our pricing](/pricing)".
+ * Only site-relative paths become links; anything else is left as text.
+ */
+export function InlineLinks({ text }: { text: string }) {
+  const parts: ReactNode[] = [];
+  const re = /\[([^\]]+)\]\((\/[^)\s]*)\)/g;
+  let last = 0;
+  let m: RegExpExecArray | null;
+  while ((m = re.exec(text))) {
+    if (m.index > last) parts.push(text.slice(last, m.index));
+    parts.push(
+      <Link key={m.index} href={m[2]} className="font-medium text-brand-700 underline underline-offset-4 hover:text-brand-600">
+        {m[1]}
+      </Link>,
+    );
+    last = m.index + m[0].length;
+  }
+  if (last === 0) return <>{text}</>;
+  if (last < text.length) parts.push(text.slice(last));
+  return <>{parts}</>;
+}
+
 export function Prose({ paragraphs, className }: { paragraphs: string[]; className?: string }) {
   return (
     <div className={cn("space-y-5 text-lg leading-8 text-slate-600", className)}>
       {paragraphs.map((p) => (
-        <p key={p.slice(0, 40)}>{p}</p>
+        <p key={p.slice(0, 40)}>
+          <InlineLinks text={p} />
+        </p>
       ))}
     </div>
   );

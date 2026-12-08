@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { industries, locations, services, technologies } from "@/data";
+import { answeringTradePath, industries, locations, services, technologies } from "@/data";
 import { site } from "@/lib/site";
 import { Logo } from "./logo";
 import { ButtonLink, Container } from "./ui";
@@ -41,6 +41,15 @@ const featuredIndustrySlugs = [
   "b2b-technology",
 ];
 
+// Trade answering pages, linked site-wide so they sit one click from every page.
+const answeringByTrade = [
+  { name: "Plumbing answering", slug: "plumbing" },
+  { name: "HVAC answering", slug: "hvac" },
+  { name: "Property management answering", slug: "property-management" },
+  { name: "Contractor answering", slug: "contractors" },
+  { name: "Real estate answering", slug: "real-estate" },
+].map((t) => ({ name: t.name, href: answeringTradePath(t.slug) }));
+
 // Belkins footer columns over Helpware's giant fading wordmark.
 export function Footer() {
   const featuredIndustries = featuredIndustrySlugs
@@ -77,13 +86,16 @@ export function Footer() {
               title="Services"
               links={services.map((s) => ({ name: s.name, href: `/services/${s.slug}` }))}
             />
-            <FooterColumn
-              title="Industries"
-              links={[
-                ...featuredIndustries.map((i) => ({ name: i.name, href: `/industries/${i.slug}` })),
-                { name: "All industries →", href: "/industries" },
-              ]}
-            />
+            <div className="space-y-8">
+              <FooterColumn
+                title="Industries"
+                links={[
+                  ...featuredIndustries.map((i) => ({ name: i.name, href: `/industries/${i.slug}` })),
+                  { name: "All industries →", href: "/industries" },
+                ]}
+              />
+              <FooterColumn title="Answering by trade" links={answeringByTrade} />
+            </div>
             <FooterColumn
               title="AI & Technology"
               links={[

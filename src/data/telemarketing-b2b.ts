@@ -21,7 +21,7 @@ export const telemarketing: Offering = {
     "Outsourced B2B and B2C telemarketing programs: agents call your lists, qualify interest and book, transfer or close, inside federal and state calling rules.",
   metaTitle: "Telemarketing Services for B2B & B2C Programs",
   metaDescription:
-    "Telemarketing services for B2B and B2C programs: what the TSR, TCPA and state rules allow, how per-hour pricing works, and a worked cost-per-conversation example.",
+    "Telemarketing services for B2B and B2C: what the TSR, TCPA and state rules allow, how per-hour pricing works, and a worked cost-per-conversation example.",
   primaryKeyword: "telemarketing services",
   secondaryKeywords: [
     "b2b telemarketing",
@@ -241,7 +241,7 @@ export const b2bAppointmentSetting: Offering = {
     "Callers book meetings with decision-makers at your target accounts, against written acceptance criteria, with show-rate follow-up and CRM handoff.",
   metaTitle: "B2B Appointment Setting Services & Pricing",
   metaDescription:
-    "B2B appointment setting services billed per agent hour: ICP and qualification rules, meeting acceptance criteria, show-rate handling and cost per meeting worked out.",
+    "B2B appointment setting services billed per agent hour: ICP and qualification rules, meeting acceptance criteria, show rates and a worked cost per meeting.",
   primaryKeyword: "b2b appointment setting services",
   secondaryKeywords: [
     "b2b appointment setting",
