@@ -7,7 +7,7 @@ import { locations as allLocations } from "./locations";
 import { posts as allPosts, relatedPostSlugs } from "./posts";
 import { answeringTrades as allAnsweringTrades } from "./answering-trades";
 
-// Every record is published: 16 services, 5 technology pages, 29 industries, 3 locations and all posts.
+// Every record is published: 17 services, 5 technology pages, 29 industries, 3 locations and all posts.
 export const services = allServices;
 export const industries: Industry[] = [...industriesA, ...industriesB];
 export const technologies = allTechnologies;

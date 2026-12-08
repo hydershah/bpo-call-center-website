@@ -1411,7 +1411,7 @@ Outsourcing is not always the right answer. Hire your own SDRs when the product 
       "Our agents learn your products, policies and tone of voice, then support your customers across phone, email, chat and SMS with clear quality standards.",
     intro: [
       "Customer service outsourcing is the practice of hiring a specialized partner to handle customer support on your behalf across phone, email, chat, SMS and social channels. The partner recruits and trains agents, provides technology and management, and resolves customer questions and issues according to your policies, service levels and brand voice.",
-      "Customers do not care who employs the agent; they care whether their problem gets solved quickly and politely. Our outsourced customer service teams are trained on your products and tone, given a well-organized knowledge base and clear escalation rules, so agents can resolve issues in the first interaction whenever your policies allow.",
+      "Customers do not care who employs the agent; they care whether their problem gets solved quickly and politely. Our outsourced customer service teams are trained on your products and tone, given a well-organized knowledge base and clear escalation rules, so agents can resolve issues in the first interaction whenever your policies allow. If website chat is the channel you need covered first, see [live chat outsourcing](/services/live-chat-support).",
       "As an outsourced help desk, we handle tier 1 contacts such as order status, returns, billing questions, password resets and account changes, and can take on tier 2 troubleshooting with the right training. Managed service providers that only need after-hours ticket intake and on-call paging, not a staffed help desk, can use our [IT and MSP answering service](/services/answering-services/it-msp). For regulated industries we use PCI DSS-aligned payment handling, HIPAA-aligned workflows for health information and GLBA-aware handling of consumer financial data.",
     ],
     benefits: [
@@ -1507,6 +1507,208 @@ Outsourcing is not always the right answer. Hire your own SDRs when the product 
         a: "Data protection relies on access controls, secure systems and process design. Agents receive only the system permissions they need, payment details are handled with PCI DSS-aligned methods, and health or financial information follows HIPAA-aligned or GLBA-aware workflows where relevant. Workstations, recordings and data retention follow agreed security policies, which we document during onboarding.",
       },
     ],
+  },
+  {
+    slug: "live-chat-support",
+    name: "Live Chat Support",
+    category: "cx",
+    icon: "message-text",
+    shortDescription:
+      "Trained agents answer your website chat inside your platform, resolve routine questions under your policies and hand the rest to your team with the transcript.",
+    metaTitle: "Live Chat Outsourcing for Support and Sales",
+    metaDescription:
+      "Live chat outsourcing: trained agents answer your website chat in your platform, resolve routine questions, capture leads and hand off with the transcript.",
+    primaryKeyword: "live chat outsourcing",
+    secondaryKeywords: [
+      "outsourced live chat",
+      "live chat support outsourcing",
+      "live chat outsourcing service",
+      "outsourcing live chat out of hours",
+      "live chat outsourcing for sales",
+    ],
+    h1: "Live Chat Outsourcing With Trained Agents on Your Website Chat",
+    heroSubtitle:
+      "Callbrisk agents work your chat queue inside the platform you already use, answer from your knowledge base, capture sales leads and pass anything outside policy to your team with the full transcript. Priced per agent hour at our published rates.",
+    overviewTitle: "What is live chat outsourcing?",
+    benefitsTitle: "Why teams hand their chat queue to Callbrisk",
+    processTitle: "How a chat program is set up",
+    guideTitle: "Live chat: scope, staffing math and cost",
+    intro: [
+      "Live chat outsourcing means a partner's trained agents answer the chat window on your website, working inside your chat platform with your knowledge base and escalation rules. Callbrisk staffs it per agent hour at the ranges on our [pricing page](/pricing): $25–$45 onshore, $8–$18 nearshore and $6–$14 offshore, with coverage hours set in your proposal.",
+      "Chat is not a phone call typed out. Visitors expect a reply within moments, paste order numbers and screenshots, and leave the moment they feel ignored. An agent can hold more than one conversation at once, so the number of agents you need, and the cost of each chat, depends on how long your chats run and how many an agent can carry without the replies slowing down. We size the queue from your own chat history, not a rule of thumb.",
+      "Agents resolve what your policies allow, such as order status, returns within the window, plan and feature questions and account updates, and they capture details from visitors who are ready to buy. Anything outside policy goes to your team with the transcript attached. The same team can also answer phone, email and SMS as part of [customer service outsourcing](/services/customer-service).",
+    ],
+    benefits: [
+      {
+        title: "Answers from your knowledge base",
+        text: "Agents reply from approved articles and saved responses you sign off, so a returns question gets the same answer at 10 a.m. and 10 p.m.",
+      },
+      {
+        title: "Sales chats treated as sales",
+        text: "Visitors asking about pricing, fit or a demo are qualified with the questions you choose and routed to your sales contact while they are still interested.",
+      },
+      {
+        title: "Handoffs with the whole conversation",
+        text: "When a chat needs your team, it arrives with the transcript, the customer's details and what has been promised, so nobody asks the customer to start again.",
+      },
+      {
+        title: "Cover when your team is offline",
+        text: "Evenings, weekends or the busy hours when your own agents are full, on a schedule agreed in your proposal.",
+      },
+      {
+        title: "Transcripts reviewed, not just counted",
+        text: "QA scorecards are applied to sampled chats for accuracy, tone and policy, and the findings feed coaching and your knowledge base.",
+      },
+    ],
+    included: [
+      "Agents working in your chat platform or help desk with role-based access",
+      "Saved responses and knowledge base built or refreshed with you",
+      "Tier 1 resolution under your written policies",
+      "Lead capture with the fields you choose, routed to your sales contact",
+      "Escalation to your team with the full transcript",
+      "Coverage for business hours, evenings, weekends or overflow, as agreed",
+      "QA scorecards on sampled transcripts",
+      "Weekly reporting on chat reasons, response times and outcomes",
+    ],
+    process: [
+      {
+        title: "Read your chat history",
+        text: "We review 60 to 90 days of chats by hour, reason and length to size the queue and pick the coverage hours that matter.",
+      },
+      {
+        title: "Build the answer library",
+        text: "Saved responses, knowledge articles, policy limits and escalation contacts are written or refreshed with your team and approved before launch.",
+      },
+      {
+        title: "Train and nest",
+        text: "Agents learn your products and tone, then work live chats under close review before handling the queue on their own.",
+      },
+      {
+        title: "Calibrate every week",
+        text: "We score transcripts with you, update answers that confused visitors and report what customers keep asking, so you can fix the cause.",
+      },
+    ],
+    metrics: [
+      "First response time",
+      "Chats resolved without a handoff",
+      "Customer satisfaction after chat",
+      "Sales leads captured from chat",
+      "Chats handled per agent hour",
+      "QA score on sampled transcripts",
+    ],
+    relatedIndustries: ["retail-ecommerce", "b2b-technology", "education", "home-warranty"],
+    relatedServices: ["customer-service", "after-hours-overflow", "ai-chatbots"],
+    faqs: [
+      {
+        q: "How much does live chat outsourcing cost?",
+        a: "Callbrisk prices chat programs per agent hour: $25–$45 onshore, $8–$18 nearshore and $6–$14 offshore. Your proposal states the coverage hours, how agent time is counted and any minimum before you commit. The cost of each chat then depends on how many chats an agent handles in an hour; the guide on this page shows the arithmetic and compares published per-chat plans.",
+      },
+      {
+        q: "How many conversations can one chat agent carry at a time?",
+        a: "It depends on the chats. A short order-status question and a billing dispute are not the same load, and replies slow down when an agent carries too many. Some providers advertise two to four at once (sources in the guide on this page). We set the number from your transcripts during the pilot and watch response times, rather than promising a fixed figure up front.",
+      },
+      {
+        q: "Can your agents work inside our chat software?",
+        a: "Yes. Where you give agents logins with role-based permissions, they work in your chat platform or help desk, use your saved responses and tag chats the way your team does. Access is limited to what the work needs. We confirm the setup and run test chats before agents take live conversations.",
+      },
+      {
+        q: "Can you cover chat outside business hours?",
+        a: "Yes. Evenings, weekends and overflow during your busiest hours are common starting points, and the exact schedule is set in your proposal. Round-the-clock chat needs several agents per seat because one seat is staffed 168 hours a week, so many teams begin with the hours their chat history shows are missed and add more later.",
+      },
+      {
+        q: "Should we use an AI chatbot instead of live chat agents?",
+        a: "Often both. A chatbot can answer simple, repeatable questions at any hour, and live agents take complaints, edge cases and sales conversations that need judgment. If you combine them, agree the handoff rule so visitors are not stuck in a loop. See our [AI chatbot page](/technology/ai-chatbots) for how the two work together.",
+      },
+    ],
+    guide: `## How chat differs from a phone queue
+
+| | Phone | Live chat |
+|---|---|---|
+| Conversations per agent | One at a time | Can be more than one, depending on chat type |
+| What the customer expects | Ring, then a person | A reply within moments, then steady replies |
+| Record | Recording and notes | Full written transcript |
+| What gets shared | Spoken details | Order numbers, links, screenshots |
+| Where it goes wrong | Hold times | Slow replies, copy-paste answers, chats left hanging |
+
+## Which chats the outsourced team should take
+
+A typical split looks like this; your policies set the final version.
+
+| Chat | Usually handled as | Note |
+|---|---|---|
+| Where is my order, delivery dates, tracking | Resolve | Needs read access to orders |
+| Return or exchange within your policy window | Resolve | Agent follows the written policy |
+| Refund or credit outside policy | Hand off with transcript | Your team decides exceptions |
+| Product, plan or feature question | Resolve from the knowledge base | New questions are logged for an article |
+| Pricing, quote, demo or fit question | Qualify and route to sales | Fields and destination you choose |
+| Bug report or technical fault | Collect details and open a ticket | Steps, device, screenshots |
+| Complaint, chargeback threat or legal language | Hand off immediately | Agent acknowledges and sets expectations |
+| Request to change login details or payment method | Follow your verification rules, or hand off | No credential changes without your process |
+
+## What chat agents may and may not do
+
+| Agents may | Agents may not |
+|---|---|
+| Answer from approved articles and saved responses | Invent an answer when the library has none |
+| Apply your written return and exchange policy | Grant exceptions, discounts or credits you have not authorized |
+| Share links to your help pages and order tracking | Ask for full card numbers or passwords in chat |
+| Qualify a sales lead with your questions | Quote custom pricing you have not published |
+| Tell the visitor who will follow up and when, using your response times | Promise a time your team has not committed to |
+
+## Staffing a chat queue: the arithmetic
+
+Two numbers decide how many chats an agent handles in an hour: how long your chats last and how many an agent carries at once. As a formula:
+
+**Chats per agent hour = 60 ÷ average chat minutes × chats carried at once × share of the hour with chats waiting**
+
+The figures below are **illustrative assumptions** for the arithmetic, not a promise: 12-minute average chats and a queue that is busy for 80% of the hour.
+
+| Chats carried at once | Chats per agent hour | Cost per chat, onshore ($25–$45) | Nearshore ($8–$18) | Offshore ($6–$14) |
+|---|---|---|---|---|
+| 1 | 60 ÷ 12 × 1 × 0.8 = 4 | $6.25–$11.25 | $2.00–$4.50 | $1.50–$3.50 |
+| 2 | 60 ÷ 12 × 2 × 0.8 = 8 | $3.13–$5.63 | $1.00–$2.25 | $0.75–$1.75 |
+
+Cost per chat is the hourly rate divided by chats per hour, for example $25 ÷ 4 = $6.25 and $45 ÷ 8 = $5.63. Quiet hours change the picture: if chats are waiting for only a quarter of the hour, the per-chat cost roughly triples. That is why chat coverage is usually scheduled around the hours your history shows are busy, and why overflow on peak hours often costs less per chat than covering a quiet overnight.
+
+### Compared with per-chat plans
+
+Some providers sell chat by the conversation instead. Published plans read on 8 December 2026:
+
+| Provider | Plan | Price per chat |
+|---|---|---|
+| [Ruby](https://www.ruby.com/pricing/) | $143 for 10 chats; $335 for 30; $520 for 50 | $14.30; $11.17; $10.40 |
+| [HelpSquad](https://helpsquad.com/pricing/) | $185 for 50 chats; $350 for 100; $600 for 200 | $3.70; $3.50; $3.00 |
+
+An hourly program costs less than a per-chat plan once an agent handles more chats in each billed hour than the hourly rate divided by the per-chat price. Against $10.40 a chat, that is about 2.4 chats an hour at $25 and 4.3 at $45. Against $3.00 a chat, it is 2.7 chats an hour at $8 and 15 at $45. How your proposal counts billable time, and any minimum, belongs in the same sum.
+
+### Round-the-clock cover
+
+One seat open all week is 168 hours, about 4.2 times a 40-hour schedule, before leave and training. One Philippine provider that publishes its chat rates says true round-the-clock cover on a single queue ["takes at least 5 agents"](https://digitalmindsbpo.com/live-chat-support-outsourcing/). If your chat history shows few overnight chats, a chatbot overnight and live agents in busy hours may serve visitors better per dollar; our [AI chatbot page](/technology/ai-chatbots) covers the handoff.
+
+## What you supply before launch
+
+- Access to your chat platform, help desk and order or account lookup, with role-based permissions
+- 60 to 90 days of chat exports, or your best estimate of volume by hour
+- Your knowledge base, saved responses and tone guide, even if rough
+- Written policies for returns, refunds, credits and discounts, including what agents may not grant
+- Escalation contacts, their hours and response times
+- The sales questions to ask and where qualified leads should go
+
+## When outsourced chat is the wrong fit
+
+- **Most chats need product engineers.** If nearly every chat ends in a technical investigation, staff it with your own specialists and use outsourced agents only for the front line.
+- **Your policies are unwritten.** Agents can only apply rules that exist; write the refund and exception limits first.
+- **Chat volume is tiny.** A handful of chats a week may be cheaper on a per-chat plan or an automated assistant than on agent hours.
+
+[Tell us your chat volume, platform and coverage hours](/contact) and we will suggest a delivery option and schedule.
+
+## Sources
+
+- Callbrisk rates and pricing models: [callbrisk.com/pricing](/pricing), read 8 Dec 2026.
+- Ruby, [plans and pricing](https://www.ruby.com/pricing/) (chat plans), read 8 Dec 2026.
+- HelpSquad, [pricing](https://helpsquad.com/pricing/) (live chat plans), read 8 Dec 2026.
+- Digital Minds BPO, [live chat support outsourcing](https://digitalmindsbpo.com/live-chat-support-outsourcing/) (round-the-clock staffing note), read 8 Dec 2026.
+- Contact Center USA, [live chat outsourcing](https://contactcenterusa.com/services/live-chat-outsourcing) (two to four concurrent chats per agent advertised), read 8 Dec 2026.`,
   },
   {
     slug: "answering-services",
