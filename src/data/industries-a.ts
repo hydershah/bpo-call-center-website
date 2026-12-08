@@ -1193,22 +1193,26 @@ export const industriesA: Industry[] = [
     group: "financial",
     icon: "line-chart",
     shortDescription:
-      "Outsourced customer service, onboarding and servicing calls for banks, credit unions and fintechs, with authenticated, PCI DSS-aligned call handling.",
-    metaTitle: "Financial Services Call Center Outsourcing",
+      "Lending lead generation and follow-up calls for mortgage, commercial, personal-loan, debt and tax firms, plus authenticated servicing calls for lenders and fintechs.",
+    metaTitle: "Lending Lead Generation & Financial Services Calls",
     metaDescription:
-      "Financial services call center outsourcing for banks, credit unions and fintechs: authenticated account support, onboarding, servicing and secure payments.",
-    primaryKeyword: "financial services call center",
+      "Lending lead generation by phone for mortgage, commercial, personal loan, debt and tax firms, plus servicing calls for lenders. Billed per agent hour.",
+    primaryKeyword: "lending lead generation",
     secondaryKeywords: [
+      "financial services lead generation",
+      "loan lead generation call center",
       "banking call center outsourcing",
       "credit union call center",
       "fintech customer support outsourcing",
       "financial services customer service",
       "loan servicing call center",
     ],
-    h1: "Financial Services Call Center Outsourcing",
+    h1: "Lending Lead Generation and Financial Services Call Support",
     heroSubtitle:
-      "Authenticated support, onboarding and outbound programs for banks, credit unions, fintechs and lenders, built on secure, audit-ready processes.",
+      "Phone teams that call and qualify lending leads for mortgage, commercial, personal-loan, debt and tax firms, and handle authenticated servicing calls for lenders and fintechs.",
+    introTitle: "Lending lead generation and financial services calls",
     intro: [
+      "Lending lead generation by phone means calling the people who asked about a loan or relief program, confirming they fit your criteria and handing them to a licensed loan officer or advisor. Callbrisk runs these programs for mortgage, commercial, personal-loan, debt settlement and tax resolution firms, billed per agent hour at $25–$45 onshore, $8–$18 nearshore or $6–$14 offshore.",
       "A financial services call center handles customer conversations for banks, credit unions, fintechs, lenders and payment companies, from account questions and card support to onboarding and loan servicing. We provide outsourced agents who authenticate every caller, follow your procedures exactly, protect payment and account data, and escalate disputes, fraud concerns and complaints through defined paths.",
       "Customers judge a financial institution by how it handles a problem call: a declined card at checkout, a missing deposit, a locked online account. Our agents are trained on your products, systems and escalation matrix, and quality reviews score accuracy and authentication, not just handle time.",
     ],

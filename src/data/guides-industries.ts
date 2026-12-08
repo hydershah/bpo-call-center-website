@@ -198,4 +198,293 @@ As arithmetic only: adding 6 overflow seats for 10 hours a day over 5 days is 30
 
 Related pages: [after-hours and overflow coverage](/services/after-hours-overflow), [auto insurance call center](/industries/auto-insurance) and [customer retention](/services/customer-retention).`,
   },
+  "financial-services": {
+    updated: "2026-12-08",
+    guideTitle: "Lending lead generation: which program fits your firm",
+    guide: `## Lending programs by type of firm
+
+| Your firm | What callers want | What agents confirm before a hand-off | Page |
+|---|---|---|---|
+| Mortgage lender or broker | A purchase or refinance quote | Loan purpose, property type and state, timeline, consent | [Mortgage leads](/industries/mortgage) |
+| Commercial lender or broker | Financing for a property or business | Property or business type, loan amount range, timing, decision-maker | [Commercial mortgage leads](/industries/commercial-lending) |
+| Personal loan lender | A fast answer on a loan application | Application status, missing documents, consent to be contacted | [Personal loan leads](/industries/personal-lending) |
+| Debt settlement firm | Relief from unsecured debt | Debt types and rough total, hardship, interest in a consultation | [Debt settlement leads](/industries/debt-settlement) |
+| Tax resolution firm | Help with a tax balance or notice | Balance range, notice type, years affected | [Tax resolution leads](/industries/tax-resolution) |
+
+## Speed-to-contact arithmetic
+
+Lending leads are usually shared with, or compared against, other lenders, so the first call matters. As arithmetic only: 2,000 new leads a month, each called up to 6 times at about 2 minutes per attempt, is 400 hours of dialling and talk; at an assumed 80% occupancy, 500 staffed hours. That is $12,500–$22,500 onshore, $4,000–$9,000 nearshore or $3,000–$7,000 offshore at the published ranges.
+
+## Who does what
+
+- Callbrisk agents confirm facts, record consent and book or transfer
+- Your licensed loan officers or advisors discuss rates, terms, eligibility and fees
+- Your counsel approves scripts and disclosures
+
+The servicing side (authenticated account support for lenders and fintechs) is described in the sections below. Billing models are on the [pricing page](/pricing); hand-offs can run as [live transfers](/services/live-transfers) or [appointments](/services/appointment-setting).`,
+  },
+
+  mortgage: { updated: "2026-12-08" },
+  roofing: { updated: "2026-12-08" },
+  hvac: { updated: "2026-12-08" },
+  "home-services": { updated: "2026-12-08" },
+
+  "commercial-lending": {
+    updated: "2026-12-08",
+    guideTitle: "Commercial mortgage leads: qualifying by phone",
+    guide: `## Commercial and residential leads are different calls
+
+| | Residential mortgage lead | Commercial mortgage lead |
+|---|---|---|
+| Who you reach | A homeowner or buyer | A property owner, investor or business owner |
+| What qualifies | Purpose, property, credit band, timeline | Property type, loan amount range, occupancy, timing |
+| Decision | Usually one or two people | Often partners, a board or an accountant |
+| Sales cycle | Days to weeks | Weeks to months |
+
+## What a commercial loan conversation should capture
+
+- Property type (multifamily, retail, office, industrial, mixed use) and location
+- Purpose: purchase, refinance, cash-out or construction
+- Loan amount range and the owner's target closing date
+- Current lender and maturity date, if refinancing
+- Who else signs off, and the best time for a call with your loan officer
+
+## Appointment arithmetic
+
+As arithmetic only: one onshore caller for a month (about 173 hours) costs $4,333–$7,800 at the published range. If that month books 12 qualified conversations with property owners, each costs $361–$650 to set. Compare that with what one funded loan earns your firm.
+
+Business numbers still fall under federal calling rules when they are mobile phones; see our [compliance page](/compliance). Related: [B2B appointment setting](/services/b2b-appointment-setting), [cold calling services](/services/cold-calling) and the [lending lead generation hub](/industries/financial-services).`,
+  },
+
+  "personal-lending": {
+    updated: "2026-12-08",
+    guideTitle: "Personal loan leads: from application to funded loan",
+    guide: `## Why personal loan leads need fast, careful follow-up
+
+Many personal loan leads come through comparison sites and lead networks that may share an applicant's details with several lenders. The FTC examined that trade, including how consumer data moves between lead generators and buyers, in its [Follow the Lead workshop staff report](https://www.ftc.gov/system/files/documents/reports/staff-perspective-follow-lead/staff_perspective_follow_the_lead_workshop.pdf). Two lessons for buyers: know where each lead came from, and call promptly with a clear reason.
+
+## Application follow-up timeline
+
+| When | Call purpose |
+|---|---|
+| Within minutes of the application | Confirm the person applied, explain the next step |
+| Same day | Request missing documents or verification steps |
+| Day 2–3 | Second attempt on unreached applicants, by your approved channel |
+| After approval | Walk the applicant to acceptance in your portal; licensed staff answer term questions |
+
+## Consent checklist before a lead is called
+
+- The consent language and the website where it was given
+- The date and time of consent, and the phone number it covers
+- Whether the lead was sold to other lenders
+- Opt-outs from earlier contact, applied across your own lists
+
+## Arithmetic
+
+As arithmetic only: 3,000 applications a month at about 5 minutes of total calling each is 250 hours; at an assumed 80% occupancy, about 313 staffed hours: $7,813–$14,063 onshore or $1,875–$4,375 offshore at the published ranges.
+
+Related: [lending lead generation hub](/industries/financial-services), [lead generation services](/services/lead-generation) and [live transfers](/services/live-transfers).`,
+  },
+
+  "debt-settlement": {
+    updated: "2026-12-08",
+    guideTitle: "Debt settlement leads: screening and the federal fee rule",
+    guide: `## The fee rule every debt relief script must respect
+
+Under the Telemarketing Sales Rule, a debt relief company may not ask for or collect a fee until it has settled or changed at least one of the customer's debts under a signed agreement and the customer has paid at least once under that agreement ([16 CFR 310.4(a)(5)](${TSR_310_4})). Agents never promise a result or a fee level; your counsel approves the script.
+
+## Screening table
+
+| Question | Why it matters |
+|---|---|
+| Which debts: credit cards, personal loans, medical bills, collections? | Most programs accept unsecured debt only |
+| Rough total owed | Programs set a minimum balance |
+| Is the caller behind, or about to be? | Indicates hardship and urgency |
+| Any secured debts (mortgage, auto) the caller wants included? | These usually go to another option |
+| Best time for a consultation | Sets up a transfer or an appointment |
+
+## Arithmetic
+
+As arithmetic only: two onshore agents for a month (about 347 hours) cost $8,667–$15,600 at the published range. If they produce 90 consultations held, each costs $96–$173 to set. Compare with your enrolment rate per consultation.
+
+Related: [live transfer leads](/services/live-transfers), [tax resolution leads](/industries/tax-resolution) and our [compliance page](/compliance).`,
+  },
+
+  "tax-resolution": {
+    updated: "2026-12-08",
+    guideTitle: "Tax resolution leads: what to ask before a consultation",
+    guide: `## Screening table
+
+| Question | What it tells your team |
+|---|---|
+| Federal, state or both? | Which specialist takes the case |
+| Rough balance owed | Fit with your minimum and fee model |
+| Which notice or letter did you receive, and when? | How urgent the case is |
+| Unfiled years? | Whether the work starts with returns |
+| Wage garnishment or bank levy in place? | Same-day priority |
+
+## Trust on the first call
+
+Taxpayers are warned constantly about IRS impersonation calls, so a legitimate firm's agents should never threaten, never ask for payment to the IRS by gift card or wire, and should state the firm's name early. The IRS explains [how taxpayers can get help with tax debt](https://www.irs.gov/payments/get-help-with-tax-debt) directly; your licensed professionals decide which options to recommend.
+
+## Arithmetic
+
+As arithmetic only: one onshore agent for a month (about 173 hours) costs $4,333–$7,800 at the published range. If it produces 40 qualified consultations, each costs $108–$195. Inbound response calls from TV or radio can be staffed as an [inbound call center program](/services/inbound-call-center).
+
+Related: [debt settlement leads](/industries/debt-settlement), [live transfer leads](/services/live-transfers) and the [lending lead generation hub](/industries/financial-services).`,
+  },
+
+  solar: {
+    updated: "2026-12-08",
+    guideTitle: "Solar leads: qualifying a homeowner by phone",
+    guide: `## Solar qualification table
+
+| Check | Usual reason it disqualifies |
+|---|---|
+| Owns the home | Renters cannot sign |
+| Roof age and condition | A roof due for replacement first |
+| Shade on the roof | Heavy shade cuts production |
+| Average monthly electric bill | Low bills weaken the savings case |
+| Utility and ZIP | Outside your service territory or a utility you do not serve |
+| Every decision-maker at the appointment | Missing spouse or co-owner stalls the sale |
+
+## Appointment arithmetic
+
+As arithmetic only: one onshore setter for a month (about 173 hours) costs $4,333–$7,800 at the published range; nearshore $1,387–$3,120. If the month produces 30 held in-home or virtual consultations, each costs $144–$260 onshore or $46–$104 nearshore. Your proposal may also price per appointment instead.
+
+## Before the first dial
+
+- Where each lead came from and the consent text it was collected with
+- Your territory by ZIP and utility
+- Calendar rules: rep territories, drive time, virtual or in-home
+- The questions your closers want answered before they arrive
+
+Related: [appointment setting services](/services/appointment-setting), [roofing leads](/industries/roofing) and [home improvement leads](/industries/home-services).`,
+  },
+
+  gutters: {
+    updated: "2026-12-08",
+    guideTitle: "Gutter leads: what to book and when",
+    guide: `## Gutter lead types
+
+| Lead type | What the homeowner wants | What to book |
+|---|---|---|
+| Cleaning | A one-time or seasonal clean | A service visit, often a quick quote by phone |
+| Gutter guards | To stop cleaning for good | An in-home estimate with every decision-maker present |
+| Replacement or new install | New seamless gutters | An estimate; measurements on site |
+| Repair after a storm | Fix sagging or detached runs | A prompt inspection; possibly a roofing referral |
+
+## Seasonal timing
+
+Calls cluster in fall leaf season and after heavy rain or storms. Programs add seats for those weeks rather than carrying them all year.
+
+## Appointment arithmetic
+
+As arithmetic only: 20 setter hours a week for a month (about 87 hours) cost $2,167–$3,900 onshore at the published range. If they book 25 held guard estimates, each costs $87–$156.
+
+Related: [roofing leads](/industries/roofing), [appointment setting](/services/appointment-setting) and [home improvement leads](/industries/home-services).`,
+  },
+
+  "cabinet-refacing": {
+    updated: "2026-12-08",
+    guideTitle: "Cabinet refacing leads: booking design consultations",
+    guide: `## Questions to ask before booking a design consultation
+
+- Owns the home, and the kitchen is the one in the inquiry
+- Refacing, refinishing or new cabinets: which the homeowner has in mind
+- Rough cabinet count or kitchen size
+- Timeline: this season or just researching
+- Every decision-maker free for the consultation
+
+## Refacing or something else?
+
+| The homeowner says... | Likely fit |
+|---|---|
+| Cabinet boxes are solid; doors look dated | Refacing |
+| Layout must change | A remodel, not refacing |
+| Only the finish is worn | Refinishing |
+
+## Arithmetic
+
+As arithmetic only: one nearshore setter for a month (about 173 hours) costs $1,387–$3,120 at the published range. If it produces 24 held consultations, each costs $58–$130. Onshore, the same month costs $4,333–$7,800.
+
+Related: [home improvement leads](/industries/home-services), [appointment setting services](/services/appointment-setting) and [walk-in tub leads](/industries/walk-in-tubs).`,
+  },
+
+  "walk-in-tubs": {
+    updated: "2026-12-08",
+    guideTitle: "Walk-in tub leads: calling older homeowners with care",
+    guide: `## A call checklist for older callers
+
+- Say who you are calling from and why, slowly and clearly
+- Confirm who the tub is for, and whether they own the home
+- Ask whether a family member helps with decisions, and invite them to the consultation
+- Never pressure; offer a time and confirm it in writing where the caller agrees
+- Record any request not to be called again and honor it across every list
+
+## Questions that qualify a consultation
+
+| Question | Why |
+|---|---|
+| Who will use the tub, and what makes bathing hard today? | Confirms a real need |
+| Owner of the home? | Renters cannot approve the work |
+| Current tub or shower, and bathroom size | Fit and installation scope |
+| Who else should be at the visit? | Avoids a second trip |
+
+## Arithmetic
+
+As arithmetic only: one onshore setter for a month (about 173 hours) costs $4,333–$7,800 at the published range. If it produces 20 held consultations, each costs $217–$390.
+
+Related: [hearing aid lead generation](/industries/hearing-aids) for another older-buyer program, [appointment setting](/services/appointment-setting) and [home improvement leads](/industries/home-services).`,
+  },
+
+  "home-warranty": {
+    updated: "2026-12-08",
+    guideTitle: "Home warranty calls: new sales, renewals and upgrades",
+    guide: `## Where a phone team adds the most
+
+| Program | Who agents call | When |
+|---|---|---|
+| New sales | Homeowners who requested a quote | Within minutes of the request |
+| Renewals | Contract holders | In the weeks before the contract ends |
+| Upgrades | Current contract holders | After a covered repair, or at renewal |
+| Real estate closings | Buyers whose agent arranged coverage | Before and after closing |
+
+## What agents must state accurately
+
+- What the plan covers and excludes, read from your approved plan summary
+- The service fee per claim and any caps
+- Cancellation terms
+
+States regulate home service contracts differently, so your counsel approves scripts per state.
+
+## Arithmetic
+
+As arithmetic only: a renewal team of 2 offshore agents for a month (about 347 hours) costs $2,080–$4,853 at the published range. If 5,000 contracts are due and the team reaches 3,000, the cost per contract reached is about $0.69–$1.62.
+
+Related: [customer retention services](/services/customer-retention), [upselling and cross selling](/services/upselling-cross-selling) and [home security leads](/industries/home-security).`,
+  },
+
+  "home-security": {
+    updated: "2026-12-08",
+    guideTitle: "Home security leads: types, scripts and cost",
+    guide: `## Lead types and what to book
+
+| Lead type | The caller's situation | Next step |
+|---|---|---|
+| New mover | Just bought or rented a home | Consultation or install booking |
+| Upgrade | Has a system, wants cameras or smart features | Upgrade quote |
+| Monitoring switch | Unhappy with a current provider | Contract-end date captured; callback booked |
+| Inbound ad response | Called from a TV, mail or web ad | Answered and booked on the call |
+
+## Calling rules that apply
+
+Outbound sales calls to consumers follow the federal calling-hour and Do Not Call rules ([47 CFR 64.1200](https://www.ecfr.gov/current/title-47/chapter-I/subchapter-B/part-64/subpart-L/section-64.1200)), and many states add their own. Door-to-door style pressure tactics have no place on the phone; agents confirm the person asked to be contacted.
+
+## Arithmetic
+
+As arithmetic only: one onshore agent for a month (about 173 hours) costs $4,333–$7,800 at the published range. If it books 35 installs or consultations held, each costs $124–$223.
+
+Related: [home warranty leads](/industries/home-warranty), [appointment setting](/services/appointment-setting) and [inbound call center services](/services/inbound-call-center).`,
+  },
 };
