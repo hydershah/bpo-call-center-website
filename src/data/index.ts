@@ -10,6 +10,7 @@ import { answeringTrades as allAnsweringTrades } from "./answering-trades";
 import { answeringTradesB } from "./answering-trades-b";
 import { answeringHubGuide, serviceGuides, technologyGuides, tradeReviews } from "./guides-services";
 import { industryGuides } from "./guides-industries";
+import { locationGuides } from "./guides-locations";
 
 /**
  * Overlay review-pass additions (guide, guideTitle, updated) from ./guides-* onto the base records.
@@ -23,7 +24,7 @@ function withPatches<T extends { slug: string }>(list: T[], patches: Record<stri
 export const services = withPatches([...allServices, ...servicesB], { ...serviceGuides, "answering-services": answeringHubGuide });
 export const industries: Industry[] = withPatches([...industriesA, ...industriesB], industryGuides);
 export const technologies = withPatches(allTechnologies, technologyGuides);
-export const locations = allLocations;
+export const locations = withPatches(allLocations, locationGuides);
 export const posts = allPosts;
 /** Trade-specific answering service pages, nested under /services/answering-services/<slug>. */
 export const answeringTrades: Offering[] = withPatches([...allAnsweringTrades, ...answeringTradesB], tradeReviews);

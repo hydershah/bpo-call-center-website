@@ -3,8 +3,8 @@ import type { Metadata } from "next";
 import { ContactForm } from "@/components/contact-form";
 import { services } from "@/data";
 import { Breadcrumbs } from "@/components/sections";
-import { CheckList, Container } from "@/components/ui";
-import { buildMetadata } from "@/lib/seo";
+import { CheckList, Container, JsonLd } from "@/components/ui";
+import { buildMetadata, webPageSchema } from "@/lib/seo";
 import { site } from "@/lib/site";
 
 export const metadata: Metadata = buildMetadata({
@@ -17,6 +17,15 @@ export const metadata: Metadata = buildMetadata({
 export default function ContactPage() {
   return (
     <section className="bg-white">
+      <JsonLd
+        data={webPageSchema({
+          type: "ContactPage",
+          name: "Get a call center outsourcing quote",
+          description: "How to ask Callbrisk for a written call center proposal, what to include and what happens next.",
+          path: "/contact",
+          dateModified: "2026-12-08",
+        })}
+      />
       <Container className="grid gap-14 pt-6 pb-16 md:pt-8 md:pb-24 lg:grid-cols-[1fr_1.2fr]">
         <div>
           <Breadcrumbs items={[{ name: "Contact", path: "/contact" }]} />
@@ -48,6 +57,34 @@ export default function ContactPage() {
               </li>
             ))}
           </ol>
+          <h2 className="mt-12 text-lg font-semibold">Published rates at a glance</h2>
+          <div className="mt-5 overflow-x-auto">
+            <table className="w-full text-left text-sm">
+              <thead>
+                <tr className="border-b border-slate-200 text-slate-500">
+                  <th className="py-2 pr-4 font-medium">Delivery model</th>
+                  <th className="py-2 pr-4 font-medium">Per agent hour</th>
+                  <th className="py-2 font-medium">One full-time agent, about 173 hours a month</th>
+                </tr>
+              </thead>
+              <tbody className="text-slate-700">
+                {[
+                  ["Onshore", "$25–$45", "$4,333–$7,800"],
+                  ["Nearshore", "$8–$18", "$1,387–$3,120"],
+                  ["Offshore", "$6–$14", "$1,040–$2,427"],
+                ].map(([m, r, t]) => (
+                  <tr key={m} className="border-b border-slate-100">
+                    <td className="py-2 pr-4 font-medium text-ink">{m}</td>
+                    <td className="py-2 pr-4">{r}</td>
+                    <td className="py-2">{t}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+          <p className="mt-3 text-sm text-slate-500">
+            Ranges, not a quote. Per-lead, per-appointment and per-call prices are set in the proposal. Rates checked December 8, 2026.
+          </p>
           <h2 className="mt-12 text-lg font-semibold">What to include so the proposal is accurate</h2>
           <ul className="mt-5 list-disc space-y-2 pl-5 text-slate-600">
             <li>What the calls are for: outbound sales, inbound sales or support, answering, or a mix.</li>

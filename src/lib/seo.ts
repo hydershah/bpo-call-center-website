@@ -176,3 +176,31 @@ export function itemListSchema(items: { name: string; path: string }[], name: st
     })),
   };
 }
+
+/** Page-level schema for static pages (AboutPage, ContactPage, WebPage), tied to the WebSite node. */
+export function webPageSchema({
+  type = "WebPage",
+  name,
+  description,
+  path,
+  dateModified,
+}: {
+  type?: "WebPage" | "AboutPage" | "ContactPage" | "CollectionPage";
+  name: string;
+  description: string;
+  path: string;
+  dateModified?: string;
+}) {
+  return {
+    "@context": "https://schema.org",
+    "@type": type,
+    "@id": `${absoluteUrl(path)}#webpage`,
+    url: absoluteUrl(path),
+    name,
+    description,
+    isPartOf: { "@id": `${site.url}/#website` },
+    about: { "@id": orgId() },
+    inLanguage: "en-US",
+    ...(dateModified ? { dateModified } : {}),
+  };
+}

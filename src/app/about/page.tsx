@@ -1,8 +1,8 @@
 import type { Metadata } from "next";
 import { CtaBand, FeatureGrid, PageHero } from "@/components/sections";
-import { Section, SectionHeader } from "@/components/ui";
+import { JsonLd, Section, SectionHeader } from "@/components/ui";
 import { renderMarkdown } from "@/lib/markdown";
-import { buildMetadata } from "@/lib/seo";
+import { buildMetadata, webPageSchema } from "@/lib/seo";
 import { site } from "@/lib/site";
 
 export const metadata: Metadata = buildMetadata({
@@ -73,6 +73,16 @@ export default function AboutPage() {
         title="An outsourced call center that publishes its prices"
         subtitle={`${site.name} runs outbound and inbound phone programs for businesses that need more conversations than their own team can handle, billed per agent hour at published ranges.`}
         secondaryCta={{ label: "See pricing", href: "/pricing" }}
+        updated="2026-12-08"
+      />
+      <JsonLd
+        data={webPageSchema({
+          type: "AboutPage",
+          name: `About ${site.name}`,
+          description: "Who Callbrisk is, what it does and does not do, how pricing works and how a program starts.",
+          path: "/about",
+          dateModified: "2026-12-08",
+        })}
       />
       <Section>
         <div className="prose-article max-w-3xl" dangerouslySetInnerHTML={{ __html: renderMarkdown(aboutMd).html }} />

@@ -1,7 +1,8 @@
 import type { Metadata } from "next";
 import { CtaBand, FaqSection, FeatureGrid, PageHero } from "@/components/sections";
-import { CheckList, Section, SectionHeader } from "@/components/ui";
-import { buildMetadata } from "@/lib/seo";
+import { CheckList, JsonLd, Section, SectionHeader } from "@/components/ui";
+import { renderMarkdown } from "@/lib/markdown";
+import { buildMetadata, webPageSchema } from "@/lib/seo";
 import type { FAQ } from "@/lib/types";
 
 export const metadata: Metadata = buildMetadata({
@@ -61,6 +62,25 @@ const faqs: FAQ[] = [
   },
 ];
 
+
+const stepsMd = `| Step | What Callbrisk does | What you supply | What you get at the end |
+|---|---|---|---|
+| 1. Discovery | Learns your offer, buyers, lead sources and current numbers | Volumes, conversion data, goals, a decision-maker for the program | A recommended staffing model, billing model and success measures |
+| 2. Proposal | Prices the program at the published hourly ranges or a per-result model | Answers to open questions on scope | A written proposal with the rate, any setup fee, any minimum and the pilot terms |
+| 3. Scripts and set-up | Writes call flows, qualification rules and dispositions; sets up recording, consent capture and DNC controls | Approval of scripts and disclosures by your compliance or legal team; system access | Approved scripts and a working call flow into your CRM or calendar |
+| 4. Training and pilot | Selects and trains agents, runs mock calls, then a pilot of agreed length and volume | Feedback on early calls; a contact for escalations | Pilot results against the targets agreed before it started |
+| 5. Decide | Reviews pilot data with you | Your decision | Scale, adjust or stop |
+
+Dates for each step are set in your proposal, because they depend on volume, licensing and integrations. See the [pricing page](/pricing) for the billing models and [compliance](/compliance) for how consent and recording are handled.
+
+## Pilot decision checklist
+
+- Did the pilot hit the targets written down before it started?
+- Were the leads or calls in the pilot representative of what you will send at scale?
+- What did your closers or staff say about the quality of hand-offs?
+- What would change at scale: hours, agents, lists, scripts?
+- Does the cost per result work at the price in the proposal?`;
+
 export default function HowItWorksPage() {
   return (
     <>
@@ -68,8 +88,21 @@ export default function HowItWorksPage() {
         crumbs={[{ name: "How It Works", path: "/how-it-works" }]}
         eyebrow="How it works"
         title="How call center outsourcing works with us"
-        subtitle="A structured launch with a pilot before you scale, followed by a weekly optimization rhythm."
+        subtitle="Call center outsourcing with Callbrisk runs in five steps: discovery, a written proposal at published hourly rates, scripts and set-up, training with a pilot, then your decision to scale. Every step's inputs and outputs are below."
+        updated="2026-12-08"
       />
+      <JsonLd
+        data={webPageSchema({
+          name: "How call center outsourcing works",
+          description: "Five steps from discovery to a pilot decision, with what Callbrisk does and what you supply at each step.",
+          path: "/how-it-works",
+          dateModified: "2026-12-08",
+        })}
+      />
+      <Section>
+        <SectionHeader align="left" eyebrow="Step by step" title="What happens at each step, and what you supply" />
+        <div className="prose-article mt-10 max-w-4xl" dangerouslySetInnerHTML={{ __html: renderMarkdown(stepsMd).html }} />
+      </Section>
       <Section>
         <ol className="relative space-y-6 before:absolute before:top-0 before:bottom-0 before:left-[27px] before:w-px before:bg-slate-200 md:before:left-[31px]">
           {phases.map((p, i) => (

@@ -24,11 +24,12 @@ Callbrisk prices every delivery option per agent hour. The published ranges are 
 |---|---|---|---|
 | Published range per agent hour | $25–$45 | $8–$18 | $6–$14 |
 | One dedicated agent, 160 hours | $4,000–$7,200 | $1,280–$2,880 | $960–$2,240 |
+| One seat staffed around the clock, about 728 hours a month | $18,200–$32,760 | $5,824–$13,104 | $4,368–$10,192 |
 | Time zone | All U.S. time zones | Within about two hours of U.S. Eastern | Philippine Time (UTC+8), 12–16 hours ahead of the U.S. |
 | How U.S. business hours are covered | Day shifts in your own time zones | Day shifts that overlap your working day | Night shifts in the Philippines |
 | Typically chosen for | Licensed sales, U.S.-only data requirements, high-value or sensitive calls | Same-day collaboration with your team at a lower rate | High-volume, well-scripted work and extended hours |
 
-The 160-hour row is arithmetic on the published ranges (one agent, 40 hours a week for four weeks), before any setup fee or minimum in your proposal. The [pricing page](/pricing) has worked bills for every pricing model.
+The 160-hour and around-the-clock rows are arithmetic on the published ranges (40 hours a week for four weeks; 24 × 7 × 52 ÷ 12 hours a month), before any setup fee or minimum in your proposal. The [pricing page](/pricing) has worked bills for every pricing model.
 
 ## How location affects the hours you can cover
 
@@ -59,6 +60,7 @@ export default function LocationsPage() {
         eyebrow="Locations"
         title="Onshore, nearshore & offshore call center delivery"
         subtitle="Callbrisk prices onshore, nearshore and offshore agents per agent hour at published ranges. Choose by the calls you need handled, the hours you need covered and your budget, or blend locations."
+        updated="2026-12-08"
       />
       <Section>
         <div className="grid gap-6 lg:grid-cols-3">
