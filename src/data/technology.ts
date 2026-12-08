@@ -576,7 +576,7 @@ export const technologies: Offering[] = [
       },
       {
         q: "Is an AI chatbot better than live chat agents?",
-        a: "They work best together. Chatbots are fast, consistent and available around the clock for routine questions and lead capture. Live chat agents are better with complex problems, complaints and nuanced sales conversations. A blended model lets the bot absorb volume while people handle the conversations that build trust and revenue.",
+        a: "They work best together. Chatbots are fast, consistent and available around the clock for routine questions and lead capture. Live chat agents are better with complex problems, complaints and nuanced sales conversations. A blended model lets the bot absorb volume while people handle the conversations that build trust and revenue. See [live chat outsourcing](/services/live-chat-support) for how the human side is staffed.",
       },
       {
         q: "What does an AI chatbot need to work well?",
