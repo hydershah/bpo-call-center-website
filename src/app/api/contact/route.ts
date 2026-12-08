@@ -68,7 +68,14 @@ export async function POST(request: Request) {
   }
 
   if (deliveries.length === 0) {
-    console.warn("[contact] No CONTACT_WEBHOOK_URL or RESEND_API_KEY configured. Lead:", JSON.stringify(payload));
+    console.error("[contact] No CONTACT_WEBHOOK_URL or RESEND_API_KEY + CONTACT_TO_EMAIL configured. Lead:", JSON.stringify(payload));
+    // Production fails closed: never tell a buyer their request was sent when nothing can deliver it.
+    if (process.env.VERCEL_ENV === "production") {
+      return NextResponse.json(
+        { ok: false, error: "Our form is temporarily unavailable. Please try again later today." },
+        { status: 503 },
+      );
+    }
     return NextResponse.json({ ok: true });
   }
 
