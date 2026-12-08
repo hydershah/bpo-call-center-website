@@ -19,6 +19,10 @@ const stix = STIX_Two_Text({
 
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
+  verification: {
+    ...(process.env.NEXT_PUBLIC_GSC_TOKEN ? { google: process.env.NEXT_PUBLIC_GSC_TOKEN } : {}),
+    other: { 'msvalidate.01': '3108D8FC24D6427912EAE7C5684F944C' },
+  },
   title: {
     default: `Call Center Outsourcing & Lead Generation Services | ${site.name}`,
     template: `%s | ${site.name}`,

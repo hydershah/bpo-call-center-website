@@ -1,5 +1,5 @@
 import type { MetadataRoute } from "next";
-import { industries, locations, posts, services, technologies } from "@/data";
+import { answeringTradePath, answeringTrades, industries, locations, posts, services, technologies } from "@/data";
 import { absoluteUrl } from "@/lib/site";
 
 // lastmod only where a real per-record date exists (posts). A site-wide constant is ignored by
@@ -22,6 +22,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     entry("/about"),
     entry("/contact"),
     ...services.map((s) => entry(`/services/${s.slug}`)),
+    ...answeringTrades.map((t) => entry(answeringTradePath(t.slug))),
     ...industries.map((i) => entry(`/industries/${i.slug}`)),
     ...technologies.map((t) => entry(`/technology/${t.slug}`)),
     ...locations.map((l) => entry(`/locations/${l.slug}`)),

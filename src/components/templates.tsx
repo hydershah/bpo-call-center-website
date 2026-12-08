@@ -65,10 +65,16 @@ export function OfferingPage({
   offering,
   basePath,
   crumbs,
+  subOfferings,
+  subOfferingsTitle,
 }: {
   offering: Offering;
-  basePath: "/services" | "/technology";
+  /** "/services", "/technology", or a nested parent such as "/services/answering-services". */
+  basePath: string;
   crumbs: Crumb[];
+  /** Child pages listed in their own section, e.g. answering services by trade. */
+  subOfferings?: { offering: Offering; href: string }[];
+  subOfferingsTitle?: string;
 }) {
   const path = `${basePath}/${offering.slug}`;
   const related = offering.relatedServices
@@ -102,6 +108,7 @@ export function OfferingPage({
           ...(offering.guide ? [{ id: "guide", label: "Guide" }] : []),
           { id: "benefits", label: "Benefits" },
           { id: "process", label: "Process" },
+          ...(subOfferings?.length ? [{ id: "by-trade", label: "By trade" }] : []),
           ...(relatedIndustries.length ? [{ id: "industries", label: "Industries" }] : []),
           ...(offering.faqs.length ? [{ id: "faq", label: "FAQ" }] : []),
         ]}
@@ -110,7 +117,7 @@ export function OfferingPage({
       <Section id="overview">
         <div className="grid gap-14 lg:grid-cols-[1.5fr_1fr]">
           <div>
-            <h2 className="text-[32px] leading-9 font-normal md:text-[40px] md:leading-[44px]">What is {lower}?</h2>
+            <h2 className="text-[32px] leading-9 font-normal md:text-[40px] md:leading-[44px]">{offering.overviewTitle ?? `What is ${lower}?`}</h2>
             <Prose paragraphs={offering.intro} className="mt-6" />
             <div className="mt-12">
               <h2 className="text-2xl leading-8 font-normal md:text-[28px] md:leading-9">Measures to agree for your program</h2>
@@ -136,13 +143,15 @@ export function OfferingPage({
         </div>
       </Section>
 
-      {offering.guide && <GuideSection md={offering.guide} title={`${offering.name}: the buyer's guide`} />}
+      {offering.guide && (
+        <GuideSection md={offering.guide} title={offering.guideTitle ?? `${offering.name}: the buyer's guide`} />
+      )}
 
       <Section tone="muted" id="benefits">
         <SectionHeader
           eyebrow="Benefits"
-          title={isAi ? `Benefits of ${lower}` : `Why outsource ${lower} to us`}
-          description="What a Dialora program gives your team."
+          title={offering.benefitsTitle ?? (isAi ? `Benefits of ${lower}` : `Why outsource ${lower} to us`)}
+          description="What a Callbrisk program gives your team."
         />
         <div className="mt-14">
           <FeatureGrid items={offering.benefits} />
@@ -152,13 +161,28 @@ export function OfferingPage({
       <Section id="process">
         <SectionHeader
           eyebrow="Process"
-          title={isAi ? `How we deploy ${lower}` : `How our ${lower} program works`}
+          title={offering.processTitle ?? (isAi ? `How we deploy ${lower}` : `How our ${lower} program works`)}
           description="How a program starts, from criteria to a pilot decision."
         />
         <div className="mt-14">
           <ProcessSteps steps={offering.process} />
         </div>
       </Section>
+
+      {subOfferings && subOfferings.length > 0 && (
+        <Section tone="muted" id="by-trade">
+          <SectionHeader
+            eyebrow="By trade"
+            title={subOfferingsTitle ?? `${offering.name} by trade`}
+            description="Call types, dispatch rules and pricing differ by trade; each page covers one."
+          />
+          <div className="mt-12 grid gap-5 md:grid-cols-2 lg:grid-cols-3">
+            {subOfferings.map((r) => (
+              <OfferingCard key={r.href} offering={r.offering} href={r.href} />
+            ))}
+          </div>
+        </Section>
+      )}
 
       {relatedIndustries.length > 0 && (
         <Section tone="muted" id="industries">

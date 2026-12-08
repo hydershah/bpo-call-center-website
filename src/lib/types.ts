@@ -41,6 +41,11 @@ export type Offering = {
   faqs: FAQ[];
   /** Optional long-form buyer guide (markdown, ## sections). Rendered with a table of contents. */
   guide?: string;
+  /** Optional H2 overrides for pages where "What is <name>?" or "Why outsource <name> to us" read badly. */
+  overviewTitle?: string;
+  benefitsTitle?: string;
+  processTitle?: string;
+  guideTitle?: string;
 };
 
 export type Industry = {
@@ -57,7 +62,7 @@ export type Industry = {
   heroSubtitle: string;
   /** Optional intro H2; defaults to "<name> lead generation by phone". */
   introTitle?: string;
-  /** Optional compliance-section heading and description; override the default Dialora-practice wording. */
+  /** Optional compliance-section heading and description; override the default Callbrisk-practice wording. */
   complianceTitle?: string;
   complianceDescription?: string;
   /** 2 paragraphs. Paragraph 1 is a direct definition/answer, 40-60 words. */

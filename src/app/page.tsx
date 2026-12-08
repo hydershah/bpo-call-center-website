@@ -193,7 +193,7 @@ function Division({
         </div>
         <div className="flex flex-col px-5 py-8 md:border-l md:border-ink-line md:px-10 md:py-10">
           <p className="text-[26px] leading-none font-extrabold tracking-[-0.02em] text-white uppercase">
-            Dialora<span className="text-brand-500">.</span>
+            Callbrisk<span className="text-brand-500">.</span>
             <span className="font-medium normal-case text-brand-500">{label}</span>
           </p>
           <h2 className="mt-7 text-[32px] leading-9 text-white md:text-5xl md:leading-[52px]">{title}</h2>
@@ -415,7 +415,7 @@ export default function HomePage() {
       <section className="px-5 pb-16 sm:px-6 md:pb-24 lg:px-8">
         <div className="mx-auto grid max-w-7xl gap-10 rounded-[20px] bg-ink p-6 text-white md:p-16 lg:grid-cols-[1fr_1.1fr] lg:gap-14">
           <div>
-            <h2 className="text-[32px] leading-9 text-white md:text-5xl md:leading-[52px]">How your pipeline looks with Dialora</h2>
+            <h2 className="text-[32px] leading-9 text-white md:text-5xl md:leading-[52px]">How your pipeline looks with Callbrisk</h2>
             <p className="mt-3 text-slate-400">We run the calls. You close the deals.</p>
             <ul className="mt-8 space-y-2.5">
               {funnel.map((f) => (
@@ -452,7 +452,7 @@ export default function HomePage() {
       <Section tone="muted">
         <div className="grid gap-12 lg:grid-cols-[1fr_1.5fr]">
           <div className="lg:sticky lg:top-28 lg:self-start">
-            <Eyebrow>Why Dialora</Eyebrow>
+            <Eyebrow>Why Callbrisk</Eyebrow>
             <h2 className="mt-3 text-[32px] leading-9 md:text-5xl md:leading-[52px]">A calling partner built for accountability</h2>
             <p className="mt-5 text-lg leading-7 text-slate-600">
               The best outsourcing relationships are transparent, measurable and flexible. That is how we scope each

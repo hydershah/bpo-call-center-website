@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import { getService, services } from "@/data";
+import { answeringTradePath, answeringTrades, answeringTradesParent, getService, services } from "@/data";
 import { OfferingPage } from "@/components/templates";
 import { buildMetadata } from "@/lib/seo";
 
@@ -33,6 +33,12 @@ export default async function ServicePage({ params }: PageProps<"/services/[slug
         { name: "Services", path: "/services" },
         { name: s.name, path: `/services/${s.slug}` },
       ]}
+      subOfferings={
+        s.slug === answeringTradesParent
+          ? answeringTrades.map((t) => ({ offering: t, href: answeringTradePath(t.slug) }))
+          : undefined
+      }
+      subOfferingsTitle="Answering services by trade"
     />
   );
 }
