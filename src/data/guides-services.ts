@@ -397,4 +397,67 @@ Run a fixed batch with a measured gold set and agree three numbers before it sta
   "lead-qualification": {
     updated: "2026-12-08",
   },
+
+  "virtual-receptionist": {
+    updated: "2026-12-08",
+  },
+
+  "ai-receptionist": {
+    updated: "2026-12-08",
+  },
+
+  "after-hours-overflow": {
+    updated: "2026-12-08",
+  },
+};
+
+/** Answering hub and trade pages: review dates (batch 2). Trade billing wording is unchanged pending the owner answer (facts B1). */
+export const tradeReviews: Record<string, Partial<Offering>> = Object.fromEntries(
+  ["plumbing", "hvac", "property-management", "contractors", "real-estate", "it-msp", "electrician", "restoration", "pest-control", "roofing"].map(
+    (slug) => [slug, { updated: "2026-12-08" }],
+  ),
+);
+
+export const answeringHubGuide: Partial<Offering> = {
+  updated: "2026-12-08",
+  guideTitle: "Choosing a telephone answering service",
+  guide: `## Answering service, virtual receptionist, AI receptionist or after-hours line?
+
+The names overlap, so start from what you need the person on the phone to do.
+
+| You need someone to... | Best fit | Read more |
+|---|---|---|
+| Answer in your company name, take full messages and reach on-call staff by your rules | A telephone answering service | This page |
+| Also do front-desk work: greet, transfer to staff, manage a calendar, handle routine questions | A virtual receptionist | [Virtual receptionist services](/services/virtual-receptionist) |
+| Handle routine calls automatically, with a person taking over when needed | An AI receptionist with live agents behind it | [AI receptionist service](/services/ai-receptionist) |
+| Cover only nights, weekends and the calls your team misses at peak | An after-hours and overflow line | [After-hours answering service](/services/after-hours-overflow) |
+| Run a full inbound sales or support queue inside your systems | An inbound call center program | [Inbound call center services](/services/inbound-call-center) |
+
+## Which calls are urgent, by trade
+
+Every answering line runs on a written list of what gets patched through now and what waits for morning. These are the usual starting points; your own rules replace them.
+
+| Trade | Usually urgent | Usually waits | Trade page |
+|---|---|---|---|
+| Plumbing | Burst pipe, sewage backup, no water | Quotes, routine fixture work | [Plumbing answering service](/services/answering-services/plumbing) |
+| HVAC | No heat in freezing weather, no cooling in extreme heat | Maintenance visits, replacement quotes | [HVAC answering service](/services/answering-services/hvac) |
+| Electrical | Sparking, burning smell, partial power loss | Panel upgrades, new circuits | [Electrician answering service](/services/answering-services/electrician) |
+| Roofing | Active leak, storm damage | Inspections and estimates | [Roofing answering service](/services/answering-services/roofing) |
+| Restoration | Water, fire or mold loss in progress | Follow-up on open jobs | [Restoration answering service](/services/answering-services/restoration) |
+| Pest control | Stinging insects near people, rodents inside | Recurring service, quotes | [Pest control answering service](/services/answering-services/pest-control) |
+| Property management | Leaks, no heat, lockouts, safety issues | Routine repair requests, leasing questions | [Property management answering service](/services/answering-services/property-management) |
+| Construction | Site problems from active customers | New project inquiries | [Contractor answering service](/services/answering-services/contractors) |
+| Real estate | Hot buyer calls on a listing | Showing reschedules, general questions | [Realtor virtual receptionist](/services/answering-services/real-estate) |
+| IT and MSPs | Outage for a contracted client | Password resets, new requests | [IT answering service](/services/answering-services/it-msp) |
+
+## What to prepare before the line goes live
+
+- The greeting, and how agents should describe your business in one sentence
+- Your call types, with what to ask on each and whether it is urgent
+- The on-call list in order, with how long to wait before trying the next person
+- How messages reach you: text, email, a call, or entries in your job or CRM system
+- Hours the service covers, and what callers hear when the office is open but busy
+- Any questions agents must never answer, such as prices or diagnoses
+
+How a month is priced depends on the model in your proposal; our [answering service cost guide](/blog/answering-service-cost) compares per-minute, per-call and per-hour plans using vendors' published prices, and the [after-hours page](/services/after-hours-overflow) includes a test-call checklist for switching providers.`,
 };
