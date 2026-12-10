@@ -14,7 +14,7 @@ import { site } from "@/lib/site";
 import type { FAQ } from "@/lib/types";
 
 export const metadata: Metadata = buildMetadata({
-  title: `Contact Center Outsourcing, Priced per Agent Hour | ${site.name}`,
+  title: `Contact Center Outsourcing Priced per Agent Hour | ${site.name}`,
   absoluteTitle: true,
   description:
     "Contact center outsourcing for lead generation, appointment setting, live transfers and inbound support, at published rates of $6–$45 per agent hour.",
