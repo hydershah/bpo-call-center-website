@@ -431,19 +431,23 @@ Run a fixed batch with a measured gold set and agree three numbers before it sta
   },
 
   "after-hours-overflow": {
-    updated: "2026-12-08",
+    updated: "2026-12-10",
   },
 };
 
-/** Answering hub and trade pages: review dates (batch 2). Trade billing wording is unchanged pending the owner answer (facts B1). */
+/**
+ * Answering hub and trade pages: review dates (batch 2). Owner confirmed on 2026-12-10 that answering lines are
+ * billed per agent hour for handle time (time spent on the client's calls); minimums, night rates and contract
+ * terms are set per proposal. The five original trade pages already state this; it-msp was updated to match.
+ */
 export const tradeReviews: Record<string, Partial<Offering>> = Object.fromEntries(
   ["plumbing", "hvac", "property-management", "contractors", "real-estate", "it-msp", "electrician", "restoration", "pest-control", "roofing"].map(
-    (slug) => [slug, { updated: "2026-12-08" }],
+    (slug) => [slug, { updated: slug === "it-msp" ? "2026-12-10" : "2026-12-08" }],
   ),
 );
 
 export const answeringHubGuide: Partial<Offering> = {
-  updated: "2026-12-08",
+  updated: "2026-12-10",
   guideTitle: "Choosing a telephone answering service",
   guide: `## Answering service, virtual receptionist, AI receptionist or after-hours line?
 
@@ -483,7 +487,7 @@ Every answering line runs on a written list of what gets patched through now and
 - Hours the service covers, and what callers hear when the office is open but busy
 - Any questions agents must never answer, such as prices or diagnoses
 
-How a month is priced depends on the model in your proposal; our [answering service cost guide](/blog/answering-service-cost) compares per-minute, per-call and per-hour plans using vendors' published prices, and the [after-hours page](/services/after-hours-overflow) includes a test-call checklist for switching providers.`,
+Callbrisk bills the time agents spend on your calls at its hourly rates, with any minimum set in your proposal; our [answering service cost guide](/blog/answering-service-cost) compares per-minute, per-call and per-hour plans using vendors' published prices, and the [after-hours page](/services/after-hours-overflow) includes a test-call checklist for switching providers.`,
 };
 
 const FCC_AI_VOICE = "https://docs.fcc.gov/public/attachments/FCC-24-17A1.pdf";

@@ -88,12 +88,12 @@ export const locations: Location[] = [
       "Agents working your business day, combining meaningful savings with strong familiarity with U.S. customers.",
     intro: [
       "A nearshore call center is an outsourced contact center located in a country near its clients' home market, which for U.S. companies usually means Latin America or the Caribbean. Nearshore teams work in similar time zones, often provide bilingual English and Spanish support, and typically cost substantially less per hour than onshore U.S. teams.",
-      "Countries commonly used for nearshore delivery include El Salvador, Mexico, Colombia, Guatemala, Honduras and the Dominican Republic, each with established contact center talent and many English-speaking professionals. Our nearshore delivery model suits customer service, sales and qualification programs that need real-time collaboration with U.S. teams during the same business day. If your callers need Spanish, say so during scoping: the proposal states which languages the team handles.",
+      "Countries commonly used for nearshore delivery include El Salvador, Mexico, Colombia, Guatemala, Honduras and the Dominican Republic, each with established contact center talent and many English-speaking professionals. Our nearshore delivery model suits customer service, sales and qualification programs that need real-time collaboration with U.S. teams during the same business day. Callbrisk does not offer Spanish-speaking agents.",
     ],
     benefits: [
       {
-        title: "A bilingual labor market",
-        text: "Many nearshore hubs have large English- and Spanish-speaking workforces, which matters if part of your audience prefers Spanish; which languages your team handles is set in the proposal.",
+        title: "English-speaking talent pools",
+        text: "Many nearshore hubs have large English-speaking workforces with contact center experience. Callbrisk does not offer Spanish-speaking agents.",
       },
       {
         title: "Overlapping time zones",
@@ -122,7 +122,7 @@ export const locations: Location[] = [
     typicalRate: "$8–$18 per agent hour",
     timeZones:
       "UTC-6 to UTC-4 depending on country, within about two hours of U.S. Eastern time and overlapping most U.S. business hours",
-    languages: ["English", "Spanish where your proposal includes it"],
+    languages: ["English"],
     faqs: [
       {
         q: "What is a nearshore call center?",
@@ -138,7 +138,7 @@ export const locations: Location[] = [
       },
       {
         q: "Is nearshore or offshore better for customer service?",
-        a: "It depends on your customers and goals. Nearshore is often the better fit when you need Spanish-language support, real-time collaboration during U.S. business hours or close cultural familiarity. Offshore, especially the Philippines, usually offers the lowest rates and strong English for high-volume programs and overnight coverage. Many companies use both, matching each call type to the right location.",
+        a: "It depends on your customers and goals. Nearshore is often the better fit when you need real-time collaboration during U.S. business hours or close cultural familiarity. Offshore, especially the Philippines, usually offers the lowest rates and strong English for high-volume programs and overnight coverage. Many companies use both, matching each call type to the right location.",
       },
     ],
   },
