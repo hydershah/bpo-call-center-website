@@ -193,7 +193,7 @@ The figures below are **illustrative assumptions** for the arithmetic, not a for
 
 Two things to check in your own numbers. First, the freeze week is the one to budget for, because it is when missed calls cost the most. Second, compare the cost of a week's coverage with the margin on one emergency job in your books: that is the break-even question, and only your records answer it.
 
-If you also want daytime overflow while your dispatcher is on another line, a dedicated agent on scheduled hours may cost less per call than shared time once volume is steady. See the main [answering service page](/services/answering-services) for how the line is forwarded and tested, and our [after-hours and overflow service](/services/after-hours-overflow) if you only need nights and weekends.
+If you also want daytime overflow while your dispatcher is on another line, a dedicated agent on scheduled hours may cost less per call than shared time once volume is steady. See the main [answering service page](/services/answering-services) for how the line is forwarded and tested, and our [after-hours and overflow service](/services/after-hours-overflow) if you only need nights and weekends. Shopping around first? [Eight answering services compared on their published prices](/blog/best-answering-services-small-business) shows what each plan counts as billable time.
 
 ## When a plumbing answering service is the wrong fit
 

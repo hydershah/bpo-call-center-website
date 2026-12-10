@@ -321,7 +321,7 @@ Most virtual receptionist services publish monthly plans with included minutes o
 | Abby Connect | Shared minutes | $164 for 50 minutes; $329 for 100; $599 for 200 |
 | Smith.ai | Per call | $300 for 30 calls; $810 for 90; $2,100 for 300 |
 
-Billing rules matter as much as the headline price. PATLive says it bills only the time receptionists are live on your calls. Posh counts time spent completing an activity for your account as well as time on the phone. Smith.ai charges by the call, with extra per-call fees for add-ons such as appointment booking.
+Billing rules matter as much as the headline price. PATLive says it bills only the time receptionists are live on your calls. Posh counts time spent completing an activity for your account as well as time on the phone. Smith.ai charges by the call, with extra per-call fees for add-ons such as appointment booking. For eight services side by side, each with its billing unit and entry price, see [our comparison of answering services for small business](/blog/best-answering-services-small-business).
 
 ## How Callbrisk prices a receptionist line
 

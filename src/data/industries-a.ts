@@ -213,7 +213,7 @@ export const industriesA: Industry[] = [
     icon: "clipboard-check",
     shortDescription:
       "Inbound and outreach support for Medicaid managed care plans and program partners, from application questions to renewal reminders and member services.",
-    metaTitle: "Medicaid Call Center Outsourcing for Health Plans",
+    metaTitle: "Medicaid Call Center Outsourcing for MCOs",
     metaDescription:
       "Medicaid call center outsourcing for managed care plans: application help, renewal outreach and member services, billed per agent hour at published rates.",
     primaryKeyword: "medicaid call center outsourcing",
@@ -1194,7 +1194,7 @@ export const industriesA: Industry[] = [
     icon: "line-chart",
     shortDescription:
       "Lending lead generation and follow-up calls for mortgage, commercial, personal-loan, debt and tax firms, plus authenticated servicing calls for lenders and fintechs.",
-    metaTitle: "Lending Lead Generation & Financial Services Calls",
+    metaTitle: "Lending Lead Generation & Financial Services",
     metaDescription:
       "Lending lead generation by phone for mortgage, commercial, personal loan, debt and tax firms, plus servicing calls for lenders. Billed per agent hour.",
     primaryKeyword: "lending lead generation",
