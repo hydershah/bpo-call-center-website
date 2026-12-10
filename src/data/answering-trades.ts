@@ -379,7 +379,7 @@ HVAC volume follows the weather, so cost does too. Callbrisk bills per agent hou
 | Mild shoulder-season week | 15 | 7 | 1.75 | $43.75–$78.75 | $14–$31.50 | $10.50–$24.50 |
 | Heat-wave week | 120 | 7 | 14 | $350–$630 | $112–$252 | $84–$196 |
 
-Plan for the heat-wave week. If you also need afternoon overflow from your office every weekday in peak season, a dedicated agent on scheduled hours may suit better: for example 50 hours a week nearshore is $400–$900 at the published range. Compare either figure with the margin on the jobs those calls would otherwise lose to whoever answered first.
+Plan for the heat-wave week. If you also need afternoon overflow from your office every weekday in peak season, a dedicated agent on scheduled hours may suit better: for example 50 hours a week nearshore is $400–$900 at the published range. Compare either figure with the margin on the jobs those calls would otherwise lose to whoever answered first. To see how per-minute and per-call services price the same HVAC month, read [our comparison of answering services for HVAC companies](/blog/best-answering-services-hvac).
 
 Our [HVAC leads page](/industries/hvac) covers outbound work such as calling repair leads and renewing maintenance agreements, and the [answering service overview](/services/answering-services) explains forwarding and testing.
 
@@ -1067,7 +1067,7 @@ Related pages: [mortgage](/industries/mortgage) for lender call programs and the
     faqs: [
       {
         q: "How much does an IT answering service cost?",
-        a: "Callbrisk prices programs per agent hour: $25–$45 onshore, $8–$18 nearshore and $6–$14 offshore. For an MSP line, your written proposal states how time is counted, any monthly minimum and whether nights or holidays are priced differently, before you commit. Per-minute answering services publish entry rates of about $1.37–$1.95 a minute; the guide on this page lists the sources.",
+        a: "Callbrisk bills an MSP line per agent hour for handle time, the time agents spend on your calls: $25–$45 onshore, $8–$18 nearshore and $6–$14 offshore. A five-minute intake call is one-twelfth of an agent hour, about $2.08–$3.75 onshore. Any monthly minimum, and whether nights or holidays are priced differently, is set in your written proposal before you commit. Per-minute answering services publish entry rates of about $1.37–$1.95 a minute; the guide on this page lists the sources.",
       },
       {
         q: "Will your agents troubleshoot or fix the issue?",
@@ -1176,7 +1176,9 @@ Our [after-hours and overflow page](/services/after-hours-overflow) explains how
 
 ## How pricing works for an MSP line
 
-Callbrisk prices programs per agent hour at the [published rates](/pricing): $25–$45 onshore, $8–$18 nearshore and $6–$14 offshore. For an MSP line, your written proposal states how time is counted, any monthly minimum and whether nights, weekends or holidays are priced differently, before you commit. See [what the proposal states](/services/after-hours-overflow) for the full list.
+Callbrisk bills an MSP line per agent hour for handle time, meaning the time agents spend on your calls, at the [published rates](/pricing): $25–$45 onshore, $8–$18 nearshore and $6–$14 offshore. Any monthly minimum, how time is measured and whether nights, weekends or holidays are priced differently are set in your written proposal before you commit.
+
+As arithmetic only, before any minimum: 200 intake calls a month at five minutes each is 1,000 minutes, or about 16.7 agent hours. That comes to roughly $417–$750 onshore, $133–$300 nearshore or $100–$233 offshore. A single five-minute call works out to about $2.08–$3.75 onshore. [What Callbrisk's hourly billing works out to](/services/after-hours-overflow) shows the same arithmetic for an after-hours line.
 
 For comparison, here is what other answering services publish on their own pricing pages (read 8 Dec 2026):
 

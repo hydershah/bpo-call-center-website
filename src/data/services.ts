@@ -1732,7 +1732,7 @@ One seat open all week is 168 hours, about 4.2 times a 40-hour schedule, before 
     heroSubtitle:
       "Real people answer when you can't, in your company name: they take accurate messages, book the work you allow, reach whoever is on call when your rules say so and leave the rest for business hours.",
     intro: [
-      "A telephone answering service puts live agents on a small business's phone line: they pick up in the company's name, take complete messages, book appointments and reach on-call staff when your rules say so. Callbrisk runs answering lines priced per agent hour at the ranges on our [pricing page](/pricing); your proposal states how time is counted and any monthly minimum.",
+      "A telephone answering service puts live agents on a small business's phone line: they pick up in the company's name, take complete messages, book appointments and reach on-call staff when your rules say so. Callbrisk bills answering lines per agent hour for handle time, the time agents spend on your calls, at the ranges on our [pricing page](/pricing); any minimum is set in your proposal.",
       "The value of a live answering service is in the call handling instructions. We document exactly how each call type is treated: which messages can wait until morning, which require an immediate call patch to the on-call technician or manager, who to try next if they do not answer, and how messages are delivered, whether by text, email or a call to your office. If you only need nights, weekends and busy periods covered, see our [after-hours and overflow coverage](/services/after-hours-overflow).",
       "Callbrisk builds answering lines for owner-run and small-team businesses where the people who answer the phone are also the people doing the work: plumbers, HVAC and electrical contractors, roofers, restoration and pest control companies, property managers, builders, real estate offices and IT providers. Each trade page below shows the call types, dispatch rules and setup for that business. To compare per-minute, per-call and hourly pricing before you talk to anyone, read our [answering service cost guide](/blog/answering-service-cost).",
     ],
@@ -1818,7 +1818,7 @@ One seat open all week is 168 hours, about 4.2 times a 40-hour schedule, before 
       },
       {
         q: "How much does an answering service cost?",
-        a: "Answering services are usually sold by the minute or by the call, often as a monthly bundle. Callbrisk prices programs per agent hour at the ranges on our [pricing page](/pricing); for a small answering line, your proposal states how time is counted and any monthly minimum before you commit. Cost depends on call volume, call length, coverage hours and how much agents do on each call. Our [answering service cost guide](/blog/answering-service-cost) compares published prices by model.",
+        a: "Answering services are usually sold by the minute or by the call, often as a monthly bundle. Callbrisk bills per agent hour for the time agents spend on your calls: $25–$45 onshore, $8–$18 nearshore and $6–$14 offshore, with any minimum set in your proposal. Cost depends on call volume, call length, coverage hours and how much agents do on each call. Our [answering service cost guide](/blog/answering-service-cost) compares published prices by model.",
       },
       {
         q: "What is call patching in an answering service?",
@@ -1841,9 +1841,9 @@ One seat open all week is 168 hours, about 4.2 times a 40-hour schedule, before 
     icon: "moon",
     shortDescription:
       "Live agents answer nights, weekends, holidays and peak-hour spillover, page your on-call staff for real emergencies and book the rest.",
-    metaTitle: "After Hours Answering Service and Overflow Calls",
+    metaTitle: "After Hours Answering Service at Published Rates",
     metaDescription:
-      "After hours answering service and overflow coverage: live agents triage night calls, page your on-call staff and book jobs. Rates published per agent hour.",
+      "After hours answering service and overflow: live agents triage night calls, page your on-call staff and book jobs. Billed per agent hour at published rates.",
     primaryKeyword: "after hours answering service",
     secondaryKeywords: [
       "after hours call answering service",
@@ -1855,9 +1855,9 @@ One seat open all week is 168 hours, about 4.2 times a 40-hour schedule, before 
     ],
     h1: "After Hours Answering Service and Overflow Call Center Coverage",
     heroSubtitle:
-      "Live agents pick up when the office is closed or the queue is full, page whoever is on call for real emergencies and book the rest, following a rules sheet you approve.",
+      "Live agents pick up when the office is closed or the queue is full, page whoever is on call for real emergencies and book the rest. You pay per agent hour for the time agents spend on your calls, at the rates on our pricing page.",
     intro: [
-      "An after hours answering service is a group of live agents who answer your business line at night, on weekends and on holidays, sort emergencies from routine calls using your rules, and page whoever is on call. Callbrisk runs it for trades, property managers and small offices, priced per agent hour at the ranges on our [pricing page](/pricing).",
+      "An after hours answering service is a group of live agents who answer your business line at night, on weekends and on holidays, sort emergencies from routine calls using your rules, and page whoever is on call. Callbrisk runs it for trades, property managers and small offices, billed per agent hour for handle time, the time agents spend on your calls, at the ranges on our [pricing page](/pricing).",
       "Call overflow routing works through rules in your phone system. Calls ring your team first, then roll to our agents when the queue passes a set wait time, when a set number of callers are waiting, or when no one is logged in. After-hours coverage uses a time-of-day schedule, with holiday call coverage and separate rules for unexpected closures such as storms or system outages.",
       "Unlike a message-only service, our overflow and after hours call center agents can be trained to do the same work as your team. They can book service calls, take orders, answer policy questions or start a claim, using your systems with limited permissions. That keeps the customer experience consistent at 2 p.m. on your busiest day and at 2 a.m. on a holiday.",
     ],
@@ -1871,8 +1871,8 @@ One seat open all week is 168 hours, about 4.2 times a 40-hour schedule, before 
         text: "Overflow call handling keeps hold times and abandonment in check during campaign launches, outages, storms and seasonal peaks.",
       },
       {
-        title: "Pay for coverage, not idle seats",
-        text: "You avoid staffing night shifts or hiring for peak weeks, paying for the coverage and capacity you actually use.",
+        title: "A bill that follows your call volume",
+        text: "Quiet months cost little because you pay for agent time on your calls, not for a night shift sitting idle. Your proposal states any minimum and how time is measured.",
       },
       {
         title: "Consistent handling",
@@ -1936,7 +1936,7 @@ One seat open all week is 168 hours, about 4.2 times a 40-hour schedule, before 
       },
       {
         q: "How much does after-hours call answering cost?",
-        a: "Callbrisk prices programs per agent hour: $25–$45 onshore, $8–$18 nearshore and $6–$14 offshore. For an after-hours or overflow line, your written proposal states how time is counted, any monthly minimum and whether nights or holidays are priced differently, before you commit. Compare that against per-minute and per-call plans using the table on this page, or the worked bills in our [answering service cost guide](/blog/answering-service-cost).",
+        a: "With Callbrisk you pay per agent hour for the time agents spend on your calls: $25–$45 onshore, $8–$18 nearshore and $6–$14 offshore. Sixty calls a month at four minutes each is four agent hours, about $100–$180 onshore. Your proposal states any minimum, how time is measured and whether nights or holidays are priced differently, before you commit. Compare per-minute and per-call plans in our [answering service cost guide](/blog/answering-service-cost).",
       },
       {
         q: "Can overflow agents use our CRM and scheduling software?",
@@ -1977,17 +1977,21 @@ Answering services sell the same work in five different units. The unit decides 
 | Per call | A monthly fee covers a set number of calls | Smith.ai human plans start at $300 including 30 calls, with each extra call at $11.50 (as listed by ThePricer) | Spam and wrong numbers counting as calls |
 | Low-volume monthly plan | A small flat fee with limited details taken per call | AnsweringService.com plans from $25 a month; ReceptionHQ from $25–$50 a month | After-hours surcharges: ReceptionHQ adds one outside 5am–7pm MST on weekdays; AnsweringService.com says it has none |
 | Per booked job | You pay only when a call becomes an appointment | PlumbLine Answers, a plumbing specialist, bills per booked call | Who decides what counts as booked |
-| Per agent hour | An hourly rate for agent time on your program | Callbrisk: $25–$45 onshore, $8–$18 nearshore, $6–$14 offshore ([full rates](/pricing)) | How time is counted and any minimum, which your proposal states |
+| Per agent hour | You pay for agent time on your calls at an hourly rate | Callbrisk: $25–$45 onshore, $8–$18 nearshore, $6–$14 offshore ([full rates](/pricing)) | Minimums and how time is measured, which your proposal states |
 
-## What your Callbrisk proposal states
+## What Callbrisk's hourly billing works out to
 
-An after-hours line is priced per agent hour at the ranges on our [pricing page](/pricing): $25–$45 onshore, $8–$18 nearshore and $6–$14 offshore. Before you commit, your written proposal sets out:
+Callbrisk bills an after-hours line per agent hour for handle time: the time agents spend on your calls, at the published ranges. Take a business that gets 60 calls a month after hours, averaging four minutes each including the message write-up. That is 240 minutes, or four agent hours.
 
-- the agent location and hourly rate for your line;
-- how agent time on your calls is counted, and any monthly minimum;
-- any one-time setup cost, itemized;
-- whether nights, weekends or holidays are priced differently;
-- the length and success measures of a pilot, if you start with one.
+| Agent location | Rate per agent hour | Four hours | Same rate per agent minute |
+|---|---|---|---|
+| Onshore | $25–$45 | $100–$180 | $0.42–$0.75 |
+| Nearshore | $8–$18 | $32–$72 | $0.13–$0.30 |
+| Offshore | $6–$14 | $24–$56 | $0.10–$0.23 |
+
+These figures are illustrative and come before any minimum in your proposal. For comparison, the same 240 minutes at the $1.85–$2.60 overage rates ThePricer lists would come to $444–$624 before any plan allowance; bundled plans bring that effective rate down. Plan for your busiest month, not your average one: a cold snap or storm that triples calls to 180 also triples the hours, to 12, or $300–$540 onshore.
+
+Before you commit, your written proposal sets out the agent location and hourly rate for your line, any monthly minimum, how time is measured, whether nights, weekends or holidays are priced differently, any one-time setup cost, and the length and success measures of a pilot if you start with one.
 
 ## Questions to settle before you forward your number
 
