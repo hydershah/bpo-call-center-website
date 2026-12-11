@@ -620,7 +620,7 @@ Price per billable call varies widely by vertical, geography, buffer length and 
     updated: "2026-12-11",
     category: "Pricing",
     primaryKeyword: "appointment setting services cost",
-    body: `Vendor pricing pages read on 11 December 2026 price pay-per-appointment B2B programs at $650–$1,500 per qualified appointment and managed programs from $3,500 to $7,667 a month. Callbrisk bills per agent hour: $25–$45 onshore, $8–$18 nearshore, $6–$14 offshore (ranges, not a quote; exact price in a written proposal). Per-appointment and hybrid prices are also set in the proposal.
+    body: `Vendor pricing pages read on 11 December 2026 price pay-per-appointment B2B programs at $650–$1,500 per qualified appointment and entry prices for one managed SDR or pod from $3,500 to $7,667 a month (larger programs cost more). Callbrisk bills per agent hour: $25–$45 onshore, $8–$18 nearshore, $6–$14 offshore (ranges, not a quote; exact price in a written proposal). Per-appointment and hybrid prices are also set in the proposal.
 
 Those figures are hard to compare as they stand. One vendor quotes a price per meeting, another a monthly program fee, a third a fee per caller plus a bonus, and each one moves risk between you and the vendor in a different way. The number that matters is your cost per held, qualified appointment. This guide lists what vendors publish, converts an hourly rate into that number with the arithmetic shown, and covers the setup fees, minimum terms and questions that separate a reliable quote from an optimistic one.
 
@@ -635,7 +635,7 @@ Every figure below comes from the vendor's own pricing page, read on 11 December
 | Workava | Performance only, or SDR fee plus meeting fee | $1,500 per qualified attended meeting for the first 10, then $1,000; or $3,500 a month for one SDR plus $500 per qualified attended meeting | SDR plans include list building, direct-dial data, dialer and SDR management. No setup fee on the performance plan. Three-month initial term | [Managed outbound pricing](https://workava.com/pricing/managed-outbound) |
 | CIENCE | Fee per SDR plus fixed monthly fees | $2,000 a month campaign team and $499 a month platform, plus from $1,750 per offshore SDR or $3,500 per U.S. or Europe SDR, per month | A bonus is added when an SDR hits a held-meeting target. A one-time setup fee applies; its amount is not published. Month to month | [Pricing](https://www.cience.com/pricing) |
 | Abstrakt | Flat monthly program | From $5,000 a month | U.S.-based BDR team, tools and data included; phone, email, LinkedIn and direct mail. Add-ons raise the price | [Outbound BDR](https://www.abstraktmg.com/outbound-bdr/) |
-| Callbox | Subscription per campaign pod | $7,667 a month for one pod, shown as an estimate; exact price after a consultation | Dedicated SDR with a supporting team, contact data and multichannel outreach. Its FAQ says most programs have a six-month minimum term | [Pricing](https://www.callboxinc.com/lead-generation-pricing/), [FAQ](https://www.callboxinc.com/faqs/) |
+| Callbox | Subscription per campaign pod | $7,667 a month for one pod, shown as an estimate; exact price after a consultation | Dedicated SDR with a supporting team, contact data and multichannel outreach. Its FAQ says most programs have a six-month minimum term; its pricing page says no commitment is required | [Pricing](https://www.callboxinc.com/lead-generation-pricing/), [FAQ](https://www.callboxinc.com/faqs/) |
 | Smith.ai | Inbound calls, per call plus booking add-on | $300 a month for 30 calls ($11.50 per extra call); booking an appointment adds $1.50 per call | Live receptionists answering inbound calls and booking them onto your calendar. No outbound prospecting | [Plans and pricing](https://smith.ai/pricing) |
 | Callbrisk | Per agent hour; per qualified appointment or hybrid on request | $25–$45 onshore, $8–$18 nearshore, $6–$14 offshore per agent hour | Ranges, not a quote. Any setup fee is itemized in the proposal, as are per-appointment and hybrid prices | [Pricing](/pricing) |
 
@@ -763,7 +763,7 @@ The headline price rarely shows the whole commitment. From the vendor pages abov
 
 - **Setup fees** range from none (Workava's performance plan) to $695 (Insource Leads) and $1,500 (Belkins). CIENCE charges a setup fee but does not publish the amount.
 - **Minimum purchases** include a 10-appointment starter package (Belkins) and a 30-appointment pilot (Insource Leads).
-- **Minimum terms** range from month to month (CIENCE) to a three-month initial term that renews in three-month blocks (Workava) and a six-month minimum for most programs (Callbox).
+- **Minimum terms** range from month to month (CIENCE) to a three-month initial term that renews in three-month blocks (Workava) and a six-month minimum for most programs per Callbox's FAQ (its pricing page says no commitment is required).
 
 At Callbrisk, any setup fee depends on program scope and is itemized in your proposal before you commit, and contract length and notice are set per proposal. A pilot with its length, volume, KPIs and pricing agreed up front is available; see [how Callbrisk prices programs](/pricing).
 
@@ -833,7 +833,7 @@ All read 11 December 2026.
     faqs: [
       {
         q: "How much does appointment setting cost?",
-        a: "Vendor pricing pages read on 11 December 2026 show $650–$1,500 per qualified appointment on pay-per-appointment plans and managed programs from $3,500 to $7,667 a month, before setup fees. Callbrisk bills per agent hour at $25–$45 onshore, $8–$18 nearshore and $6–$14 offshore; these are ranges, not a quote, and per-appointment or hybrid prices are set in a written proposal. Compare quotes on cost per held, qualified appointment.",
+        a: "Vendor pricing pages read on 11 December 2026 show $650–$1,500 per qualified appointment on pay-per-appointment plans and entry prices for one managed SDR or pod from $3,500 to $7,667 a month, before setup fees and per-meeting fees. Callbrisk bills per agent hour at $25–$45 onshore, $8–$18 nearshore and $6–$14 offshore; these are ranges, not a quote, and per-appointment or hybrid prices are set in a written proposal. Compare quotes on cost per held, qualified appointment.",
       },
       {
         q: "Is pay per appointment better than a retainer?",
