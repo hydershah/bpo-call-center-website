@@ -634,18 +634,18 @@ Every figure below comes from the vendor's own pricing page, read on 11 December
 | Insource Leads | Pay per attended appointment | $650 per appointment plus $695 setup; 30-appointment pilot at $19,500 plus setup | U.S.-based callers on a cold-call program. Stricter criteria, such as confirmed budget or timeframe, are quoted as add-ons | [Pricing](https://insourceleads.com/pricing) |
 | Workava | Performance only, or SDR fee plus meeting fee | $1,500 per qualified attended meeting for the first 10, then $1,000; or $3,500 a month for one SDR plus $500 per qualified attended meeting | SDR plans include list building, direct-dial data, dialer and SDR management. No setup fee on the performance plan. Three-month initial term | [Managed outbound pricing](https://workava.com/pricing/managed-outbound) |
 | CIENCE | Fee per SDR plus fixed monthly fees | $2,000 a month campaign team and $499 a month platform, plus from $1,750 per offshore SDR or $3,500 per U.S. or Europe SDR, per month | A bonus is added when an SDR hits a held-meeting target. A one-time setup fee applies; its amount is not published. Month to month | [Pricing](https://www.cience.com/pricing) |
-| Abstrakt | Flat monthly program | From $5,000 a month | U.S.-based BDR team, tools and data included; phone, email, LinkedIn and direct mail. Final price depends on territory and scope | [Outbound BDR](https://www.abstraktmg.com/outbound-bdr/) |
+| Abstrakt | Flat monthly program | From $5,000 a month | U.S.-based BDR team, tools and data included; phone, email, LinkedIn and direct mail. Add-ons raise the price | [Outbound BDR](https://www.abstraktmg.com/outbound-bdr/) |
 | Callbox | Subscription per campaign pod | $7,667 a month for one pod, shown as an estimate; exact price after a consultation | Dedicated SDR with a supporting team, contact data and multichannel outreach. Its FAQ says most programs have a six-month minimum term | [Pricing](https://www.callboxinc.com/lead-generation-pricing/), [FAQ](https://www.callboxinc.com/faqs/) |
 | Smith.ai | Inbound calls, per call plus booking add-on | $300 a month for 30 calls ($11.50 per extra call); booking an appointment adds $1.50 per call | Live receptionists answering inbound calls and booking them onto your calendar. No outbound prospecting | [Plans and pricing](https://smith.ai/pricing) |
 | Callbrisk | Per agent hour; per qualified appointment or hybrid on request | $25–$45 onshore, $8–$18 nearshore, $6–$14 offshore per agent hour | Ranges, not a quote. Any setup fee is itemized in the proposal, as are per-appointment and hybrid prices | [Pricing](/pricing) |
 
 How to read the table:
 
-- **"From" prices are floors.** Abstrakt, Belkins, CIENCE and Callbox all say the final figure depends on your market and scope. Treat them as the lowest price you are likely to see, not the likely one.
+- **"From" prices are floors.** Belkins, CIENCE and Callbox say the final figure depends on your market and scope, and Abstrakt's price rises with add-ons. Treat them as the lowest price you are likely to see, not the likely one.
 - **The scope differs from row to row.** Belkins's pay-per-appointment product runs email and LinkedIn only; Insource Leads and Workava are built around calling; Smith.ai books inbound callers and does no prospecting. A lower price can mean a narrower job.
 - **Convert seat prices to a monthly total.** On CIENCE's published figures, one offshore SDR costs $2,000 + $499 + $1,750 = $4,249 a month, and one U.S. or Europe SDR costs $2,000 + $499 + $3,500 = $5,999 a month, before any bonus or setup fee.
 - **Sources can disagree.** Callbox's own cost guide, updated 20 October 2026, cites $16,000 to $32,000 a month per pod, well above the $7,667 estimate on its pricing page. Ask which figure applies to your scope.
-- **Many large vendors publish no price.** SalesHive, Martal Group and Leadium quote on a call, so they are not in the table.
+- **Many large vendors publish no price.** SalesHive and Leadium quote on a call, so they are not in the table.
 
 ## What published roundups say
 
@@ -665,7 +665,7 @@ A fixed monthly fee for a defined program, typically a set number of dedicated c
 
 ### Per agent hour
 
-You pay for each hour an appointment setter spends on your campaign. Hourly pricing is transparent and easy to scale up or down. Delivery model is a large factor: Callbrisk's published ranges are $25–$45 per agent hour onshore, $8–$18 nearshore and $6–$14 offshore, and experienced B2B callers sit toward the upper end. You carry the performance risk, so you need visibility into activity, conversations and conversion. Our [appointment setting service page](/services/appointment-setting) explains how an hourly program is scoped and reported.
+You pay for each hour an appointment setter spends on your campaign. Hourly pricing is transparent and easy to scale up or down. Delivery model is a large factor: Callbrisk's published ranges are $25–$45 per agent hour onshore, $8–$18 nearshore and $6–$14 offshore. You carry the performance risk, so you need visibility into activity, conversations and conversion. Our [appointment setting service page](/services/appointment-setting) explains how an hourly program is scoped and reported.
 
 ### Pay per appointment
 
@@ -823,7 +823,7 @@ All read 11 December 2026.
 - Smith.ai, [plans and pricing](https://smith.ai/pricing).
 - SalesBread, [appointment setting services cost](https://salesbread.com/appointment-setting-services-cost/).
 - The Bridge Group, [SDR Models, Motions & Metrics: 2025 Research Report](https://www.bridgegroupinc.com/research/2025-sdr-models-metrics-report-the-bridge-group).
-- SalesHive, [pricing](https://saleshive.com/pricing/); Martal Group, [pricing](https://martal.ca/pricing/); Leadium, [pricing](https://www.leadium.com/pricing) (no published figure).
+- SalesHive, [pricing](https://saleshive.com/pricing/); Leadium, [pricing](https://www.leadium.com/pricing) (no published figure).
 - Callbrisk, [pricing](/pricing).`,
     relatedServices: [
       "appointment-setting",
