@@ -318,158 +318,232 @@ The cheapest hourly rate rarely produces the lowest cost per result. Start from 
   {
     slug: "inbound-vs-outbound-call-center",
     title:
-      "Inbound vs Outbound Call Center: Differences, KPIs and When to Use Each",
+      "Inbound vs Outbound Call Center: Differences, Costs and Which You Need",
     metaTitle: "Inbound vs Outbound Call Center: Key Differences",
     metaDescription:
-      "Inbound vs outbound call center: how the two differ in use cases, KPIs, staffing and compliance, plus when a blended call center model makes sense.",
+      "Inbound vs outbound call center: a side-by-side table, which one you need, KPIs, TSR and TCPA rules, agent-hour math and per-hour pricing.",
     excerpt:
-      "Inbound and outbound call centers run on different metrics, staffing models and compliance rules. Here is how they compare and when a blended team makes sense.",
+      "Inbound call centers answer the calls customers make; outbound call centers place calls to leads and customers. This guide compares them side by side, matches each to the situations it fits, and shows how each is priced, staffed, measured and regulated.",
     date: "2026-12-05",
+    updated: "2026-12-12",
     category: "Guides",
     primaryKeyword: "inbound vs outbound call center",
-    body: `The difference between an inbound vs outbound call center is who starts the call. An inbound call center answers calls that customers place, such as support requests, orders and inquiries. An outbound call center places calls to prospects or customers for sales, lead follow-up, appointment setting, renewals or surveys. Many operations run both.
+    body: `An inbound call center answers calls that customers start; an outbound call center places calls to prospects or customers. Inbound serves existing demand (support, orders, bookings); outbound creates it (sales, follow-up, appointments, renewals). Callbrisk runs both, billed per agent hour: $25–$45 onshore, $8–$18 nearshore, $6–$14 offshore (ranges, not a quote).
 
-The distinction sounds simple, but it changes almost everything about how the operation runs: the metrics that matter, the agents you hire, the technology you need and the regulations you must follow. Getting it right is the first step in scoping an outsourced program or fixing an in-house one.
+So the inbound vs outbound call center difference comes down to who dials. That one fact changes the metrics, the staffing method, the technology, the price model and the regulations that apply. In one sentence each:
 
-## What an inbound call center does
+- **Inbound call center:** a team that answers calls customers or prospects place to your business.
+- **Outbound call center:** a team that places calls from your business to leads, prospects or customers.
+- **Blended call center:** one team that does both, with incoming calls taking priority and outbound work filling the gaps.
 
-Inbound teams respond to demand. Customers call a published number, often after seeing an ad, receiving a bill or running into a problem, and the call is routed through an IVR and ACD to the next available agent with the right skills.
+## What is the difference between inbound and outbound call centers?
 
-Common inbound use cases:
+| Dimension | Inbound call center | Outbound call center |
+|---|---|---|
+| Who starts the call | The customer or prospect | The agent or a dialer |
+| Purpose | Serve and capture demand: support, orders, billing, bookings | Create demand or revenue: sales, lead follow-up, appointments, renewals, surveys |
+| What drives volume | Your customers, your marketing and the calendar | Your list size, calling hours and the agent hours you assign |
+| Staffing method | Forecast calls by interval and staff to a service-level target | Decide how many agent hours to apply to a list |
+| Core technology | IVR, automatic call distribution (ACD), skills-based routing, knowledge base | Dialer (preview, progressive or predictive), list management, CRM |
+| Headline metrics | Service level, average speed of answer, abandonment, handle time, first contact resolution | Contact rate, conversion rate, cost per acquisition |
+| Agent profile | Patient problem-solvers with deep product knowledge | Resilient, persuasive agents comfortable with rejection |
+| Common price models | Per agent hour for dedicated teams; per minute or per call at many answering services | Per agent hour; per lead, appointment or transfer; hybrid |
+| Main U.S. rules | Mostly exempt from the Telemarketing Sales Rule, except upsells and some ad categories; recording, payment and privacy rules | Telemarketing Sales Rule, TCPA, Do Not Call registry, calling hours, abandonment limits |
 
-- Customer service and account support
-- Technical support and troubleshooting
+## What does an inbound call center do?
+
+An inbound team waits for demand. Customers call a published number after seeing an ad, getting a bill or hitting a problem, and the phone system routes each call to the next available agent with the right skills. Typical inbound work:
+
+- Customer service and account changes, handled by a [customer service outsourcing](/services/customer-service) team
+- Technical support and help desk
 - Order taking, reservations and scheduling
 - Billing questions and payments
-- Responding to advertising, including pay-per-call campaigns
-- After-hours, overflow and answering services
-- Patient intake, enrollment lines and help desks
+- Answering calls generated by ads, including pay-per-call campaigns
+- Overnight, weekend and overflow coverage through [after-hours and overflow call answering](/services/after-hours-overflow)
+- Message taking and booking for small offices through a [live answering service](/services/answering-services)
 
-The core inbound challenge is matching staffing to demand you do not control. Too few agents and callers wait or hang up. Too many and you pay for idle time.
+The hard part of inbound is that you do not control when calls arrive. Too few agents and callers wait or hang up; too many and you pay for idle time. Our [inbound call center services](/services/inbound-call-center) page explains how a program is sized and routed.
 
-## What an outbound call center does
+## What does an outbound call center do?
 
-Outbound teams create conversations. Agents work through lists of leads, prospects or customers, usually with a dialer, and each campaign targets a specific outcome: a sale, an appointment, a qualified lead, a renewal or a completed survey.
+An outbound team starts the conversation. Agents work through a list of leads, prospects or customers, and each campaign aims at one result. Typical outbound work:
 
-Common outbound use cases:
+- Calling web leads and inquiries back
+- B2B cold calling and [appointment setting](/services/appointment-setting)
+- [Lead qualification](/services/lead-qualification) and live transfers to your closers
+- Closing sales on the phone through [telesales](/services/telesales)
+- Renewals, win-back and [customer retention calls](/services/customer-retention)
+- Appointment reminders, surveys and market research
 
-- Following up on web leads and inquiries
-- B2B cold calling and appointment setting
-- Telesales and upselling to existing customers
-- Lead qualification and live transfers
-- Renewals, win-back and retention campaigns
-- Appointment reminders and confirmations
-- Surveys, market research and fundraising
+The hard part of outbound is reaching the right person and then converting enough of those conversations to pay for the hours. Contact rates depend on data quality, timing and consent. See our [outbound call center services](/services/outbound-call-center) for how a campaign is scoped and reported.
 
-The core outbound challenge is reaching the right person, since contact rates depend on data quality, timing, caller ID reputation and consent, and then converting enough of those conversations to justify the effort.
+## Which one do I need: inbound, outbound or blended?
 
-## Inbound vs outbound at a glance
+Start from the problem you are trying to fix, not from the label. This table maps common situations to the model that fits and the Callbrisk page that covers it.
 
-| Factor | Inbound call center | Outbound call center |
+| Your situation | Model | Where to start |
 |---|---|---|
-| Who initiates | Customer | Agent or dialer |
-| Primary goal | Resolve issues, serve customers, capture demand | Generate sales, appointments, leads or renewals |
-| Volume driver | Customer demand, marketing, seasonality | List size, dial strategy, staffing |
-| Core technology | IVR, ACD, skills-based routing, knowledge base | Dialer (preview, progressive or predictive), list management, CRM |
-| Headline KPIs | Service level, ASA, abandonment, AHT, FCR, CSAT | Contact rate, conversion rate, cost per acquisition |
-| Agent profile | Patient, empathetic problem-solvers | Resilient, persuasive, comfortable with rejection |
-| Compensation | Mostly hourly, with quality-based bonuses | Hourly plus performance incentives |
-| Compliance focus | Recording disclosures, payment and health data security | TCPA consent, DNC scrubbing, calling hours, abandonment limits |
+| Callers wait on hold or hang up at busy times | Inbound | [Inbound call center](/services/inbound-call-center) |
+| Existing customers call about orders, accounts or problems | Inbound | [Customer service](/services/customer-service) |
+| A small office misses calls and needs messages and bookings | Inbound (answering) | [Answering services](/services/answering-services) |
+| Calls go unanswered at night, at weekends or in spikes | Inbound (overflow) | [After-hours and overflow](/services/after-hours-overflow) |
+| Web leads sit for hours before anyone calls them | Outbound | [Outbound call center](/services/outbound-call-center) |
+| Your sales team needs qualified meetings on its calendar | Outbound | [Appointment setting](/services/appointment-setting) |
+| You sell from a list with a script and want calls made at volume | Outbound (telemarketing) | [Telemarketing](/services/telemarketing) |
+| Customers cancel or let renewals lapse | Outbound | [Customer retention](/services/customer-retention) |
+| Inbound callers could buy more than they called about | Inbound with upsell (telemarketing rules apply to the upsell) | [Upselling and cross-selling](/services/upselling-cross-selling) |
+| Inbound volume is uneven and the follow-up work is closely related | Blended | [Inbound](/services/inbound-call-center) plus [outbound](/services/outbound-call-center) |
 
-## KPIs: how each type is measured
+If two rows describe you, start with the one that loses the most revenue or goodwill today, and measure it for a month before adding the second.
 
-### Inbound KPIs
+## Can one team handle both inbound and outbound calls?
 
-- **Service level.** The percentage of calls answered within a target time, such as 80% of calls in 20 seconds. It is the headline inbound metric because it shows whether staffing matches demand.
-- **Average speed of answer (ASA).** How long callers wait, on average, before an agent picks up.
-- **Abandonment rate.** The share of callers who hang up before reaching an agent.
-- **Average handle time (AHT).** Talk time plus hold time plus after-call work. AHT drives staffing math, but pushing it down too hard hurts resolution.
-- **First contact resolution (FCR).** The share of issues resolved without a repeat contact. It is one of the strongest indicators of both customer experience and cost.
-- **CSAT and quality score.** Post-call satisfaction surveys and internal QA scorecards.
-
-### Outbound KPIs
-
-- **Contact rate.** The share of dials that reach a live person. Right-party contact rate narrows that to the person you intended to reach.
-- **Conversion rate.** The share of contacts that produce the target outcome, whether a sale, a qualified lead or an appointment.
-- **Dials and talk time per hour.** Productivity indicators that reveal dialer pacing and list quality.
-- **Cost per acquisition.** Total program cost divided by sales, appointments or qualified leads.
-- **Show rate and downstream conversion.** For appointment setting and lead qualification, what happens after the handoff matters more than the handoff itself.
-- **Dialer abandonment rate.** Calls a predictive dialer connects when no agent is free. On outbound, this is a compliance metric as much as a quality one.
-
-AHT and FCR matter on outbound too, but service level and contact rate are the clearest dividing line. Inbound teams are judged on how well they meet demand; outbound teams on how efficiently they create it.
-
-## Staffing and workforce management
-
-Inbound staffing is a forecasting problem. Workforce planners forecast call volume by 15- or 30-minute interval, apply AHT and a service-level target to calculate required agents (commonly with Erlang C or a similar model), then add shrinkage for breaks, training and absences. Schedules follow the arrival curve, which is often heaviest on Monday mornings, after billing cycles and during marketing pushes.
-
-Outbound staffing is a capacity problem. You decide how many agent hours to apply to a list, and dialer pacing does the rest. The constraints are list size and quality, permitted calling windows in each time zone, and how many attempts per record make sense before you exhaust the list or annoy prospects.
-
-Agent profiles differ as well. Inbound agents need product depth, patience and de-escalation skills. Outbound agents need resilience, energy, objection handling and the discipline to follow compliant scripts while sounding natural. Training, coaching and incentive plans should reflect those differences rather than treating every seat the same.
-
-## Compliance differences
-
-Both types operate under consumer protection and privacy rules, but outbound carries more regulatory exposure because the business initiates contact. What follows is a general overview, not legal advice.
-
-### Outbound compliance
-
-- **TCPA.** The Telephone Consumer Protection Act governs autodialed and prerecorded or artificial-voice calls and texts. Prior express written consent is required for many telemarketing calls and texts to mobile phones.
-- **Telemarketing Sales Rule (TSR).** Requires prompt disclosures, prohibits misrepresentations, requires accurate caller ID transmission and sets a call abandonment safe harbor of no more than 3% of calls answered by a live person, measured per campaign over 30 days.
-- **National DNC Registry and internal DNC lists.** Telemarketing lists must be scrubbed against the national registry, and individual opt-out requests must be honored.
-- **Calling hours.** Federal rules limit telemarketing calls to between 8 a.m. and 9 p.m. in the recipient's local time, and some states are stricter.
-- **State mini-TCPA laws and registration.** Several states add consent, calling-hour, call-frequency or telemarketer registration requirements beyond federal rules.
-
-### Inbound compliance
-
-- **Call recording disclosures.** Some states require every party to consent to recording, so most operations announce recording on every call.
-- **Payment security.** Taking card payments by phone brings PCI DSS into scope. Pause-and-resume recording or DTMF masking keeps card numbers out of recordings.
-- **Health and financial data.** HIPAA applies to protected health information handled for covered entities, and GLBA applies to consumer financial information.
-- **Upsells on inbound calls.** Many inbound calls are exempt from parts of the TSR, but those exemptions generally do not extend to upselling. Adding an offer to an inbound call can bring telemarketing rules back into play.
-
-Industry rules layer on top of both: CMS marketing rules for Medicare third-party marketing organizations, the FDCPA for debt collection and RESPA for mortgage settlement services.
-
-## When to use a blended call center
-
-A blended call center uses the same agents for inbound and outbound work, with routing rules that prioritize incoming calls and fill idle time with outbound tasks. Blending makes sense when:
+Yes. A blended call center uses the same agents for both, with routing rules that put incoming calls first and fill idle time with outbound tasks. Blending makes sense when:
 
 - Inbound volume is uneven, leaving agents idle between peaks.
-- The outbound work is closely related, such as callbacks, follow-ups, reminders or leads from campaigns the agents already support.
-- You need coverage with a small team and cannot justify two dedicated groups.
-- Agents already have the product knowledge both sides require.
+- The outbound work is closely related: callbacks, follow-ups, reminders or leads from campaigns the agents already support.
+- The team is small and two dedicated groups would sit half idle.
+- Agents already know the product well enough for both kinds of call.
 
-Blending works poorly when service-level commitments are strict, when the outbound work needs a very different skill set (cold B2B prospecting versus technical support, for example), or when compliance requirements differ sharply between the two. Keep separate KPIs for each work type, and make sure outbound targets never tempt agents to delay answering inbound calls.
+It works poorly when service-level commitments are strict, when the outbound work needs a different skill set (cold B2B prospecting against technical support, say), or when the two sides carry different compliance rules. Keep separate metrics for each work type, and make sure outbound targets never tempt agents to leave inbound callers waiting. Callbrisk prices inbound and outbound programs on the same per-agent-hour basis, so one written proposal can cover both directions.
 
-## What to look for when outsourcing each
+## How is each priced?
 
-When evaluating inbound call center services, ask how the vendor forecasts and schedules against your interval-level volume, how quickly it can add agents for seasonal peaks, how it handles overflow and after-hours coverage, and how knowledge-base updates reach agents. Ask to see service level and FCR reporting by interval, not just monthly averages that hide bad hours.
+Dedicated outsourced programs in both directions are most often billed per agent hour. The differences show up in the alternatives.
 
-When evaluating outbound call center services, ask how lists are loaded, scrubbed and recycled, which dialer modes the vendor uses and why, how consent and DNC requests are recorded, and how outbound caller ID numbers are managed to protect answer rates. Ask for reporting that connects activity to outcomes, such as contacts, conversions and cost per acquisition by list source.
+| Pricing model | Usually used for | What you pay for | At Callbrisk |
+|---|---|---|---|
+| Per agent hour, dedicated | Inbound and outbound programs with steady volume | Each productive agent hour on your program | $25–$45 onshore, $8–$18 nearshore, $6–$14 offshore; ranges, not a quote |
+| Per agent hour for handle time | Answering and after-hours lines | The time agents spend on your calls | Same hourly ranges; any minimum is set in your proposal |
+| Per minute or per call | Many answering services | Each minute or each call answered | Not used for answering lines; Callbrisk bills handle time per agent hour |
+| Per qualified lead or appointment | Outbound lead generation and appointment setting | Results that meet criteria agreed before calling starts | Offered; price set in your proposal |
+| Pay per call or live transfer | Outbound qualification and pay-per-call campaigns | Live transfers that last past an agreed billable duration | Offered; price set in your proposal |
+| Hybrid | Outbound programs that want a shared-risk model | A lower hourly base plus a bonus per agreed result | Offered; base and bonus set in your proposal |
 
-For either type, listen to recorded calls before signing and agree on KPI definitions in writing.
+Price within each range depends on delivery location, dedicated or shared agents, coverage hours, script complexity and regulation, lead source quality, integrations and volume commitment. Any setup fee is itemized in the proposal before you commit. Our [call center pricing page](/pricing) explains each model, and the [call center outsourcing cost guide](/blog/call-center-outsourcing-cost) compares it with in-house cost.
 
-## Choosing the right model
+## How many agent hours will I need?
 
-Start with the outcome. If you need to absorb demand and keep customers satisfied, build or buy inbound capacity and measure service level, FCR and CSAT. If you need to create pipeline, revenue or retention, build outbound and measure contact rate, conversion and cost per acquisition. If you need both and volumes are modest, a well-managed blended team can deliver better agent utilization and lower cost, as long as each workstream keeps its own targets and reporting.`,
+Both directions end in the same unit, agent hours, but you get there differently. The inputs below are placeholders chosen to show the arithmetic. They are not benchmarks or Callbrisk results; use your own call data, or a pilot, to replace them.
+
+### Inbound: from call volume to hours
+
+1. **Workload hours = calls × average handle time.** 1,000 calls a week × 6 minutes ÷ 60 = 100 hours of talk, hold and after-call work.
+2. **Staffed hours = workload hours ÷ occupancy.** Agents cannot be on calls 100% of the time without long queues. At a planning occupancy of 80%, 100 ÷ 0.80 = 125 staffed hours a week.
+3. **Price the hours.** 125 × $25–$45 = $3,125–$5,625 a week onshore; 125 × $8–$18 = $1,000–$2,250 nearshore; 125 × $6–$14 = $750–$1,750 offshore.
+
+On a line billed for handle time only, as Callbrisk's answering lines are, the basis is the 100 workload hours: $2,500–$4,500 a week onshore. For a dedicated team, ask whether the quote counts scheduled hours or productive hours; the proposal fixes how productive time is counted.
+
+The occupancy shortcut is a first estimate. Staffing to a target such as 80% of calls answered in 20 seconds is done interval by interval with an Erlang C model, and small teams usually need lower occupancy, so more hours, to hit the same target.
+
+### Outbound: from a result target to hours
+
+1. **Conversations needed = target results ÷ conversion rate.** 20 appointments a week at 10% of conversations = 200 conversations.
+2. **Dials needed = conversations ÷ contact rate.** At 10% of dials reaching the right person, 200 ÷ 0.10 = 2,000 dials.
+3. **Agent hours = dials ÷ dials per agent hour.** At 25 dials an hour, 2,000 ÷ 25 = 80 hours a week.
+4. **Price the hours and divide by results.** 80 × $25–$45 = $2,000–$3,600 a week onshore, or $100–$180 per appointment (÷ 20). The same hours cost $640–$1,440 nearshore and $480–$1,120 offshore.
+
+Contact rate is the input that moves most, and it depends on your list. A pilot on your own data gives the real figure. Calling windows also cap outbound hours, because telemarketing calls to homes are limited to 8 a.m.–9 p.m. at the called person's location.
+
+## Which metrics does each type track?
+
+| Metric | Type | How it is calculated |
+|---|---|---|
+| Service level | Inbound | Calls answered within a target time ÷ calls offered |
+| Average speed of answer | Inbound | Total wait time ÷ calls answered |
+| Abandonment rate | Inbound | Callers who hang up before reaching an agent ÷ calls offered |
+| Average handle time | Both | (Talk + hold + after-call work) ÷ calls handled |
+| First contact resolution | Inbound | Issues resolved without a repeat contact ÷ issues handled |
+| Customer satisfaction (CSAT) | Inbound | Positive survey responses ÷ total responses |
+| Contact rate | Outbound | Dials that reach a live person ÷ dials; right-party contact counts only the person you meant to reach |
+| Conversion rate | Outbound | Target results (sales, appointments, qualified leads) ÷ contacts |
+| Cost per acquisition | Outbound | Program cost ÷ results |
+| Show rate | Outbound | Appointments held ÷ appointments booked |
+| Dialer abandonment | Outbound | Answered calls not connected to an agent within 2 seconds ÷ calls answered by a person |
+
+Inbound teams are judged on how well they meet demand, outbound teams on how efficiently they create it. Dialer abandonment is a compliance measure as well as a quality one: the Telemarketing Sales Rule's safe harbor requires it to stay at or below 3% of calls answered by a person, per campaign or per 30-day period ([16 CFR 310.4(b)(4)](https://www.ecfr.gov/current/title-16/part-310/section-310.4)).
+
+## Which compliance rules apply to each?
+
+Outbound calling carries more regulatory exposure because the business starts the contact. What follows summarizes the federal rules as published on eCFR on 12 December 2026; it is general information, not legal advice, and state laws can add to it.
+
+### Outbound: Telemarketing Sales Rule, TCPA and Do Not Call
+
+- **National Do Not Call Registry.** The FTC's Telemarketing Sales Rule (TSR) bars outbound sales calls to numbers on the registry unless the seller has the person's signed written agreement or an established business relationship, and it bars calls to anyone who has asked that seller not to call ([16 CFR 310.4(b)(1)(iii)](https://www.ecfr.gov/current/title-16/part-310/section-310.4)). The FCC's TCPA rules contain a parallel registry ban for residential subscribers ([47 CFR 64.1200(c)(2)](https://www.ecfr.gov/current/title-47/part-64/section-64.1200)).
+- **Calling hours.** Telemarketing calls to a person's home must fall between 8 a.m. and 9 p.m. at the called person's location, unless the person has agreed otherwise ([16 CFR 310.4(c)](https://www.ecfr.gov/current/title-16/part-310/section-310.4); [47 CFR 64.1200(c)(1)](https://www.ecfr.gov/current/title-47/part-64/section-64.1200)).
+- **Consent for autodialed or prerecorded calls.** Telemarketing calls to mobile numbers using an automatic telephone dialing system or a prerecorded voice need the called party's prior express written consent ([47 CFR 64.1200(a)(2)](https://www.ecfr.gov/current/title-47/part-64/section-64.1200)).
+- **Abandonment.** A call is abandoned if no agent connects within 2 seconds of the greeting. The safe harbor also requires letting a call ring 15 seconds or four rings and playing a recorded message naming the seller when no agent is free ([16 CFR 310.4(b)(4)](https://www.ecfr.gov/current/title-16/part-310/section-310.4)).
+- **Disclosures and caller ID.** Agents must promptly say who the seller is, that the call is a sales call and what is being sold, and the call must transmit a caller ID number ([16 CFR 310.4(d) and (a)(8)](https://www.ecfr.gov/current/title-16/part-310/section-310.4)).
+- **Business-to-business calls.** Most calls to businesses are exempt from the TSR, but since the 2024 amendments the rule's bans on misrepresentation still apply to them ([16 CFR 310.6(b)(7)](https://www.ecfr.gov/current/title-16/part-310/section-310.6)).
+
+### Inbound: mostly exempt, with exceptions
+
+- **Customer-initiated calls.** Calls a customer starts that were not prompted by a solicitation are exempt from the TSR ([16 CFR 310.6(b)(4)](https://www.ecfr.gov/current/title-16/part-310/section-310.6)).
+- **Calls answering an ad.** Calls responding to an ad in any medium other than direct mail are exempt too, except where the ad offers, among other listed categories, investment opportunities, debt relief, technical support or certain business opportunities ([16 CFR 310.6(b)(5)](https://www.ecfr.gov/current/title-16/part-310/section-310.6)). Calls answering direct mail are exempt only if the mail piece made the required disclosures ([16 CFR 310.6(b)(6)](https://www.ecfr.gov/current/title-16/part-310/section-310.6)).
+- **Upsells are not exempt.** None of those exemptions covers an upsell made on the call. The TSR treats an upsell as a separate telemarketing transaction ([16 CFR 310.2](https://www.ecfr.gov/current/title-16/part-310/section-310.2)), so the agent must make the TSR's sales disclosures for it (for an upsell by the same seller, only what differs from the first sale).
+- **Callbacks are outbound.** If an agent calls an inbound caller back later to sell, that is an outbound call and the outbound rules apply.
+- **Recording, payments and private data.** Some states require every party's consent to record, so most operations announce recording on every call. Taking card payments brings PCI DSS into scope, and health or financial information brings HIPAA or GLBA obligations.
+
+Industry rules sit on top of both, such as CMS marketing rules for Medicare plans and the FDCPA for debt collection. Our [compliance page](/compliance) describes how Callbrisk approaches these rules.
+
+## What are inbound and outbound telemarketing?
+
+The TSR defines telemarketing as "a plan, program, or campaign which is conducted to induce the purchase" of goods or services (or a donation) by telephone ([16 CFR 310.2](https://www.ecfr.gov/current/title-16/part-310/section-310.2)). That covers both directions:
+
+- **Outbound telemarketing:** agents call people on a list to sell, book or qualify. This is what most people mean by telemarketing, and it carries the Do Not Call, calling-hour, consent and disclosure rules above. See our [telemarketing services](/services/telemarketing) page.
+- **Inbound telemarketing:** agents answer calls generated by ads, mailers or a website and then sell, take the order or book the next step. Most of these calls are exempt from the TSR, but upsells, callbacks and ads for the categories listed above are not.
+
+Telesales is the closing end of either: an agent who finishes the sale on the call, whoever dialed.
+
+## What do inbound and outbound mean in BPO?
+
+In business process outsourcing (BPO), a "process" or "account" is one client program, so an **inbound process** is a program where outsourced agents handle contacts the client's customers start: calls, and often chat and email. An **outbound process** is a program where the agents start the contact: sales, lead generation, collections, surveys or retention calls. Job listings use the same terms to describe what an agent will do all day. Callbrisk is a BPO in this sense: an outsourced call center that runs inbound and outbound programs, billed per agent hour.
+
+## What should I ask before outsourcing either?
+
+For an inbound program:
+
+- How do you forecast and schedule against my call volume by interval, and how fast can you add agents for a seasonal peak?
+- How are overflow and after-hours calls handled, and who updates agents when my knowledge base changes?
+- Will I see service level and first contact resolution by interval, not just monthly averages?
+
+For an outbound program:
+
+- How are lists loaded, scrubbed against Do Not Call lists and recycled, and how is consent recorded?
+- Which dialer mode will my campaign use, and how is the abandonment rate kept within the safe harbor?
+- Which number shows on caller ID, and how is it registered?
+- Will reporting connect activity to results: contacts, conversions and cost per result by list source?
+
+For both: listen to recorded calls before signing, agree metric definitions in writing, and start with a pilot whose length, volume, measures and price are set up front. Our [guide to choosing a call center outsourcing company](/blog/how-to-choose-call-center-outsourcing-company) covers vendor selection in more depth.
+
+## Sources
+
+Read 12 December 2026.
+
+- Telemarketing Sales Rule, [16 CFR part 310](https://www.ecfr.gov/current/title-16/part-310) on eCFR (current through 9 December 2026): definitions in [310.2](https://www.ecfr.gov/current/title-16/part-310/section-310.2), abusive practices, Do Not Call, abandonment and calling hours in [310.4](https://www.ecfr.gov/current/title-16/part-310/section-310.4), exemptions in [310.6](https://www.ecfr.gov/current/title-16/part-310/section-310.6).
+- FCC TCPA rules, [47 CFR 64.1200](https://www.ecfr.gov/current/title-47/part-64/section-64.1200) on eCFR: consent for autodialed and prerecorded calls, calling hours and the national do-not-call registry.
+- Callbrisk, [pricing](/pricing).`,
     relatedServices: [
       "inbound-call-center",
       "outbound-call-center",
-      "after-hours-overflow",
+      "telemarketing",
     ],
     faqs: [
       {
         q: "What is the main difference between inbound and outbound call centers?",
-        a: "The difference is direction and purpose. An inbound call center answers calls customers initiate, usually for support, orders, billing or inquiries, and is measured on service level, handle time and resolution. An outbound call center initiates calls to leads or customers for sales, appointments, renewals or surveys, and is measured on contact rate, conversion and cost per acquisition.",
+        a: "Who starts the call. An inbound call center answers calls customers place, usually for support, orders, billing or bookings, and is measured on service level, handle time and resolution. An outbound call center places calls to leads or customers for sales, appointments, renewals or surveys, and is measured on contact rate, conversion and cost per result.",
       },
       {
         q: "Which is better, inbound or outbound call center services?",
-        a: "Neither is better in general because they solve different problems. Inbound services capture and serve existing demand, so they fit support, ordering and advertising response. Outbound services create new conversations, so they fit lead follow-up, sales, appointment setting and retention. Many businesses use both, often starting with whichever gap is costing them the most revenue or customer goodwill today.",
+        a: "Neither is better in general because they solve different problems. Inbound captures and serves demand that already exists, so it fits support, ordering and ad response. Outbound creates new conversations, so it fits lead follow-up, sales, appointment setting and retention. Many businesses use both, starting with whichever gap costs them the most revenue or goodwill today.",
       },
       {
-        q: "What is a blended call center?",
-        a: "A blended call center uses the same agents for inbound and outbound work. Routing software prioritizes incoming calls and fills idle time with outbound tasks such as callbacks, follow-ups or reminders. Blending improves agent utilization when inbound volume is uneven, but it requires cross-trained agents, clear priority rules and separate KPIs for each type of work.",
+        q: "How much does an inbound or outbound call center cost?",
+        a: "Dedicated outsourced programs in both directions are most often billed per agent hour. Callbrisk's published ranges are $25–$45 onshore, $8–$18 nearshore and $6–$14 offshore per agent hour; these are ranges, not a quote, and the exact rate is set in a written proposal. Outbound programs can also be priced per qualified lead, appointment or transfer, or as a hybrid.",
       },
       {
-        q: "What KPIs matter most for an outbound call center?",
-        a: "The most important outbound KPIs are contact rate, conversion rate and cost per acquisition, supported by dials per hour, talk time and, for appointment programs, show rate. Dialer abandonment also matters, because the Telemarketing Sales Rule safe harbor caps it at 3% of live-answered calls per campaign over 30 days. Track downstream results by lead source, not just activity.",
+        q: "Do Do Not Call rules apply to inbound calls?",
+        a: "Generally not to calls the customer starts, because the national Do Not Call rules restrict outbound calls. The Telemarketing Sales Rule exempts most customer-initiated calls, but not upsells made on them, and not calls answering ads for investment, debt relief, technical support, certain business opportunities and other listed categories. A callback you place later is an outbound call.",
       },
     ],
   },
