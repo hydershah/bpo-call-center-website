@@ -405,7 +405,7 @@ Yes. A blended call center uses the same agents for both, with routing rules tha
 - The team is small and two dedicated groups would sit half idle.
 - Agents already know the product well enough for both kinds of call.
 
-It works poorly when service-level commitments are strict, when the outbound work needs a different skill set (cold B2B prospecting against technical support, say), or when the two sides carry different compliance rules. Keep separate metrics for each work type, and make sure outbound targets never tempt agents to leave inbound callers waiting. Callbrisk prices inbound and outbound programs on the same per-agent-hour basis, so one written proposal can cover both directions.
+It works poorly when service-level commitments are strict, when the outbound work needs a different skill set (cold B2B prospecting against technical support, say), or when the two sides carry different compliance rules. Keep separate metrics for each work type, and make sure outbound targets never tempt agents to leave inbound callers waiting. Callbrisk's published per-agent-hour ranges apply to inbound and outbound programs alike.
 
 ## How is each priced?
 
@@ -461,7 +461,7 @@ Contact rate is the input that moves most, and it depends on your list. A pilot 
 | Show rate | Outbound | Appointments held ÷ appointments booked |
 | Dialer abandonment | Outbound | Answered calls not connected to an agent within 2 seconds ÷ calls answered by a person |
 
-Inbound teams are judged on how well they meet demand, outbound teams on how efficiently they create it. Dialer abandonment is a compliance measure as well as a quality one: the Telemarketing Sales Rule's safe harbor requires it to stay at or below 3% of calls answered by a person, per campaign or per 30-day period ([16 CFR 310.4(b)(4)](https://www.ecfr.gov/current/title-16/part-310/section-310.4)).
+Inbound teams are judged on how well they meet demand, outbound teams on how efficiently they create it. Dialer abandonment is a compliance measure as well as a quality one: to stay inside the Telemarketing Sales Rule's safe harbor, it must not exceed 3% of person-answered calls, counted per campaign, or per 30-day block when a campaign runs longer ([16 CFR 310.4(b)(4)](https://www.ecfr.gov/current/title-16/part-310/section-310.4)).
 
 ## Which compliance rules apply to each?
 
@@ -469,26 +469,26 @@ Outbound calling carries more regulatory exposure because the business starts th
 
 ### Outbound: Telemarketing Sales Rule, TCPA and Do Not Call
 
-- **National Do Not Call Registry.** The FTC's Telemarketing Sales Rule (TSR) bars outbound sales calls to numbers on the registry unless the seller has the person's signed written agreement or an established business relationship, and it bars calls to anyone who has asked that seller not to call ([16 CFR 310.4(b)(1)(iii)](https://www.ecfr.gov/current/title-16/part-310/section-310.4)). The FCC's TCPA rules contain a parallel registry ban for residential subscribers ([47 CFR 64.1200(c)(2)](https://www.ecfr.gov/current/title-47/part-64/section-64.1200)).
-- **Calling hours.** Telemarketing calls to a person's home must fall between 8 a.m. and 9 p.m. at the called person's location, unless the person has agreed otherwise ([16 CFR 310.4(c)](https://www.ecfr.gov/current/title-16/part-310/section-310.4); [47 CFR 64.1200(c)(1)](https://www.ecfr.gov/current/title-47/part-64/section-64.1200)).
-- **Consent for autodialed or prerecorded calls.** Telemarketing calls to mobile numbers using an automatic telephone dialing system or a prerecorded voice need the called party's prior express written consent ([47 CFR 64.1200(a)(2)](https://www.ecfr.gov/current/title-47/part-64/section-64.1200)).
-- **Abandonment.** A call is abandoned if no agent connects within 2 seconds of the greeting. The safe harbor also requires letting a call ring 15 seconds or four rings and playing a recorded message naming the seller when no agent is free ([16 CFR 310.4(b)(4)](https://www.ecfr.gov/current/title-16/part-310/section-310.4)).
-- **Disclosures and caller ID.** Agents must promptly say who the seller is, that the call is a sales call and what is being sold, and the call must transmit a caller ID number ([16 CFR 310.4(d) and (a)(8)](https://www.ecfr.gov/current/title-16/part-310/section-310.4)).
+- **National Do Not Call Registry.** The FTC's Telemarketing Sales Rule (TSR) bars outbound sales calls to registered numbers unless the seller can show a written agreement signed by that person or an established business relationship, and it bars calls to anyone who has asked that seller not to call ([16 CFR 310.4(b)(1)(iii)](https://www.ecfr.gov/current/title-16/part-310/section-310.4)). The FCC's TCPA rules contain a parallel registry ban for residential subscribers ([47 CFR 64.1200(c)(2)](https://www.ecfr.gov/current/title-47/part-64/section-64.1200)).
+- **Calling hours.** Telemarketing calls to a person's home must fall between 8 a.m. and 9 p.m. local time where that person is; the TSR allows other times only with the person's prior consent ([16 CFR 310.4(c)](https://www.ecfr.gov/current/title-16/part-310/section-310.4); [47 CFR 64.1200(c)(1)](https://www.ecfr.gov/current/title-47/part-64/section-64.1200)).
+- **Consent for autodialed or prerecorded calls.** Telemarketing to cell phones by autodialer, or using artificial or prerecorded voices, requires the called person's prior express written consent, under [47 CFR 64.1200(a)(2)](https://www.ecfr.gov/current/title-47/part-64/section-64.1200).
+- **Abandonment.** A call is abandoned if no agent connects within 2 seconds of the greeting. Besides the 3% cap, the safe harbor requires letting a call ring 15 seconds or four rings, playing a recording that gives the seller's name and phone number when no agent is free, and keeping records that show compliance ([16 CFR 310.4(b)(4)](https://www.ecfr.gov/current/title-16/part-310/section-310.4)).
+- **Disclosures and caller ID.** Agents must promptly disclose the seller's identity, that the purpose is to sell, and what kind of product or service is offered, and the call must transmit a caller ID number ([16 CFR 310.4(d) and (a)(8)](https://www.ecfr.gov/current/title-16/part-310/section-310.4)).
 - **Business-to-business calls.** Most calls to businesses are exempt from the TSR, but since the 2024 amendments the rule's bans on misrepresentation still apply to them ([16 CFR 310.6(b)(7)](https://www.ecfr.gov/current/title-16/part-310/section-310.6)).
 
 ### Inbound: mostly exempt, with exceptions
 
 - **Customer-initiated calls.** Calls a customer starts that were not prompted by a solicitation are exempt from the TSR ([16 CFR 310.6(b)(4)](https://www.ecfr.gov/current/title-16/part-310/section-310.6)).
 - **Calls answering an ad.** Calls responding to an ad in any medium other than direct mail are exempt too, except where the ad offers, among other listed categories, investment opportunities, debt relief, technical support or certain business opportunities ([16 CFR 310.6(b)(5)](https://www.ecfr.gov/current/title-16/part-310/section-310.6)). Calls answering direct mail are exempt only if the mail piece made the required disclosures ([16 CFR 310.6(b)(6)](https://www.ecfr.gov/current/title-16/part-310/section-310.6)).
-- **Upsells are not exempt.** None of those exemptions covers an upsell made on the call. The TSR treats an upsell as a separate telemarketing transaction ([16 CFR 310.2](https://www.ecfr.gov/current/title-16/part-310/section-310.2)), so the agent must make the TSR's sales disclosures for it (for an upsell by the same seller, only what differs from the first sale).
+- **Upsells are not exempt.** None of those exemptions covers an upsell made on the call. The TSR treats an upsell as a separate telemarketing transaction ([16 CFR 310.2](https://www.ecfr.gov/current/title-16/part-310/section-310.2)), so the agent must make the TSR's sales disclosures for it (for an upsell by the same seller, only what differs from the first sale) ([16 CFR 310.4(d)](https://www.ecfr.gov/current/title-16/part-310/section-310.4)).
 - **Callbacks are outbound.** If an agent calls an inbound caller back later to sell, that is an outbound call and the outbound rules apply.
-- **Recording, payments and private data.** Some states require every party's consent to record, so most operations announce recording on every call. Taking card payments brings PCI DSS into scope, and health or financial information brings HIPAA or GLBA obligations.
+- **Recording, payments and private data.** Some states require every party's consent to record, so many operations announce recording on every call. Taking card payments brings PCI DSS into scope, and handling health or financial information can bring HIPAA or GLBA obligations, depending on who the client is.
 
 Industry rules sit on top of both, such as CMS marketing rules for Medicare plans and the FDCPA for debt collection. Our [compliance page](/compliance) describes how Callbrisk approaches these rules.
 
 ## What are inbound and outbound telemarketing?
 
-The TSR defines telemarketing as "a plan, program, or campaign which is conducted to induce the purchase" of goods or services (or a donation) by telephone ([16 CFR 310.2](https://www.ecfr.gov/current/title-16/part-310/section-310.2)). That covers both directions:
+The TSR defines telemarketing as a "plan, program, or campaign" run by telephone to get people to buy goods or services or give to charity ([16 CFR 310.2](https://www.ecfr.gov/current/title-16/part-310/section-310.2)). That covers both directions:
 
 - **Outbound telemarketing:** agents call people on a list to sell, book or qualify. This is what most people mean by telemarketing, and it carries the Do Not Call, calling-hour, consent and disclosure rules above. See our [telemarketing services](/services/telemarketing) page.
 - **Inbound telemarketing:** agents answer calls generated by ads, mailers or a website and then sell, take the order or book the next step. Most of these calls are exempt from the TSR, but upsells, callbacks and ads for the categories listed above are not.
@@ -543,7 +543,7 @@ Read 12 December 2026.
       },
       {
         q: "Do Do Not Call rules apply to inbound calls?",
-        a: "Generally not to calls the customer starts, because the national Do Not Call rules restrict outbound calls. The Telemarketing Sales Rule exempts most customer-initiated calls, but not upsells made on them, and not calls answering ads for investment, debt relief, technical support, certain business opportunities and other listed categories. A callback you place later is an outbound call.",
+        a: "No. The Do Not Call rules restrict calls a seller places, not calls a customer makes. Other Telemarketing Sales Rule duties can still apply on an inbound call: its exemptions for customer-initiated calls do not cover upsells made on them, or calls answering ads for investment, debt relief, technical support, certain business opportunities and other listed categories. A callback you place later is an outbound call, so the Do Not Call rules apply to it.",
       },
     ],
   },
