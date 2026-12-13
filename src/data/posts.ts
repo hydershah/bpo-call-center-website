@@ -550,7 +550,7 @@ Read 12 December 2026.
   {
     slug: "what-is-pay-per-call",
     title: "What Is Pay Per Call? How Pay-Per-Call Leads Work and What They Cost",
-    metaTitle: "What Is Pay Per Call? How It Works, Costs and Contracts",
+    metaTitle: "What Is Pay Per Call? Costs, Contracts and Rules",
     metaDescription:
       "Pay per call explained: how calls become billable, published price ranges, cost-per-sale math, a buyer's contract checklist, fraud signals and TSR/TCPA rules.",
     excerpt:
@@ -599,7 +599,7 @@ If you run your own call ads, a call tracking platform issues local or toll-free
 
 The billable duration, often called the buffer, is the minimum call length that makes a call payable. It filters out misdials and hang-ups: a 10-second call rarely reaches a conversation, while a caller who stays on for a couple of minutes usually has. Buffers vary by vertical and offer. Simple offers qualify quickly and can use shorter buffers; offers that take longer to qualify need longer ones.
 
-Duration is only one clause. Invoca warns that in many agreements unanswered calls can still be billable even when they miss the duration requirement ([Invoca](https://invoca.com/blog/pay-per-call-11-common-questions-answered), read 13 Dec 2026), so read every billing term before the first call routes.
+Duration is only one clause. Invoca notes that a call nobody answers is often billable too, even when it falls short of the duration requirement ([Invoca](https://invoca.com/blog/pay-per-call-11-common-questions-answered), read 13 Dec 2026), so read every billing term before the first call routes.
 
 ### Pay-per-call contract checklist
 
@@ -702,20 +702,20 @@ A consumer dials in, but that does not take a campaign outside telemarketing law
 
 ### Telemarketing Sales Rule: most ad calls are exempt, some are not
 
-- **Calls answering an ad.** Calls a consumer places in response to an ad in any medium other than direct mail are exempt from the TSR, but not when the ad concerns investment opportunities, debt relief, technical support, certain business opportunities or other listed categories, and never for upsells made on the call ([16 CFR 310.6(b)(5)](https://www.ecfr.gov/current/title-16/part-310/section-310.6)).
-- **Debt relief fees.** On calls the rule covers, a debt relief seller may not request or receive a fee until at least one debt has been settled or otherwise changed under an agreement the customer signed and the customer has made at least one payment under it ([16 CFR 310.4(a)(5)](https://www.ecfr.gov/current/title-16/part-310/section-310.4)).
+- **Calls answering an ad.** Calls a consumer places in response to an ad in any medium other than direct mail are exempt from most of the TSR. The exemption does not reach ads for investment opportunities, debt relief, technical support, certain business opportunities or other listed categories; it never covers upsells made on the call; and the rule's bans on remotely created payment orders and cash-to-cash money transfers still apply ([16 CFR 310.6(b)(5)](https://www.ecfr.gov/current/title-16/part-310/section-310.6)).
+- **Debt relief fees.** On calls the rule covers, a debt relief seller may not request or receive a fee until, among other conditions, at least one debt has been settled or otherwise changed under an agreement the customer signed and the customer has made at least one payment under it ([16 CFR 310.4(a)(5)](https://www.ecfr.gov/current/title-16/part-310/section-310.4)).
 - **Records.** For covered calls, sellers and telemarketers must keep a record of each telemarketing call placed or received, including the numbers, date, time, duration and disposition, and where a transferred call went, for five years ([16 CFR 310.5(a)(2)](https://www.ecfr.gov/current/title-16/part-310/section-310.5)).
-- **Everyone in the chain.** Giving substantial assistance to a seller or telemarketer while knowing, or consciously avoiding knowing, that it is breaking the rule's bans on deceptive or abusive practices is itself a violation ([16 CFR 310.3(b)](https://www.ecfr.gov/current/title-16/part-310/section-310.3)). Ask how every call was generated.
+- **Everyone in the chain.** Substantially helping a seller or telemarketer is itself a violation when the helper knows, or deliberately avoids learning, that the seller or telemarketer is breaking the rule's bans on deceptive or abusive practices ([16 CFR 310.3(b)](https://www.ecfr.gov/current/title-16/part-310/section-310.3)). Ask how every call was generated.
 
 ### TCPA: the outreach that produced the call, and callbacks
 
-- **Consent for outreach.** Prerecorded marketing calls, and marketing calls or texts to a cell phone from an autodialer, need the called party's prior express written consent ([47 CFR 64.1200(a)(2)-(3)](https://www.ecfr.gov/current/title-47/part-64/section-64.1200)). That consent has to be written and signed by the consumer, name the number, and clearly authorize the seller to make those calls; the seller is the business on whose behalf the call is made (64.1200(f)(9)-(10)). If a publisher texted or called consumers to prompt the inbound call, ask for that record.
-- **One-to-one consent.** The FCC's "one-to-one" consent rule was vacated by the Eleventh Circuit in [Insurance Marketing Coalition v. FCC](https://media.ca11.uscourts.gov/opinions/pub/files/202410277.pdf) (January 24, 2025), and the current 64.1200(f)(9) has no one-to-one wording.
-- **Callbacks are outbound.** Calling back a caller who hung up is an outbound sales call, so the Do Not Call rules, and their exceptions such as a recent inquiry, apply ([16 CFR 310.4(b)(1)(iii)(B)](https://www.ecfr.gov/current/title-16/part-310/section-310.4); [47 CFR 64.1200(c)(2)](https://www.ecfr.gov/current/title-47/part-64/section-64.1200)), and sales calls to homes are limited to 8 a.m. to 9 p.m. local time where the called person is ([47 CFR 64.1200(c)(1)](https://www.ecfr.gov/current/title-47/part-64/section-64.1200)).
+- **Consent for outreach.** Prerecorded marketing calls, and marketing calls or texts to a cell phone from an autodialer, need the recipient's prior express written consent, which [47 CFR 64.1200(a)(2)-(3)](https://www.ecfr.gov/current/title-47/part-64/section-64.1200) requires. That consent has to be written and signed by the consumer, name the number, and clearly authorize the seller to make those calls, where "seller" means the company the calls are made for (64.1200(f)(9)-(10)). If a publisher texted or called consumers to prompt the inbound call, ask for that record.
+- **One-to-one consent.** In [Insurance Marketing Coalition v. FCC](https://media.ca11.uscourts.gov/opinions/pub/files/202410277.pdf) (January 24, 2025), the Eleventh Circuit struck down the FCC's "one-to-one" consent requirement, and the current 64.1200(f)(9) has no one-to-one wording.
+- **Callbacks are outbound.** Calling back a caller who hung up is an outbound sales call, so the Do Not Call rules, and their exceptions such as a recent inquiry, apply ([16 CFR 310.4(b)(1)(iii)(B)](https://www.ecfr.gov/current/title-16/part-310/section-310.4); [47 CFR 64.1200(c)(2)](https://www.ecfr.gov/current/title-47/part-64/section-64.1200)), and the window for sales calls to a home opens at 8 a.m. and closes at 9 p.m., in the consumer's own time zone ([47 CFR 64.1200(c)(1)](https://www.ecfr.gov/current/title-47/part-64/section-64.1200)).
 
 ### Medicare Advantage calls
 
-Medicare Advantage plans must require third-party marketing organizations to record all marketing and sales calls in full and keep them for six years, and, when generating leads, to tell a beneficiary on the phone that the call is going to a licensed agent able to enroll them in a new plan ([42 CFR 422.2274(g)](https://www.ecfr.gov/current/title-42/part-422/section-422.2274)). If you buy Medicare calls, ask how the publisher and network meet those terms.
+Medicare Advantage plans must make third-party marketing organizations (TPMOs) record every marketing and sales call from start to finish and retain the recordings for at least six years. A TPMO generating leads must also, where it applies, tell the beneficiary that the transfer is to a licensed agent who can enroll the beneficiary in a new plan. Both duties are in [42 CFR 422.2274(g)](https://www.ecfr.gov/current/title-42/part-422/section-422.2274). If you buy Medicare calls, ask how the publisher and network meet those terms.
 
 Our [compliance page](/compliance) explains how Callbrisk approaches calling rules.
 
