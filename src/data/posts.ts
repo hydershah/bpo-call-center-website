@@ -549,119 +549,202 @@ Read 12 December 2026.
   },
   {
     slug: "what-is-pay-per-call",
-    title: "What Is Pay Per Call? How Pay-Per-Call Leads Work",
-    metaTitle: "What Is Pay Per Call? How It Works for Buyers",
+    title: "What Is Pay Per Call? How Pay-Per-Call Leads Work and What They Cost",
+    metaTitle: "What Is Pay Per Call? How It Works, Costs and Contracts",
     metaDescription:
-      "What is pay per call? Learn how pay-per-call leads work, who the players are, how billable calls are defined, and how buyers control fraud and TCPA risk.",
+      "Pay per call explained: how calls become billable, published price ranges, cost-per-sale math, a buyer's contract checklist, fraud signals and TSR/TCPA rules.",
     excerpt:
-      "Pay per call lets advertisers pay only for qualified inbound phone calls. Here is how the model works, where it performs best, and how buyers protect themselves from low-quality traffic.",
+      "Pay per call means paying for qualified inbound phone calls instead of clicks or form leads. This buyer's guide covers how calls become billable, what they cost per sale, what to put in the contract, which fraud signals to watch and which federal rules apply.",
     date: "2026-12-05",
+    updated: "2026-12-13",
     category: "Lead Generation",
     primaryKeyword: "pay per call",
-    body: `Pay per call is a performance marketing model in which an advertiser pays for qualified inbound phone calls instead of clicks or form fills. A call becomes billable when it meets agreed criteria, typically a minimum call duration, an approved geography and time window, and sometimes answers to IVR qualifying questions.
+    body: `Pay per call is a form of performance marketing where a business pays for each qualified inbound phone call, not each click or form lead. A call becomes billable when it meets written rules, usually a minimum connected duration, approved area and hours, and a new caller. Callbrisk is a call center whose agents can answer and qualify those calls.
 
-Because callers dial in by choice, pay-per-call leads tend to carry higher intent than most web leads. That intent comes at a higher price per unit, and the model has its own vocabulary, economics and risks. This guide explains how pay per call works, how it compares with pay-per-lead and live transfers, and what buyers should put in place before scaling a campaign.
+The business that pays is the buyer, or advertiser. The calls come from publishers (affiliates who run the ads), often through a network that routes calls and settles payment. This guide is written for buyers: how a pay-per-call campaign works, what makes a call billable, what calls cost per sale, what to put in the contract, which fraud signals to watch and which federal rules apply.
 
-## How pay per call works
+## How does pay per call work?
 
-A typical pay-per-call campaign involves four parties.
+A typical campaign has four parties:
 
-### The advertiser (buyer)
+| Party | Role | How it gets paid |
+|---|---|---|
+| Buyer (advertiser) | The business that wants the calls: an insurance agency, a law firm, a home services company, a debt relief provider. Sets the rules and answers the calls | Pays a price per billable call |
+| Publisher (affiliate) | Generates calls with search, social, display, TV, radio, direct mail, websites or comparison content, each showing a tracking number | Earns a payout per billable call |
+| Network | Recruits publishers, assigns tracking numbers, routes calls, enforces caps and handles payment both ways. Some buyers work with publishers directly instead | Keeps the difference between the buyer's price and the publisher's payout |
+| Call tracking platform | Issues the numbers, records and routes calls, applies IVR filters, measures duration and can run real-time bidding between buyers | Software fees |
 
-The business that wants the calls: an insurance agency, a law firm, a home services company or a debt relief provider. The buyer sets the rules, including which states or zip codes, which hours, how many calls per day, how long a call must last to be billable and what it will pay. The buyer also needs licensed agents, intake staff or a call center ready to answer every routed call.
-
-### The publisher (affiliate)
-
-The traffic source. Publishers generate calls through search ads, social media, display and native advertising, TV, radio, direct mail, websites and comparison content. They are paid per qualifying call, so they are motivated to send as many as possible, which is exactly why buyer-side controls matter.
-
-### The network
-
-Many campaigns run through a pay-per-call network or marketplace that recruits publishers, assigns tracking numbers, routes calls to buyers, enforces caps and handles payments in both directions. Some buyers skip the network and work directly with publishers.
-
-### The call tracking and routing platform
-
-The technology layer under everything. Each publisher or traffic source gets unique tracking numbers, so every call is attributed to its source. The platform records calls, applies IVR filters, routes by geography and hours, measures duration and often supports real-time bidding, where several buyers bid on a call before it connects.
+The price you pay and the payout a publisher earns are different numbers. A network's margin sits between them, so a publisher's advertised payout tells you little about your cost.
 
 ### The life of a pay-per-call lead
 
-1. A consumer sees an ad or listing and calls the number displayed.
-2. The tracking platform identifies the source and the caller ID, then checks for duplicates and blocked numbers.
-3. An IVR may ask qualifying questions, such as zip code, age range, homeownership, or whether the caller already has a policy or an attorney.
-4. Qualified calls route to a buyer whose hours, geography and caps match. Unqualified calls are filtered out or sent elsewhere.
-5. The call connects. If it lasts past the billable duration threshold, it becomes billable.
-6. The buyer reports outcomes back, ideally by source, so the network and publishers can optimize.
+1. A consumer sees an ad or listing and calls the number on it.
+2. The tracking platform attributes the call to its source and checks the caller ID against duplicates and blocked numbers.
+3. An IVR may ask qualifying questions: zip code, age range, homeownership, whether the caller already has a policy or an attorney.
+4. Calls that pass route to a buyer whose hours, area and caps match. Real-time bidding, where offered, lets several buyers bid for the call before it connects.
+5. The call connects. If it lasts past the billable duration, the buyer is charged.
+6. The buyer reports outcomes back by source, so weak sources can be cut.
 
-## Billable duration thresholds explained
+## Is pay per call the same as a 900 number?
 
-The billable duration, often called the buffer, is the minimum call length that makes a call payable. It exists because a 10-second call is usually a misdial or a hang-up, while a caller who stays on the line for a couple of minutes has usually engaged with an agent.
+No. In federal rules, "pay-per-call services" means something else: services on a 900 number where the caller pays a per-call or per-time-interval charge greater than, or on top of, the charge for carrying the call ([47 CFR 64.1501(a)](https://www.ecfr.gov/current/title-47/part-64/section-64.1501)). The FTC's 900-number rule, [16 CFR part 308](https://www.ecfr.gov/current/title-16/part-308), takes its definition from the same statute, 47 U.S.C. 228. In pay-per-call marketing the caller dials a free or ordinary number and the business receiving the call pays. If you were searching for premium-rate information lines, those rules are the place to start; the rest of this guide is about the advertising model.
 
-Buffers vary by vertical, offer and buyer. Short buffers suit simple offers that qualify quickly; longer buffers suit offers where intent takes longer to establish. When negotiating, clarify:
+## How do you get a pay per call number?
 
-- **When the clock starts.** Does duration count from when your agent answers, or from when the call enters the tracking system, including IVR and hold time? The difference can make calls billable that never reached a real conversation.
-- **Duplicate windows.** If the same caller dials again within a set number of days, is the second call billable?
-- **Returns and disputes.** Which calls can be disputed (wrong numbers, out-of-area callers, existing customers, obvious fraud) and within what time frame?
-- **Hours and capacity.** Calls routed while your center is closed or at capacity should not be billable.
+As a buyer you usually do not need one. The publisher or network shows its own tracking number in the ad and forwards each call to the destination number you give it, so the call arrives on your existing line or call center queue.
 
-## Pay-per-call vs pay-per-lead vs live transfer
+If you run your own call ads, a call tracking platform issues local or toll-free tracking numbers. Invoca describes two methods: a unique tracking phone number assigned to each publisher or campaign, and dynamic tracking numbers that a code snippet on a landing page swaps in per visitor to capture the source, campaign and keyword ([Invoca](https://invoca.com/blog/pay-per-call-11-common-questions-answered), read 13 Dec 2026). Static numbers suit print, radio and TV; dynamic numbers suit websites.
 
-| Factor | Pay-per-call | Pay-per-lead | Live transfer |
+## What makes a call billable?
+
+The billable duration, often called the buffer, is the minimum call length that makes a call payable. It filters out misdials and hang-ups: a 10-second call rarely reaches a conversation, while a caller who stays on for a couple of minutes usually has. Buffers vary by vertical and offer. Simple offers qualify quickly and can use shorter buffers; offers that take longer to qualify need longer ones.
+
+Duration is only one clause. Invoca warns that in many agreements unanswered calls can still be billable even when they miss the duration requirement ([Invoca](https://invoca.com/blog/pay-per-call-11-common-questions-answered), read 13 Dec 2026), so read every billing term before the first call routes.
+
+### Pay-per-call contract checklist
+
+| Term | What to pin down in writing | Why it matters |
+|---|---|---|
+| Clock start | Does duration count from when a person answers, or from connection, including IVR and hold time? | Counting IVR and hold time can make calls billable that never reached a conversation |
+| Billable duration | The buffer in seconds, per campaign or per call type | Too short and you pay for hang-ups; too long and good publishers leave |
+| Unanswered and abandoned calls | Whether calls you miss, or that ring out after hours, are billed | You may pay for calls your team never took |
+| Duplicate window | How many days before the same caller is billable again, and whether it applies across all sources | Without it, one consumer can be billed several times |
+| Geography | Whether area is judged by caller number, IVR zip code or agent confirmation | Out-of-area calls are a common dispute |
+| Hours, caps and concurrency | Time zones, daily and hourly caps, how many calls at once | Calls routed when you are closed or full should not bill |
+| Returns and disputes | Which reasons qualify (wrong number, existing customer, out of area, fraud), the evidence required and the deadline | A 48-hour dispute window is worthless if you review recordings weekly |
+| Recording access | Who records, how long recordings are kept, whether you can play any billed call | Recordings settle disputes and expose bad sources |
+| Source transparency | Sub-ID or source reporting, and approval of every ad, script and landing page | You cannot cut a bad source you cannot see |
+| Consent records | For any texts, prerecorded or autodialed calls that prompted the inbound call, the consent wording, date, number and the seller it names | The FCC's consent definition names the seller (see the rules section below) |
+| Caller data | Whether the publisher or network may sell the same caller to another buyer | Determines whether the call is really exclusive |
+| Price changes and payment | Notice period for price changes, invoicing, minimums | Avoids surprises when a campaign scales |
+
+## How much does a pay-per-call lead cost?
+
+There is no public price list, and prices vary by vertical, geography, buffer length and exclusivity. CallScaler, a call tracking vendor, publishes example ranges per call in its guide to pay per call ([CallScaler](https://callscaler.com/blog/what-is-pay-per-call), dated 5 January 2026, read 13 Dec 2026):
+
+| Vertical (CallScaler's grouping) | Published example range per call |
+|---|---|
+| Home services (e.g. HVAC, plumbing, roofing, pest control) | $30–75 |
+| Insurance | $20–150 |
+| Automotive | $25–100 |
+| Financial services | $40–200 |
+| Healthcare | $50–200 |
+| Legal | $100–500+ |
+
+These are a vendor's examples with no stated method, not audited market data. Treat them as a sense of scale and price from your own numbers.
+
+### From price per call to cost per sale
+
+The number that matters is cost per sale, and it depends on three inputs: the price per billable call, the share of billable calls that close, and the cost of answering every routed call, billable or not. The figures below are placeholders chosen to show the arithmetic, not market data or Callbrisk results. The answering cost uses $30 per agent hour, a placeholder inside Callbrisk's published $25–$45 onshore range.
+
+| Step | A: baseline | B: lower close rate | C: pricier calls, better close |
 |---|---|---|---|
-| What you pay for | Inbound calls past a duration threshold | Contact records, usually from web forms | A prospect qualified by an agent and connected to you live |
-| Who initiates contact | Consumer calls in | Your team calls the lead | Agent calls or answers, qualifies, then transfers |
-| Intent level | High: the consumer chose to call | Varies with source and freshness | High, plus verified qualification |
-| Speed | Real time | Depends on your speed-to-lead | Real time |
-| Qualification depth | IVR filters and call duration | Form fields only | Scripted agent qualification |
-| Exclusivity | Usually exclusive per call | Often shared with several buyers unless sold as exclusive | Usually exclusive |
-| Relative cost per unit | Higher | Lowest | Highest |
-| Main risk | Low-quality or fraudulent traffic | Low contact rates, stale or shared leads | Over-promised qualification |
+| Calls routed to you in a month | 200 | 200 | 200 |
+| Share that pass the billable rules | 70% | 70% | 70% |
+| Billable calls | 140 | 140 | 140 |
+| Price per billable call | $40 | $40 | $80 |
+| Call spend | $5,600 | $5,600 | $11,200 |
+| Answering: 200 calls × 12 min = 40 agent hours × $30 | $1,200 | $1,200 | $1,200 |
+| Close rate on billable calls | 25% | 10% | 20% |
+| Sales | 35 | 14 | 28 |
+| **Cost per sale** (total ÷ sales) | **$194** | **$486** | **$443** |
 
-Pay-per-lead gives you volume at a low unit price but leaves the work of reaching and qualifying each lead to your team. Pay per call removes the contact problem. Live transfers add a human qualification layer, which costs more but sends your closers fewer wasted conversations. Compare all three on cost per sale or signed case, never on cost per unit alone.
+Three lessons from the table:
 
-## Verticals where pay per call works best
+- **Close rate moves cost per sale more than price.** Dropping the close rate from 25% to 10% (A to B) makes each sale 2.5 times as expensive at the same price per call.
+- **Cheap calls are not cheap sales.** C pays twice A's price per call yet costs less per sale than B, because more of its callers buy.
+- **Unbilled calls still cost money.** Your team answers the 60 calls that never bill, so answering cost belongs in the total. The 40 hours here are handle time only; a dedicated team is staffed for the hours calls may arrive, which adds hours.
 
-Pay per call performs best where a phone conversation is a natural step in buying, customer value is high and the buyer can answer calls in real time.
+To find the most you can pay per call, work backwards: **maximum price per billable call = target cost per sale × close rate − answering cost per billable call.** With a $300 target, a 20% close rate and answering at $1,200 ÷ 140 ≈ $8.57 per billable call: $300 × 0.20 − $8.57 ≈ $51.
 
-- **Insurance.** Medicare, ACA health, final expense, auto, home and life insurance are among the largest pay-per-call categories, because licensed agents can quote and often enroll on the first call. Medicare campaigns must also follow CMS rules for third-party marketing organizations, including required disclaimers and call recording.
-- **Home services.** HVAC, plumbing, roofing, water damage, pest control and similar trades, where an urgent problem makes callers want a provider now.
-- **Legal.** Personal injury, workers' compensation, mass tort and other case types where intake can screen a case quickly and a signed client is valuable.
-- **Debt and financial services.** Debt settlement, tax resolution and personal loans. Debt relief offers deserve extra care: the Telemarketing Sales Rule covers many inbound debt relief calls generated by advertising, including its ban on collecting fees before a debt has actually been settled or reduced and the consumer has made a payment under that agreement.
+## Pay per call vs pay per lead vs live transfer vs an hourly calling team
 
-Pay per call is a weaker fit when the product is low-value, when buyers mostly self-serve online, or when the buyer cannot staff phones during the hours traffic runs.
+| Model | What you pay for | Who reaches the consumer | Main risk | Fits when |
+|---|---|---|---|---|
+| Pay per click (your own call ads) | Each ad click or call from your ad | The consumer calls you | You carry all media risk | You can manage ads and answer every call |
+| Pay per lead | Contact records, usually from web forms, often shared | Your team calls the lead | Stale or shared leads, low contact rates, consent quality | You have callers with time to work leads fast |
+| Pay per call | Inbound calls past a billable duration | The consumer calls in | Low-quality or fraudulent traffic | Your product sells on the phone and you can answer live |
+| Live transfer | A prospect qualified by an agent and connected to you live | A qualifying agent, then your closer | Over-promised qualification | Your closers are expensive and need screened conversations |
+| Hourly calling team | Agent hours spent on your program | Agents you direct, inbound or outbound | Paying for hours that do not convert | You already have the leads or calls and need people to work them |
 
-## Fraud and quality controls
+Pay per lead gives volume at a low unit price but leaves reaching and qualifying each lead to you. Pay per call removes the contact problem. [Live transfers](/services/live-transfers) add a human screen before your closer picks up. An hourly team, such as a Callbrisk [inbound call center](/services/inbound-call-center) program, prices the people rather than the result. Compare all of them on cost per sale or signed case, never on cost per unit.
 
-Because publishers are paid per qualifying call, buyers need protection against traffic that looks billable but is not. Common problems include repeat callers billed more than once, misleading ads that attract the wrong audience, incentivized calls, automated or bot-generated calls, and callers kept on the line just long enough to cross the buffer.
+## Which industries use pay per call?
 
-Controls that help:
+Pay per call works where a phone conversation is a natural step in buying, a customer is worth a lot and the buyer can answer in real time:
 
-- **Source transparency.** Require sub-ID or source-level reporting so you can see which traffic sources produce sales, not just calls.
-- **Creative and landing page approval.** Review every ad, script and page that drives calls to you before it runs.
-- **Deduplication.** Block repeat callers within a defined window so you never pay twice for the same consumer.
-- **Caller ID and carrier checks.** Filter invalid, blocked and known-bad numbers.
-- **Recording review.** Listen to samples from every source, especially new ones, and score them on intent and fit.
-- **Outcome feedback.** Send sales or disposition data back to the network so weak sources can be cut quickly.
-- **Caps and gradual scaling.** Start with daily caps and raise them only as quality is proven.
+- **Insurance.** Medicare, ACA health, final expense, auto, home and life, where licensed agents can quote and often enroll on the first call.
+- **Home services.** HVAC, plumbing, roofing, water damage and pest control, where an urgent problem makes callers want a provider now.
+- **Legal.** Personal injury, workers' compensation, mass tort and other case types where intake can screen a case quickly.
+- **Debt and financial services.** Debt settlement, tax resolution and personal loans, which carry the extra rules covered below.
 
-## Compliance considerations
+It is a weaker fit when the product is low-value, when buyers mostly self-serve online, or when you cannot staff phones during the hours traffic runs.
 
-Inbound calls are consumer-initiated, but that does not make a pay-per-call campaign compliance-free. Buyers can share exposure for the marketing that produced their calls, so it pays to understand how every call was generated. This is a general overview, not legal advice.
+## How do you spot pay-per-call fraud?
 
-- **TCPA consent.** If calls or texts are sent to consumers to drive the inbound call, or if you call back people who hung up, consent requirements under the TCPA and state mini-TCPA laws may apply. Ask publishers how consent was captured, what language was used and how long records are kept.
-- **Lead generation consent rules.** Rules for how consent is collected and shared through comparison sites and lead generators have been in flux in recent years. Confirm current requirements with counsel before scaling.
-- **Advertising claims.** Ads must not be deceptive. Misleading messages, such as implying a government affiliation, create legal risk and also produce poor-quality calls.
-- **Industry rules.** CMS rules for Medicare marketing, TSR provisions for debt relief, state bar advertising rules for law firms and licensing requirements for insurance agents all govern the conversations your agents have.
-- **Recording and disclosures.** Announce call recording, scrub any outbound follow-up against the National DNC Registry, and retain recordings according to your policy and any industry requirements.
+Publishers are paid per billable call, so some traffic is built to look billable. Read your call log by source:
 
-## How to launch a pay-per-call campaign
+| Signal in your call log | What it can mean | Control |
+|---|---|---|
+| Many calls end a few seconds after the billable duration | Callers prompted or held to cross the buffer | Plot duration by source; review recordings near the threshold; pay on outcome for that source |
+| The same caller ID across days or sources | Repeat callers or recycled traffic | One duplicate window across every source |
+| Callers who do not know what they called about, or mention a different offer or a "government program" | Misleading ads | Approve every ad and page; code dispositions; cut the source |
+| Calls from area codes or zip codes outside your area | Out-of-area traffic | Filter on caller location and IVR zip; dispute in the return window |
+| Silence, recorded audio, or identical IVR inputs across calls | Automated calls | IVR challenge question, line-type checks, recording review |
+| A high billable rate with a near-zero close rate | Traffic tuned to the billing rule, not the buyer | Cap the source, then cut it |
+| Calls billed while you were closed or at cap | Routing set wrong | Hours and caps in the contract; credit for out-of-hours calls |
 
-1. **Define a qualified call.** Geography, hours, caller criteria, buffer length, duplicate window and return policy.
-2. **Make sure you can answer.** Missed calls waste money and damage publisher relationships. Staff for the hours you buy, or add an overflow team.
-3. **Start small.** Test a few sources with daily caps and review recordings before scaling.
-4. **Track to revenue.** Measure cost per sale, case or policy by source, not just cost per call.
-5. **Optimize weekly.** Adjust buffers, IVR questions, hours and sources based on what recordings and conversion data show.
+Start new sources with daily caps and raise them only as recordings and sales data prove quality. For how to screen a caller once connected, see the [lead qualification process](/blog/lead-qualification-process).
 
-Price per billable call varies widely by vertical, geography, buffer length and exclusivity, with high-value categories such as legal and insurance generally commanding the highest prices. Done well, pay per call gives sales teams a steady flow of real-time, high-intent conversations. The difference between a profitable program and an expensive one usually comes down to the definition of a billable call, the quality controls behind it and the team answering the phone.`,
-    relatedServices: ["pay-per-call", "live-transfers", "lead-generation"],
+## Which federal rules apply to pay-per-call campaigns?
+
+A consumer dials in, but that does not take a campaign outside telemarketing law. What follows summarizes federal rules as published on eCFR on 13 December 2026. It is general information, not legal advice; state laws can add to it, and your counsel should review your campaign.
+
+### Telemarketing Sales Rule: most ad calls are exempt, some are not
+
+- **Calls answering an ad.** Calls a consumer places in response to an ad in any medium other than direct mail are exempt from the TSR, but not when the ad concerns investment opportunities, debt relief, technical support, certain business opportunities or other listed categories, and never for upsells made on the call ([16 CFR 310.6(b)(5)](https://www.ecfr.gov/current/title-16/part-310/section-310.6)).
+- **Debt relief fees.** On calls the rule covers, a debt relief seller may not request or receive a fee until at least one debt has been settled or otherwise changed under an agreement the customer signed and the customer has made at least one payment under it ([16 CFR 310.4(a)(5)](https://www.ecfr.gov/current/title-16/part-310/section-310.4)).
+- **Records.** For covered calls, sellers and telemarketers must keep a record of each telemarketing call placed or received, including the numbers, date, time, duration and disposition, and where a transferred call went, for five years ([16 CFR 310.5(a)(2)](https://www.ecfr.gov/current/title-16/part-310/section-310.5)).
+- **Everyone in the chain.** Giving substantial assistance to a seller or telemarketer while knowing, or consciously avoiding knowing, that it is breaking the rule's bans on deceptive or abusive practices is itself a violation ([16 CFR 310.3(b)](https://www.ecfr.gov/current/title-16/part-310/section-310.3)). Ask how every call was generated.
+
+### TCPA: the outreach that produced the call, and callbacks
+
+- **Consent for outreach.** Prerecorded marketing calls, and marketing calls or texts to a cell phone from an autodialer, need the called party's prior express written consent ([47 CFR 64.1200(a)(2)-(3)](https://www.ecfr.gov/current/title-47/part-64/section-64.1200)). That consent has to be written and signed by the consumer, name the number, and clearly authorize the seller to make those calls; the seller is the business on whose behalf the call is made (64.1200(f)(9)-(10)). If a publisher texted or called consumers to prompt the inbound call, ask for that record.
+- **One-to-one consent.** The FCC's "one-to-one" consent rule was vacated by the Eleventh Circuit in [Insurance Marketing Coalition v. FCC](https://media.ca11.uscourts.gov/opinions/pub/files/202410277.pdf) (January 24, 2025), and the current 64.1200(f)(9) has no one-to-one wording.
+- **Callbacks are outbound.** Calling back a caller who hung up is an outbound sales call, so the Do Not Call rules, and their exceptions such as a recent inquiry, apply ([16 CFR 310.4(b)(1)(iii)(B)](https://www.ecfr.gov/current/title-16/part-310/section-310.4); [47 CFR 64.1200(c)(2)](https://www.ecfr.gov/current/title-47/part-64/section-64.1200)), and sales calls to homes are limited to 8 a.m. to 9 p.m. local time where the called person is ([47 CFR 64.1200(c)(1)](https://www.ecfr.gov/current/title-47/part-64/section-64.1200)).
+
+### Medicare Advantage calls
+
+Medicare Advantage plans must require third-party marketing organizations to record all marketing and sales calls in full and keep them for six years, and, when generating leads, to tell a beneficiary on the phone that the call is going to a licensed agent able to enroll them in a new plan ([42 CFR 422.2274(g)](https://www.ecfr.gov/current/title-42/part-422/section-422.2274)). If you buy Medicare calls, ask how the publisher and network meet those terms.
+
+Our [compliance page](/compliance) explains how Callbrisk approaches calling rules.
+
+## How do you launch a pay-per-call campaign as a buyer?
+
+1. **Define a qualified call.** Area, hours, caller criteria, buffer, duplicate window and return policy, using the checklist above.
+2. **Set your maximum price.** Work backwards from your target cost per sale and close rate, as in the formula above.
+3. **Make sure every call is answered.** Missed calls waste spend, may still bill and annoy publishers. Staff the hours you buy, or add an [after-hours and overflow team](/services/after-hours-overflow).
+4. **Start small.** Test a few sources with daily caps and review recordings before raising them.
+5. **Track to revenue.** Measure cost per sale, case or policy by source, not cost per call.
+6. **Review weekly.** Adjust the buffer, IVR questions, hours and sources from recordings and sales data.
+
+### Where Callbrisk fits
+
+Callbrisk is an outsourced inbound and outbound call center. Its agents can answer the calls a campaign sends you, screen callers against your criteria, then transfer them to your closers or book the next step. Programs are priced per agent hour: $25–$45 onshore, $8–$18 nearshore and $6–$14 offshore (ranges, not a quote; the exact price is set in a written proposal). The [pricing page](/pricing) also lists pay-per-call and live transfers billed past a billable duration as models to ask about; any price per call or threshold would be set in your proposal. See [how Callbrisk handles pay-per-call programs](/services/pay-per-call), or [tell us about your campaign](/contact).
+
+## Sources
+
+Read 13 December 2026.
+
+- FTC Telemarketing Sales Rule, [16 CFR part 310](https://www.ecfr.gov/current/title-16/part-310) on eCFR (current through 10 December 2026): assisting and facilitating in [310.3(b)](https://www.ecfr.gov/current/title-16/part-310/section-310.3), debt relief fees, Do Not Call and calling hours in [310.4](https://www.ecfr.gov/current/title-16/part-310/section-310.4), recordkeeping in [310.5](https://www.ecfr.gov/current/title-16/part-310/section-310.5), exemptions in [310.6](https://www.ecfr.gov/current/title-16/part-310/section-310.6).
+- FCC TCPA rules, [47 CFR 64.1200](https://www.ecfr.gov/current/title-47/part-64/section-64.1200), and the 900-number definition in [47 CFR 64.1501](https://www.ecfr.gov/current/title-47/part-64/section-64.1501), on eCFR.
+- FTC 900-number rule, [16 CFR part 308](https://www.ecfr.gov/current/title-16/part-308), on eCFR.
+- CMS Medicare Advantage marketing rules, [42 CFR 422.2274](https://www.ecfr.gov/current/title-42/part-422/section-422.2274), on eCFR.
+- Eleventh Circuit, [Insurance Marketing Coalition v. FCC](https://media.ca11.uscourts.gov/opinions/pub/files/202410277.pdf), No. 24-10277 (January 24, 2025).
+- Invoca, [Pay-Per-Call: 14 Common Questions Answered](https://invoca.com/blog/pay-per-call-11-common-questions-answered) (June 10, 2025).
+- CallScaler, [What Is Pay-Per-Call?](https://callscaler.com/blog/what-is-pay-per-call) (January 5, 2026).
+- Callbrisk, [pricing](/pricing).`,
+    relatedServices: ["pay-per-call", "live-transfers", "inbound-call-center"],
     faqs: [
       {
         q: "How does pay per call work?",
