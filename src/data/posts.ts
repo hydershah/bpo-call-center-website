@@ -13,7 +13,7 @@ export const posts: Post[] = [
     updated: "2026-12-15",
     category: "Pricing",
     primaryKeyword: "answering service cost",
-    body: `An answering service costs $1.09–$1.95 a receptionist minute at the per-minute vendors priced below, $7–$10 a call on per-call bundles, or a flat $199 a month for an AI receptionist (pricing pages re-checked 15 December 2026). Callbrisk bills per agent hour of handle time instead: $25–$45 onshore, $8–$18 nearshore, $6–$14 offshore.
+    body: `An answering service costs $1.09–$1.95 a receptionist minute at the per-minute vendors priced below, $7–$10 a call on per-call bundles, or a flat $199 a month for an AI receptionist (pricing pages re-checked 15 December 2026). Callbrisk bills per agent hour of handle time instead: $25–$45 onshore, $8–$18 nearshore, $6–$14 offshore (published ranges, not a quote).
 
 Those headline numbers hide most of the difference between two bills. The unit you are billed in, how each call is rounded, what counts as billable work and whether there is a minimum decide what you actually pay. This guide sets out what vendors publish, what moves the total, and one month of calls priced at five vendors, with the arithmetic shown.
 
@@ -38,7 +38,7 @@ Want your own month priced this way? [Send Callbrisk last month's call count and
 
 ### Per minute
 
-You buy a monthly bundle of receptionist minutes, or pay a small base fee and a rate for every minute. It suits short calls. The catch is rounding: AnswerFirst's pricing page notes that a 65-second call billed in half-minute or full-minute steps is charged as 90 or 120 seconds. Ask whether the time an agent spends writing up a message after the caller hangs up is billed as well. Moneypenny's US pricing page answers both openly: live plans bill receptionist time plus up to 180 seconds of wrap-up per call, rounded up to the next 30 seconds, and every answered call counts, spam and silent calls included. Premium plans also cost more per minute than the table above: Moneypenny's live plans start at $165 for 50 minutes, with extra minutes at $2.85.
+You buy a monthly bundle of receptionist minutes, or pay a small base fee and a rate for every minute. It suits short calls. The catch is rounding: AnswerFirst's pricing page notes that a 65-second call billed in half-minute or full-minute steps is charged as 90 or 120 seconds. Ask whether the time an agent spends writing up a message after the caller hangs up is billed as well. Moneypenny's US pricing page answers both openly: live plans bill receptionist time plus up to 180 seconds of wrap-up per call, rounded up to the next 30 seconds, and every answered call counts, spam and silent calls included. Moneypenny also costs more per minute than the per-minute vendors in the table above: its live plans start at $165 for 50 minutes, about $3.30 a minute, with extra minutes on that plan at $2.85.
 
 ### Per call
 
@@ -179,7 +179,7 @@ Vendor pages read 8 December 2026 and re-checked 15 December 2026; BLS and Money
       },
       {
         q: "Do answering services charge for spam calls?",
-        a: "It depends on the vendor, so ask before you sign. Smith.ai's pricing page says it does not charge for spam, while Moneypenny's US pricing page says every answered call counts, including spam and silent calls. Callbrisk bills handle time per agent hour, and your proposal states how that time is measured; ask how short spam and wrong-number calls are treated.",
+        a: "It depends on the vendor, so ask before you sign. Smith.ai's pricing page says it does not charge for spam on forwarded lines that pass caller ID, while Moneypenny's US pricing page says every answered call counts, including spam and silent calls. Callbrisk bills handle time per agent hour, and your proposal states how that time is measured; ask how short spam and wrong-number calls are treated.",
       },
       {
         q: "Why is my per-minute answering bill higher than expected?",

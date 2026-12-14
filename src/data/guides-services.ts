@@ -95,13 +95,15 @@ Callbrisk bills per-appointment programs on booked and confirmed appointments, l
 
 ## Should you pay per agent hour or per appointment?
 
+It depends on how many held meetings a setter's month produces. Above the break-even count in the table below, hourly costs less per meeting; below it, or while you cannot yet predict the count, per appointment usually does.
+
 **Per agent hour.** One dedicated setter at 40 hours a week is about 173 hours a month: $4,333–$7,800 onshore, $1,387–$3,120 nearshore or $1,040–$2,427 offshore at Callbrisk's published rates. To compare with a per-appointment quote, divide the month's cost by held appointments. As arithmetic only, not a forecast: a $5,200 month that produces 26 held meetings costs $200 per meeting; the same month with 13 held costs $400.
 
 **Per appointment.** You pay a set price for each appointment that meets the criteria. Callbrisk does not publish a per-appointment price because it depends on the market and the criteria; it is set in your proposal. For a sense of the market, Leadium's [2026 B2B pricing guide](https://www.leadium.com/blog/appointment-setting-services) (read 15 December 2026) puts per-meeting fees at roughly $50–$300 for small-business targets and $600–$1,500 or more for C-suite meetings.
 
 ### The break-even: how many held meetings make hourly cheaper?
 
-Divide one setter's monthly cost by a per-appointment price and you get the number of held meetings at which both cost the same. Above that number, hourly costs less per meeting; below it, per-appointment does. The prices across the top are illustrative points inside the published market band, not Callbrisk prices. These are **ranges, not a quote**.
+Divide one setter's monthly cost by a per-appointment price and you get the number of held meetings at which both cost the same, rounded to the nearest meeting. The prices across the top are illustrative points inside Leadium's published band, not Callbrisk prices. These are **ranges, not a quote**.
 
 | One full-time setter (173 hours) | Monthly cost | Break-even at $150 a meeting | at $300 | at $600 |
 |---|---|---|---|---|
@@ -567,7 +569,7 @@ The [after-hours and overflow page](/services/after-hours-overflow) covers overf
 
 ## What should you ask an answering service before you sign?
 
-Vendors count billable time differently, so get these answers in writing. Pricing pages re-read on 15 December 2026 show how far apart the rules are: [AnswerFirst](https://answerfirst.com/pricing/) bills by the second; [Moneypenny's US plans](https://www.moneypenny.com/us/pricing) bill receptionist time plus up to 180 seconds of wrap-up per call, rounded up to the next 30 seconds, and count spam and silent calls; [Smith.ai](https://smith.ai/pricing) bills per call and does not charge for spam.
+Vendors count billable time differently, so get these answers in writing. Pricing pages re-read on 15 December 2026 show how far apart the rules are: [AnswerFirst](https://answerfirst.com/pricing/) bills by the second; [Moneypenny's US plans](https://www.moneypenny.com/us/pricing) bill receptionist time plus up to 180 seconds of wrap-up per call, rounded up to the next 30 seconds, and count spam and silent calls; [Smith.ai](https://smith.ai/pricing) bills per call and does not charge for spam on forwarded lines that pass caller ID.
 
 - **Billing unit and rounding.** Per second, per 30 seconds, per minute or per call? Is after-call work, such as writing the message, billed?
 - **Which calls count.** Spam, robocalls, wrong numbers, hang-ups.
