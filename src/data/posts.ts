@@ -1032,7 +1032,7 @@ Lead qualification is the step between getting a lead and spending a closer's ti
 3. **Timing.** There is a date by which the work or the closing has to happen.
 4. **A basis to call.** Where the rules require consent, a record covers this number and the way you call it.
 
-Every call then ends in one of four outcomes: book an appointment, transfer a live call, set a dated follow-up, or disqualify with a reason. Your closer (the estimator, comfort advisor or loan officer who takes the hand-off) agrees the criteria in writing first, because a caller can only apply rules someone has set.
+Every conversation then ends in one of four outcomes: book an appointment, transfer a live call, set a dated follow-up, or disqualify with a reason. Your closer (the estimator, comfort advisor or loan officer who takes the hand-off) agrees the criteria in writing first, because a caller can only apply rules someone has set.
 
 ## MQL, SQL or appointment-ready: which lead stage are you paying for?
 
@@ -1052,7 +1052,7 @@ Write down which rung counts as a finished lead. It matters most if you pay per 
 
 The frameworks the software guides compare were built for business purchases:
 
-- **BANT**: budget, authority, need, timeline. The oldest and shortest; it suits fast, simple sales.
+- **BANT**: budget, authority, need, timeline. The oldest of the three; it suits fast, simple sales.
 - **CHAMP**: challenges, authority, money, prioritization. The same ground, but it opens with the problem before asking about money.
 - **MEDDIC**: metrics, economic buyer, decision criteria, decision process, identify pain, champion. Built for large deals with many approvers; a homeowner has no procurement process, so it adds questions without adding information.
 
@@ -1083,11 +1083,11 @@ Four checks, done on the record rather than on the call:
 - nobody else on your team is already working the lead;
 - it is currently between 8 in the morning and 9 at night where the lead lives.
 
-Anything that fails goes to a hold queue, not the dialer. The rules behind each check are in the calling-rules section below.
+Anything that fails goes to a hold queue, not the calling list. The rules behind each check are in the calling-rules section below.
 
 ### 3. Call while the inquiry is fresh
 
-The research most often cited on response time is a 2011 Harvard Business Review piece whose authors were James Oldroyd, Kristina McElheran and David Elkington ([read it on hbr.org](https://hbr.org/2011/03/the-short-life-of-online-sales-leads)). They report that companies whose first attempt came within an hour of a web inquiry were close to seven times likelier to qualify the lead than companies whose first attempt came an hour later. Its limits: the data is from 2011, the leads were web inquiries rather than roofing or mortgage leads, and Elkington was then chief executive of InsideSales.com, a sales-software vendor. The practical habit still holds: measure your own time from inquiry to first call, by lead source, and push it down.
+The response-time figures quoted most often come from InsideSales.com, a sales-software vendor. Its Lead Response Management Study, presented in 2007 and run with Dr. James Oldroyd, used three years of web leads from six companies; compared with a lead called within 5 minutes, one called at 30 minutes saw its qualification odds "drop 21 times" ([study PDF](https://25649.fs1.hubspotusercontent-na2.net/hub/25649/file-13535879-pdf/docs/mit_study.pdf)). A March 2011 Harvard Business Review article by Oldroyd, Kristina McElheran and David Elkington, InsideSales.com's chief executive, makes the same case: "most companies are not responding nearly fast enough" ([read it on hbr.org](https://hbr.org/2011/03/the-short-life-of-online-sales-leads)). Both looked at web inquiries, not roofing or mortgage leads, and both involve the vendor. The practical habit still holds: measure your own time from inquiry to first call, by lead source, and push it down.
 
 ### 4. Introduce the call, then ask the knockouts
 
@@ -1146,7 +1146,7 @@ Software guides score leads on email opens and page visits. A roofer or lender h
 
 - **Roofing lead A.** Leak over the kitchen since last week's storm (timing 2). She and her husband own the house and both can be home Thursday evening (decision-makers 2). Shingle replacement, your main work (fit 2). Claim filed, adjuster due Monday (payment 2). **Score 8: book the inspection**, ideally after the adjuster's visit.
 - **Roofing lead B.** Roof is about 22 years old, "maybe late next year" (timing 0). Sole owner (decision-makers 2). Full replacement (fit 2). Paying cash, "depends on the price" (payment 1). **Score 5: dated follow-up** unless the estimator has an open slot this week. A date that far out needs its own basis to call; see the nurture rules below.
-- **Mortgage lead C.** Closing in 25 days (timing 2). Spouse will be co-borrower and is at work but reachable tonight (decision-makers 1). Conventional purchase loan the lender offers in that state (fit 2). Accepted offer (purchase stage 2). **Score 7: live transfer to a licensed loan officer now**, with a note that the co-borrower needs a call tonight.
+- **Mortgage lead C.** Closing in 25 days (timing 2). Spouse will be co-borrower and is at work but reachable tonight (decision-makers 1). A purchase loan in a state the lender serves, the business it most wants (fit 2). Accepted offer (purchase stage 2). **Score 7: live transfer to a licensed loan officer now**, with a note that the co-borrower needs a call tonight.
 
 The score orders the closer's day; it never overrides a knockout, and it changes when your closers' results say it should.
 
@@ -1167,7 +1167,7 @@ This table turns the knockouts and the score into rules a caller can follow with
 
 "Call back next spring" is only a plan if you will be allowed to make that call. Before a caller sets a follow-up date, check what the follow-up will rest on:
 
-- **A web inquiry with no written consent.** If the number is on the national registry, your sales call rests on the established business relationship that the inquiry created. That lasts three months under the FCC's rule and 90 days under the FTC's (table below). A follow-up set for six months out needs another basis, such as the person's written agreement to be called, or a fresh inquiry.
+- **A web inquiry to your company, with no written consent.** If the number is on the national registry, your sales call rests on the established business relationship that the inquiry created. An inquiry made to a lead seller or another company does not create one with you. That lasts three months under the FCC's rule and 90 days under the FTC's (table below). A follow-up set for six months out needs another basis, such as the person's written agreement to be called, or a fresh inquiry.
 - **A number not on the registry.** The registry does not restrict the call, but your own do-not-call list, state rules and any consent limits for prerecorded or autodialed calls still apply.
 - **A do-not-call request.** No follow-up. Under the FCC's rule, that request also cancels any established business relationship.
 
@@ -1194,7 +1194,7 @@ Keep the disposition list short enough that callers use it and specific enough t
 
 ## What can you afford to spend per qualified appointment?
 
-The top guides skip money, but it decides whether a qualification program is worth running. Work backward from what a booked appointment is worth to you. The inputs below are invented to show the arithmetic; they are not industry averages and not Callbrisk results.
+Money decides whether a qualification program is worth running. Work backward from what a booked appointment is worth to you. The inputs below are invented to show the arithmetic; they are not industry averages and not Callbrisk results.
 
 **Step 1: value of a booked appointment.** Suppose your estimator closes 1 in 4 inspections that actually happen, a closed replacement leaves $3,000 after materials and labor, and 80% of booked appointments are kept.
 
@@ -1208,6 +1208,7 @@ The top guides skip money, but it decides whether a qualification program is wor
 | Rate per agent hour | Most agent hours per booked appointment ($280 ÷ rate) |
 |---|---|
 | $6 (offshore, low end) | 46.7 |
+| $8 (nearshore, low end) | 35.0 |
 | $14 (offshore, high end) | 20.0 |
 | $18 (nearshore, high end) | 15.6 |
 | $25 (onshore, low end) | 11.2 |
@@ -1223,7 +1224,7 @@ These are record-by-record checks. Dialing equipment, list scrubbing and consent
 
 **Consent for automated or prerecorded calls.** Telemarketing calls to cell phones (and some other lines) made with an autodialer, or using a prerecorded or artificial voice, require the called person's prior express written consent, as do prerecorded telemarketing calls to home lines ([47 CFR 64.1200(a)(2)–(3)](https://www.ecfr.gov/current/title-47/section-64.1200)). The rule defines that consent as a signed written agreement that names the number and authorizes your company to make those calls (64.1200(f)(9)). The caller checks that the record covers this number and this way of calling; counsel decides whether your equipment is covered.
 
-**Calling hours.** Both federal rules allow sales calls to a home only from 8 in the morning to 9 at night, measured at the lead's location, not your office's (64.1200(c)(1); [16 CFR 310.4(c)](https://www.ecfr.gov/current/title-16/section-310.4)).
+**Calling hours.** Both federal rules limit sales calls to a home to 8 in the morning through 9 at night, measured at the lead's location, not your office's (64.1200(c)(1); [16 CFR 310.4(c)](https://www.ecfr.gov/current/title-16/section-310.4)). The narrow exceptions, such as the person's prior consent, differ between the two rules; ask counsel before relying on one.
 
 **Do Not Call.** Both rules restrict sales calls to registered numbers (64.1200(c)(2); 310.4(b)(1)(iii)(B)). One exception is an established business relationship, which the two agencies measure differently:
 
@@ -1234,23 +1235,23 @@ These are record-by-record checks. Dialing equipment, list scrubbing and consent
 
 Track the two windows separately. Under the FCC's version, a person who asks your company to stop calling ends the relationship, even if they remain a customer.
 
-**What the caller says first.** On outbound sales calls the Telemarketing Sales Rule requires the caller to state, truthfully and promptly, the seller's name, the fact that it is a sales call, and the goods or services on offer (310.4(d)). Calls where nothing is sold or paid for until an in-person sales presentation are exempt from most of the rule ([16 CFR 310.6(b)(3)](https://www.ecfr.gov/current/title-16/section-310.6)), though that exemption does not reach its Do Not Call and calling-hours sections.
+**What the caller says first.** On outbound sales calls the Telemarketing Sales Rule requires the caller to state, truthfully and promptly, the seller's name, the fact that it is a sales call, and the goods or services on offer (310.4(d)). Calls where nothing is sold or paid for until an in-person sales presentation are exempt from most of the rule ([16 CFR 310.6(b)(3)](https://www.ecfr.gov/current/title-16/section-310.6)), though that exemption leaves several sections in force, among them the Do Not Call and calling-hours rules in 310.4(b) and (c).
 
 **Opt-outs.** Under the FCC's current rule, a request to revoke consent has to be honored within a reasonable time of no more than ten business days (64.1200(a)(10)). The caller logs the request during the call.
 
-State laws can add their own hours, registries and registration requirements. This is a summary of the federal rules, not legal advice; have counsel review your scripts, consent language and lead sources. For the program side, see [how Callbrisk handles consent and Do Not Call checks](/compliance).
+State laws can add their own hours, registries and registration requirements. This is a summary of the federal rules, not legal advice; have counsel review your scripts, consent language and lead sources. For the program side, see [Callbrisk's compliance page](/compliance).
 
 ## Where does a mortgage screener have to stop?
 
 Two federal lines shape the mortgage questions above.
 
-**Licensing.** Under the SAFE Act and Regulation H, a person who takes a residential mortgage loan application and offers or negotiates its terms for compensation has to be a licensed or registered loan originator. "Offers or negotiates" includes steering a borrower to a particular lender because of an incentive from someone other than the borrower (12 U.S.C. 5102(4); 12 CFR 1008.103(c)(2)(i)). [How a mortgage calling program stays on the screening side](/industries/mortgage) sets out the statute and the regulation.
+**Licensing.** Under the SAFE Act and Regulation H, a person who takes a residential mortgage loan application and offers or negotiates its terms for compensation has to be a licensed or registered loan originator. "Offers or negotiates" includes steering a borrower to a particular lender because of an incentive from someone other than the borrower (12 U.S.C. 5102(4); 12 CFR 1008.103(c)(2)(i)(C)). [How a mortgage calling program stays on the screening side](/industries/mortgage) sets out the statute and the regulation.
 
-**When an application exists.** Regulation Z treats six pieces of information as an application: the consumer's name, income, Social Security number (to pull credit), the property address, an estimate of the property's value, and the loan amount sought ([12 CFR 1026.2(a)(3)(ii)](https://www.ecfr.gov/current/title-12/section-1026.2)). Once the creditor receives an application, the Loan Estimate is due no later than the third business day after ([12 CFR 1026.19(e)(1)(iii)(A)](https://www.ecfr.gov/current/title-12/section-1026.19)).
+**When an application exists.** Regulation Z treats six pieces of information as an application: the consumer's name, income, Social Security number (to pull credit), the property address, an estimate of the property's value, and the loan amount sought ([12 CFR 1026.2(a)(3)(ii)](https://www.ecfr.gov/current/title-12/section-1026.2)). Once the creditor receives an application, it must deliver or mail the Loan Estimate no later than the third business day after ([12 CFR 1026.19(e)(1)(iii)(A)](https://www.ecfr.gov/current/title-12/section-1026.19)).
 
 That is why the lender, not the screener, decides in writing which of those six items a screener may collect, and why the budget row of the framework table says a mortgage screener usually does not ask. Ask counsel how information gathered on a screening call is treated.
 
-The working rule: a screener never quotes a rate, discusses terms or recommends a lender. In a Callbrisk mortgage program, screeners collect the agreed information and transfer the borrower; they do not quote rates, negotiate terms or steer borrowers to a lender. State definitions of a loan originator can reach further than the federal one, so have counsel confirm where your script stops.
+In a Callbrisk mortgage program, screeners collect the agreed information and transfer the borrower; they do not quote rates, negotiate terms or steer borrowers to a lender. State definitions of a loan originator can reach further than the federal one, so have counsel confirm where your script stops.
 
 ## Which numbers show your qualification process is working?
 
@@ -1279,7 +1280,7 @@ When rejections rise, fix the written criteria or the questions before you chang
 | Nobody is free to take transfers or run appointments | Fix closer capacity first | Booked appointments with no one to run them are wasted |
 | You need callers to quote loan terms or take applications | Your licensed loan officers | That work requires a loan originator license or registration |
 
-Callbrisk agents make outbound calls and answer inbound calls on the leads you provide, qualify each person against the criteria you write, then book an appointment or transfer a live call to your team. That is the [outsourced lead qualification service](/services/lead-qualification); when the end goal is a closer's calendar, see [appointment setting by phone](/services/appointment-setting), and for hand-offs on the same call, [live call transfers to your closers](/services/live-transfers). A program can include follow-up calls on the dates set above and a written hand-off note for each booking and transfer; what yours includes is agreed before the first call. Hourly programs are quoted per agent hour, and per-result models are also offered; compare the [per-agent-hour price ranges by team location](/pricing).
+Callbrisk agents make outbound calls and answer inbound calls on the leads you provide, qualify each person against the criteria you write, then book an appointment or transfer a live call to your team. That is the [outsourced lead qualification service](/services/lead-qualification); when the end goal is a closer's calendar, see [appointment setting by phone](/services/appointment-setting), and for hand-offs on the same call, [live call transfers to your closers](/services/live-transfers). A program can include nurture calls on the dates set above and notes with each booking and transfer; what yours includes is agreed in your proposal. Hourly programs are quoted per agent hour, and per-result models are also offered; compare the [onshore, nearshore and offshore per-agent-hour ranges](/pricing).
 
 ### A lead qualification checklist before you start
 
@@ -1301,7 +1302,7 @@ If an outside team should run this, [send us your criteria and lead sources](/co
     faqs: [
       {
         q: "What is the 5-minute rule for new leads?",
-        a: "It is the advice to call a new web lead within five minutes of the inquiry. It traces to the Lead Response Management Study, presented in 2007 by Dr. James Oldroyd with InsideSales.com, a sales-software vendor, using three years of web-lead data from six companies. Calling at 5 minutes rather than 30 was associated with roughly 100 times higher odds of reaching the lead and 21 times higher odds of qualifying it. Treat it as a small, vendor-backed study and track your own time to first call.",
+        a: "It is the advice to call a new web lead within five minutes of the inquiry. It is usually traced to the Lead Response Management Study, presented in 2007 by InsideSales.com, a sales-software vendor, and run with Dr. James Oldroyd, using three years of web-lead data from six companies. Calling at 5 minutes rather than 30 was associated with roughly 100 times higher odds of reaching the lead and 21 times higher odds of qualifying it. Treat it as a small, vendor-backed study and track your own time to first call.",
       },
       {
         q: "What is the difference between an MQL and an SQL?",
