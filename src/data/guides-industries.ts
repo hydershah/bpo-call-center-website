@@ -211,6 +211,8 @@ Related pages: [after-hours and overflow coverage](/services/after-hours-overflo
 | Debt settlement firm | Relief from unsecured debt | Debt types and rough total, hardship, interest in a consultation | [Debt settlement leads](/industries/debt-settlement) |
 | Tax resolution firm | Help with a tax balance or notice | Balance range, notice type, years affected | [Tax resolution leads](/industries/tax-resolution) |
 
+Mortgage teams still deciding which lead sources to build can start with our guide on [how to generate mortgage leads, source by source](/blog/how-to-generate-mortgage-leads), including the permission each source gives you to call.
+
 ## Speed-to-contact arithmetic
 
 Lending leads are usually shared with, or compared against, other lenders, so the first call matters. As arithmetic only: 2,000 new leads a month, each called up to 6 times at about 2 minutes per attempt, is 400 hours of dialling and talk; at an assumed 80% occupancy, 500 staffed hours. That is $12,500–$22,500 onshore, $4,000–$9,000 nearshore or $3,000–$7,000 offshore at the published ranges.
