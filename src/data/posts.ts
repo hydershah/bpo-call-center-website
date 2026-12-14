@@ -10,16 +10,16 @@ export const posts: Post[] = [
     excerpt:
       "Published answering service prices from six vendors' own pricing pages, what pushes a bill up, the same month priced four ways, and the call volume at which paying per agent hour starts to beat paying per minute.",
     date: "2026-12-08",
-    updated: "2026-12-10",
+    updated: "2026-12-15",
     category: "Pricing",
     primaryKeyword: "answering service cost",
-    body: `Vendor pricing pages read on 8 December 2026 put a live answering service at $1.09–$1.95 a receptionist minute on per-minute plans, $7–$10 a call inside per-call bundles, and $199 a month for a flat-rate AI receptionist. Callbrisk bills per agent hour for handle time instead, the time agents spend on your calls, at $25–$45 onshore, $8–$18 nearshore and $6–$14 offshore.
+    body: `An answering service costs $1.09–$1.95 a receptionist minute at the per-minute vendors priced below, $7–$10 a call on per-call bundles, or a flat $199 a month for an AI receptionist (pricing pages re-checked 15 December 2026). Callbrisk bills per agent hour of handle time instead: $25–$45 onshore, $8–$18 nearshore, $6–$14 offshore.
 
 Those headline numbers hide most of the difference between two bills. The unit you are billed in, how each call is rounded, what counts as billable work and whether there is a minimum decide what you actually pay. This guide sets out what vendors publish, what moves the total, and one month of calls priced at five vendors, with the arithmetic shown.
 
-## Published prices at a glance
+## What do answering services charge? Published prices
 
-Every figure below comes from the vendor's own pricing page, read on 8 December 2026. Prices change; check the page before you buy.
+Every figure below comes from the vendor's own pricing page, first read on 8 December 2026 and re-checked on 15 December 2026, when none had changed. Prices change; check the page before you buy.
 
 | Provider | Model | Published price | Billing detail |
 |---|---|---|---|
@@ -32,11 +32,13 @@ Every figure below comes from the vendor's own pricing page, read on 8 December 
 | [HelpSquad](https://helpsquad.com/pricing/) (dedicated assistant) | Per hour | $10–$13 an hour for full-time patient-facing voice work | 20 hours a week minimum; part-time quoted separately; healthcare-focused |
 | [Callbrisk](/pricing) | Per agent hour of handle time | $25–$45 onshore, $8–$18 nearshore, $6–$14 offshore | Bills the time agents spend on your calls; any minimum and night or holiday pricing are set in your proposal |
 
-## The five ways an answering service can bill you
+Want your own month priced this way? [Send Callbrisk last month's call count and average call length](/contact) for a written quote that states the rate, any minimum and how handle time is measured.
+
+## How do answering services bill: per minute, per call or per hour?
 
 ### Per minute
 
-You buy a monthly bundle of receptionist minutes, or pay a small base fee and a rate for every minute. It suits short calls. The catch is rounding: AnswerFirst's pricing page notes that a 65-second call billed in half-minute or full-minute steps is charged as 90 or 120 seconds. Ask whether the time an agent spends writing up a message after the caller hangs up is billed as well.
+You buy a monthly bundle of receptionist minutes, or pay a small base fee and a rate for every minute. It suits short calls. The catch is rounding: AnswerFirst's pricing page notes that a 65-second call billed in half-minute or full-minute steps is charged as 90 or 120 seconds. Ask whether the time an agent spends writing up a message after the caller hangs up is billed as well. Moneypenny's US pricing page answers both openly: live plans bill receptionist time plus up to 180 seconds of wrap-up per call, rounded up to the next 30 seconds, and every answered call counts, spam and silent calls included. Premium plans also cost more per minute than the table above: Moneypenny's live plans start at $165 for 50 minutes, with extra minutes at $2.85.
 
 ### Per call
 
@@ -54,7 +56,7 @@ A fixed monthly price for an automated voice agent that answers, books and trans
 
 You pay for agent time on your program, shared or dedicated. This is how outsourced call centers usually bill. Callbrisk applies it to answering lines by billing handle time, the agent time spent on your calls, rather than whole staffed hours. It fits lines where agents do work beyond taking a message, such as booking jobs, opening tickets or running intake in your systems. A Ruby guide notes that dedicated agents are typically billed by the hour, often in full eight-hour days.
 
-## What pushes the bill up
+## What makes an answering service bill go up?
 
 - **Average call length.** On per-minute plans, a minute of extra questioning on every call shows up on every invoice.
 - **Billing increment.** Per-second billing charges a 65-second call as 65 seconds; full-minute rounding charges it as 120.
@@ -64,7 +66,7 @@ You pay for agent time on your program, shared or dedicated. This is how outsour
 - **Add-ons.** Booking appointments, extra intake questions, payment taking and CRM entry are often priced per call on top of the plan.
 - **Minimums and setup.** Dedicated hourly programs often set a minimum (HelpSquad's is 20 hours a week). Setup fees range from none, as Specialty Answering Service and Smith.ai publish, to a one-time charge for custom scripting or integrations.
 
-## One month of calls, priced at five vendors
+## How much does an answering service cost per month? One month priced at five vendors
 
 To compare models, price the same calls under each. The assumptions below are **illustrative**, chosen to show the arithmetic, not a forecast: every call takes 3 billable minutes, and the cheapest published plan (including overage) is used for each vendor.
 
@@ -85,7 +87,7 @@ How each figure is built:
 
 Three things stand out. At 3 minutes a call, per-minute plans beat per-call plans at every volume here; per-call plans win only when calls run long. Among the per-minute, per-call and AI plans, AI is cheapest on price at every volume, so the question is which calls you can trust to it. Callbrisk's onshore range sits below the per-minute vendors at these volumes before any minimum; the minimum in your proposal decides whether that holds for a small line. And the gap between per-minute vendors widens with volume: at 1,800 minutes, the lowest per-minute bill ($2,231) and the highest ($3,540) are $1,309 a month apart.
 
-## When paying per agent hour beats paying per minute
+## When is paying per agent hour cheaper than paying per minute?
 
 A per-agent-hour price is not set by call count, so it does not fit in the table above. The useful question is how busy an agent's hour has to be before an hourly rate costs less than per-minute pricing.
 
@@ -99,11 +101,33 @@ A per-minute plan at $1.09–$1.95 charges $65.40–$117 for every 60 minutes of
 
 For example, $25 ÷ $1.95 = 12.8 minutes and $45 ÷ $1.09 = 41.3 minutes. If your calls keep an agent busy for more than those minutes in each hour you are billed for, hourly pricing costs less; if they do not, per-minute pricing does. This break-even applies to staffed hours, such as a dedicated seat. Callbrisk bills an answering line for handle time instead, so compare its per-minute equivalent: $0.42–$0.75 onshore, $0.13–$0.30 nearshore and $0.10–$0.23 offshore (the hourly rate ÷ 60), plus any minimum your proposal sets.
 
-### Why round-the-clock hourly cover is rarely the cheap option
+### Why is round-the-clock hourly cover rarely the cheap option?
 
 A month averages 730 hours (24 × 365 ÷ 12). One seat staffed every hour of a month is therefore 730 agent hours, about 4.2 times the roughly 173 hours of one full-time schedule. At $6–$45 an hour that is $4,380–$32,850 a month for a single seat. A line that takes a few calls a night does not keep that seat busy, which is why shared per-minute or per-call plans usually win for light after-hours traffic, and why hourly programs fit daytime volume, overflow on busy hours, or calls that need real work in your systems.
 
-## Where Callbrisk fits
+## Is an answering service cheaper than hiring a receptionist?
+
+For phone coverage alone, usually yes. The US Bureau of Labor Statistics puts the 2025 median pay for receptionists at [$18.27 an hour, or $38,010 a year](https://www.bls.gov/ooh/office-and-administrative-support/receptionists.htm). Spread over twelve months that is $3,167.50 in wages, before payroll taxes, benefits, a desk and phone, and someone to cover breaks, sick days and holidays. Here is the same 200-call month from the table above set against that salary.
+
+| Option for 200 three-minute calls a month | Monthly cost | What the figure leaves out |
+|---|---|---|
+| In-house receptionist at the BLS median wage | $3,167.50 in wages | Taxes, benefits, equipment, cover for leave; one person is at the desk about 40 of the 168 hours in a week |
+| Per-minute answering service (AnswerMTI, Specialty Answering Service, AnswerFirst) | $776–$1,200 | Add-ons such as patching or booking, and any rounding beyond per-second billing |
+| Per-call answering service (Smith.ai) | $1,965 | Per-call add-ons such as $1.50 to book an appointment |
+| Callbrisk, handle time per agent hour | $250–$450 onshore, $80–$180 nearshore, $60–$140 offshore | Any monthly minimum your proposal sets; ranges, not a quote |
+
+The comparison flips when the phone is only part of the job. A receptionist who also greets visitors, files and runs the office is doing work no answering service replaces, so compare the phone share of that salary, not all of it.
+
+## How can you lower your answering service bill?
+
+- **Forward only the hours you need.** Scheduled or no-answer forwarding sends fewer calls than forwarding everything.
+- **Trim the script.** Every question you do not use later is billed handle time on every call; keep the fields your team acts on.
+- **Match the billing unit to call length.** Short message calls suit per-second billing; long intake calls suit per-call plans; calls that need work in your software suit hourly.
+- **Deal with spam before it reaches the service.** Block known robocall numbers on your phone system, or choose a plan that does not bill spam.
+- **Answer common questions elsewhere.** Hours, service area and directions on your website and business listings remove some calls entirely.
+- **Check plan fit every quarter.** Compare three months of usage with the next plan up; regular overage usually means the bundle is too small.
+
+## When does Callbrisk's per-hour billing fit?
 
 Callbrisk bills answering lines per agent hour for handle time, the time agents spend on your calls, at the [published rates](/pricing): $25–$45 onshore, $8–$18 nearshore and $6–$14 offshore. The minimum is set per proposal: before you commit, your written proposal states the agent location and rate, any monthly minimum, any setup cost and whether nights or holidays are priced differently. That suits:
 
@@ -111,9 +135,9 @@ Callbrisk bills answering lines per agent hour for handle time, the time agents 
 - steady daytime volume or [overflow on your busiest hours](/services/after-hours-overflow);
 - trades and service firms that want calls triaged by their own rules, such as [plumbing](/services/answering-services/plumbing), [HVAC](/services/answering-services/hvac), [property management](/services/answering-services/property-management), [contractors](/services/answering-services/contractors), [real estate](/services/answering-services/real-estate) and [IT and MSP support lines](/services/answering-services/it-msp).
 
-For a handful of message-only calls a month, the minimum in your proposal may outweigh the low per-minute equivalent, and a low-volume per-call or per-minute plan may cost less. Our [answering service overview](/services/answering-services) explains how the line is forwarded and tested.
+For a handful of message-only calls a month, the minimum in your proposal may outweigh the low per-minute equivalent, and a low-volume per-call or per-minute plan may cost less. Our page on [telephone answering service for small businesses](/services/answering-services) explains how the line is forwarded and tested, and shows three example lines priced per month.
 
-## Before you sign with any answering service
+## What should you ask before signing with an answering service?
 
 Get these answered in writing:
 
@@ -130,7 +154,7 @@ To compare eight named services on their own published prices and billing rules,
 
 ## Sources
 
-All read 8 December 2026.
+Vendor pages read 8 December 2026 and re-checked 15 December 2026; BLS and Moneypenny read 15 December 2026.
 
 - Specialty Answering Service, [pricing](https://specialtyansweringservice.net/pricing/).
 - AnswerMTI, [pricing](https://www.answermti.com/pricing/).
@@ -140,6 +164,8 @@ All read 8 December 2026.
 - NextPhone, [pricing](https://www.getnextphone.com/pricing).
 - HelpSquad, [pricing](https://helpsquad.com/pricing/).
 - Ruby, [How much does an answering service cost?](https://www.ruby.com/how-much-does-an-answering-service-cost) (dedicated agents billed by the hour).
+- Moneypenny, [US pricing](https://www.moneypenny.com/us/pricing) (plan prices and how live minutes are counted).
+- US Bureau of Labor Statistics, [Occupational Outlook Handbook: Receptionists](https://www.bls.gov/ooh/office-and-administrative-support/receptionists.htm) (2025 median pay).
 - Callbrisk, [pricing](/pricing).`,
     relatedServices: ["answering-services", "after-hours-overflow", "answering-services/it-msp"],
     faqs: [
@@ -150,6 +176,10 @@ All read 8 December 2026.
       {
         q: "Do answering services charge more for nights and weekends?",
         a: "Some do. AnswerFirst says it charges no extra for nights, weekends or holidays, and Smith.ai prices a 2 a.m. call the same as a 2 p.m. call. ReceptionHQ adds a surcharge outside 5am–7pm MST on weekdays. Callbrisk states in your proposal whether nights or holidays are priced differently. Ask every vendor before you compare totals.",
+      },
+      {
+        q: "Do answering services charge for spam calls?",
+        a: "It depends on the vendor, so ask before you sign. Smith.ai's pricing page says it does not charge for spam, while Moneypenny's US pricing page says every answered call counts, including spam and silent calls. Callbrisk bills handle time per agent hour, and your proposal states how that time is measured; ask how short spam and wrong-number calls are treated.",
       },
       {
         q: "Why is my per-minute answering bill higher than expected?",
