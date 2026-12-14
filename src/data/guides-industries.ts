@@ -227,7 +227,7 @@ The servicing side (authenticated account support for lenders and fintechs) is d
   },
 
   mortgage: { updated: "2026-12-08" },
-  roofing: { updated: "2026-12-08" },
+  roofing: { updated: "2026-12-15" },
   hvac: { updated: "2026-12-08" },
   "home-services": { updated: "2026-12-08" },
 
