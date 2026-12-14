@@ -1731,15 +1731,18 @@ One seat open all week is 168 hours, about 4.2 times a 40-hour schedule, before 
     h1: "Telephone Answering Service for Small Businesses, With Live Agents",
     heroSubtitle:
       "Real people answer when you can't, in your company name: they take accurate messages, book the work you allow, reach whoever is on call when your rules say so and leave the rest for business hours.",
+    overviewTitle: "What does a telephone answering service do?",
+    benefitsTitle: "Why use a live answering service instead of voicemail?",
+    processTitle: "How do you set up a telephone answering service?",
     intro: [
-      "A telephone answering service puts live agents on a small business's phone line: they pick up in the company's name, take complete messages, book appointments and reach on-call staff when your rules say so. Callbrisk bills answering lines per agent hour for handle time, the time agents spend on your calls, at the ranges on our [pricing page](/pricing); any minimum is set in your proposal.",
+      "A telephone answering service puts live agents on your business line: they answer in your company name, take complete messages, book appointments and reach on-call staff by your rules. Callbrisk bills it per agent hour for handle time, the minutes agents spend on your calls, at [published rates](/pricing) of $25–$45 onshore, $8–$18 nearshore or $6–$14 offshore; your proposal sets any minimum.",
       "The value of a live answering service is in the call handling instructions. We document exactly how each call type is treated: which messages can wait until morning, which require an immediate call patch to the on-call technician or manager, who to try next if they do not answer, and how messages are delivered, whether by text, email or a call to your office. If you only need nights, weekends and busy periods covered, see our [after-hours and overflow coverage](/services/after-hours-overflow).",
       "Callbrisk builds answering lines for owner-run and small-team businesses where the people who answer the phone are also the people doing the work: plumbers, HVAC and electrical contractors, roofers, restoration and pest control companies, property managers, builders, real estate offices and IT providers. Each trade page below shows the call types, dispatch rules and setup for that business. To compare per-minute, per-call and hourly pricing before you talk to anyone, read our [answering service cost guide](/blog/answering-service-cost).",
     ],
     benefits: [
       {
-        title: "A live voice at every hour",
-        text: "Callers reach a trained person nights, weekends and holidays, which matters most when the call is urgent or the caller is ready to buy.",
+        title: "A live voice instead of voicemail",
+        text: "Callers reach a trained person during the hours you choose to cover, which matters most when the call is urgent or the caller is ready to buy.",
       },
       {
         title: "Accurate message taking",

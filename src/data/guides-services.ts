@@ -446,10 +446,12 @@ export const tradeReviews: Record<string, Partial<Offering>> = Object.fromEntrie
   ),
 );
 
+const BLS_RECEPTIONISTS = "https://www.bls.gov/ooh/office-and-administrative-support/receptionists.htm";
+
 export const answeringHubGuide: Partial<Offering> = {
-  updated: "2026-12-10",
-  guideTitle: "Choosing a telephone answering service",
-  guide: `## Answering service, virtual receptionist, AI receptionist or after-hours line?
+  updated: "2026-12-15",
+  guideTitle: "How to choose a telephone answering service",
+  guide: `## Which do you need: answering service, virtual receptionist, AI receptionist or after-hours line?
 
 The names overlap, so start from what you need the person on the phone to do.
 
@@ -461,7 +463,35 @@ The names overlap, so start from what you need the person on the phone to do.
 | Cover only nights, weekends and the calls your team misses at peak | An after-hours and overflow line | [After-hours answering service](/services/after-hours-overflow) |
 | Run a full inbound sales or support queue inside your systems | An inbound call center program | [Inbound call center services](/services/inbound-call-center) |
 
-## Which calls are urgent, by trade
+## Is a message-taking service enough, or do you need full call handling?
+
+Most small businesses start by asking for "someone to take messages" and then find that half their calls need more than a name and number. Decide the level per call type, because the level sets how long each call takes, and on Callbrisk's hourly billing, handle time is what you pay for.
+
+| Level | What the agent does | What makes calls longer | Usually right for |
+|---|---|---|---|
+| Message taking | Answers in your name, records caller, callback number and reason, sends the message by text or email | More required fields, spelling out addresses | Solo owners and offices that return every call themselves |
+| Messages plus patching | Everything above, then connects urgent callers to the on-call person and works down your escalation list if nobody picks up | Retrying the on-call list, staying on the line during the connect | Trades, property managers and IT providers with emergency calls |
+| Full call handling | Answers routine questions from your approved answers, books or reschedules appointments, logs jobs or tickets in your software where access is provided | Lookups in your calendar or job system, confirming details back to the caller | Businesses whose callers expect the work to be booked on the first call |
+
+A message answering service is the cheapest level per call but can cost you the caller who wanted an appointment now. A call handling service costs more per call but removes the callback. Many lines mix the two: messages at night, full handling during the day.
+
+## What does a telephone answering service cost per month?
+
+Callbrisk bills the agent time spent on your calls at $25–$45 an hour onshore, $8–$18 nearshore and $6–$14 offshore. The table converts that into monthly figures for three illustrative lines. These are **ranges, not a quote**: they assume the call counts and average handle times shown, and they come before any monthly minimum, which your proposal sets along with whether nights or holidays are priced differently.
+
+| Line (illustrative) | Handle time per month | Agent hours | Onshore ($25–$45) | Nearshore ($8–$18) | Offshore ($6–$14) |
+|---|---|---|---|---|---|
+| 120 calls at 2.5 minutes (mostly messages) | 300 minutes | 5 | $125–$225 | $40–$90 | $30–$70 |
+| 300 calls at 3 minutes (messages and patching) | 900 minutes | 15 | $375–$675 | $120–$270 | $90–$210 |
+| 600 calls at 4 minutes (booking and job entry) | 2,400 minutes | 40 | $1,000–$1,800 | $320–$720 | $240–$560 |
+
+The arithmetic is handle minutes ÷ 60 × the hourly rate: 900 minutes is 15 hours, and 15 × $25 = $375 while 15 × $45 = $675. Your own call log gives better inputs than these examples: count last month's answered calls and multiply by a realistic average length.
+
+For comparison, the US Bureau of Labor Statistics puts the 2025 median pay for receptionists at [$18.27 an hour, or $38,010 a year](${BLS_RECEPTIONISTS}). That is about $3,170 a month in wages alone, before payroll taxes, benefits and cover for breaks and leave, and one full-time person is at the desk for roughly 40 of the 168 hours in a week. To compare per-minute, per-call and flat-rate AI plans from other vendors on the same calls, see [what an answering service costs per month by pricing model](/blog/answering-service-cost).
+
+Want the same table built from your own numbers? [Send Callbrisk your monthly call count and average call length](/contact) and you get a written proposal with the rate, any minimum and how handle time is measured.
+
+## Which calls are urgent in your trade?
 
 Every answering line runs on a written list of what gets patched through now and what waits for morning. These are the usual starting points; your own rules replace them.
 
@@ -478,7 +508,32 @@ Every answering line runs on a written list of what gets patched through now and
 | Real estate | Hot buyer calls on a listing | Showing reschedules, general questions | [Realtor virtual receptionist](/services/answering-services/real-estate) |
 | IT and MSPs | Outage for a contracted client | Password resets, new requests | [IT answering service](/services/answering-services/it-msp) |
 
-## What to prepare before the line goes live
+## How do you forward your calls to an answering service?
+
+You keep your number. Business phone systems and carriers generally offer three ways to send calls on, and the choice changes how many calls the service answers.
+
+| Forwarding mode | How it works | Fits when | Test before go-live |
+|---|---|---|---|
+| All calls | Every call rings the service first | Nobody in the business can answer during the day | Call from a mobile and from a landline; check the greeting and the message delivery |
+| Scheduled (after hours) | A time-of-day rule switches forwarding on at closing and off at opening | The office answers its own calls in business hours | Call one minute after closing and one minute before opening |
+| No-answer or busy (overflow) | Calls go to the service after a set number of rings, or when every line is busy | Staff answer most calls but miss some at peak | Let a call ring out, and call while another line is in use |
+
+The [after-hours and overflow page](/services/after-hours-overflow) covers overflow triggers such as queue length and wait time in more detail.
+
+## What should you ask an answering service before you sign?
+
+Vendors count billable time differently, so get these answers in writing. Pricing pages re-read on 15 December 2026 show how far apart the rules are: [AnswerFirst](https://answerfirst.com/pricing/) bills by the second; [Moneypenny's US plans](https://www.moneypenny.com/us/pricing) bill receptionist time plus up to 180 seconds of wrap-up per call, rounded up to the next 30 seconds, and count spam and silent calls; [Smith.ai](https://smith.ai/pricing) bills per call and does not charge for spam.
+
+- **Billing unit and rounding.** Per second, per 30 seconds, per minute or per call? Is after-call work, such as writing the message, billed?
+- **Which calls count.** Spam, robocalls, wrong numbers, hang-ups.
+- **Extras.** Patching, transfers, bookings, extra intake questions and extra numbers.
+- **Minimums and surcharges.** A monthly minimum, a setup fee, and any night, weekend or holiday rate.
+- **Hours actually staffed.** Which hours and days live agents answer, and what callers hear outside them.
+- **Records and exit.** Who keeps recordings and message logs, and how much notice ends the agreement.
+
+Callbrisk's billing unit is agent time on your calls at the hourly rate. The written proposal states the rate, any minimum, how handle time is measured and whether nights or holidays cost more; raise anything else on this list before you commit.
+
+## What should you prepare before the line goes live?
 
 - The greeting, and how agents should describe your business in one sentence
 - Your call types, with what to ask on each and whether it is urgent
@@ -487,7 +542,17 @@ Every answering line runs on a written list of what gets patched through now and
 - Hours the service covers, and what callers hear when the office is open but busy
 - Any questions agents must never answer, such as prices or diagnoses
 
-Callbrisk bills the time agents spend on your calls at its hourly rates, with any minimum set in your proposal; our [answering service cost guide](/blog/answering-service-cost) compares per-minute, per-call and per-hour plans using vendors' published prices, and the [after-hours page](/services/after-hours-overflow) includes a test-call checklist for switching providers.`,
+The [after-hours page](/services/after-hours-overflow) also includes a test-call checklist for switching providers.
+
+## Sources
+
+Read 15 December 2026.
+
+- US Bureau of Labor Statistics, [Occupational Outlook Handbook: Receptionists](${BLS_RECEPTIONISTS}) (2025 median pay).
+- AnswerFirst, [pricing](https://answerfirst.com/pricing/) (one-second billing).
+- Moneypenny, [US pricing](https://www.moneypenny.com/us/pricing) (how live receptionist minutes are counted).
+- Smith.ai, [plans and pricing](https://smith.ai/pricing) (per-call billing, spam not charged).
+- Callbrisk, [pricing](/pricing).`,
 };
 
 const FCC_AI_VOICE = "https://docs.fcc.gov/public/attachments/FCC-24-17A1.pdf";
