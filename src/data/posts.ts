@@ -1010,36 +1010,318 @@ All read 11 December 2026.
     slug: "lead-qualification-process",
     title:
       "The Lead Qualification Process for Home Services and Mortgage Leads (By Phone)",
-    metaTitle: "Lead Qualification Process for Phone Leads",
+    metaTitle: "Lead Qualification Process: BANT for Phone Leads",
     metaDescription:
-      "How roofing, HVAC and mortgage teams qualify leads by phone: what to check and ask, and when to book an appointment, transfer a live call or disqualify.",
+      "A phone lead qualification process for roofing, HVAC and mortgage teams: BANT and CHAMP questions, a scoring rubric, and when to book, transfer or disqualify.",
     excerpt:
-      "The guides that rank for lead qualification are written for B2B software sales. This one is for roofing, HVAC and mortgage teams calling homeowners and borrowers: what to check, what to ask, and when to book an appointment, transfer a live call or let the lead go.",
+      "Most lead qualification guides are written for software sales. This one is for roofing, HVAC and mortgage teams qualifying homeowners and borrowers by phone: BANT and CHAMP turned into call questions, a scoring rubric, hand-off and nurture rules, and the arithmetic for what an appointment is worth.",
     date: "2026-12-07",
+    updated: "2026-12-14",
     category: "Lead Generation",
     primaryKeyword: "lead qualification process",
-    body: 'The lead qualification process for home-services and mortgage leads is a short phone conversation that checks four things before an estimator drives out or a loan officer picks up: you are talking to the person who decides, the property or loan fits what you sell, the timing is real, and you have a basis for calling that number (a consent record that covers how you call it, where the rules require one).\n\nEvery call ends in one outcome: book an appointment, transfer a live call, set a follow-up date, or disqualify with a reason. The criteria come from your sales team in writing first, because a caller (the person qualifying the lead) can only qualify against rules someone has set.\n\nThis guide is for roofing, HVAC and other home-services companies, and for mortgage loan officers, who qualify consumers by phone. If your leads are businesses with buying committees, the B2B frameworks (BANT and similar) will fit you better.\n\n## What a qualified lead means when the buyer is a homeowner or borrower\n\nA lead is a person who asked about your service or whose details you hold: a web form, a missed call, a referral, a purchased record. A qualified lead has passed the qualification criteria your closer (the estimator, comfort advisor or loan officer who takes the hand-off) agreed to. On a phone program, two more rungs sit above it:\n\n- **Booked appointment:** the qualified homeowner or borrower has a confirmed time with your estimator, technician or loan officer.\n- **Live transfer:** the caller hands the qualified person to your closer on the same call.\n\nEach rung takes more work to reach and is worth more to the person who sells, so agree in writing which rung counts as a finished lead.\n\nBANT (budget, authority, need, timeline) maps onto a consumer call with small changes. Budget becomes how the job or loan gets paid for: cash, financing, a claim filed with the homeowner\'s insurer, or the loan amount sought.\n\nAuthority becomes everyone on the title or the loan; a homeowner whose spouse co-owns the house may need that spouse at the inspection. Need becomes the job or the loan purpose: a leak, a furnace that will not start, a purchase, a refinance. Timeline becomes the date the work or the closing has to happen.\n\nConsumer calls add one criterion BANT does not include: a basis for calling this number, meaning a consent record that covers how you call it, where the rules require one. A homeowner who fits every other rule but whose number you have no basis to call is not a lead your team can work by phone.\n\n## The lead qualification process, step by step\n\nThe six steps below are a working order for qualifying by phone, not an industry standard. Change the details to fit your trade; keep the order.\n\n### 1. Write the qualification criteria with whoever closes the job\n\nSit down with the estimator, comfort advisor or loan officer who takes the hand-offs and write two lists. Knockout criteria end the call as a disqualification: outside the service area, a renter with no owner reachable, a job you do not do, a loan type you do not offer. Nice-to-have criteria change priority but not the outcome: roof age known, system model on hand, a closing date already set.\n\nKeep the knockout list short, since every knockout question is asked on every call, and have the closer sign off on it. When a closer later rejects a hand-off, the first question is whether the caller broke a written rule or the rule was missing.\n\n### 2. Check the record before dialing\n\nBefore the call, confirm four things in the record:\n\n- where the rules require one, a consent record exists for this number and covers the way you plan to call it;\n- the number is not on the National Do Not Call Registry or your own do-not-call list, unless an exception applies;\n- the lead is not a duplicate someone else is already working;\n- the local time at the person\'s location is between 8 a.m. and 9 p.m.\n\nRecords that fail go to a hold queue, not to the dialer. The consent section below has the rule text behind each check.\n\n### 3. Call while the inquiry is fresh\n\nOne study on response time is ["The Short Life of Online Sales Leads"](https://hbr.org/2011/03/the-short-life-of-online-sales-leads) (Harvard Business Review, March 2011). It found that firms that tried to contact potential customers within an hour of receiving a query were "nearly seven times as likely to qualify the lead" as firms that tried even an hour later.\n\nThe authors defined qualifying the lead as "having a meaningful conversation with a key decision maker", which is only the first of this guide\'s four checks: reaching the person who decides. The limits: the data is from 2011, the leads came from the web, and the study does not break out roofing, HVAC or mortgage (the roofing page gives the study\'s full numbers). The habit it supports still holds: measure your own time from inquiry to first call, by lead source, and work it down.\n\n### 4. Ask the knockout questions first\n\nOpen by saying who you are, which company you are calling for and why. The Telemarketing Sales Rule requires these disclosures on many outbound sales calls (16 CFR 310.4(d)); calls where the sale and payment happen only after a face-to-face sales presentation are exempt (16 CFR 310.6(b)(3)), but saying it costs nothing.\n\nThen go straight to the knockout questions. Is the property inside your service area? Is the person on the phone the owner, or someone who can decide with the owner? Is the job or loan one you offer? A "no" to any of them ends the qualification politely, with the reason in the record, before anyone spends time describing a roof you will never inspect.\n\n### 5. Confirm the job or loan facts and the timeline\n\nOnce the knockouts pass, collect what the closer needs to prepare: the property address, what the person sees or wants (a leak over the kitchen, no heat since last night, a purchase with an accepted offer), what they know about the age of the roof or equipment, and when the work or the closing has to happen. Ask who else must be present for an in-home visit. On mortgage calls this step is narrower, for reasons the mortgage licensing section explains.\n\n### 6. Choose the outcome and log a disposition with a reason\n\nEvery call ends in one of the outcomes in the hand-off table below, and the record gets a disposition code that says why. "Not qualified: outside service area" tells you something about your ad targeting; "not qualified" on its own tells you nothing.\n\n## Qualification criteria by vertical: roofing, HVAC and mortgage\n\nUse this table as the starting lead qualification checklist. It shows typical criteria a program defines with the client; your own list comes from your sales team.\n\n| Criterion | Roofing | HVAC | Mortgage |\n|---|---|---|---|\n| Decision-maker | Homeowner on the title; co-owner or spouse available for the inspection | Homeowner, or the landlord or property manager for a rental; an adult home for the visit | Every borrower who will be on the loan; co-borrower reachable |\n| Property or loan facts | Address inside the service area; roof material and rough age if known; visible damage | Address inside the service area; system type (furnace, heat pump, central air); rough system age if known | Property type and state; loan purpose; value and loan amount only if the lender has approved collecting them |\n| Job or loan type | Repair, replacement, or storm damage with a claim filed with the homeowner\'s insurer | Not working now, planned replacement, or maintenance agreement | Purchase, refinance, or another loan the lender offers in that state |\n| Timeline | When they want the inspection; adjuster visit date if one is set | Today (no heat or no cooling) or a planned date | Target closing date, or when they want to apply |\n| Common knockouts | Renter with no owner reachable; outside the service area; roof type you do not work on | Renter without landlord approval; outside the service area; equipment you do not service | Property in a state where the lender does not lend; loan type not offered; wants the caller to quote a rate |\n| Usual outcome | Book an appointment for an inspection | Transfer a live call for a system that is down; book an appointment for a replacement estimate | Transfer a live call to a licensed loan officer, or book an appointment for the loan officer\'s call |\n\n### Roofing questions\n\n- Do you own the home at this address, and is anyone else on the title?\n- What are you seeing: a leak, missing shingles, damage after a storm, or an older roof you want replaced?\n- Have you filed a claim with your insurer, and has an adjuster been out yet?\n- Who needs to be at the inspection, and which days work for everyone?\n\nThe channel a roofing lead came from changes what the record already tells you; see [where roofing leads come from, and what each channel hands you](/blog/how-to-get-roofing-leads).\n\n### HVAC questions\n\n- Is the system not working right now, or is this a replacement you are planning?\n- What kind of system is it, and do you know roughly how old it is?\n- Do you own the home, or should we speak with your landlord?\n- When can an adult be at the house for the visit?\n\nThe mix of repair calls and planned replacements shifts through the year; see [how HVAC contractors get leads across the seasons](/blog/how-to-get-hvac-leads).\n\n### Mortgage questions\n\nA caller who is not a licensed loan originator keeps this list short:\n\n- Are you buying a home or refinancing one you own?\n- What type of property is it, and which state is it in?\n- When are you hoping to close, or do you have an accepted offer?\n- May a licensed loan officer call you, or would you like me to transfer you now?\n\nSocial Security number, income and the rest of a full application stay with the loan officer unless the lender has decided otherwise in writing; the mortgage licensing section below explains why. Each lead source raises its own version of the consent question; see [mortgage lead sources and the consent question each one raises](/blog/how-to-generate-mortgage-leads).\n\nOther trades, such as gutters, windows or plumbing, use the same rows; only the job types and knockouts change.\n\n## Book an appointment, transfer a live call or disqualify: the hand-off rules\n\nThe outcome depends on two things: whether the lead passed every knockout question, and whether the closer can act now. This table turns that into rules a caller can follow without asking a manager.\n\n| Condition | Outcome | What the hand-off note must say |\n|---|---|---|\n| All knockouts pass, the closer is free, and the person wants to talk now (no heat, active leak, ready to apply) | Transfer a live call | Name, address, job or loan purpose, knockout answers and timeline, so the person does not repeat themselves |\n| All knockouts pass, but the job needs an in-person visit or the closer is busy | Book an appointment on the closer\'s calendar | Date, time, address, who will attend, access notes, what the person described |\n| Fits the criteria, but the timeline is months away | Set a follow-up date | Why they are waiting (claim decision, lease end, house hunt) and the date agreed |\n| Fails a knockout question | Disqualify with the reason | Which knockout failed, as a disposition code |\n| Asks not to be called again | Stop and record the request | Date and time of the request and the number; add it to your do-not-call list |\n| Mortgage borrower passes the mortgage questions | Transfer a live call to a licensed loan officer, or book an appointment for the loan officer\'s call | Loan purpose, property type and state, timeline; nothing that suggests a rate or an approval |\n\nIf your estimators give a firm price only after an inspection, roofing calls end in a booked appointment. HVAC splits: a system that is down is worth a live transfer to dispatch, while a planned replacement goes on the comfort advisor\'s calendar. Mortgage calls go to a licensed loan officer either way.\n\nKeep the disposition list short enough that callers use it and specific enough that you can act on it:\n\n1. Booked appointment\n2. Live transfer completed\n3. Follow-up: date set\n4. Not qualified: outside service area\n5. Not qualified: not the owner or decision-maker\n6. Not qualified: job or loan type not offered\n7. No contact: voicemail or wrong number\n8. Do not call: request recorded\n\n**How a Callbrisk program runs this flow.** Callbrisk\'s callers make outbound calls and take inbound calls, qualify prospects against the criteria you write, then book an appointment or transfer a live call to your team. A program can include follow-up calls on the dates set in step 6 and a written hand-off note for every booked appointment and live transfer; what your program includes is agreed before the first call.\n\n## Consent and calling rules a qualifier checks on every record\n\nThese are checks on each record before a call. Program-level design, such as dialing equipment and list scrubbing, belongs to whoever runs the program and their counsel.\n\n**Consent record.** Telemarketing calls to cell phones and certain other lines made "using an automatic telephone dialing system or an artificial or prerecorded voice" need prior express written consent ([47 CFR 64.1200(a)(2)](https://www.ecfr.gov/current/title-47/section-64.1200)), as do prerecorded-voice telemarketing calls to residential lines ((a)(3)). That consent is "an agreement, in writing, bearing the signature of the person called" that names the number (64.1200(f)(9)). The caller checks that the record covers this number and this way of calling; counsel decides whether your equipment is covered.\n\n**Calling hours.** Both rules bar sales calls to a residence before 8 a.m. or after 9 p.m., local time at the called person\'s location (64.1200(c)(1); [16 CFR 310.4(c)](https://www.ecfr.gov/current/title-16/section-310.4)). The lead\'s time zone counts, not your office\'s.\n\n**Do Not Call.** Both rules restrict sales calls to numbers on the national registry (64.1200(c)(2); 310.4(b)(1)(iii)(B)). One exception is an established business relationship, and the two rules define it differently:\n\n| Rule | After a purchase or transaction | After an inquiry or application |\n|---|---|---|\n| FCC, 47 CFR 64.1200(f)(5) | eighteen (18) months | three months |\n| FTC, [16 CFR 310.2(q)](https://www.ecfr.gov/current/title-16/section-310.2) | 540 days | 90 days |\n\nKeep the two windows separate in your records. Under the FCC rule, a seller-specific do-not-call request ends the relationship even if the person keeps doing business with you.\n\n**What the caller says first.** On outbound sales calls, the Telemarketing Sales Rule (310.4(d)) requires the caller to disclose "truthfully, promptly, and in a clear and conspicuous manner" the identity of the seller, that the purpose of the call is to sell goods or services, and the nature of the goods or services. The rule exempts calls where the sale is not completed, and payment is not required, until after a face-to-face sales presentation ([16 CFR 310.6(b)(3)](https://www.ecfr.gov/current/title-16/section-310.6)), but that exemption does not cover the Do Not Call or calling-hours rules (310.4(b) and (c)).\n\n**Opt-outs.** Under the current FCC rule (64.1200(a)(10)), requests to revoke consent "must be honored within a reasonable time not to exceed ten business days from receipt of such request." The caller logs the request on the record during the call.\n\nState laws may add their own hours, registries and registration rules. This is what the federal rules say, not legal advice; have counsel review your scripts, consent language and lead sources. For the program side, see [how Callbrisk approaches consent and Do Not Call](/compliance).\n\n## Where a mortgage screener has to stop\n\nThe first line comes from the SAFE Act and its Regulation H: someone who takes a residential mortgage loan application and offers or negotiates its terms for pay, which can include steering a borrower to a particular lender for someone else\'s incentive, must be a licensed or registered loan originator (12 U.S.C. 5102(4); 12 CFR 1008.103(c)(2)(i)). [How a mortgage calling program stays on the screening side](/industries/mortgage) quotes the statute and the regulation.\n\nThe second line comes from Regulation Z. Under [12 CFR 1026.2(a)(3)(ii)](https://www.ecfr.gov/current/title-12/section-1026.2), "an application consists of the submission of the consumer\'s name, the consumer\'s income, the consumer\'s social security number to obtain a credit report, the property address, an estimate of the value of the property, and the mortgage loan amount sought." [12 CFR 1026.19(e)(1)(iii)(A)](https://www.ecfr.gov/current/title-12/section-1026.19) then requires the Loan Estimate "not later than the third business day after the creditor receives the consumer\'s application".\n\nIf the lender receives all six items, Regulation Z treats them as an application and the three-business-day clock for the Loan Estimate starts. That is why the lender, not the screener, decides in writing which of the six items a screener collects; ask counsel how information gathered on a screening call is treated.\n\nThe practical rule: the screener never quotes a rate, discusses terms or recommends a lender. In a Callbrisk mortgage program, screeners collect information and transfer borrowers; they do not quote rates, negotiate terms or steer borrowers to a lender. State loan originator definitions may reach further than the federal one, so have counsel confirm where your screener\'s script stops.\n\n## What to measure in a phone qualification program\n\nCalculate these from your own records; this guide sets no targets.\n\n- **Contact rate:** leads reached in a live conversation ÷ leads called.\n- **Qualified rate, by lead source:** leads that passed every knockout question ÷ leads reached. A source with many contacts and few qualified leads has a targeting problem, not a calling problem.\n- **Booked or transferred rate:** booked appointments plus live transfers ÷ qualified leads.\n- **Show rate:** appointments kept ÷ appointments booked.\n- **Rejected-by-closer rate, with reasons:** hand-offs your closer says should not have been passed, and which written rule they broke.\n- **Cost per booked appointment:** what you paid for the calling ÷ appointments booked.\n\nReview the numbers each week with the people who close. When rejections rise, fix the written criteria or the questions before you change callers.\n\n## When to hire a calling team to qualify leads, and when not to\n\nHelp is worth pricing when leads arrive faster than the office can call them back, when estimators or loan officers make the first call themselves instead of selling, or when evening and weekend inquiries wait until Monday. Then [a phone lead generation program run by an outside team](/services/lead-generation) can take the first call and pass your closers only the leads that meet your criteria. Callbrisk quotes $25-$45 per agent hour onshore, $8-$18 nearshore and $6-$14 offshore (see [Callbrisk\'s quoted per-agent-hour ranges](/pricing)), and pilot programs are available.\n\nHiring outside callers is the wrong buy if you get a handful of leads a week that the owner already calls, if nobody is free to take booked appointments or live transfers, if what you want is a purchased list, or if you need callers who quote loan terms (that is a licensed loan officer\'s job). Keep the process in-house with the checklist above.\n\nEither way, the work starts with written qualification criteria, not a script. If an outside team should run this flow, [send us your criteria and lead sources](/contact).',
-    relatedServices: ["lead-generation"],
+    body: `The lead qualification process for home-services and mortgage leads is a phone call that confirms who decides, whether the property or loan fits, whether the timing is real and whether you may call the number. Callbrisk runs these calls, billed per agent hour; each ends with an appointment booked, a call transferred live, a follow-up dated or a disqualification logged.
+
+Most guides on this topic are written for software companies: website-behavior scoring, buying committees, demo calls. A roofer, HVAC shop or loan officer qualifies a homeowner or borrower in one regulated phone call. This guide covers the same ground (frameworks, MQL and SQL, scoring, disqualifying, hand-off) rewritten for that call.
+
+## What is the lead qualification process, in plain terms?
+
+Lead qualification is the step between getting a lead and spending a closer's time on it. On a phone program, a caller (the person qualifying the lead) checks four things:
+
+1. **The decision-maker.** You are speaking with the person who decides, or you know who else must be there.
+2. **Fit.** The property or loan is something you sell, in an area or state you serve.
+3. **Timing.** There is a date by which the work or the closing has to happen.
+4. **A basis to call.** Where the rules require consent, a record covers this number and the way you call it.
+
+Every call then ends in one of four outcomes: book an appointment, transfer a live call, set a dated follow-up, or disqualify with a reason. Your closer (the estimator, comfort advisor or loan officer who takes the hand-off) agrees the criteria in writing first, because a caller can only apply rules someone has set.
+
+## MQL, SQL or appointment-ready: which lead stage are you paying for?
+
+Software teams split leads into marketing-qualified (MQL) and sales-qualified (SQL). A phone program needs one more rung, because the thing your closer actually wants is a confirmed next step.
+
+| Stage | What it means on a phone program | Who decides it has been reached |
+|---|---|---|
+| Raw lead | A name and number: a web form, a missed call, a referral, a purchased record | Nobody yet |
+| Marketing-qualified lead (MQL) | The person raised a hand: filled in a form, called about a price, answered an ad. For most roofers and lenders this is simply the inquiry | Your marketing rules, often automatically |
+| Sales-qualified lead (SQL) | Reached by phone and passed every knockout question your closer signed off | The caller, against written criteria |
+| Appointment-ready (or transfer-ready) | An SQL who has agreed a specific next step: a confirmed time with every decision-maker present, or staying on the line for a live transfer | The caller; confirmed when the closer accepts the hand-off |
+| Opportunity | The closer has inspected, quoted or started an application | Your closer |
+
+Write down which rung counts as a finished lead. It matters most if you pay per result: Callbrisk's pricing includes per-qualified-lead and per-appointment models as well as per agent hour, and under those models the written definition of "qualified" or "appointment" is effectively the price.
+
+## How do BANT and CHAMP translate into phone questions for a roofer or a lender?
+
+The frameworks the software guides compare were built for business purchases:
+
+- **BANT**: budget, authority, need, timeline. The oldest and shortest; it suits fast, simple sales.
+- **CHAMP**: challenges, authority, money, prioritization. The same ground, but it opens with the problem before asking about money.
+- **MEDDIC**: metrics, economic buyer, decision criteria, decision process, identify pain, champion. Built for large deals with many approvers; a homeowner has no procurement process, so it adds questions without adding information.
+
+For a consumer phone call, CHAMP's order works better than BANT's: ask about the problem first, because a homeowner who has just described water coming through the ceiling is ready to answer the rest. Both frameworks miss one item every consumer call needs: a basis for calling the number.
+
+| What you need to know | BANT | CHAMP | Roofing question | Mortgage question (screener, not a licensed loan officer) | Signal that ends or delays the call |
+|---|---|---|---|---|---|
+| The problem | Need | Challenges | "What are you seeing: a leak, missing shingles, storm damage, or a roof that is simply old?" | "Are you buying a home, or refinancing one you own?" | A job or loan type you do not offer: disqualify |
+| Who decides | Authority | Authority | "Is anyone else on the title, and can they be at the inspection?" | "Will anyone else be on the loan with you?" | Renter with no owner reachable: disqualify. Co-owner or co-borrower unreachable today: follow-up |
+| How it gets paid for | Budget | Money | "Is this going through your homeowner's insurance, or will you pay directly or finance it?" | Usually not asked. Income, credit and loan amount stay with the loan officer unless the lender approves the question in writing (see the mortgage section) | Roofing: "just want a number for later" with no claim and no date: follow-up |
+| When, and how urgent | Timeline | Prioritization | "Is water coming in now? Has an adjuster been out yet?" | "Do you have an accepted offer? When do you need to close?" | No date, or a date many months away: dated follow-up |
+| May we call this number? | (not covered) | (not covered) | Checked in the record before dialing, not asked on the call | Same | No consent record where one is needed, or a registered number outside any relationship window: hold, do not call |
+
+## What are the steps in a phone lead qualification process?
+
+This is a working order, not an industry standard: change the details for your trade, keep the sequence.
+
+### 1. Write the criteria with the person who closes
+
+Sit down with your estimator, comfort advisor or loan officer and write two lists. **Knockouts** end the call: outside the service area, a renter with no owner reachable, a job or loan type you do not offer. **Scored criteria** change priority but not eligibility: roof age known, an adjuster date set, an accepted offer. Keep the knockout list short, since it is asked on every call, and get the closer's sign-off. When the closer later rejects a hand-off, you can check whether the caller broke a written rule or the rule was never written.
+
+### 2. Check the record before anyone dials
+
+Four checks, done on the record rather than on the call:
+
+- a consent record exists for this number, and covers how you plan to call it, where the rules require one;
+- the number is not on your own do-not-call list, and, if it is on the National Do Not Call Registry, an exception such as an established business relationship covers it;
+- nobody else on your team is already working the lead;
+- it is currently between 8 in the morning and 9 at night where the lead lives.
+
+Anything that fails goes to a hold queue, not the dialer. The rules behind each check are in the calling-rules section below.
+
+### 3. Call while the inquiry is fresh
+
+The research most often cited on response time is a 2011 Harvard Business Review piece whose authors were James Oldroyd, Kristina McElheran and David Elkington ([read it on hbr.org](https://hbr.org/2011/03/the-short-life-of-online-sales-leads)). They report that companies whose first attempt came within an hour of a web inquiry were close to seven times likelier to qualify the lead than companies whose first attempt came an hour later. Its limits: the data is from 2011, the leads were web inquiries rather than roofing or mortgage leads, and Elkington was then chief executive of InsideSales.com, a sales-software vendor. The practical habit still holds: measure your own time from inquiry to first call, by lead source, and push it down.
+
+### 4. Introduce the call, then ask the knockouts
+
+Say who you are, which company you are calling for and why. On many outbound sales calls the Telemarketing Sales Rule requires those disclosures up front (16 CFR 310.4(d)); saying them costs nothing even when an exemption applies. Then go straight to the knockout questions. A "no" ends the call politely, with the reason logged, before anyone spends ten minutes describing an inspection you will never do.
+
+### 5. Collect what the closer needs to prepare
+
+Once the knockouts pass: the property address, what the person sees or wants, roof or equipment age if they know it, any insurance claim or adjuster date, the deadline, and who has to be present. On mortgage calls this step is deliberately thin, for reasons the mortgage section explains.
+
+### 6. Score, choose the outcome and log a reason
+
+Apply the scoring rubric below, pick the outcome from the hand-off table, and record a disposition code. "Not qualified: outside service area" tells you something about your ad targeting; "not qualified" on its own tells you nothing.
+
+## Which qualification questions should roofing, HVAC and mortgage callers ask?
+
+Use this table as a starting checklist. Your own criteria come from your closers.
+
+| Criterion | Roofing | HVAC | Mortgage |
+|---|---|---|---|
+| Decision-maker | Owner on the title; co-owner or spouse available for the inspection | Homeowner, or the landlord or property manager for a rental; an adult home for the visit | Every borrower who will be on the loan; co-borrower reachable |
+| Property or loan facts | Address in the service area; roof material and rough age; visible damage | Address in the service area; furnace, heat pump or central air; rough age | Property type and state; loan purpose; value and loan amount only if the lender has approved collecting them |
+| Job or loan type | Repair, replacement, or storm damage with an insurance claim | Not working now, planned replacement, or maintenance plan | Purchase, refinance or another loan the lender offers in that state |
+| Timeline | Preferred inspection date; adjuster visit if set | Today (no heat or cooling) or a planned date | Target closing date, or when they want to apply |
+| Common knockouts | Renter with no owner reachable; outside the area; roof type you do not install | Renter without landlord approval; outside the area; equipment you do not service | State where the lender does not lend; loan type not offered; wants a rate quoted on this call |
+| Usual outcome | Book an inspection | System down: live transfer to dispatch. Replacement: book an estimate | Live transfer to a licensed loan officer, or book the loan officer's call |
+
+**Roofing questions** are in the framework table above: the problem, who is on the title, how the job gets paid for, and whether an adjuster has been out. Where the lead came from changes what you already know before the call; see [where roofing leads come from, and what each channel hands you](/blog/how-to-get-roofing-leads).
+
+**HVAC questions** follow the roofing pattern: is the system down now or is this a planned replacement, what type and roughly how old, owner or tenant, and when an adult can be home. Repair calls and planned replacements shift through the year; see [how HVAC contractors get leads across the seasons](/blog/how-to-get-hvac-leads).
+
+**Mortgage questions (for a screener who is not a licensed loan originator)**
+
+- Are you buying a home or refinancing one you own?
+- What type of property is it, and in which state?
+- Do you have an accepted offer, or when are you hoping to close?
+- Would you like a licensed loan officer to call you, or shall I connect you now?
+
+Each mortgage lead source raises its own consent question; see [mortgage lead sources and the permission each one gives you to call](/blog/how-to-generate-mortgage-leads).
+
+## How do you score phone leads without marketing-automation software?
+
+Software guides score leads on email opens and page visits. A roofer or lender has a phone conversation instead, so score what the caller learns on it. Here is a rubric small enough to apply during the call. The weights are an example; set your own with your closer.
+
+**Knockouts are pass or fail and are never scored.** A lead that fails one is disqualified, however high it would score.
+
+| Criterion | 0 points | 1 point | 2 points |
+|---|---|---|---|
+| Timing | No date, or more than six months away | One to six months | Within 30 days, or an active problem (a leak, no heat) |
+| Decision-makers | A required co-owner or co-borrower cannot be reached | Reachable, but not yet agreed to the next step | Everyone who decides can attend the appointment or join the call |
+| Fit | At the edge of what you sell | A standard job or loan | The work you most want (for example, a full replacement) |
+| Payment path or purchase stage | Unknown | Considering options | Roofing and HVAC: claim filed, cash or financing settled. Mortgage: accepted offer or a set refinance date |
+
+**Example thresholds (out of 8):** 6 to 8, book or transfer now. 3 to 5, book if the closer has room this week, otherwise set a dated follow-up. 0 to 2, follow-up or nurture, if the calling rules allow it (see below).
+
+### Worked example: three leads scored on the call
+
+- **Roofing lead A.** Leak over the kitchen since last week's storm (timing 2). She and her husband own the house and both can be home Thursday evening (decision-makers 2). Shingle replacement, your main work (fit 2). Claim filed, adjuster due Monday (payment 2). **Score 8: book the inspection**, ideally after the adjuster's visit.
+- **Roofing lead B.** Roof is about 22 years old, "maybe late next year" (timing 0). Sole owner (decision-makers 2). Full replacement (fit 2). Paying cash, "depends on the price" (payment 1). **Score 5: dated follow-up** unless the estimator has an open slot this week. A date that far out needs its own basis to call; see the nurture rules below.
+- **Mortgage lead C.** Closing in 25 days (timing 2). Spouse will be co-borrower and is at work but reachable tonight (decision-makers 1). Conventional purchase loan the lender offers in that state (fit 2). Accepted offer (purchase stage 2). **Score 7: live transfer to a licensed loan officer now**, with a note that the co-borrower needs a call tonight.
+
+The score orders the closer's day; it never overrides a knockout, and it changes when your closers' results say it should.
+
+## When should a lead be disqualified, nurtured or handed off?
+
+This table turns the knockouts and the score into rules a caller can follow without asking a manager.
+
+| Condition | Outcome | What the hand-off note must say |
+|---|---|---|
+| Knockouts pass, closer free, person wants to talk now (no heat, active leak, ready to apply) | Transfer a live call | Name, address, the job or loan purpose, knockout answers and timing, so the person does not repeat themselves |
+| Knockouts pass, the job needs a visit, or the closer is busy | Book an appointment on the closer's calendar | Date, time, address, who will attend, access notes, what the person described |
+| Fits, but the timing is months away | Set a dated follow-up | Why they are waiting (claim decision, lease end, house hunt) and the agreed date |
+| Fails a knockout | Disqualify with the reason | Which knockout failed, as a disposition code |
+| Asks not to be called again | Stop and record the request | Date, time and number; add it to your do-not-call list |
+| Mortgage borrower passes the screening questions | Live transfer to a licensed loan officer, or book the loan officer's call | Loan purpose, property type and state, timing; nothing that suggests a rate or an approval |
+
+### Nurture rules: check the calling window before you set the date
+
+"Call back next spring" is only a plan if you will be allowed to make that call. Before a caller sets a follow-up date, check what the follow-up will rest on:
+
+- **A web inquiry with no written consent.** If the number is on the national registry, your sales call rests on the established business relationship that the inquiry created. That lasts three months under the FCC's rule and 90 days under the FTC's (table below). A follow-up set for six months out needs another basis, such as the person's written agreement to be called, or a fresh inquiry.
+- **A number not on the registry.** The registry does not restrict the call, but your own do-not-call list, state rules and any consent limits for prerecorded or autodialed calls still apply.
+- **A do-not-call request.** No follow-up. Under the FCC's rule, that request also cancels any established business relationship.
+
+Keep nurture lists short and dated. A lead with no date and no basis to call is not in nurture; it is closed.
+
+### Hand-off rules both sides sign
+
+Agree three things with your closers, in writing, before the first call:
+
+1. **What a hand-off contains** (the note column above).
+2. **How fast the closer responds** to a booked appointment or a requested callback; you set the time, the caller tells the homeowner what to expect.
+3. **How rejections are logged**: the closer names the written rule the hand-off broke. Rejections without a rule are a criteria problem, not a caller problem.
+
+Keep the disposition list short enough that callers use it and specific enough to act on:
+
+1. Booked appointment
+2. Live transfer completed
+3. Follow-up: date set, basis to call noted
+4. Not qualified: outside service area
+5. Not qualified: not the owner or decision-maker
+6. Not qualified: job or loan type not offered
+7. No contact: voicemail or wrong number
+8. Do not call: request recorded
+
+## What can you afford to spend per qualified appointment?
+
+The top guides skip money, but it decides whether a qualification program is worth running. Work backward from what a booked appointment is worth to you. The inputs below are invented to show the arithmetic; they are not industry averages and not Callbrisk results.
+
+**Step 1: value of a booked appointment.** Suppose your estimator closes 1 in 4 inspections that actually happen, a closed replacement leaves $3,000 after materials and labor, and 80% of booked appointments are kept.
+
+- Value per kept appointment: 25% × $3,000 = **$750**
+- Value per booked appointment: $750 × 80% = **$600**
+
+**Step 2: subtract what the leads cost.** Suppose your lead spend works out to $320 per booked appointment (lead price × the number of leads it takes to book one). That leaves **$280** per booked appointment for calling, before overhead.
+
+**Step 3: turn that into agent hours.** Divide $280 by the hourly rate to find the most agent time a booking can take before the program stops paying for itself. The rates below are the ends of Callbrisk's published per-agent-hour ranges: $25–$45 onshore, $8–$18 nearshore and $6–$14 offshore. They are ranges, not a quote; your price is set in a written proposal.
+
+| Rate per agent hour | Most agent hours per booked appointment ($280 ÷ rate) |
+|---|---|
+| $6 (offshore, low end) | 46.7 |
+| $14 (offshore, high end) | 20.0 |
+| $18 (nearshore, high end) | 15.6 |
+| $25 (onshore, low end) | 11.2 |
+| $45 (onshore, high end) | 6.2 |
+
+**Step 4: compare with a pilot.** Run a pilot and divide the agent hours used by the appointments booked. If the pilot needed 9 hours per booking at $25 an hour, calling cost $225 per booking, under the $280 ceiling, so on these inputs the program pays. At 14 hours per booking it would not. Callbrisk offers pilots with the length, volume, KPIs and pricing agreed before they start; see [how a pilot program is set up](/how-it-works).
+
+Swap in your own close rate, job margin, show rate and lead cost. For mortgage, use revenue per funded loan and the loan officer's conversion from transferred call to funded loan. [How appointment-setting prices compare across pricing models](/blog/appointment-setting-cost) shows the same calculation for per-appointment pricing.
+
+## Which calling rules apply to every qualification call?
+
+These are record-by-record checks. Dialing equipment, list scrubbing and consent-form design belong to whoever runs the program, with counsel.
+
+**Consent for automated or prerecorded calls.** Telemarketing calls to cell phones (and some other lines) made with an autodialer, or using a prerecorded or artificial voice, require the called person's prior express written consent, as do prerecorded telemarketing calls to home lines ([47 CFR 64.1200(a)(2)–(3)](https://www.ecfr.gov/current/title-47/section-64.1200)). The rule defines that consent as a signed written agreement that names the number and authorizes your company to make those calls (64.1200(f)(9)). The caller checks that the record covers this number and this way of calling; counsel decides whether your equipment is covered.
+
+**Calling hours.** Both federal rules allow sales calls to a home only from 8 in the morning to 9 at night, measured at the lead's location, not your office's (64.1200(c)(1); [16 CFR 310.4(c)](https://www.ecfr.gov/current/title-16/section-310.4)).
+
+**Do Not Call.** Both rules restrict sales calls to registered numbers (64.1200(c)(2); 310.4(b)(1)(iii)(B)). One exception is an established business relationship, which the two agencies measure differently:
+
+| Rule | After a purchase or transaction | After an inquiry or application |
+|---|---|---|
+| FCC, 47 CFR 64.1200(f)(5) | 18 months | three months |
+| FTC, [16 CFR 310.2(q)](https://www.ecfr.gov/current/title-16/section-310.2) | 540 days | 90 days |
+
+Track the two windows separately. Under the FCC's version, a person who asks your company to stop calling ends the relationship, even if they remain a customer.
+
+**What the caller says first.** On outbound sales calls the Telemarketing Sales Rule requires the caller to state, truthfully and promptly, the seller's name, the fact that it is a sales call, and the goods or services on offer (310.4(d)). Calls where nothing is sold or paid for until an in-person sales presentation are exempt from most of the rule ([16 CFR 310.6(b)(3)](https://www.ecfr.gov/current/title-16/section-310.6)), though that exemption does not reach its Do Not Call and calling-hours sections.
+
+**Opt-outs.** Under the FCC's current rule, a request to revoke consent has to be honored within a reasonable time of no more than ten business days (64.1200(a)(10)). The caller logs the request during the call.
+
+State laws can add their own hours, registries and registration requirements. This is a summary of the federal rules, not legal advice; have counsel review your scripts, consent language and lead sources. For the program side, see [how Callbrisk handles consent and Do Not Call checks](/compliance).
+
+## Where does a mortgage screener have to stop?
+
+Two federal lines shape the mortgage questions above.
+
+**Licensing.** Under the SAFE Act and Regulation H, a person who takes a residential mortgage loan application and offers or negotiates its terms for compensation has to be a licensed or registered loan originator. "Offers or negotiates" includes steering a borrower to a particular lender because of an incentive from someone other than the borrower (12 U.S.C. 5102(4); 12 CFR 1008.103(c)(2)(i)). [How a mortgage calling program stays on the screening side](/industries/mortgage) sets out the statute and the regulation.
+
+**When an application exists.** Regulation Z treats six pieces of information as an application: the consumer's name, income, Social Security number (to pull credit), the property address, an estimate of the property's value, and the loan amount sought ([12 CFR 1026.2(a)(3)(ii)](https://www.ecfr.gov/current/title-12/section-1026.2)). Once the creditor receives an application, the Loan Estimate is due no later than the third business day after ([12 CFR 1026.19(e)(1)(iii)(A)](https://www.ecfr.gov/current/title-12/section-1026.19)).
+
+That is why the lender, not the screener, decides in writing which of those six items a screener may collect, and why the budget row of the framework table says a mortgage screener usually does not ask. Ask counsel how information gathered on a screening call is treated.
+
+The working rule: a screener never quotes a rate, discusses terms or recommends a lender. In a Callbrisk mortgage program, screeners collect the agreed information and transfer the borrower; they do not quote rates, negotiate terms or steer borrowers to a lender. State definitions of a loan originator can reach further than the federal one, so have counsel confirm where your script stops.
+
+## Which numbers show your qualification process is working?
+
+Calculate these from your own records each week; this guide sets no targets.
+
+| Metric | How to calculate it | What a bad number usually means |
+|---|---|---|
+| Time to first call | Minutes from inquiry to first dial, by lead source | Leads waiting in an inbox or a queue |
+| Contact rate | Live conversations ÷ leads called | Bad numbers, wrong hours, or too few attempts |
+| Qualified rate, by source | Leads passing every knockout ÷ leads reached | A targeting or lead-source problem, not a calling problem |
+| Booked or transferred rate | (Appointments + live transfers) ÷ qualified leads | Closer calendar too full, or weak hand-off scripting |
+| Show rate | Appointments kept ÷ appointments booked | Weak confirmation, or a decision-maker missing from the booking |
+| Closer rejection rate, with the rule broken | Hand-offs rejected ÷ hand-offs made | Criteria that are unwritten or unclear |
+| Cost per booked appointment | Calling spend ÷ appointments booked | Compare with your ceiling from the worked example |
+
+When rejections rise, fix the written criteria or the questions before you change the callers.
+
+## Should you qualify leads in-house or hire a calling team?
+
+| Your situation | Better fit | Why |
+|---|---|---|
+| A handful of leads a week that the owner calls back the same day | Keep it in-house | Hours you would buy would sit idle |
+| Leads arrive faster than the office can call them back | A calling team | Fresh inquiries stop waiting behind other work |
+| Estimators or loan officers make the first call themselves | A calling team | Closer hours go back to inspecting, quoting and lending |
+| Inquiries arrive evenings and weekends and wait until Monday | A team whose staffed hours cover when your leads arrive (confirm the hours in the proposal) | Response time is measured from the inquiry, not from your office opening |
+| Nobody is free to take transfers or run appointments | Fix closer capacity first | Booked appointments with no one to run them are wasted |
+| You need callers to quote loan terms or take applications | Your licensed loan officers | That work requires a loan originator license or registration |
+
+Callbrisk agents make outbound calls and answer inbound calls on the leads you provide, qualify each person against the criteria you write, then book an appointment or transfer a live call to your team. That is the [outsourced lead qualification service](/services/lead-qualification); when the end goal is a closer's calendar, see [appointment setting by phone](/services/appointment-setting), and for hand-offs on the same call, [live call transfers to your closers](/services/live-transfers). A program can include follow-up calls on the dates set above and a written hand-off note for each booking and transfer; what yours includes is agreed before the first call. Hourly programs are quoted per agent hour, and per-result models are also offered; compare the [per-agent-hour price ranges by team location](/pricing).
+
+### A lead qualification checklist before you start
+
+- [ ] Knockout list written and signed off by the closer
+- [ ] Scored criteria and thresholds agreed (start with the rubric above)
+- [ ] Which stage counts as a finished lead: SQL, booked appointment or live transfer
+- [ ] Consent records and inquiry dates available for every lead source
+- [ ] Do-not-call list shared, and a way to add requests in real time
+- [ ] Closer calendar or transfer line available during calling hours
+- [ ] Hand-off note template and closer response time agreed
+- [ ] Disposition codes set, with a weekly review of rejections
+- [ ] Mortgage only: the lender's written list of what a screener may collect
+- [ ] Your break-even cost per booked appointment calculated
+
+If an outside team should run this, [send us your criteria and lead sources](/contact) and we will scope a pilot around them.
+
+*Last reviewed: 2026-12-14. Rule text checked against the eCFR as current on 2026-12-10. Not legal advice: this guide summarizes what the cited rules say; talk to your counsel about your program and the state laws that apply.*`,
+    relatedServices: ["lead-qualification", "appointment-setting", "live-transfers"],
     faqs: [
       {
-        q: "What is the 5 minute rule for leads?",
-        a: "It is the advice to call a new web lead within five minutes. The Lead Response Management Study, published in 2007 by Dr. James Oldroyd and the sales-software vendor InsideSales.com and covering six companies' web leads, reported that the odds of contacting a lead drop 100 times, and of qualifying it 21 times, when it is called at 30 minutes instead of 5. The 2011 Harvard Business Review study measured one hour. Track your own time to first call.",
+        q: "What is the 5-minute rule for new leads?",
+        a: "It is the advice to call a new web lead within five minutes of the inquiry. It traces to the Lead Response Management Study, presented in 2007 by Dr. James Oldroyd with InsideSales.com, a sales-software vendor, using three years of web-lead data from six companies. Calling at 5 minutes rather than 30 was associated with roughly 100 times higher odds of reaching the lead and 21 times higher odds of qualifying it. Treat it as a small, vendor-backed study and track your own time to first call.",
       },
       {
         q: "What is the difference between an MQL and an SQL?",
-        a: "A marketing-qualified lead (MQL) has shown interest, such as filling in a form or calling about a price. A sales-qualified lead (SQL) has also passed the criteria your closer agreed to: the decision-maker is on the phone, the property or loan fits, the timeline is real and you have a basis for calling the number. On a consumer phone program, the qualifying call turns one into the other.",
+        a: "A marketing-qualified lead (MQL) has shown interest: filled in a form, called about a price or answered an ad. A sales-qualified lead (SQL) has also been reached by phone and passed the knockout questions your closer signed off: the decision-maker, the fit of the property or loan, a real timeline and a basis for calling the number. Phone programs add a third stage, appointment-ready: an SQL with a confirmed appointment or on the line for a live transfer.",
+      },
+      {
+        q: "Which lead qualification framework works best for home services and mortgage calls?",
+        a: "CHAMP's order usually fits a consumer call better than BANT's, because it starts with the problem (a leak, a furnace that will not start, a home purchase) before money. MEDDIC is built for large business deals with many approvers and adds little on a homeowner call. Whichever you use, add the check neither includes: whether you may call this number, based on consent records and do-not-call status.",
       },
       {
         q: "Which comes first, a lead or an opportunity?",
-        a: "The lead comes first. A lead is anyone who asked about your service or whose details you hold. It becomes an opportunity once it has been qualified and handed to the person who sells, as a booked appointment or a live transfer. A lead that fails a knockout question never becomes an opportunity; it is disqualified with a reason recorded.",
+        a: "The lead comes first. A lead is anyone who asked about your service or whose details you hold. It becomes an opportunity once it has been qualified and handed to the person who sells, as a booked appointment or a live transfer, and that closer has inspected, quoted or started an application. A lead that fails a knockout question never becomes an opportunity; it is closed with the reason recorded.",
       },
       {
         q: "How much does a qualified lead cost?",
-        a: "It depends on where the lead came from, the hours you call and how many knockout questions a lead has to pass. This guide prints no market figure because we found none we could source. Work it out from your own records: divide your total calling spend by the appointments that spend produced. Callbrisk prices calling per agent hour; see the quoted ranges on the pricing page.",
+        a: "It depends on the lead source, the hours you call and how strict your knockout questions are, and we found no market figure we could source. Work out your ceiling instead: the value of a booked appointment (close rate × margin per job × show rate) minus the lead spend per booking. The worked example in this guide shows the arithmetic. Callbrisk prices calling per agent hour at its published ranges, and also offers per-result models.",
       },
       {
         q: "Can leads be qualified automatically?",
-        a: "Partly. Form fields and scoring rules can sort leads before anyone calls, for example by flagging an address outside your service area or a loan type you do not offer. The facts that decide the hand-off, such as who the decision-maker is, whether the timeline is real and whether you may call the number, are still confirmed in a conversation.",
+        a: "Partly. Form fields and simple rules can sort leads before anyone calls, for example by flagging an address outside your service area or a loan type you do not offer. The facts that decide the hand-off, such as who the decision-maker is, whether the timeline is real and whether everyone who decides can attend, are still confirmed in a conversation.",
       },
     ],
   },
