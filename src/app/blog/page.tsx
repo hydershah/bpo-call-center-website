@@ -2,9 +2,9 @@ import Link from "next/link";
 import type { Metadata } from "next";
 import { sortedPosts } from "@/data";
 import { CtaBand, PageHero } from "@/components/sections";
-import { Section } from "@/components/ui";
-import { readingMinutes } from "@/lib/markdown";
-import { buildMetadata } from "@/lib/seo";
+import { JsonLd, Section } from "@/components/ui";
+import { readingMinutes, renderMarkdown } from "@/lib/markdown";
+import { buildMetadata, itemListSchema, webPageSchema } from "@/lib/seo";
 
 export const metadata: Metadata = buildMetadata({
   title: "Call Center Outsourcing & Lead Generation Guides",
@@ -18,6 +18,17 @@ const fmt = (d: string) =>
     new Date(`${d}T00:00:00Z`),
   );
 
+
+// Reading paths by buyer task; every link is a post or money page on this site.
+const pathsMd = `| If you are trying to... | Read first | Then |
+|---|---|---|
+| Budget for an outsourced team | [Call center outsourcing cost](/blog/call-center-outsourcing-cost) | [Pricing and rate card](/pricing) |
+| Price an answering line | [Answering service cost](/blog/answering-service-cost) | [Best answering services for small business](/blog/best-answering-services-small-business), [for HVAC companies](/blog/best-answering-services-hvac) |
+| Price appointment setting or pay per call | [Appointment setting cost](/blog/appointment-setting-cost), [what is pay per call](/blog/what-is-pay-per-call) | [Appointment setting services](/services/appointment-setting), [pay per call campaigns](/services/pay-per-call) |
+| Decide what kind of call center you need | [Inbound vs outbound call centers](/blog/inbound-vs-outbound-call-center) | [How to choose a call center outsourcing company](/blog/how-to-choose-call-center-outsourcing-company) |
+| Turn more leads into sales calls | [Lead qualification process](/blog/lead-qualification-process) | [Lead generation services](/services/lead-generation) |
+| Find leads in a specific trade or market | [Roofing leads](/blog/how-to-get-roofing-leads), [HVAC leads](/blog/how-to-get-hvac-leads), [mortgage leads](/blog/how-to-generate-mortgage-leads), [mortgage trigger leads](/blog/mortgage-trigger-leads) | [Industry programs](/industries) |`;
+
 export default function BlogIndex() {
   const posts = sortedPosts();
   const [first, ...rest] = posts;
@@ -27,9 +38,22 @@ export default function BlogIndex() {
         crumbs={[{ name: "Blog", path: "/blog" }]}
         eyebrow="Resources"
         title="Call center and lead generation guides"
-        subtitle="Straight answers on pricing, outsourcing models and lead qualification, plus playbooks for roofing, HVAC and mortgage teams."
-        secondaryCta={null}
+        subtitle="Callbrisk's guides answer what outsourced calling costs, which model fits and how to turn leads into booked calls, with published prices, worked arithmetic and the federal calling rules linked to their source."
+        secondaryCta={{ label: "See pricing", href: "/pricing" }}
       />
+      <JsonLd
+        data={webPageSchema({
+          type: "CollectionPage",
+          name: "Call center outsourcing and lead generation guides",
+          description: "Guides on call center outsourcing costs, answering services, appointment setting, pay per call and lead generation by industry.",
+          path: "/blog",
+        })}
+      />
+      <JsonLd data={itemListSchema(posts.map((p) => ({ name: p.title, path: `/blog/${p.slug}` })), "Callbrisk guides")} />
+      <Section>
+        <h2 className="text-[28px] leading-8 font-normal md:text-[32px] md:leading-9">Where to start, by what you need to decide</h2>
+        <div className="prose-article mt-8 max-w-4xl" dangerouslySetInnerHTML={{ __html: renderMarkdown(pathsMd).html }} />
+      </Section>
       <Section>
         {first && (
           <Link
