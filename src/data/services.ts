@@ -419,6 +419,8 @@ Our pricing page describes the hourly model as paying for productive agent time 
     h1: "Appointment Setting Services That Fill Your Calendar With Qualified Meetings",
     heroSubtitle:
       "From B2B discovery calls to in-home estimates, our appointment setters qualify, book and confirm meetings so your closers only show up to sell.",
+    benefitsTitle: "What do appointment setting services give your sales team?",
+    processTitle: "How does an appointment setting program start?",
     intro: [
       "Appointment setting services are outsourced teams that contact prospects, confirm they qualify and book meetings straight onto your salespeople's calendars, then confirm and remind so the meetings happen. Callbrisk prices appointment setting per agent hour ($25–$45 onshore, $8–$18 nearshore, $6–$14 offshore) or per qualified appointment under criteria agreed in writing.",
       "B2B appointment setting and consumer appointment setting look different on the phone. B2B setters navigate gatekeepers, research accounts and book video discovery calls with decision makers. Consumer setters handle in-home appointment setting for estimates, consultations or showroom visits and must confirm homeownership, the service address and that every decision maker can attend before the slot is locked.",
@@ -462,8 +464,8 @@ Our pricing page describes the hourly model as paying for productive agent time 
         text: "We agree on the criteria, meeting type, length and calendar rules that make an appointment billable and useful to your closers.",
       },
       {
-        title: "Build lists and messaging",
-        text: "We source or enrich target lists, write talk tracks for each persona and connect your calendar and CRM.",
+        title: "Load lists and messaging",
+        text: "We load and clean the lists or leads you supply or approve, write talk tracks for each persona and connect your calendar and CRM.",
       },
       {
         title: "Book and confirm",

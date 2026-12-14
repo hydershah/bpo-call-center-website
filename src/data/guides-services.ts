@@ -77,9 +77,9 @@ For the difference between taking calls and making them, see [inbound vs outboun
   },
 
   "appointment-setting": {
-    updated: "2026-12-08",
+    updated: "2026-12-15",
     guideTitle: "Appointment setting services: what you pay for and what you get",
-    guide: `## What counts as a billable appointment
+    guide: `## What counts as a billable appointment?
 
 Arguments about appointment setting are almost always arguments about definitions. Agree these in writing before the first call.
 
@@ -93,22 +93,51 @@ Arguments about appointment setting are almost always arguments about definition
 
 Callbrisk bills per-appointment programs on booked and confirmed appointments, less any excluded under the show-rate and dispute rules you agree; the [pricing page](/pricing) sets out exactly what each model charges for.
 
-## Two ways to buy, worked through
+## Should you pay per agent hour or per appointment?
 
-**Per agent hour.** One dedicated setter at 40 hours a week is about 173 hours a month: $4,333–$7,800 onshore, $1,387–$3,120 nearshore or $1,040–$2,427 offshore. To compare with a per-appointment quote, divide the month's cost by held appointments. As arithmetic only, not a forecast: a $5,200 month that produces 26 held meetings costs $200 per meeting; the same month with 13 held costs $400.
+**Per agent hour.** One dedicated setter at 40 hours a week is about 173 hours a month: $4,333–$7,800 onshore, $1,387–$3,120 nearshore or $1,040–$2,427 offshore at Callbrisk's published rates. To compare with a per-appointment quote, divide the month's cost by held appointments. As arithmetic only, not a forecast: a $5,200 month that produces 26 held meetings costs $200 per meeting; the same month with 13 held costs $400.
 
-**Per appointment.** You pay a set price for each appointment that meets the criteria. We do not publish a per-appointment price because it depends on the market and the criteria; it is set in your proposal. Our [appointment setting cost guide](/blog/appointment-setting-cost) compares the models in more depth.
+**Per appointment.** You pay a set price for each appointment that meets the criteria. Callbrisk does not publish a per-appointment price because it depends on the market and the criteria; it is set in your proposal. For a sense of the market, Leadium's [2026 B2B pricing guide](https://www.leadium.com/blog/appointment-setting-services) (read 15 December 2026) puts per-meeting fees at roughly $50–$300 for small-business targets and $600–$1,500 or more for C-suite meetings.
 
-## B2B and in-home appointments are different jobs
+### The break-even: how many held meetings make hourly cheaper?
+
+Divide one setter's monthly cost by a per-appointment price and you get the number of held meetings at which both cost the same. Above that number, hourly costs less per meeting; below it, per-appointment does. The prices across the top are illustrative points inside the published market band, not Callbrisk prices. These are **ranges, not a quote**.
+
+| One full-time setter (173 hours) | Monthly cost | Break-even at $150 a meeting | at $300 | at $600 |
+|---|---|---|---|---|
+| Onshore, $25–$45 an hour | $4,333–$7,800 | 29–52 held | 14–26 held | 7–13 held |
+| Nearshore, $8–$18 an hour | $1,387–$3,120 | 9–21 held | 5–10 held | 2–5 held |
+| Offshore, $6–$14 an hour | $1,040–$2,427 | 7–16 held | 3–8 held | 2–4 held |
+
+Worked line: $4,333 ÷ $150 = 28.9, so an onshore setter at the low rate matches a $150-per-meeting price at about 29 held meetings a month. If you do not know your likely held-meeting count, start per appointment or run a priced pilot, then switch once the numbers are real. Our [appointment setting cost guide](/blog/appointment-setting-cost) compares the models in more depth.
+
+Ready to price your own program? [Tell Callbrisk your market, meeting type and monthly target](/contact) and the written proposal states the model, the rate and what counts as billable.
+
+## Inbound, warm or outbound: which appointment setting do you need?
+
+The phrase covers three different jobs, and each needs a different setup and source of contacts.
+
+| Type | Who the setter talks to | Where the contacts come from | What decides results | Related page |
+|---|---|---|---|---|
+| Inbound booking | People who call your number to book | Your ads, website and existing customers | Answering fast, a clean calendar, clear booking rules | [Inbound call center](/services/inbound-call-center) |
+| Warm follow-up | People who filled in a form or asked for a quote | Leads you generate or buy and hand over | How quickly the first call happens after the inquiry | [Lead qualification](/services/lead-qualification) |
+| Outbound prospecting | Named contacts at target accounts with no prior inquiry | Lists you supply or approve | List fit, the opening line, gatekeeper handling | [Cold calling](/services/cold-calling) |
+
+Callbrisk's setters work from the lists and leads you provide or approve, whichever of the three jobs the program covers.
+
+## How do B2B and in-home appointment setting differ?
 
 | | B2B meetings | In-home appointments |
 |---|---|---|
 | Who agents reach | A named role at a target company, often past a gatekeeper | A homeowner who asked about a project |
 | What qualifies a booking | Role, company size, current tool or provider, timing | Ownership, address in your area, scope, every decision-maker present |
 | Meeting format | Video or phone discovery call | Estimate or design visit at the home |
+| Calling rules to plan around | Business hours in the prospect's time zone | Sales calls to a home start no earlier than 8 a.m. and end by 9 p.m. where the consumer is, unless they consented first, per section 310.4(c) of the FTC's [Telemarketing Sales Rule](${TSR_310_4}) |
 | Detailed page | [B2B appointment setting](/services/b2b-appointment-setting) | [Roofing](/industries/roofing), [solar](/industries/solar) and [HVAC](/industries/hvac) lead pages |
 
-## No-show checklist
+On consumer sales calls, section 310.4(d) adds prompt disclosures: the seller's name, the sales purpose of the call and the nature of the product or service. Put all three in the first lines of an in-home setting script.
+
+## How do you cut appointment no-shows?
 
 - State the meeting's purpose and length on the booking call, not just the time
 - Send a calendar invite or confirmation message where the prospect has agreed to receive one
@@ -117,7 +146,23 @@ Callbrisk bills per-appointment programs on booked and confirmed appointments, l
 - Call no-shows the same day to rebook; a missed slot cools fast
 - Review held-versus-booked weekly and tighten criteria where reps report poor fit
 
-Setters only book prospects who meet your criteria; how those criteria are written is covered in our guide to the [lead qualification process](/blog/lead-qualification-process).`,
+## What should you ask an appointment setting company before you sign?
+
+- Is a billable meeting counted when it is booked, confirmed or held, and how are no-shows credited?
+- Who writes the qualification criteria, and how long does your rep have to dispute a meeting?
+- Whose lists are called, and are meetings, notes and recordings logged in your CRM?
+- Is the setter dedicated to your program or shared across clients?
+- What is the pilot length, and which numbers decide whether it continues?
+
+Setters only book prospects who meet your criteria; how those criteria are written is covered in our guide to the [lead qualification process](/blog/lead-qualification-process).
+
+## Sources
+
+Read 15 December 2026.
+
+- Federal Trade Commission, [Telemarketing Sales Rule, 16 CFR 310.4](${TSR_310_4}) (calling-time restrictions and required disclosures).
+- Leadium, [B2B appointment setting services: 2026 pricing](https://www.leadium.com/blog/appointment-setting-services) (published per-meeting ranges).
+- Callbrisk, [pricing](/pricing).`,
   },
 
   "live-transfers": {
