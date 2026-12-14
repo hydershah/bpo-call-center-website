@@ -460,7 +460,7 @@ Run a fixed batch with a measured gold set and agree three numbers before it sta
   },
 
   "lead-generation": {
-    updated: "2026-12-08",
+    updated: "2026-12-15",
   },
 
   "telemarketing": {
