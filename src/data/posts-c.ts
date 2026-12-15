@@ -19,7 +19,7 @@ export const postsC: Post[] = [
     primaryKeyword: "buy solar appointments",
     body: `Buying solar appointments makes sense when your closers have open slots and nobody can call new leads within minutes; setting your own usually wins when you already pay for leads and want control of every call. Callbrisk, which publishes this guide, does the second: agents call your leads, billed per agent hour at $25–$45 onshore, $8–$18 nearshore or $6–$14 offshore.
 
-Callbrisk does not generate or sell solar appointments, so this guide has nothing to sell you on the buying side. Seller terms below are taken from each seller's own page, read on 15 December 2026.
+Callbrisk sits on the setting side of this comparison, so weigh the guide with that in mind. Seller terms below are taken from each seller's own page, read on 15 December 2026.
 
 ## Two ways a solar appointment reaches your calendar
 
@@ -29,7 +29,7 @@ Callbrisk does not generate or sell solar appointments, so this guide has nothin
 | Who makes the setting call | The seller's callers | Your setters, or a call team you hire |
 | What you pay for | Each appointment, at the seller's price and under its definition | Lead cost plus setting time (hours, or a per-appointment price you negotiate) |
 | Whose name the homeowner gave consent to | Whoever the seller's form named | Yours, if your form named you |
-| Who absorbs a no-show | Depends on the seller's credit or replacement terms | You |
+| Who absorbs a no-show | Depends on the seller's credit or replacement terms | You, unless you pay a call team per kept appointment |
 | What you learn | Little about why homeowners booked or did not | Contact rates, objections and recordings from every call |
 
 Preset means the time is already booked before your rep first speaks to the homeowner. A live transfer is different: the homeowner is handed to your closer on the phone, and the appointment, if any, is set by your own rep.
@@ -42,8 +42,8 @@ The same words cover very different deals. These are the terms four sellers publ
 |---|---|---|---|---|
 | [leads.solar](https://leads.solar/) | Pre-set appointments booked on your calendar, with bill, credit indication, utility and roof notes | $300 per appointment; no setup fee or monthly minimum | Each appointment set only for your company | Replacement requested in your dashboard within 14 days; your account is credited $300 |
 | [Treasured Leads](https://treasuredleads.com/lead-return-policy) | Exclusive residential solar or roofing appointments sold as "GUARANTEED SITS" | Not on the policy page | Exclusive | Return credit for listed reasons, including no-show, non-homeowner, out of territory, an electric bill under $150 and heavy shade; requests within 48 hours of the appointment; the credit is a new appointment, not cash |
-| [SolarReviews](https://www.solarreviews.com/solar-leads) | Opt-in web leads; buyers choose lead types | Minimum bids shown by service area after sign-up | Exclusive, or shared with one, two or three other companies (Duo, Trio, Quad) | Leads you cannot contact cannot be returned |
-| [Enphase Appointments Program](https://start.enphase.com/appointments-program-signup) | Appointments booked directly on your calendar after its team talks to the homeowner, with ownership and shading details | Not published; a specialist contacts you after the sign-up form | Not stated on the sign-up page | Not stated on the sign-up page |
+| [SolarReviews](https://www.solarreviews.com/solar-leads) | Opt-in web leads, where the homeowner chooses how many quotes to get | Minimum bid ranges by lead type, shown once you enter your service areas | Exclusive, or shared with one, two or three other companies (Duo, Trio, Quad) | Leads you cannot contact cannot be returned |
+| [Enphase Appointments Program](https://start.enphase.com/appointments-program-signup) | Appointments booked directly on your calendar after its team talks to the homeowner, with ownership and shading details | Not published; a specialist contacts you after the sign-up form | Called exclusive in the page summary; not defined | Not stated on the sign-up page |
 
 Read these against each other and three questions decide what an appointment is worth:
 
@@ -53,7 +53,7 @@ Read these against each other and three questions decide what an appointment is 
 
 ## Cost per kept appointment, worked out both ways
 
-The number to compare is the cost per kept appointment: what you spent divided by the appointments that actually sat. The price on the invoice is only the starting point.
+The number to compare is the cost per kept appointment: what you spent divided by the appointments that actually sat.
 
 **For bought appointments:** price per appointment ÷ share that sit after credits. Where a seller credits every no-show reported in time, as leads.solar says it does, the cost per kept appointment stays close to the price, as long as your team reports inside the window.
 
@@ -76,7 +76,7 @@ Bought appointments also do something an hourly team cannot: you pay nothing in 
 
 ## Consent: whose name is on the form
 
-Autodialed or prerecorded marketing calls to cell phones need prior express written consent. Under the FCC's definition, the homeowner's signed, written agreement must give that permission to "the seller" and list the number to be called ([47 CFR 64.1200(f)(9)](https://www.ecfr.gov/current/title-47/chapter-I/subchapter-B/part-64/subpart-L/section-64.1200)). In the rule's terms, the seller is the company whose goods or services a call promotes ([(f)(10)](https://www.ecfr.gov/current/title-47/chapter-I/subchapter-B/part-64/subpart-L/section-64.1200)); on a solar sales call, that is the installer.
+Autodialed or prerecorded marketing calls to cell phones need prior express written consent. Under the FCC's definition, the homeowner's signed, written agreement must give that permission to "the seller" and list the number to be called ([47 CFR 64.1200(f)(9)](https://www.ecfr.gov/current/title-47/chapter-I/subchapter-B/part-64/subpart-L/section-64.1200)). In the rule's terms, the seller is the company on whose behalf a call is made to encourage a purchase ([(f)(10)](https://www.ecfr.gov/current/title-47/chapter-I/subchapter-B/part-64/subpart-L/section-64.1200)); on a solar sales call, that is the installer.
 
 That has two practical effects when you buy appointments:
 
@@ -110,7 +110,7 @@ If you set your own, the matching checklist is shorter: measure how fast new lea
 
 ## Where Callbrisk fits
 
-Callbrisk calls the leads you already own; it does not sell appointments or leads. A program is billed per agent hour at the published ranges, or per appointment at a price set in your proposal, and a pilot with agreed length, volume and measures can come first. The [solar lead page](/industries/solar) describes the qualification questions and confirmation calls a program can include, and the [appointment setting service](/services/appointment-setting) explains booking and calendar handling across industries. If you are comparing a seller's quote with an hourly team, [send us your lead volume](/contact) and we will price the hours against it.
+Callbrisk works on the setting side: its agents call the leads you already have and book qualified homeowners onto your reps' calendars. A program is billed per agent hour at the published ranges, or per appointment at a price set in your proposal, and a pilot with agreed length, volume and measures can come first. The [solar lead page](/industries/solar) describes the qualification questions and confirmation calls a program can include, and the [appointment setting service](/services/appointment-setting) explains booking and calendar handling across industries. If you are comparing a seller's quote with an hourly team, [send us your lead volume](/contact) for a written proposal priced against it.
 
 ## Sources
 
@@ -163,11 +163,11 @@ Replace the number with the 10-digit number your answering service assigns.
 | [AT&T Phone for Business (traditional line)](https://www.att.com/support/smallbusiness/article/smb-local-long-distance/KM1181691/) | \\*72 + number + # / \\*73# | \\*92 + number + # / \\*93# | \\*90 + number + # / \\*91# | Forwarding numbers can be stored in your online account first; \\*372 forwards during a network or power outage |
 | [AT&T Business Digital Phone](https://www.att.com/support/smallbusiness/article/smb-digital-phone/KM1000459/) | \\*72 + number + # / \\*73# | \\*92 + number + # / \\*93# | \\*90 + number + # / \\*91# | Some features are managed only in the phone portal |
 | [Verizon mobile](https://www.verizon.com/support/call-forwarding-faqs/) | \\*72 + number / \\*73 | \\*71 + number / \\*73 | Not listed separately | Forwarded calls use plan minutes if your plan is not unlimited; texts are not forwarded; US numbers only |
-| [Verizon landline (traditional line)](https://www.verizon.com/business/support/equipment-devices-services/traditional-phones/calling-features/) | \\*72, then the number / \\*73 | Busy Line/Don't Answer forwarding, varies by area | Same feature | On the Fixed option, the forwarding number is set by a service order to Verizon |
+| [Verizon landline (traditional line)](https://www.verizon.com/business/support/equipment-devices-services/traditional-phones/calling-features/) | \\*72, then the number / \\*73 | Busy Line/Don't Answer forwarding, varies by area | Same feature | On the Fixed option, Verizon sets the forwarding number and changing it takes a service order |
 | [T-Mobile](https://www.t-mobile.com/support/plans-features/self-service-short-codes) | \\*\\*21\\*1 + number + # / ##21# | \\*\\*61\\*1 + number + # / ##61# | \\*\\*67\\*1 + number + # / ##67# | Not reachable: \\*\\*62\\*1 + number + #; ##004# resets all forwarding; the no-answer delay can be set from 5 to 30 seconds |
 | [Xfinity Voice](https://www.xfinity.com/support/articles/phone-quick-reference-guide) | \\*72 / \\*73 | Not on the quick guide | Not on the quick guide | Advanced call forwarding is managed in Voice settings online; selective forwarding \\*63 / \\*83; some features are not on every plan |
 
-Two details trip people up. Verizon's landline steps say the forwarding number rings when you set it up, and forwarding is confirmed when that call is answered, so have the answering service expecting your call. And on Verizon mobile, a busy tone for your callers after setup usually means a wrong digit was entered; Verizon's FAQ says to set it up again with the full number, including the area code.
+Two details trip people up. Verizon's landline steps say the forwarding number rings when you set it up, and forwarding is confirmed when that call is answered, so have the answering service expecting your call. And on Verizon mobile, a busy tone for your callers after setup usually means an extra button was pressed; Verizon's FAQ says to set it up again with the full number, including the area code.
 
 ## VoIP and hosted phone systems: use schedules, not star codes
 
@@ -260,14 +260,14 @@ For a portfolio, four questions matter more than the entry price:
 
 | Service | Billing unit | Published price | Maintenance emergencies, as published | Where requests go, as published | Billing details |
 |---|---|---|---|---|---|
-| AnswerFirst | Per minute, one-second billing | $30 a month plus $1.60–$1.95 a minute, falling with usage | Real estate and property management page: urgent maintenance reported and the right personnel notified | Messages delivered how and when you choose | No extra fee for nights, weekends or holidays; one forwarding number included, more at $3 a month; a one-time charge may apply for complex setups |
+| AnswerFirst | Per minute, one-second billing | $30 a month plus $1.60–$1.95 a minute, falling with usage | Real estate and property management page: urgent maintenance reported and the right personnel notified | Messages delivered how and when you prefer | No extra fee for nights, weekends or holidays; one forwarding number included, more at $3 a month; a one-time charge may apply for complex setups |
 | Abby Connect | Abby Minutes: a human minute uses one, an AI minute half | $164 for 50 minutes, $329 for 100, $599 for 200, $1,380 for 500 | Property management page: set up around your emergency rules and on-call rotation, with emergencies escalated to the right person | A text, an email, a ticket in your maintenance queue or a live transfer | Overage at the plan's minute rate; no setup fee; month-to-month |
-| Buildium Maintenance Contact Center | Per unit per month | $1.10 per unit for all maintenance calls, or $0.70 for missed calls in office hours and all calls after hours; $140 monthly minimum | Agents gather information and determine whether a request is an emergency | Connected directly to your Buildium account | One-time $300 setup fee; volume does not change the price |
+| Buildium Maintenance Contact Center | Per unit per month | $1.10 per unit for all maintenance calls, or $0.70 for missed calls in office hours and all calls after hours; $140 monthly minimum | Agents gather information and determine whether a request is an emergency | Connected directly to your Buildium account | One-time $300 setup fee; priced per unit, so call volume does not change the bill |
 | MAP Communications | Per minute | $49 a month plus $1.37 a minute; $179 for 125 minutes, $339 for 250, $649 for 500 | Property management page: urgent matters forwarded to your on-call maintenance team | Detailed messages for calls that can wait | Overage $1.28–$1.30 on bundles; no long-term contracts |
-| PATLive | Per minute, live time on your calls only | $49 a month plus $2.99 a minute; bundles from $99 for 50 minutes to $759 for 500 | Property management page: emergencies identified by your triage rules and on-call technicians dispatched; routine requests logged as work orders | Through your property management software, or sent to your on-call team | No night, weekend or after-call-work charges; people only, no AI |
+| PATLive | Per minute, live time on your calls only | $49 a month plus $2.99 a minute; bundles from $99 for 50 minutes to $6,899 for 5,000, including $759 for 500 and $1,499 for 1,000 | Property management page: emergencies identified by your triage rules and on-call technicians dispatched; routine requests logged as work orders | Through your property management software, or sent to your on-call team | No night, weekend or after-call-work charges; people only, no AI |
 | Smith.ai (human receptionists) | Per call | $300 for 30 calls, $810 for 90, $2,100 for 300; extra calls $11.50, $10.50 or $8.50 | Pricing page: transfer alerts by text or Slack at $0.50 a call, plus $0.25 for each extra person tried | One CRM integration included | No charge for spam when your line passes caller ID; a plan change is billed from the next month |
 | Specialty Answering Service | Per minute, billed by the second | $44 a month plus $1.54 a minute; bundles include $159 for 100 minutes, $649 for 500 and $1,199 for 1,000 | Property management page: calls screened for emergency and non-emergency, including seasonal work such as snow removal; on-call staff reached by phone, text, pager or email | Messages and dispatch per your protocol | Patching $0.10 a minute; no setup fee; usage alerts in its portal |
-| [Callbrisk](/services/answering-services/property-management) | Per agent hour of handle time | $25–$45 onshore, $8–$18 nearshore, $6–$14 offshore per agent hour | Property management page: tenant calls sorted by your emergency definitions; on-call maintenance or approved vendors paged | Work orders entered in your software or sent to the office | Any minimum, night rate and contract terms set in the written proposal |
+| [Callbrisk](/services/answering-services/property-management) | Per agent hour of handle time | $25–$45 onshore, $8–$18 nearshore, $6–$14 offshore per agent hour | Property management page: tenant calls sorted by your emergency definitions; on-call maintenance or approved vendors paged | Work orders entered in your software where access is provided, or emailed to the office | Any minimum, night rate and contract terms set in the written proposal |
 
 ## A normal month and a cold-snap month, priced
 
@@ -279,7 +279,7 @@ For a portfolio, four questions matter more than the entry price:
 | Buildium (missed and after-hours) | 300 units × $0.70 | $210 | Same | $210 |
 | MAP Communications | 500 minutes $649 + 40 × $1.28 | $700.20 | 500 minutes $649 + 1,120 × $1.28 | $2,082.60 |
 | Specialty Answering Service | 500 minutes $649 + 40 × $1.34 | $702.60 | 1,000 minutes $1,199 + 620 × $1.29 | $1,998.80 |
-| PATLive | 500 minutes $759 + 40 × $1.79 | $830.60 | 500 minutes $759 + 1,120 × $1.79 | $2,763.80 |
+| PATLive | 500 minutes $759 + 40 × $1.79 | $830.60 | 1,000 minutes $1,499 + 620 × $1.69 | $2,546.80 |
 | AnswerFirst | $30 + 540 × $1.60–$1.95 | $894–$1,083 | $30 + 1,620 × $1.60–$1.95 | $2,622–$3,189 |
 | Smith.ai | 90 calls $810 + 45 × $10.50 | $1,282.50 | 300 calls $2,100 + 105 × $8.50 | $2,992.50 |
 | Abby Connect | 500 minutes $1,380 + 40 × about $2.76 | About $1,490 | 500 minutes $1,380 + 1,120 × about $2.76 | About $4,471 |
@@ -299,7 +299,7 @@ How to read the table:
 ## Which service fits which portfolio
 
 - **You run on Buildium and want a price that does not move with the weather:** Buildium's contact center bills per unit and connects to your account.
-- **Your work orders should land in property management software without retyping:** PATLive says it dispatches through your property management software, and Callbrisk's page says work orders are entered in your software; ask either which systems they have done this in.
+- **Your work orders should land in property management software without retyping:** PATLive says it dispatches through your property management software and names Yardi and AppFolio; Callbrisk enters work orders in your software where you give agents access, or emails them. Ask which of your systems each has worked in.
 - **Seasonal work such as snow removal and salting goes through the same line:** Specialty Answering Service names seasonal requests on its property management page.
 - **Lowest per-minute figure:** MAP Communications was lowest of the per-minute services in the normal month ($700.20) and Specialty Answering Service in the cold-snap month ($1,998.80).
 - **Long calls, such as leasing questions with many follow-ups:** Smith.ai's per-call price does not rise with call length.
