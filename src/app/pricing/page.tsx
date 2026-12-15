@@ -147,7 +147,7 @@ These totals come before any setup fee or minimum in your proposal. Outbound buy
 
 ### Per qualified lead or per appointment
 
-We do not publish a per-lead or per-appointment price; it depends on your criteria and is set in your proposal. The bill is a count multiplied by that price. As an illustration of the arithmetic, not a forecast: if 30 appointments are booked and confirmed in a month and 3 are excluded under your dispute rules, 27 are billed.
+We do not publish a per-lead or per-appointment price; it depends on your criteria and is set in your proposal. The bill is a count multiplied by that price. As an illustration of the arithmetic, not a forecast: if 30 appointments are booked and confirmed in a month and 3 are excluded under your dispute rules, 27 are billed. Solar installers weighing appointments bought from a lead seller against appointments set on their own leads can compare the cost per kept appointment both ways in our guide to [buying solar appointments vs setting your own](/blog/buying-solar-appointments-vs-setting-your-own).
 
 ### Pay-per-call and live transfers
 

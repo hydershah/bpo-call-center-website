@@ -5,7 +5,8 @@ import { technologies as allTechnologies } from "./technology";
 import { industriesA } from "./industries-a";
 import { industriesB } from "./industries-b";
 import { locations as allLocations } from "./locations";
-import { posts as allPosts, relatedPostSlugs } from "./posts";
+import { posts as basePosts, relatedPostSlugs as baseRelatedPostSlugs } from "./posts";
+import { postsC, relatedPostSlugsC } from "./posts-c";
 import { answeringTrades as allAnsweringTrades } from "./answering-trades";
 import { answeringTradesB } from "./answering-trades-b";
 import { answeringHubGuide, serviceGuides, technologyGuides, tradeReviews } from "./guides-services";
@@ -25,7 +26,9 @@ export const services = withPatches([...allServices, ...servicesB], { ...service
 export const industries: Industry[] = withPatches([...industriesA, ...industriesB], industryGuides);
 export const technologies = withPatches(allTechnologies, technologyGuides);
 export const locations = withPatches(allLocations, locationGuides);
-export const posts = allPosts;
+export const posts = [...basePosts, ...postsC];
+/** "Keep reading" lists from ./posts plus the guides added in ./posts-c. */
+const relatedPostSlugs: Record<string, string[]> = { ...baseRelatedPostSlugs, ...relatedPostSlugsC };
 /** Trade-specific answering service pages, nested under /services/answering-services/<slug>. */
 export const answeringTrades: Offering[] = withPatches([...allAnsweringTrades, ...answeringTradesB], tradeReviews);
 export const answeringTradesParent = "answering-services";
