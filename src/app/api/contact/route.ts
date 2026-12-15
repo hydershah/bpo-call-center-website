@@ -7,6 +7,7 @@ import { ATTRIBUTION_FIELDS, sanitizeAttribution } from "@/lib/attribution";
  * Delivery (configure in Vercel → Project → Settings → Environment Variables):
  *  - CONTACT_WEBHOOK_URL: any webhook (Zapier, Make, Slack incoming webhook, CRM) receives the lead as JSON.
  *  - RESEND_API_KEY + CONTACT_TO_EMAIL (+ optional CONTACT_FROM_EMAIL): emails the lead via Resend.
+ *  - Formspree (CONTACT_FORMSPREE_URL, default the owner's Callbrisk form): always on; emails the owner.
  * If neither is configured, the lead is logged to the server logs; production fails closed (503).
  *
  * Two request types:
@@ -98,6 +99,25 @@ async function handle(body: Record<string, unknown> | null, mode: "js" | "no-js"
   if (webhook) {
     deliveries.push(
       fetch(webhook, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(payload) }),
+    );
+  }
+
+  // Formspree (owner's account, project CALLBRISK, form "leads"): always on, so a lead is delivered even when no
+  // webhook or Resend key is configured. Added 2026-12-15 after the form failed closed in production for lack of
+  // RESEND_API_KEY. The endpoint is public by design (it is what an HTML form's action attribute would carry).
+  const formspree = process.env.CONTACT_FORMSPREE_URL ?? "https://formspree.io/f/mbgyyqno";
+  if (formspree) {
+    deliveries.push(
+      fetch(formspree, {
+        method: "POST",
+        headers: { Accept: "application/json", "Content-Type": "application/json" },
+        body: JSON.stringify({
+          ...payload,
+          _replyto: lead.email,
+          _subject: `Callbrisk quote request: ${lead.company}`,
+        }),
+        signal: AbortSignal.timeout(10_000),
+      }),
     );
   }
 
