@@ -2013,7 +2013,7 @@ Get these answered in writing by any answering service you are considering, us i
 7. How are messages delivered for urgent and non-urgent calls, and can you hear the recordings?
 8. How much notice ends the service, and do you keep your call records?
 
-When the answers check out, our step-by-step guide on [how to forward calls to an answering service](/blog/how-to-forward-calls-to-an-answering-service) lists the carrier forwarding codes and the test calls to place before the first night goes live.
+When the answers check out, our step-by-step guide on [how to forward calls to an answering service](/blog/how-to-forward-calls-to-an-answering-service) lists the carrier forwarding codes and the test calls to place before the line goes live.
 
 ## Live agents, an AI receptionist or both
 
