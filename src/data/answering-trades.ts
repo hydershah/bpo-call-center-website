@@ -193,7 +193,7 @@ The figures below are **illustrative assumptions** for the arithmetic, not a for
 
 Two things to check in your own numbers. First, the freeze week is the one to budget for, because it is when missed calls cost the most. Second, compare the cost of a week's coverage with the margin on one emergency job in your books: that is the break-even question, and only your records answer it.
 
-If you also want daytime overflow while your dispatcher is on another line, a dedicated agent on scheduled hours may cost less per call than shared time once volume is steady. See the main [answering service page](/services/answering-services) for how the line is forwarded and tested, and our [after-hours and overflow service](/services/after-hours-overflow) if you only need nights and weekends. Shopping around first? [Eight answering services compared on their published prices](/blog/best-answering-services-small-business) shows how each one bills.
+If you also want daytime overflow while your dispatcher is on another line, a dedicated agent on scheduled hours may cost less per call than shared time once volume is steady. See the main [answering service page](/services/answering-services) for how the line is forwarded and tested, our guide to [call forwarding codes for no-answer and after-hours forwarding](/blog/how-to-forward-calls-to-an-answering-service) for your carrier's steps, and our [after-hours and overflow service](/services/after-hours-overflow) if you only need nights and weekends. Shopping around first? [Eight answering services compared on their published prices](/blog/best-answering-services-small-business) shows how each one bills.
 
 ## When a plumbing answering service is the wrong fit
 
@@ -381,7 +381,7 @@ HVAC volume follows the weather, so cost does too. Callbrisk bills per agent hou
 
 Plan for the heat-wave week. If you also need afternoon overflow from your office every weekday in peak season, a dedicated agent on scheduled hours may suit better: for example 50 hours a week nearshore is $400–$900 at the published range. Compare either figure with the margin on the jobs those calls would otherwise lose to whoever answered first. To see how per-minute and per-call services price the same HVAC month, read [our comparison of answering services for HVAC companies](/blog/best-answering-services-hvac).
 
-Our [HVAC leads page](/industries/hvac) covers outbound work such as calling repair leads and renewing maintenance agreements, and the [answering service overview](/services/answering-services) explains forwarding and testing.
+Our [HVAC leads page](/industries/hvac) covers outbound work such as calling repair leads and renewing maintenance agreements, and the [answering service overview](/services/answering-services) explains forwarding and testing. To switch it on yourself, see [how to forward calls to an answering service](/blog/how-to-forward-calls-to-an-answering-service), with the codes AT&T, Verizon, T-Mobile and Xfinity publish.
 
 ## When an HVAC answering service is the wrong fit
 
@@ -499,7 +499,7 @@ Our [HVAC leads page](/industries/hvac) covers outbound work such as calling rep
       },
       {
         q: "How do I test the service before forwarding my main number?",
-        a: "Call it yourself with prepared scenarios: an active leak in a unit, a lockout, a noise complaint, a tenant who will not give a unit number, and a prospective renter. Check that each was handled by your rules, the right person was paged, and the morning summary matches what happened. We run these tests with you before go-live.",
+        a: "Call it yourself with prepared scenarios: an active leak in a unit, a lockout, a noise complaint, a tenant who will not give a unit number, and a prospective renter. Check that each was handled by your rules, the right person was paged, and the morning summary matches what happened. We run these tests with you before go-live; the carrier codes and settings for each step are in our guide on [forwarding calls to an answering service](/blog/how-to-forward-calls-to-an-answering-service).",
       },
     ],
     guide: `## The calls a property manager gets after hours
@@ -582,7 +582,7 @@ After-hours volume tracks the number of doors, the age of the buildings and the 
 | Extra work on emergencies (paging, vendor call, tenant callback) | 6 emergencies × 5 minutes | 0.5 |
 | **Total** | | **3.4** |
 
-At 3.4 hours: $85–$153 a week onshore, $27.20–$61.20 nearshore, $20.40–$47.60 offshore. Pull a month of after-hours calls from your phone system and replace the assumptions; the arithmetic stays the same. Winter freezes and summer storms push volume up, so check a bad week too.
+At 3.4 hours: $85–$153 a week onshore, $27.20–$61.20 nearshore, $20.40–$47.60 offshore. Pull a month of after-hours calls from your phone system and replace the assumptions; the arithmetic stays the same. Winter freezes and summer storms push volume up, so check a bad week too. To set these figures against per-minute, per-call and per-unit plans, see [property management answering services compared on published prices](/blog/best-answering-services-property-management).
 
 If your company also handles sales of homes, the [real estate answering service](/services/answering-services/real-estate) page covers buyer and seller calls. The [answering service overview](/services/answering-services) explains forwarding and testing.
 
@@ -912,7 +912,7 @@ For roofing-specific lead and claim calls, see our [roofing page](/industries/ro
 | Current client | Closing, inspection, appraisal questions | Message to you, flagged by urgency |
 | Tenant or landlord (if you manage rentals) | Maintenance, leasing | Routed to your property management line or rules |
 
-If your brokerage also manages rentals, see the [property management answering service](/services/answering-services/property-management) page for tenant maintenance triage.
+If your brokerage also manages rentals, see the [property management answering service](/services/answering-services/property-management) page for tenant maintenance triage, and [how answering services for property management compare on price](/blog/best-answering-services-property-management) if you are shopping for that line separately.
 
 ## What the receptionist may and may not do
 
