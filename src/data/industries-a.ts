@@ -1201,8 +1201,6 @@ export const industriesA: Industry[] = [
     secondaryKeywords: [
       "financial services lead generation",
       "loan lead generation call center",
-      "banking call center outsourcing",
-      "credit union call center",
       "fintech customer support outsourcing",
       "financial services customer service",
       "loan servicing call center",
@@ -1213,7 +1211,7 @@ export const industriesA: Industry[] = [
     introTitle: "Lending lead generation and financial services calls",
     intro: [
       "Lending lead generation by phone means calling the people who asked about a loan or relief program, confirming they fit your criteria and handing them to a licensed loan officer or advisor. Callbrisk runs these programs for mortgage, commercial, personal-loan, debt settlement and tax resolution firms, billed per agent hour at $25–$45 onshore, $8–$18 nearshore or $6–$14 offshore.",
-      "A financial services call center handles customer conversations for banks, credit unions, fintechs, lenders and payment companies, from account questions and card support to onboarding and loan servicing. We provide outsourced agents who authenticate every caller, follow your procedures exactly, protect payment and account data, and escalate disputes, fraud concerns and complaints through defined paths.",
+      "On the servicing side, a financial services call center handles customer conversations for lenders, fintechs and payment companies, from loan servicing questions and card support to onboarding. We provide outsourced agents who authenticate every caller, follow your procedures exactly, protect payment and account data, and escalate disputes, fraud concerns and complaints through defined paths.",
       "Customers judge a financial institution by how it handles a problem call: a declined card at checkout, a missing deposit, a locked online account. Our agents are trained on your products, systems and escalation matrix, and quality reviews score accuracy and authentication, not just handle time.",
     ],
     challenges: [
@@ -1268,19 +1266,15 @@ export const industriesA: Industry[] = [
     faqs: [
       {
         q: "What does a financial services call center do?",
-        a: "A financial services call center handles inbound and outbound customer conversations for banks, credit unions, fintechs, lenders and payment companies. Typical work includes account and card support, onboarding, loan servicing questions, payment processing, dispute intake and retention calls. Agents authenticate callers, follow the institution's procedures and escalate fraud, disputes and complaints to the right internal team.",
+        a: "A financial services call center handles inbound and outbound customer conversations for lenders, fintechs and payment companies. Typical work includes account and card support, onboarding, loan servicing questions, payment processing, dispute intake and retention calls. Agents authenticate callers, follow the institution's procedures and escalate fraud, disputes and complaints to the right internal team.",
       },
       {
-        q: "Is it safe for banks to outsource customer service?",
-        a: "It can be, with the right controls. Institutions remain responsible for their vendors, so regulators expect due diligence, contracts, ongoing monitoring and clear procedures. A well-run partner uses strong authentication, restricted system access, secure payment handling and documented QA. We share our procedures and reporting during your vendor review so your risk team can evaluate them directly.",
+        q: "Is it safe for a lender to outsource customer calls?",
+        a: "It can be, with the right controls. A lender remains responsible for its vendors, so regulators expect due diligence, contracts, ongoing monitoring and clear procedures. A well-run partner uses strong authentication, restricted system access, secure payment handling and documented QA. We share our procedures and reporting during your vendor review so your risk team can evaluate them directly.",
       },
       {
         q: "How do outsourced agents handle card payments securely?",
         a: "Secure programs keep card data out of recordings, notes and agent screens wherever possible. Common methods include pause-and-resume call recording, transferring the caller to a secure payment IVR, or DTMF masking so keypad entries aren't heard or stored. We follow PCI DSS-aligned procedures and configure the approach that fits your payment platform.",
-      },
-      {
-        q: "Can a credit union outsource its call center?",
-        a: "Yes. Many credit unions outsource after-hours, overflow or seasonal volume while keeping core member service in-house, and some outsource lending and onboarding calls. Agents are trained on your member-first tone, products and core systems, and they authenticate members the same way your branch staff do. Outsourcing can extend service hours without adding permanent headcount.",
       },
     ],
   },
