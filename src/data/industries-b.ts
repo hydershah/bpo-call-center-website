@@ -89,7 +89,7 @@ export const industriesB: Industry[] = [
       },
       {
         q: "Should I buy solar live transfers or solar appointments?",
-        a: "Live transfers suit teams that close virtually and can pick up within seconds, because the homeowner is engaged right now. Set appointments suit in-home sales teams that need a scheduled sit-down with both decision-makers. Many installers use both: transfers during business hours and appointments for homeowners reached in the evening or on weekends.",
+        a: "Live transfers suit teams that close virtually and can pick up within seconds, because the homeowner is engaged right now. Set appointments suit in-home sales teams that need a scheduled sit-down with both decision-makers. Many installers use both: transfers during business hours and appointments for homeowners reached in the evening or on weekends. If you are pricing bought appointments against a setting team, our guide to [buying solar appointments vs setting your own](/blog/buying-solar-appointments-vs-setting-your-own) works out the cost per kept appointment for each.",
       },
       {
         q: "Can your agents talk to homeowners about net metering?",

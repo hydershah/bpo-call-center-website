@@ -11,7 +11,7 @@ import { renderMarkdown } from "@/lib/markdown";
 export const metadata: Metadata = buildMetadata({
   title: "Call Center Pricing & Outsourcing Costs",
   description:
-    "How call center outsourcing is priced: per agent hour, per qualified lead, per appointment, pay-per-call and hybrid models, plus Callbrisk's per-hour rates.",
+    "How call center outsourcing is priced: per agent hour, per qualified lead, per appointment, pay-per-call and hybrid models, plus Callbrisk's hourly rates.",
   path: "/pricing",
 });
 

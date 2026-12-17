@@ -856,7 +856,7 @@ You pay for each hour an appointment setter spends on your campaign. Hourly pric
 
 ### Pay per appointment
 
-You pay only for appointments that meet an agreed definition. The vendor carries the risk, so the unit price is higher, and per-appointment fees vary widely: relatively modest for warm consumer consultations, and several hundred dollars or more for hard-to-reach enterprise decision-makers. Watch the incentives. A vendor paid per meeting may stretch the definition of "qualified" or chase easy-to-book prospects instead of your best-fit accounts.
+You pay only for appointments that meet an agreed definition. The vendor carries the risk, so the unit price is higher, and per-appointment fees vary widely: relatively modest for warm consumer consultations, and several hundred dollars or more for hard-to-reach enterprise decision-makers. Watch the incentives. A vendor paid per meeting may stretch the definition of "qualified" or chase easy-to-book prospects instead of your best-fit accounts. Solar installers who can buy pre-set appointments face the same trade-off; see [buying appointments vs setting your own](/blog/buying-solar-appointments-vs-setting-your-own) for the cost per kept appointment on each route.
 
 ### Hybrid
 
@@ -1728,7 +1728,7 @@ Our [answering service cost guide](/blog/answering-service-cost) shows how each 
 
 Callbrisk sells answering lines per agent hour rather than per minute or per call: $25–$45 onshore, $8–$18 nearshore and $6–$14 offshore, as published on its [pricing page](/pricing). It bills handle time, the time agents spend on your calls, and your written proposal states any monthly minimum before you commit.
 
-That model is built for lines with written call rules, such as trades that page an on-call technician at night: see the [plumbing](/services/answering-services/plumbing), [HVAC](/services/answering-services/hvac), [electrician](/services/answering-services/electrician) and [roofing](/services/answering-services/roofing) answering pages. It is not the cheapest choice for a business that gets a few calls a week; a per-minute plan from the table above will usually cost less for that. For front-desk work in business hours, see Callbrisk's [virtual receptionist service](/services/virtual-receptionist); for an AI first line with people behind it, see the [AI receptionist page](/services/ai-receptionist).
+That model is built for lines with written call rules, such as trades that page an on-call technician at night: see the [plumbing](/services/answering-services/plumbing), [HVAC](/services/answering-services/hvac), [electrician](/services/answering-services/electrician) and [roofing](/services/answering-services/roofing) answering pages. It is not the cheapest choice for a business that gets a few calls a week; a per-minute plan from the table above will usually cost less for that. For front-desk work in business hours, see Callbrisk's [virtual receptionist service](/services/virtual-receptionist); for an AI first line with people behind it, see the [AI receptionist page](/services/ai-receptionist). Landlords and property managers with maintenance lines can start from [answering services for property management compared](/blog/best-answering-services-property-management), which prices a normal month and a cold-snap month of tenant calls on each plan.
 
 ## Sources
 
