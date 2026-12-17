@@ -489,7 +489,7 @@ Run a fixed batch with a measured gold set and agree three numbers before it sta
  */
 export const tradeReviews: Record<string, Partial<Offering>> = Object.fromEntries(
   ["plumbing", "hvac", "property-management", "contractors", "real-estate", "it-msp", "electrician", "restoration", "pest-control", "roofing"].map(
-    (slug) => [slug, { updated: slug === "it-msp" ? "2026-12-10" : "2026-12-08" }],
+    (slug) => [slug, { updated: slug === "real-estate" ? "2026-12-17" : slug === "it-msp" ? "2026-12-10" : "2026-12-08" }],
   ),
 );
 

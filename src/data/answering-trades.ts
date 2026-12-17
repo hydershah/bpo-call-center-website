@@ -797,13 +797,14 @@ For roofing-specific lead and claim calls, see our [roofing page](/industries/ro
       "A virtual receptionist for agents and brokerages: showing requests, sign and listing calls captured, hot buyers routed to you, all on one script.",
     metaTitle: "Realtor Virtual Receptionist & Answering Service",
     metaDescription:
-      "Real estate answering service and realtor receptionist: showing requests, sign calls and buyer and seller leads captured and routed. Billed per agent hour.",
+      "Realtor virtual receptionist and real estate answering service: sign calls, showing requests and buyer and seller leads routed while you show. Billed hourly.",
     primaryKeyword: "realtor virtual receptionist",
     secondaryKeywords: [
       "real estate answering service",
       "real estate virtual receptionist",
       "answering service for realtors",
       "real estate agent answering service",
+      "real estate live answering service",
     ],
     h1: "Realtor Virtual Receptionist and Real Estate Answering Service",
     heroSubtitle:
@@ -813,6 +814,7 @@ For roofing-specific lead and claim calls, see our [roofing page](/industries/ro
     processTitle: "How a real estate answering line is set up",
     guideTitle: "Real estate calls: showings, leads and cost",
     intro: [
+      "Callbrisk's realtor virtual receptionist puts a live agent on your line while you are at showings and closings. The agent answers in your name, gives callers the listing facts you supply, captures buyer and seller details, logs showing requests, and transfers or texts you hot callers by your rules. You pay per agent hour for time spent on your calls.",
       "A realtor virtual receptionist is a live agent who answers a real estate agent's or brokerage's calls in their name, captures the caller's details and what they want, logs showing requests, answers listing questions from the facts the agent supplies, and routes ready buyers and sellers to the agent, whose license covers the conversation from there.",
       "Real estate calls arrive when agents are busiest: evenings and weekends, during showings and at closings. A caller standing in front of a yard sign wants a person now, and if nobody answers, the next sign on the street has a number too. The receptionist's job is to capture that caller well and get the agent the facts fast.",
       "Callbrisk builds the line from your listing sheets, showing rules, lead routing and the questions you want asked. The receptionist does not act as an agent: anything that needs a license, an opinion of value or negotiation goes to you.",
@@ -847,6 +849,7 @@ For roofing-specific lead and claim calls, see our [roofing page](/industries/ro
       "Warm transfer or instant text for ready-now callers",
       "Leads entered in your CRM where access is provided, or emailed",
       "Brokerage routing by agent, office or listing",
+      "Solicitation, vendor and wrong-number calls screened by your rules",
       "Recorded calls and a daily lead log",
     ],
     process: [
@@ -887,7 +890,7 @@ For roofing-specific lead and claim calls, see our [roofing page](/industries/ro
         a: "The receptionist can log a showing request with the property, preferred times and the caller's details, and book it where you share your calendar or showing tool and allow it. Confirming access, coordinating with the listing side and meeting the buyer stay with you or your showing process. Lockbox codes and access instructions are never given to callers.",
       },
       {
-        q: "How much does a real estate answering service cost?",
+        q: "What will a real estate answering service cost me?",
         a: "Callbrisk bills per agent hour for time on your calls: $25–$45 onshore, $8–$18 nearshore, $6–$14 offshore. As an illustration, 40 inbound calls a week at six minutes each is four hours: $100–$180 onshore, $32–$72 nearshore or $24–$56 offshore. Outbound follow-up on web leads is priced as separate dedicated hours.",
       },
       {
@@ -898,21 +901,51 @@ For roofing-specific lead and claim calls, see our [roofing page](/industries/ro
         q: "Can the receptionist call my website leads back?",
         a: "Yes, as a separate outbound program billed per agent hour. Calling people who asked about a property is still telephone outreach, so calling-hour and Do Not Call rules apply. Your consent language and lead sources are reviewed before calling starts, calls follow the caller's local time, and anyone who asks to stop is suppressed across your lists.",
       },
+      {
+        q: "Is a realtor virtual receptionist the same as a real estate answering service?",
+        a: "It is mostly one job sold under two names. \"Answering service\" often means taking messages and covering after hours; \"virtual receptionist\" usually adds front-desk work such as transferring callers to agents and booking on a calendar. On a Callbrisk line you choose the level per call type, so a ready-now sign call can be transferred while a vendor call becomes a message.",
+      },
     ],
-    guide: `## The calls a real estate agent or brokerage gets
+    guide: `## Answering service for realtors: where each call goes
 
-| Call | What the caller wants | What the receptionist does |
-|---|---|---|
-| Sign call | Price, beds, baths, whether it is still available | Gives listing facts you supplied, captures contact details, offers a showing request |
-| Portal or website inquiry by phone | Details on a listing, often several | Same as above; logs every property mentioned |
-| Showing request | To see a home at a specific time | Logs property, times, contact details, agent representation and financing status if you ask for it |
-| Ready-now buyer | To see a home today, often pre-approved | Warm transfer or instant text to you, by your rule |
-| Seller inquiry | What their home might sell for, how you work | Logs address, timing and reason; books a call or listing appointment with you |
-| Other agent | Offer questions, showing feedback, access | Routes to the listing agent; no offer details discussed |
-| Current client | Closing, inspection, appraisal questions | Message to you, flagged by urgency |
-| Tenant or landlord (if you manage rentals) | Maintenance, leasing | Routed to your property management line or rules |
+Every call type gets a route before go-live. The callback windows below are examples only; you set your own, and the receptionist tells the caller that time in your wording.
+
+| Call | What the receptionist captures | Transfer, text or message | Example callback window you set |
+|---|---|---|---|
+| Sign call: wants to see it today, no agent | Property, name, phone read back, financing status, when they can tour | Warm transfer attempt; instant text if you do not pick up | 5 to 10 minutes |
+| Sign or portal call: still looking | Every property mentioned, area, price range, timeline, where they saw the listing | Lead summary by text or email | Same day |
+| Call from your website or IDX search | Listings they viewed or saved, area, timeline, contact details | Text or email, and entered in your CRM where access is provided | Same day |
+| Showing request | Property, two or three preferred times, who will attend, agent representation, financing status if you ask | Booked where you share your calendar or showing tool and allow it; otherwise a request you confirm | Your rule, set against the requested time |
+| Seller asking what their home is worth | Address, timing, reason for moving, whether they are also buying | Listing appointment or callback booked; no figure given on the call | Same day, or a transfer if you mark seller calls hot |
+| Agent from another brokerage | Name, brokerage, listing, whether it is about a showing or an offer | Routed to the listing agent's preferred channel; no offer details discussed | Your rule |
+| Your client under contract | Which transaction; inspection, appraisal, closing or document question | Message flagged by urgency; transfer if a deadline falls today | Your rule |
+| Past client or referral | Who referred them and what they need | Text or email to you | Same day |
+| Vendor: photographer, stager, inspector, contractor | Company, listing, what they need | Message or email | Next business day |
+| Solicitation, robocall or wrong number | Caller and reason | Ended politely and logged; nothing sent to you unless you ask | None |
+| Tenant or landlord (if you manage rentals) | Property, unit, issue | Routed by your property management rules | Your rule |
 
 If your brokerage also manages rentals, see the [property management answering service](/services/answering-services/property-management) page for tenant maintenance triage, and [how answering services for property management compare on price](/blog/best-answering-services-property-management) if you are shopping for that line separately.
+
+## Lead-capture fields for buyer and seller calls
+
+The receptionist asks only the questions your broker approves, in the order you set. A starting set for a real estate live answering service:
+
+| Field | Buyer call | Seller call | Why it helps your callback |
+|---|---|---|---|
+| Name, phone read back, email | Yes | Yes | A dropped call can be returned |
+| Best time and way to reach them | Yes | Yes | You call when they can talk |
+| Where they found you | Sign, portal, website, open house, referral | Same | Shows which listings and ads make the phone ring |
+| Property | Address or MLS number they called about, plus any others they mention | Their home's address | You open the right file before you dial |
+| Timeline | When they want to move | When they want to list | Separates this-week callers from next-year callers |
+| Price range | Their range | Not asked: value talk waits for you | Matches buyers to your inventory |
+| Financing | Pre-approved, paying cash, talking to a lender, or not started | Whether they also need to buy | Drives your ready-now rule and any lender referral |
+| Representation | Working with an agent? Signed a buyer agreement? | Listed with another agent now? | You know before you call whether they are someone else's client |
+| Home details | Not asked | Property type, reason for moving, whether it is occupied | Prepares your listing appointment |
+| Notes in the caller's words | Yes | Yes | Holds the questions left for you: schools, value, offers |
+
+### Buyer agreements and showing requests
+
+NAR's [consumer guide to written buyer agreements](https://www.nar.realtor/the-facts/consumer-guide-to-written-buyer-agreements) says that from August 17, 2024, buyers working with an agent are asked to sign one "before 'touring' a home with them, either in-person or virtually." The guide treats visiting an open house on your own as an exception. So the receptionist asks a caller who wants a showing whether they already have a signed agreement with another agent and logs the answer. For an unrepresented buyer, the showing is booked or requested under the rule your broker sets, so you can cover the agreement before the tour.
 
 ## What the receptionist may and may not do
 
@@ -931,16 +964,27 @@ Which tasks need a license is set by state law, and some states define them broa
 
 The federal Fair Housing Act makes it unlawful to represent to any person, because of ["race, color, religion, sex, handicap, familial status, or national origin"](${FHA_3604}), that a dwelling is not available for inspection, sale or rental when it is. On the phone that means the same information and the same showing process for every caller, with no screening by accent, name or family details. State and local laws add more protected classes; your broker's policy covers those.
 
+## Which coverage model fits: solo agent, team or brokerage front desk
+
+| You are | Typical call pattern | Suggested setup | Routing | How it is billed |
+|---|---|---|---|---|
+| Solo agent | Sign and portal calls in bursts around new listings, plus evenings and weekends | Calls forward when you do not pick up or are busy, and all calls forward on the evenings and weekends you choose | Hot callers to your cell; everything else by text and email | Per agent hour for time on your calls |
+| Team | Several listings and agents, buyer leads shared on an on-duty schedule | Shared agents on the team line and your listing numbers | Listing agent first, then the on-duty agent, then the team lead; leads in your CRM where access is provided | Per agent hour for time on your calls |
+| Brokerage front desk | Main office line: clients, agents from other offices, vendors, recruits | Daytime overflow plus after hours, or a dedicated agent on scheduled hours | By agent, office or listing, from a directory you keep current | Shared agents: per agent hour for time on your calls. Dedicated hours: set in your proposal |
+
+Forwarding on no-answer or busy keeps your cell ringing first, so you still take the calls you can. Our guide to [forwarding calls to an answering service](/blog/how-to-forward-calls-to-an-answering-service) has the carrier codes for each forwarding type and the test calls to place before you rely on it.
+
 ## Lead capture and routing rules
 
 An example set; you set every value.
 
 1. **Every caller:** name, phone read back, email, the property or area they asked about, and how they found you.
-2. **Buyer:** timing, price range, pre-approval status if you ask it, and whether they already work with an agent (if they do, the receptionist logs it and offers no representation pitch).
+2. **Buyer:** timing, price range, pre-approval status if you ask it, and whether another agent already represents them (if so, the receptionist logs it and offers no representation pitch).
 3. **Ready-now buyer** (wants to see today, pre-approved, no agent): warm transfer to you; if you do not answer within your time limit, an instant text with the details and a callback promise to the caller in your wording.
-4. **Seller:** address, timing and reason; listing appointment booked on your calendar or a callback scheduled.
-5. **Other agents:** routed to the listing agent's preferred channel.
-6. **Daily lead log:** every call with source, type and outcome, entered in your CRM where access is provided.
+4. **Team ladder:** if the listing agent does not answer within your limit, the receptionist tries the on-duty agent, then the team lead; if nobody answers, all three get the text and the caller gets your callback wording.
+5. **Seller:** address, timing and reason; listing appointment booked on your calendar or a callback scheduled.
+6. **Other agents:** routed to the listing agent's preferred channel.
+7. **Daily lead log:** every call with source, type and outcome, entered in your CRM where access is provided.
 
 ## Sample call flow: a sign call on a Saturday afternoon
 
@@ -963,9 +1007,30 @@ Real estate calls peak on evenings and weekends and around new listings and open
 | Inbound receptionist | 40 calls × 6 minutes | 4 | $100–$180 | $32–$72 | $24–$56 |
 | Add: outbound follow-up on web inquiries | 20 dedicated hours | 20 | $500–$900 | $160–$360 | $120–$280 |
 
+### A worked monthly example
+
+The same arithmetic by month, for two practice sizes. **Illustrative assumptions**, not client data:
+
+| Practice | Assumptions | Agent hours a month | Onshore | Nearshore | Offshore |
+|---|---|---|---|---|---|
+| Solo agent | 120 calls × 5 minutes | 10 | $250–$450 | $80–$180 | $60–$140 |
+| Team | 360 calls × 6 minutes | 36 | $900–$1,620 | $288–$648 | $216–$504 |
+
+To get your own figure, count last month's calls to your sign, listing and office numbers from your phone bill or carrier portal, multiply by an average call length (five or six minutes is a starting assumption, not a measured figure), divide by 60, and multiply by the hourly range. Many answering services sell monthly minute bundles or per-call plans instead; [what an answering service costs under each pricing model](/blog/answering-service-cost) prices the same month several ways so you can compare.
+
 Outbound follow-up is calling, so calling rules apply: hours are limited to between 8 a.m. and 9 p.m. at the called person's location under the [Telemarketing Sales Rule](${TSR_310_4}) unless the person agreed otherwise, and Do Not Call rules apply. See [how Callbrisk approaches consent and Do Not Call](/compliance). This is not legal advice.
 
 Related pages: [mortgage](/industries/mortgage) for lender call programs and the [answering service overview](/services/answering-services) for forwarding and testing.
+
+## What to send before go-live
+
+- **A listing sheet for each active listing:** status, list price, beds, baths, size, HOA fee, open house times.
+- **Showing rules per listing:** whether callers can book or only request, how much notice the seller needs, and who meets the buyer.
+- **Your hot-caller definition** and the order of people to transfer or text.
+- **Callback windows by call type**, in the words callers will hear.
+- **Where leads go:** CRM access, a lead inbox, or text and email only.
+- **Your broker's approved script**, including the fair housing policy and what unlicensed staff may say.
+- **A forwarding plan:** which numbers forward, when, and the test calls you will place before go-live.
 
 ## When this is the wrong fit
 
