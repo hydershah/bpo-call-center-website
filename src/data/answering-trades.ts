@@ -814,8 +814,7 @@ For roofing-specific lead and claim calls, see our [roofing page](/industries/ro
     processTitle: "How a real estate answering line is set up",
     guideTitle: "Real estate calls: showings, leads and cost",
     intro: [
-      "Callbrisk's realtor virtual receptionist puts a live agent on your line while you are at showings and closings. The agent answers in your name, gives callers the listing facts you supply, captures buyer and seller details, logs showing requests, and transfers or texts you hot callers by your rules. You pay per agent hour for time spent on your calls.",
-      "A realtor virtual receptionist is a live agent who answers a real estate agent's or brokerage's calls in their name, captures the caller's details and what they want, logs showing requests, answers listing questions from the facts the agent supplies, and routes ready buyers and sellers to the agent, whose license covers the conversation from there.",
+      "A realtor virtual receptionist is a live person who answers your calls in your name while you are at showings and closings. Callbrisk's receptionist gives callers the listing facts you supply, captures buyer and seller details, logs showing requests and transfers or texts hot callers by your rules. You pay per agent hour for time spent on your calls.",
       "Real estate calls arrive when agents are busiest: evenings and weekends, during showings and at closings. A caller standing in front of a yard sign wants a person now, and if nobody answers, the next sign on the street has a number too. The receptionist's job is to capture that caller well and get the agent the facts fast.",
       "Callbrisk builds the line from your listing sheets, showing rules, lead routing and the questions you want asked. The receptionist does not act as an agent: anything that needs a license, an opinion of value or negotiation goes to you.",
     ],
@@ -945,7 +944,7 @@ The receptionist asks only the questions your broker approves, in the order you 
 
 ### Buyer agreements and showing requests
 
-NAR's [consumer guide to written buyer agreements](https://www.nar.realtor/the-facts/consumer-guide-to-written-buyer-agreements) says that from August 17, 2024, buyers working with an agent are asked to sign one "before 'touring' a home with them, either in-person or virtually." The guide treats visiting an open house on your own as an exception. So the receptionist asks a caller who wants a showing whether they already have a signed agreement with another agent and logs the answer. For an unrepresented buyer, the showing is booked or requested under the rule your broker sets, so you can cover the agreement before the tour.
+NAR's [consumer guide to written buyer agreements](https://www.nar.realtor/the-facts/consumer-guide-to-written-buyer-agreements) says that from August 17, 2024, buyers working with a Realtor are asked to sign one "before 'touring' a home with them, either in-person or virtually." The guide treats visiting an open house on your own as an exception. So the receptionist asks a caller who wants a showing whether they already have a signed agreement with another agent and logs the answer. For an unrepresented buyer, the showing is booked or requested under the rule your broker sets, so you can cover the agreement before the tour.
 
 ## What the receptionist may and may not do
 
@@ -962,13 +961,13 @@ Which tasks need a license is set by state law, and some states define them broa
 
 ### Fair housing on the phone
 
-The federal Fair Housing Act makes it unlawful to represent to any person, because of ["race, color, religion, sex, handicap, familial status, or national origin"](${FHA_3604}), that a dwelling is not available for inspection, sale or rental when it is. On the phone that means the same information and the same showing process for every caller, with no screening by accent, name or family details. State and local laws add more protected classes; your broker's policy covers those.
+The federal [Fair Housing Act](${FHA_3604}) bars telling anyone a home is not available to see, buy or rent when it is, if the reason is their race, color, religion, sex, disability, familial status or national origin. On the phone that means the same information and the same showing process for every caller, with no screening by accent, name or family details. State and local laws add more protected classes; your broker's policy covers those.
 
 ## Which coverage model fits: solo agent, team or brokerage front desk
 
 | You are | Typical call pattern | Suggested setup | Routing | How it is billed |
 |---|---|---|---|---|
-| Solo agent | Sign and portal calls in bursts around new listings, plus evenings and weekends | Calls forward when you do not pick up or are busy, and all calls forward on the evenings and weekends you choose | Hot callers to your cell; everything else by text and email | Per agent hour for time on your calls |
+| Solo agent | Sign and portal calls in bursts around new listings, plus evenings and weekends | Calls forward when you do not pick up or are busy, and all calls forward during the evening and weekend hours agreed in your proposal | Hot callers to your cell; everything else by text and email | Per agent hour for time on your calls |
 | Team | Several listings and agents, buyer leads shared on an on-duty schedule | Shared agents on the team line and your listing numbers | Listing agent first, then the on-duty agent, then the team lead; leads in your CRM where access is provided | Per agent hour for time on your calls |
 | Brokerage front desk | Main office line: clients, agents from other offices, vendors, recruits | Daytime overflow plus after hours, or a dedicated agent on scheduled hours | By agent, office or listing, from a directory you keep current | Shared agents: per agent hour for time on your calls. Dedicated hours: set in your proposal |
 
@@ -1009,7 +1008,7 @@ Real estate calls peak on evenings and weekends and around new listings and open
 
 ### A worked monthly example
 
-The same arithmetic by month, for two practice sizes. **Illustrative assumptions**, not client data:
+The same arithmetic by month, for two practice sizes, before any setup fee or minimum in your proposal. **Illustrative assumptions**, not client data:
 
 | Practice | Assumptions | Agent hours a month | Onshore | Nearshore | Offshore |
 |---|---|---|---|---|---|
@@ -1018,7 +1017,7 @@ The same arithmetic by month, for two practice sizes. **Illustrative assumptions
 
 To get your own figure, count last month's calls to your sign, listing and office numbers from your phone bill or carrier portal, multiply by an average call length (five or six minutes is a starting assumption, not a measured figure), divide by 60, and multiply by the hourly range. Many answering services sell monthly minute bundles or per-call plans instead; [what an answering service costs under each pricing model](/blog/answering-service-cost) prices the same month several ways so you can compare.
 
-Outbound follow-up is calling, so calling rules apply: hours are limited to between 8 a.m. and 9 p.m. at the called person's location under the [Telemarketing Sales Rule](${TSR_310_4}) unless the person agreed otherwise, and Do Not Call rules apply. See [how Callbrisk approaches consent and Do Not Call](/compliance). This is not legal advice.
+Outbound follow-up is calling, so calling rules apply: the [Telemarketing Sales Rule](${TSR_310_4}) allows these calls only from 8 in the morning to 9 at night in each lead's time zone, unless that lead agreed otherwise, and Do Not Call rules apply. See [how Callbrisk approaches consent and Do Not Call](/compliance). This is not legal advice.
 
 Related pages: [mortgage](/industries/mortgage) for lender call programs and the [answering service overview](/services/answering-services) for forwarding and testing.
 
