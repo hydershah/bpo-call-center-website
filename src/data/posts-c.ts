@@ -1,7 +1,7 @@
 import type { Post } from "@/lib/types";
 
 /**
- * Guides added 15 Dec 2026 (new-pages queue rows 2–4). Kept in their own file so they do not collide with
+ * Guides added 15 Dec 2026 (new-pages queue rows 2–4) and 18 Dec 2026 (row 5, mortgage lead generation laws). Kept in their own file so they do not collide with
  * open edits to ./posts; ./index merges them into `posts` and `relatedPostSlugs`.
  * Vendor and carrier facts were read on each company's own pages on 15 December 2026.
  */
@@ -337,6 +337,163 @@ All read 15 December 2026 on each company's own website:
     relatedServices: ["answering-services/property-management", "after-hours-overflow", "answering-services/real-estate"],
     faqs: [],
   },
+  {
+    slug: "mortgage-lead-generation-laws",
+    title: "Mortgage Lead Generation Laws: Paying for Leads, State Licenses and Calling Rules",
+    metaTitle: "Mortgage Lead Generation Laws and Calling Rules",
+    metaDescription:
+      "Mortgage lead generation laws for lenders: RESPA Section 8 and per-lead vs per-loan pay, the CFPB's 2023 opinion, state lead generator licenses, TCPA rules.",
+    excerpt:
+      "For lenders and brokers who buy leads or call borrowers: how RESPA Section 8 treats each way of paying a lead seller, where the CFPB's 2023 platform opinion stands, which states license lead generators, the federal calling rules and a checklist to run before you sign or dial.",
+    date: "2026-12-18",
+    category: "Lead Generation",
+    primaryKeyword: "mortgage lead generation laws",
+    body: `Three bodies of law decide whether a mortgage lead practice is legal. RESPA Section 8 bars paying for referrals but allows paying fair value for real services. Some states license lead generators; Connecticut requires a license. The TCPA and the Telemarketing Sales Rule decide whom you may call, how and when. Paying a seller per closed loan draws the most scrutiny.
+
+This page is for the lender or broker who signs lead contracts and sets calling policy. It is published by Callbrisk, a call center that calls lenders' leads and bills per agent hour, and it is not legal advice. Every statute, regulation and regulator page cited was read on 18 December 2026; where the law is unsettled, the page says so.
+
+## Which law answers which question
+
+| The question in front of you | The law that answers it | Primary text |
+|---|---|---|
+| May I pay this seller the way the contract says? | RESPA Section 8 and Regulation X | 12 USC 2607; 12 CFR 1024.14 |
+| Does a comparison site's ranking or transfer turn my payment into a referral fee? | The CFPB's 2023 advisory opinion | 88 FR 9162 |
+| Does the seller need a state license, and may I buy from it if it has none? | State mortgage licensing law | The state table below |
+| May I call or text this number, and how? | FCC TCPA rules, the FTC's Telemarketing Sales Rule, state law | 47 CFR 64.1200; 16 CFR 310 |
+| May a credit bureau sell me this list? | Fair Credit Reporting Act, as amended in 2025 | Public Law 119-36 |
+| What may a caller say about rates and terms? | SAFE Act, Regulation H, Regulation Z | Set out on our [mortgage page](/industries/mortgage) |
+
+## RESPA Section 8: what you may pay a lead seller for
+
+Section 8(a) forbids both sides, the one paying and the one paid, from exchanging "any fee, kickback, or thing of value" when there is an understanding that settlement business on a federally related mortgage loan will be sent over ([12 USC 2607(a)](https://www.govinfo.gov/content/pkg/USCODE-2023-title12/html/USCODE-2023-title12-chap27-sec2607.htm)). Making a loan is a settlement service, so a lender that pays for leads is inside the rule along with the seller it pays. Regulation X spells out that one company paying another for referrals is barred ([12 CFR 1024.14(b)](https://www.ecfr.gov/current/title-12/section-1024.14)).
+
+Three definitions decide most lead contracts:
+
+- **Referral.** Any action "directed to a person" that has "the effect of affirmatively influencing the selection" of a provider by someone who will pay for the service (1024.14(f)(1)). The CFPB's [RESPA FAQs](https://www.consumerfinance.gov/compliance/compliance-resources/mortgage-resources/real-estate-settlement-procedures-act/real-estate-settlement-procedures-act-faqs/) call the line between a referral and a marketing service "a fact-specific question".
+- **Services actually performed.** Section 8(c)(2) allows payment "for services actually performed". When a payment "bears no reasonable relationship to the market value" of what was provided, the excess is not for services, and the value of the business a referral brings is left out of that test (1024.14(g)(2)).
+- **Pattern.** A thing of value received repeatedly and "connected in any way with the volume or value of the business referred" is evidence of an agreement to refer (1024.14(e)). An employer's payments to its own employees for referrals are allowed (1024.14(g)(1)(vii)); payments to outside companies get no such exception.
+
+### Pay per lead, per transfer, per application or per closed loan
+
+The pricing model tells counsel what the money tracks. The further it moves from data delivered toward loans closed, the harder it is to show the payment is for services rather than referrals.
+
+| How you pay | What the payment tracks | What counsel will test | What regulators have said |
+|---|---|---|---|
+| Flat fee, or a fixed price per contact record | Delivery of data or marketing | Whether the price fits the market value of the data, and whether the seller tells borrowers to use you | Excess over market value is not for services (1024.14(g)(2)) |
+| Fee per lead from a party who talks to the borrower | Borrowers the seller sends you | Whether the seller only passed on details or steered the borrower to you | In [RGC Services](https://files.consumerfinance.gov/f/documents/201701_cfpb_RGCServices-consent-order.pdf) (2017), a brokerage was paid "a variable fee based on the number of consumers" it shared; the CFPB found its agents "referred these buyers" and treated the fees as referral payments |
+| Per live transfer | A borrower put on the line with you | How the seller picks the lender and what it tells the borrower | The 2023 opinion's warm-handoff example (below); in [Planet Home Lending](https://files.consumerfinance.gov/f/documents/201701_cfpb_PlanetHomeLending-consent-order.pdf) (2017) the servicer transferred interested callers to a "preferred partner" |
+| Per application received | A step toward your loan | Pay tied to the borrower acting on the referral | In Connecticut, pay contingent on an application falls outside a licensed lead generator's protection from broker treatment (state table) |
+| Per closed loan, or a share of loan proceeds | Loans that fund | Pay connected with the "value of the business referred" (1024.14(e)) | In Planet Home Lending, the lender split loan-sale proceeds 50/50 with the servicer that referred borrowers; the CFPB found a Section 8(a) violation |
+
+Both consent orders were entered without the companies admitting or denying the findings. They show how the CFPB read those facts; they are not court rulings.
+
+Penalties are set in [12 USC 2607(d)](https://www.govinfo.gov/content/pkg/USCODE-2023-title12/html/USCODE-2023-title12-chap27-sec2607.htm): a fine of up to $10,000, imprisonment of up to one year or both, and liability to the person charged for the settlement service of three times the charge paid. The CFPB, HUD and a state's attorney general or insurance commissioner may sue to stop violations.
+
+## The CFPB's 2023 opinion on comparison-shopping and lead platforms
+
+In February 2023 the CFPB issued an advisory opinion on [digital mortgage comparison-shopping platforms](https://www.consumerfinance.gov/rules-policy/final-rules/real-estate-settlement-procedures-act-regulation-x-digital-mortgage-comparison-shopping-platforms-and-related-payments-to-operators/), including platforms that generate leads for the lenders on them (88 FR 9162, effective 13 February 2023). It says an operator receives a prohibited referral fee when three things are true:
+
+1. The platform "non-neutrally uses or presents information" about participating providers.
+2. That presentation steers the consumer, or affirmatively influences which provider they choose.
+3. The operator is paid, at least in part, for that referral activity.
+
+A higher fee from one lender than from others can be evidence of a referral fee, and equal fees do not cure steering. Neutral criteria named in the opinion include APR, objective consumer satisfaction information and factors the consumer selects. Its examples of violations include ranking the highest bidder as the "best match", rotating paying lenders through the top spot, promoting one lender by text or email after a neutral ranking, and a "warm handoff" in which a borrower who filled in a long form is transferred to whichever lender answered a push notification first.
+
+**Status, checked 18 December 2026: still in force.** On 12 May 2025 the CFPB withdrew 67 guidance documents ([90 FR 20084](https://www.govinfo.gov/content/pkg/FR-2025-05-12/html/2025-08286.htm)); this opinion is not on that list, and the CFPB's [guidance page](https://www.consumerfinance.gov/compliance/guidance/) still lists it under advisory opinions. The same notice did withdraw Circular 2024-01 on steering by digital intermediaries, which is a different document. The notice also said the Bureau would keep reviewing its guidance, so check that page again before relying on the opinion, and ask counsel how much weight a court would give it. Section 8 itself is unchanged.
+
+For a lender, the practical point: if you pay a platform for placement or for transfers, get in writing how it ranks lenders and how it picks the lender that receives each borrower.
+
+## States that license or regulate mortgage lead generators
+
+We list only states whose own statute, regulation or regulator page we read on 18 December 2026. A state missing from this table is one we did not confirm, not one without a rule: many states define "mortgage broker" broadly enough to reach a paid referral.
+
+| State | What the state's own text says | What to ask the seller | Source |
+|---|---|---|---|
+| Connecticut | Since 1 January 2018, no one may act as a lead generator without a license unless exempt (Conn. Gen. Stat. 36a-486(b)(5)); exemptions cover federally insured banks and credit unions and some of their subsidiaries, licensed lenders and brokers, consumer reporting agencies and employees of licensed or exempt lead generators. A lead generator is anyone paid to sell leads, generate or augment leads for another person, or direct a consumer to a lender through marketing "including... telemarketing" (36a-485(14)). Licensed lenders, brokers and loan originators may not use an unlicensed, non-exempt lead generator (36a-486(b)(1)). The statute says a licensed lead generator is not deemed a lender, broker or loan originator when its pay is not contingent on a closed loan or a received application and it does not place leads by the consumer's financial criteria; pay tied to closings or applications falls outside that protection (36a-486(a)). | Its NMLS number, checked on NMLS Consumer Access, and how it is paid | Department of Banking, [lead generator licensing](https://portal.ct.gov/dob/consumer-credit-licensing-info/consumer-credit-licensing-information/lead-generator-licensing-in-connecticut) and [licensed lead generators](https://portal.ct.gov/dob/consumer-credit-licenses/consumer-credit-licenses/lead-generators-licensed-in-connecticut) (list dated 2 December 2026); [Chapter 668](https://www.cga.ct.gov/current/pub/chap_668.htm) |
+| Ohio | "Mortgage broker" includes an entity paid for "referring a borrower to a mortgage lender" ([Ohio Rev. Code 1322.01(Y)](https://codes.ohio.gov/ohio-revised-code/section-1322.01)). The Residential Mortgage Lending Act provides for a person registered "solely to sell leads" ([1322.17](https://codes.ohio.gov/ohio-revised-code/section-1322.17)), and a registrant must register every office where leads are solicited or received from Ohio residents ([Ohio Adm. Code 1301:8-7-02(A)(1)](https://codes.ohio.gov/ohio-administrative-code/rule-1301:8-7-02)). | Its Ohio registration under Chapter 1322, shown in NMLS | Ohio Laws, the state's official code site |
+| Virginia | A "lead generator" collects and transmits a borrower's contact details and minimal loan information, and is left out of "mortgage broker" while it does nothing else that needs a broker license. A seller that collects a Social Security number, or enough to evaluate creditworthiness, is not a lead generator under the rule ([10VAC5-160-10](https://law.lis.virginia.gov/admincode/title10/agency5/chapter160/section10/)). | Which fields its form collects; if it collects credit details, its Virginia broker license | Virginia Administrative Code (State Corporation Commission rules) |
+
+Two points from the Connecticut text are worth reading twice. The rule binds the buyer as well as the seller, and its definition names telemarketing, so ask counsel whether any call vendor that directs Connecticut borrowers to you, a call center included, falls inside it. Chapter 668 also requires licensed lead generators to carry a "lead generator only" statement in their mortgage ads and in lead solicitations by mail, email or website, so its absence on a seller's form is a question to ask.
+
+## Calling rules: consent, Do Not Call and hours
+
+The FCC's TCPA rules ([47 CFR 64.1200](https://www.ecfr.gov/current/title-47/chapter-I/subchapter-B/part-64/subpart-L/section-64.1200)) and the FTC's Telemarketing Sales Rule ([16 CFR 310](https://www.ecfr.gov/current/title-16/chapter-I/subchapter-C/part-310/section-310.4)) both reach outbound mortgage marketing calls.
+
+| Rule | What it requires | Text |
+|---|---|---|
+| Autodialed or prerecorded marketing calls and texts to cell phones | Written consent from the borrower before the first call | 64.1200(a)(2) |
+| Prerecorded marketing calls to a home line | The same written consent | 64.1200(a)(3) |
+| What written consent is | An agreement signed by the borrower in which "the seller" is clearly authorized to place such calls to a stated number, disclosing that signing is not a condition of purchase; the seller is the company the call is made for, so a form naming only the lead seller may not cover your calls | 64.1200(f)(9), (f)(10) |
+| National Do Not Call Registry | No telephone solicitations to registered home numbers; the rule reaches whoever calls "or on whose behalf" calls are made | 64.1200(c)(2) |
+| Established business relationship | 18 months after a transaction with you, 3 months after an inquiry to you (FCC); 540 and 90 days (TSR). A bought lead creates none, and a request to stop calling terminates it | 64.1200(f)(5); 16 CFR 310.2(q) |
+| Written agreement under the TSR | For a registered number, a written authorization that names the company whose calls it allows, with the number and a signature | 16 CFR 310.4, paragraph (b)(1)(iii)(B) |
+| Registry scrub | A safe harbor needs written procedures, staff training and registry data pulled within the past 31 days | 64.1200(c)(2)(i); 310.4(b)(3) |
+| Calling hours | Only from 8 in the morning to 9 at night by the borrower's clock | 64.1200(c)(1); 310.4(c) |
+| Revoking consent | Honored within 10 business days; the caller may designate the opt-out methods and must disclose them | 64.1200(a)(10) |
+
+The TSR does not cover banks, federal credit unions or federal savings and loans, but the FTC's [compliance guide](https://www.ftc.gov/business-guidance/resources/complying-telemarketing-sales-rule) says a non-bank company telemarketing on a bank's behalf is covered; the FCC's rules apply either way. The one-to-one consent requirement the FCC adopted in 2023 never applied; a federal appeals court, the Eleventh Circuit, set it aside in January 2025 ([Insurance Marketing Coalition v. FCC](https://media.ca11.uscourts.gov/opinions/pub/files/202410277.pdf)), and the current consent definition has no such wording. State telemarketing laws can add consent, hours and registration rules, so have counsel check each state you call into.
+
+How each lead source maps to these windows, and a call workflow that respects them, is in [our guide to generating mortgage leads source by source](/blog/how-to-generate-mortgage-leads).
+
+## Trigger leads under the Homebuyers Privacy Protection Act
+
+The [Homebuyers Privacy Protection Act](https://www.govinfo.gov/content/pkg/PLAW-119publ36/html/PLAW-119publ36.htm) (Public Law 119-36) was approved on 5 September 2025 and took effect 180 days later, in early March 2026. A credit bureau may now furnish a report based on a mortgage credit request only for a firm offer of credit or insurance, and only to a company with the borrower's documented authorization, the originator or servicer of the borrower's current mortgage, or a bank or credit union holding a current account for the borrower. The Act limits what a bureau may furnish; it does not make any call permitted. The routes, the open questions and how to rebuild without bought lists are in [what the trigger-lead law changed for lenders](/blog/mortgage-trigger-leads).
+
+## Before you buy or call: a decision table
+
+| Practice | Starting position | Check before you sign or dial |
+|---|---|---|
+| Buying contact records at a flat price per record from a seller that does not talk to borrowers | Workable with checks | Price against market value; consent wording names your company; seller's license in the borrower's state |
+| Paying per lead to a party that advises borrowers, such as an agent or a servicer | Counsel first | Whether the party steers borrowers to you (RGC Services) |
+| Paying a comparison site for placement or priority | Counsel first | How it ranks lenders and whether the order uses neutral criteria (2023 opinion) |
+| Buying live transfers | Counsel first | How the lender is chosen for each borrower and what the transfer script says |
+| Paying per closed loan, or a share of loan proceeds, to anyone who is not your employee | Highest Section 8 exposure | Restructure before signing; in Connecticut it also removes the lead generator carve-out |
+| Buying leads on Connecticut borrowers | Licensed or exempt sellers only | NMLS Consumer Access |
+| Autodialing or texting bought leads | Not without written consent that authorizes your company | The consent record for a sample of leads |
+| Calling a bought lead whose number is on the registry | Not without a signed written agreement covering your company | A bought lead gives you no established business relationship |
+| Calling your own applicant two months after the application | Workable inside the inquiry window | No do-not-call request on file; hours; dialing method |
+| Buying a trigger list | Only through one of the Act's routes | Which route you rely on, and the firm offer |
+
+### Checklist
+
+1. Write down what the payment formula tracks: data delivered, borrowers transferred, applications or funded loans.
+2. Ask the seller how it chooses which lender gets each borrower, and what its forms and callers tell borrowers.
+3. Collect the seller's state licenses or registrations, and check Connecticut sellers on NMLS Consumer Access.
+4. Ask which fields the seller's form collects; credit details can change the licensing answer, as in Virginia.
+5. Pull the consent record for a sample of leads: exact wording, date and time, page, phone number, and whether it names your company.
+6. Check every number against your own do-not-call list and against registry data pulled within the past 31 days.
+7. Dial only inside the borrower's local calling window (8 in the morning to 9 at night), and pass every opt-out to each system that can call or text that number within 10 business days.
+8. Ask whether any list was built from a credit bureau report after a mortgage inquiry, and if so, which route lets you receive it.
+9. Put the lead agreement, and any calling vendor's agreement, in front of counsel before launch.
+
+## Where Callbrisk fits
+
+Callbrisk is a call center. Its agents call the mortgage leads and inquiries you already hold, qualify each borrower against your criteria, then book an appointment or transfer a live call to your licensed loan officers. Mortgage calling programs are billed per agent hour, not per loan funded; Callbrisk does not sell lead lists or give legal advice. Have counsel review any calling agreement, ours included, under Section 8 and the licensing rules of the states you lend in.
+
+The [mortgage calling programs page](/industries/mortgage) shows where a screening call stops and what a program can include, and the [per-agent-hour ranges](/pricing) are published. If you hold leads your loan officers cannot reach in time, [tell us which lead sources you have and who takes the transfers](/contact).
+
+## Sources
+
+Read on 18 December 2026:
+
+- 12 USC 2607, [RESPA Section 8](https://www.govinfo.gov/content/pkg/USCODE-2023-title12/html/USCODE-2023-title12-chap27-sec2607.htm), subsections (a), (c)(2) and (d)
+- 12 CFR 1024.14, [Regulation X](https://www.ecfr.gov/current/title-12/section-1024.14), paragraphs (b), (e), (f)(1), (g)(1)(vii) and (g)(2)
+- CFPB, [RESPA FAQs](https://www.consumerfinance.gov/compliance/compliance-resources/mortgage-resources/real-estate-settlement-procedures-act/real-estate-settlement-procedures-act-faqs/)
+- CFPB, [advisory opinion on digital mortgage comparison-shopping platforms](https://www.govinfo.gov/content/pkg/FR-2023-02-13/html/2023-02910.htm), 88 FR 9162, and its [rule page](https://www.consumerfinance.gov/rules-policy/final-rules/real-estate-settlement-procedures-act-regulation-x-digital-mortgage-comparison-shopping-platforms-and-related-payments-to-operators/)
+- CFPB, [withdrawal of guidance documents](https://www.govinfo.gov/content/pkg/FR-2025-05-12/html/2025-08286.htm), 90 FR 20084, and the [guidance page](https://www.consumerfinance.gov/compliance/guidance/)
+- CFPB consent orders, [RGC Services, 2017-CFPB-0009](https://files.consumerfinance.gov/f/documents/201701_cfpb_RGCServices-consent-order.pdf) and [Planet Home Lending, 2017-CFPB-0007](https://files.consumerfinance.gov/f/documents/201701_cfpb_PlanetHomeLending-consent-order.pdf)
+- Connecticut Department of Banking, [lead generator licensing](https://portal.ct.gov/dob/consumer-credit-licensing-info/consumer-credit-licensing-information/lead-generator-licensing-in-connecticut) and [licensed lead generators](https://portal.ct.gov/dob/consumer-credit-licenses/consumer-credit-licenses/lead-generators-licensed-in-connecticut); Conn. Gen. Stat. [Chapter 668](https://www.cga.ct.gov/current/pub/chap_668.htm), sections 36a-485 and 36a-486
+- Ohio Rev. Code [1322.01](https://codes.ohio.gov/ohio-revised-code/section-1322.01) and [1322.17](https://codes.ohio.gov/ohio-revised-code/section-1322.17); Ohio Adm. Code [1301:8-7-02](https://codes.ohio.gov/ohio-administrative-code/rule-1301:8-7-02)
+- Virginia Administrative Code [10VAC5-160-10](https://law.lis.virginia.gov/admincode/title10/agency5/chapter160/section10/)
+- 47 CFR [64.1200](https://www.ecfr.gov/current/title-47/chapter-I/subchapter-B/part-64/subpart-L/section-64.1200): (c)(1), (c)(2), (a)(2), (a)(3), (a)(10), (f)(5), (f)(9) and (f)(10)
+- 16 CFR [310.2(q)](https://www.ecfr.gov/current/title-16/chapter-I/subchapter-C/part-310/section-310.2) and [310.4](https://www.ecfr.gov/current/title-16/chapter-I/subchapter-C/part-310/section-310.4); FTC, [Complying with the Telemarketing Sales Rule](https://www.ftc.gov/business-guidance/resources/complying-telemarketing-sales-rule)
+- Eleventh Circuit, [Insurance Marketing Coalition v. FCC](https://media.ca11.uscourts.gov/opinions/pub/files/202410277.pdf), filed 24 January 2025
+- [Public Law 119-36](https://www.govinfo.gov/content/pkg/PLAW-119publ36/html/PLAW-119publ36.htm), Homebuyers Privacy Protection Act
+
+*Not legal advice. This page states what the cited texts say as read on 18 December 2026; state laws change, and how a rule applies to your program is a question for your counsel.*`,
+    relatedServices: ["lead-generation", "live-transfers", "lead-qualification"],
+    faqs: [],
+  },
 ];
 
 /** "Keep reading" links for the posts above, merged into relatedPostSlugs in ./index. */
@@ -355,5 +512,10 @@ export const relatedPostSlugsC: Record<string, string[]> = {
     "how-to-forward-calls-to-an-answering-service",
     "answering-service-cost",
     "best-answering-services-small-business",
+  ],
+  "mortgage-lead-generation-laws": [
+    "how-to-generate-mortgage-leads",
+    "mortgage-trigger-leads",
+    "lead-qualification-process",
   ],
 };
