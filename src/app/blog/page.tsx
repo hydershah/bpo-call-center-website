@@ -23,8 +23,11 @@ const fmt = (d: string) =>
 const pathsMd = `| If you are trying to... | Read first | Then |
 |---|---|---|
 | Budget for an outsourced team | [Call center outsourcing cost](/blog/call-center-outsourcing-cost) | [Pricing and rate card](/pricing) |
-| Price an answering line | [Answering service cost](/blog/answering-service-cost) | [Best answering services for small business](/blog/best-answering-services-small-business), [for HVAC companies](/blog/best-answering-services-hvac) |
+| Price an answering line | [Answering service cost](/blog/answering-service-cost) | [Best answering services for small business](/blog/best-answering-services-small-business), [for HVAC companies](/blog/best-answering-services-hvac), [for property managers](/blog/best-answering-services-property-management) |
+| Decide between hiring a receptionist and outsourcing the phones | [In-house vs virtual receptionist cost](/blog/in-house-receptionist-vs-virtual-receptionist-cost) | [Virtual receptionist services](/services/virtual-receptionist) |
+| Send your calls to an answering service | [How to forward calls to an answering service](/blog/how-to-forward-calls-to-an-answering-service) | [After-hours and overflow answering](/services/after-hours-overflow) |
 | Price appointment setting or pay per call | [Appointment setting cost](/blog/appointment-setting-cost), [what is pay per call](/blog/what-is-pay-per-call) | [Appointment setting services](/services/appointment-setting), [pay per call campaigns](/services/pay-per-call) |
+| Decide whether to buy solar appointments or set your own | [Buying solar appointments vs setting your own](/blog/buying-solar-appointments-vs-setting-your-own) | [Solar leads and appointment setting for installers](/industries/solar) |
 | Decide what kind of call center you need | [Inbound vs outbound call centers](/blog/inbound-vs-outbound-call-center) | [How to choose a call center outsourcing company](/blog/how-to-choose-call-center-outsourcing-company) |
 | Turn more leads into sales calls | [Lead qualification process](/blog/lead-qualification-process) | [Lead generation services](/services/lead-generation) |
 | Find leads in a specific trade or market | [Roofing leads](/blog/how-to-get-roofing-leads), [HVAC leads](/blog/how-to-get-hvac-leads), [mortgage leads](/blog/how-to-generate-mortgage-leads), [mortgage trigger leads](/blog/mortgage-trigger-leads) | [Industry programs](/industries) |

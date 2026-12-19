@@ -168,7 +168,7 @@ Callbrisk's live agents are billed per agent hour at ${RATES}. How agent time on
 
 ## Who it suits
 
-An AI-first line suits businesses with many short, repetitive calls, a clear booking process and written answers. It suits less well when most calls are complaints, sensitive conversations or complex sales. For a line where every call needs a person, see our [telephone answering service](/services/answering-services) or [virtual receptionist service](/services/virtual-receptionist); for chat, see [AI chatbots with live agents](/technology/ai-chatbots).
+An AI-first line suits businesses with many short, repetitive calls, a clear booking process and written answers. It suits less well when most calls are complaints, sensitive conversations or complex sales. For a line where every call needs a person, see our [telephone answering service](/services/answering-services) or [virtual receptionist service](/services/virtual-receptionist); for chat, see [AI chatbots with live agents](/technology/ai-chatbots). If you are weighing all of these against a front-desk hire, start with [the cost of an in-house receptionist vs a virtual receptionist](/blog/in-house-receptionist-vs-virtual-receptionist-cost).
 
 [Tell us how many calls you get and why people call](/contact), and the proposal will show which calls an AI can take.
 
@@ -325,7 +325,7 @@ Billing rules matter as much as the headline price. PATLive says it bills only t
 
 ## How Callbrisk prices a receptionist line
 
-Callbrisk prices programs per agent hour: ${RATES}. For a receptionist line, your written proposal states how time is counted, any monthly minimum and whether nights or holidays are priced differently, before you commit. See [what the proposal states](/services/after-hours-overflow) and the [answering service cost guide](/blog/answering-service-cost), which works through the same month priced per minute, per call and per agent hour.
+Callbrisk prices programs per agent hour: ${RATES}. For a receptionist line, your written proposal states how time is counted, any monthly minimum and whether nights or holidays are priced differently, before you commit. See [what the proposal states](/services/after-hours-overflow) and the [answering service cost guide](/blog/answering-service-cost), which works through the same month priced per minute, per call and per agent hour. If the alternative is hiring your own front-desk employee, [what an in-house receptionist costs next to a virtual receptionist](/blog/in-house-receptionist-vs-virtual-receptionist-cost) prices the hire from BLS wage and benefit data and counts the hours one person can cover.
 
 ## When a virtual receptionist is the wrong fit
 
