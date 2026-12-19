@@ -153,6 +153,43 @@ const otherServices = [
   svc("after-hours-overflow", "After-hours & overflow"),
 ];
 
+// "New and updated guides" link block (Callbrisk on-site fix, 19 Dec 2026): every page added or
+// substantially upgraded since 8 Dec, so each one is a click from the homepage as well as from its hub.
+const recentGroups: { title: string; links: ServiceLink[] }[] = [
+  {
+    title: "Answering and front desk",
+    links: [
+      { name: "In-house vs virtual receptionist: what each costs", href: "/blog/in-house-receptionist-vs-virtual-receptionist-cost" },
+      { name: "Virtual receptionist services for small business", href: "/services/virtual-receptionist" },
+      { name: "Real estate answering service for agents on showings", href: "/services/answering-services/real-estate" },
+      { name: "How to forward calls to an answering service", href: "/blog/how-to-forward-calls-to-an-answering-service" },
+      { name: "Answering services for property management compared", href: "/blog/best-answering-services-property-management" },
+      { name: "Best answering services for HVAC companies", href: "/blog/best-answering-services-hvac" },
+    ],
+  },
+  {
+    title: "Outbound calling and appointments",
+    links: [
+      { name: "What appointment setting costs, per hour or per meeting", href: "/blog/appointment-setting-cost" },
+      { name: "Buying solar appointments vs setting your own", href: "/blog/buying-solar-appointments-vs-setting-your-own" },
+      { name: "Lead qualification process for phone leads", href: "/blog/lead-qualification-process" },
+      { name: "What pay per call is and how calls are billed", href: "/blog/what-is-pay-per-call" },
+      { name: "Inbound vs outbound call centers compared", href: "/blog/inbound-vs-outbound-call-center" },
+      { name: "B2B lead generation services by phone", href: "/services/b2b-lead-generation" },
+    ],
+  },
+  {
+    title: "Costs, support and lending rules",
+    links: [
+      { name: "Answering service cost by pricing model", href: "/blog/answering-service-cost" },
+      { name: "IT and MSP after-hours answering service", href: "/services/answering-services/it-msp" },
+      { name: "Live chat outsourcing for support and sales", href: "/services/live-chat-support" },
+      { name: "Mortgage lead generation laws and calling rules", href: "/blog/mortgage-lead-generation-laws" },
+      { name: "Mortgage leads: calling rules, costs and qualifying", href: "/industries/mortgage" },
+    ],
+  },
+];
+
 // Industry tabs: a featured set; the full list lives on /industries.
 const featuredIndustrySlugs = ["roofing", "hvac", "home-services", "mortgage", "solar", "medicare", "final-expense", "healthcare"];
 
@@ -616,6 +653,47 @@ export default function HomePage() {
         <div className="prose-article mt-8 max-w-4xl" dangerouslySetInnerHTML={{ __html: renderMarkdown(fitMd).html }} />
         <p className="mt-8">
           <ButtonLink href="/contact">Get a written quote</ButtonLink>
+        </p>
+      </Section>
+
+      {/* 10c. New and updated guides: compact link block, one click to every recent page */}
+      <Section>
+        <SplitHeader
+          eyebrow="New and updated"
+          title="Guides and services added or updated this month"
+          description="Recently published or rewritten pages, grouped by what you are trying to decide. Each one is also listed on its hub page."
+        />
+        <div className="mt-12 grid gap-10 md:grid-cols-3">
+          {recentGroups.map((g) => (
+            <div key={g.title}>
+              <h3 className="text-lg leading-7 font-semibold text-ink">{g.title}</h3>
+              <ul className="mt-4 divide-y divide-slate-200 border-y border-slate-200">
+                {g.links.map((l) => (
+                  <li key={l.href}>
+                    <Link href={l.href} className="flex min-h-11 items-center justify-between gap-3 py-2.5 text-base text-ink hover:text-brand-700">
+                      {l.name}
+                      <ArrowRight className="h-4 w-4 flex-none text-brand-600" aria-hidden="true" />
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          ))}
+        </div>
+        <p className="mt-10 text-base leading-7 text-slate-600">
+          Before you call:{" "}
+          <Link href="/pricing" className="font-medium text-brand-700 underline underline-offset-4 hover:text-brand-600">
+            published rates and pricing models
+          </Link>
+          ,{" "}
+          <Link href="/how-it-works" className="font-medium text-brand-700 underline underline-offset-4 hover:text-brand-600">
+            how a program launches, step by step
+          </Link>{" "}
+          and{" "}
+          <Link href="/contact" className="font-medium text-brand-700 underline underline-offset-4 hover:text-brand-600">
+            what to send for a written quote
+          </Link>
+          .
         </p>
       </Section>
 

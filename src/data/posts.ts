@@ -1723,7 +1723,7 @@ PATLive also lists minute bundles that would lower its figure; we used the one p
 5. What does appointment booking, bilingual answering or a CRM integration add per call?
 6. What notice does cancelling take, and is billing monthly or every 28 days?
 
-Our [answering service cost guide](/blog/answering-service-cost) shows how each of these changes a bill. Heating and cooling companies can compare dispatch rules, ServiceTitan links and a heat-wave month in [the best answering services for HVAC companies](/blog/best-answering-services-hvac).
+Our [answering service cost guide](/blog/answering-service-cost) shows how each of these changes a bill. If the real choice is between one of these services and a receptionist on your payroll, [our in-house vs virtual receptionist cost comparison](/blog/in-house-receptionist-vs-virtual-receptionist-cost) prices the hire and the hours it covers. Heating and cooling companies can compare dispatch rules, ServiceTitan links and a heat-wave month in [the best answering services for HVAC companies](/blog/best-answering-services-hvac).
 
 ## Where Callbrisk fits
 
