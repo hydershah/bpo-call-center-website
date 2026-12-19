@@ -164,7 +164,7 @@ const recentGroups: { title: string; links: ServiceLink[] }[] = [
       { name: "Real estate answering service for agents on showings", href: "/services/answering-services/real-estate" },
       { name: "How to forward calls to an answering service", href: "/blog/how-to-forward-calls-to-an-answering-service" },
       { name: "Answering services for property management compared", href: "/blog/best-answering-services-property-management" },
-      { name: "IT and MSP after-hours answering service", href: "/services/answering-services/it-msp" },
+      { name: "Best answering services for HVAC companies", href: "/blog/best-answering-services-hvac" },
     ],
   },
   {
@@ -182,7 +182,7 @@ const recentGroups: { title: string; links: ServiceLink[] }[] = [
     title: "Costs, support and lending rules",
     links: [
       { name: "Answering service cost by pricing model", href: "/blog/answering-service-cost" },
-      { name: "Best answering services for HVAC companies", href: "/blog/best-answering-services-hvac" },
+      { name: "IT and MSP after-hours answering service", href: "/services/answering-services/it-msp" },
       { name: "Live chat outsourcing for support and sales", href: "/services/live-chat-support" },
       { name: "Mortgage lead generation laws and calling rules", href: "/blog/mortgage-lead-generation-laws" },
       { name: "Mortgage leads: calling rules, costs and qualifying", href: "/industries/mortgage" },
@@ -660,7 +660,7 @@ export default function HomePage() {
       <Section>
         <SplitHeader
           eyebrow="New and updated"
-          title="Guides and services added this month"
+          title="Guides and services added or updated this month"
           description="Recently published or rewritten pages, grouped by what you are trying to decide. Each one is also listed on its hub page."
         />
         <div className="mt-12 grid gap-10 md:grid-cols-3">

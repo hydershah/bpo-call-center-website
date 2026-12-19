@@ -507,7 +507,7 @@ Read on 18 December 2026:
     date: "2026-12-19",
     category: "Pricing",
     primaryKeyword: "cost of receptionist vs virtual receptionist",
-    body: `A receptionist on the US median wage costs about $48,100 to $51,200 a year with employer benefits, and is at the desk for roughly 40 of the week's 168 hours. A virtual receptionist is priced on the calls you get, not on a shift. Callbrisk publishes per-agent-hour ranges of $25–$45 onshore, $8–$18 nearshore and $6–$14 offshore.
+    body: `A receptionist on the US median wage costs about $47,300 to $49,900 a year with employer benefits, and is at the desk for roughly 40 of the week's 168 hours. A virtual receptionist is priced on the calls you get, not on a shift. Callbrisk publishes per-agent-hour ranges of $25–$45 onshore, $8–$18 nearshore and $6–$14 offshore.
 
 The cost of a receptionist vs a virtual receptionist turns on three numbers you can check: what the hire costs with benefits, how many hours of the week you need answered, and how many calls arrive in those hours. This guide works each one out from Bureau of Labor Statistics releases, read on 19 December 2026, and ends with a decision table and a four-week call audit.
 
@@ -517,19 +517,19 @@ Start from the wage, then add what an employer pays on top of it. Every input be
 
 | Line | Amount | Where it comes from |
 |---|---|---|
-| Median hourly wage, receptionists and information clerks | $18.27 | BLS Occupational Employment and Wage Statistics (OEWS), May 2025, released 15 May 2026 |
+| Median hourly wage, receptionists and information clerks | $18.27 | BLS Occupational Employment and Wage Statistics (OEWS), May 2025, released 15 May 2026, as published in the Occupational Outlook Handbook |
 | Median annual wage | $38,010 | Same release (2,080 paid hours) |
-| Employer benefits other than paid leave, per $1 of wages: office and administrative support jobs | $0.35 | BLS Employer Costs for Employee Compensation (ECEC), September 2026, Table 4: $11.59 benefits minus $2.78 paid leave, divided by $25.36 wages |
-| The same, private employers with 1 to 49 workers (all jobs) | $0.27 | ECEC September 2026, Table 6: $9.79 minus $2.33, divided by $28.03 |
-| Wage plus benefits, a year | $48,126 to $51,215 | $38,010 × 1.27 (small-employer rate) and × 1.35 (office-jobs rate) |
-| Wage plus benefits, a month | $4,011 to $4,268 | The line above divided by 12 |
-| Wage plus benefits, per paid hour | $23.13 to $24.62 | $18.27 × the same two rates |
+| Employer benefits other than paid leave, per $1 of pay: office and administrative support jobs | $0.31 | BLS Employer Costs for Employee Compensation (ECEC), September 2026, Table 4: $11.59 benefits minus $2.78 paid leave, divided by $28.14 ($25.36 wages plus $2.78 paid leave) |
+| The same, private employers with 1 to 49 workers (all jobs) | $0.25 | ECEC September 2026, Table 6: $9.79 minus $2.33, divided by $30.36 ($28.03 plus $2.33) |
+| Wage plus benefits, a year | $47,350 to $49,910 | $38,010 × 1.246 (small-employer rate) and × 1.313 (office-jobs rate) |
+| Wage plus benefits, a month | $3,946 to $4,159 | The line above divided by 12 |
+| Wage plus benefits, per paid hour | $22.76 to $23.99 | $18.27 × the same two rates |
 
-Paid leave is left out of the benefit rate on purpose. The 2,080 paid hours in the annual wage already pay for holidays and vacation days, so adding paid leave again would count it twice. The other benefits, such as health insurance, retirement contributions and the payroll taxes an employer owes by law, are added on top.
+Paid leave is left out of the benefit rate on purpose. The 2,080 paid hours in the annual wage already pay for holidays and vacation days, so adding paid leave again would count it twice. For the same reason, the other benefits are divided by wages plus paid leave, which is the pay a 2,080-hour salary covers. Those other benefits, such as health insurance, retirement contributions and the payroll taxes an employer owes by law, are added on top.
 
 Two caveats about the rates. BLS publishes the small-employer figure for all jobs, not for office jobs alone, so it is the closer match for a 10-person business but a rougher one for the occupation. And the September 2026 release is the newest; the next one is scheduled for 11 March 2027.
 
-What the table leaves out is just as real: job ads and interview time, the first weeks of training, a desk, a phone and software seats, someone to supervise the role, and overtime on busy days. The hiring cost repeats, too. BLS projects about 105,100 openings for receptionists every year through 2035, almost all of them to replace people who leave the job, while total employment shrinks slightly.
+What the table leaves out is just as real: job ads and interview time, the first weeks of training, a desk, a phone and software seats, someone to supervise the role, and overtime on busy days. The hiring cost repeats, too. BLS projects about 105,100 openings for receptionists every year through 2035, all of them to replace people who leave the job, while total employment shrinks slightly.
 
 ## How much does pay vary by market and industry?
 
@@ -537,11 +537,11 @@ The median is the middle of a wide range. BLS reports the hourly wage at the 10t
 
 | Where your local pay sits | Hourly wage | Wages a year | Wage plus benefits, a year | A month |
 |---|---|---|---|---|
-| Lowest-paid 10% earn less than | $13.83 | $28,766 | $36,422 to $38,760 | $3,035 to $3,230 |
-| Median | $18.27 | $38,010 | $48,126 to $51,215 | $4,011 to $4,268 |
-| Highest-paid 10% earn more than | $24.01 | $49,941 | $63,232 to $67,290 | $5,269 to $5,608 |
+| Lowest-paid 10% earn less than | $13.83 | $28,766 | $35,835 to $37,773 | $2,986 to $3,148 |
+| Median | $18.27 | $38,010 | $47,350 to $49,910 | $3,946 to $4,159 |
+| Highest-paid 10% earn more than | $24.01 | $49,941 | $62,212 to $65,576 | $5,184 to $5,465 |
 
-By industry, the May 2025 median was $19.00 an hour in healthcare and social assistance and $18.56 in professional, scientific and technical services, which includes law and accounting offices. For your own state or metro area, use the [state and area data on the BLS receptionists page](https://www.bls.gov/ooh/office-and-administrative-support/receptionists.htm#tab-8) and swap your local median into the first table.
+By industry, the May 2025 median was $19.00 an hour in healthcare and social assistance and $18.56 in professional, scientific and technical services, which includes law and accounting offices. For your own state or metro area, use the State & Area Data tab on the [BLS receptionists page](https://www.bls.gov/ooh/office-and-administrative-support/receptionists.htm) and swap your local median into the first table.
 
 ## How many hours of the week does one receptionist cover?
 
@@ -551,22 +551,22 @@ That gap decides the real cost of coverage. The table spreads the hours you want
 
 | Hours you want answered | Hours a year | Full-time staff needed | Wage plus benefits, a year |
 |---|---|---|---|
-| Weekdays, 9 a.m. to 5 p.m. (40 a week) | 2,080 | 1.08 to 1.11 | $52,100 to $56,800 |
-| Weekdays, 8 a.m. to 6 p.m. (50 a week) | 2,600 | 1.35 to 1.39 | $65,200 to $71,000 |
-| Weekdays, 7 a.m. to 7 p.m. (60 a week) | 3,120 | 1.62 to 1.66 | $78,200 to $85,200 |
-| Every hour of every day (168 a week) | 8,736 | 4.55 to 4.66 | $218,900 to $238,700 |
+| Weekdays, 9 a.m. to 5 p.m. (40 a week) | 2,080 | 1.08 to 1.11 | $51,300 to $55,400 |
+| Weekdays, 8 a.m. to 6 p.m. (50 a week) | 2,600 | 1.35 to 1.39 | $64,100 to $69,200 |
+| Weekdays, 7 a.m. to 7 p.m. (60 a week) | 3,120 | 1.62 to 1.66 | $76,900 to $83,100 |
+| Every hour of every day (168 a week) | 8,736 | 4.55 to 4.66 | $215,400 to $232,600 |
 
 The lower figure in each row uses the small-employer rates and the higher one the office-jobs rates. The table adds no premium for night or weekend shifts and no cover for lunch, and a fraction of a person usually means a part-timer or overtime. Even the first row costs more than one salary, because someone has to answer while the receptionist is on vacation or out sick.
 
 ## What does a hire cost per call?
 
-A salary does not change with call volume, so the cost of each answered call depends on how busy the phone is. Here one hire covers business hours on about 21.7 working days a month, at the $4,011 to $4,268 monthly cost from the first table, and does nothing but answer the phone.
+A salary does not change with call volume, so the cost of each answered call depends on how busy the phone is. Here one hire covers business hours on about 21.7 working days a month, at the $3,946 to $4,159 monthly cost from the first table, and does nothing but answer the phone.
 
 | Calls a day | Calls a month | Hire cost per call |
 |---|---|---|
-| 8 | 174 | $23.10 to $24.58 |
-| 20 | 434 | $9.24 to $9.83 |
-| 40 | 868 | $4.62 to $4.92 |
+| 8 | 174 | $22.68 to $23.90 |
+| 20 | 434 | $9.09 to $9.58 |
+| 40 | 868 | $4.55 to $4.79 |
 
 Phones are rarely the whole job, though. If your receptionist spends half the day on visitors, payments and filing, only about half of that cost is buying phone coverage, and that half is the fair number to set against an outside service. The reverse also holds: if the phone keeps one person busy all day, an in-house hire can cost less per call than paying by the minute.
 
@@ -574,7 +574,7 @@ Phones are rarely the whole job, though. If your receptionist spends half the da
 
 Outside services charge for use rather than for a shift. Plans are sold per minute of receptionist time, per call, as monthly bundles with an overage rate, or per agent hour. Our [answering service cost guide](/blog/answering-service-cost) lists published prices by model, and [eight answering services compared on their published prices](/blog/best-answering-services-small-business) sets their billing rules side by side.
 
-With Callbrisk's [virtual receptionist service](/services/virtual-receptionist), remote staff answer as your front desk: they put callers through to the right person, book into your calendar and take intake details. Its published ranges are per agent hour: $25–$45 onshore, $8–$18 nearshore and $6–$14 offshore, as listed on the [pricing page](/pricing). For scale only, take the 20-calls-a-day office from the table above with four-minute calls: about 29 hours of call time a month. Twenty-nine hours at those ranges comes to $723–$1,302 onshore, $231–$521 nearshore and $174–$405 offshore. Treat that as a scale check, not a quote: your written proposal states how a receptionist line is metered, any monthly minimum and whether nights or holidays are priced differently.
+With Callbrisk's [virtual receptionist service](/services/virtual-receptionist), remote staff answer as your front desk: they put callers through to the right person, book into your calendar and take intake details. Its published ranges are per agent hour: $25–$45 onshore, $8–$18 nearshore and $6–$14 offshore, as listed on the [pricing page](/pricing). For scale only, take the 20-calls-a-day office from the table above with four-minute calls: about 29 hours of call time a month. Twenty-nine hours at those ranges comes to $725–$1,305 onshore, $232–$522 nearshore and $174–$406 offshore. Treat that as a scale check, not a quote: your written proposal states how a receptionist line is metered, any monthly minimum and whether nights or holidays are priced differently.
 
 Two more differences matter as much as price. One employee answers one call at a time, so ask any provider how many people can pick up your line at once when three calls land together. And the outside team only knows what you write down, so the instructions you hand over decide how well calls go.
 
@@ -608,11 +608,11 @@ If you outsource, forwarding is the last step: [how to forward calls to an answe
 
 ## Sources and method
 
-- US Bureau of Labor Statistics, [Occupational Outlook Handbook: Receptionists](https://www.bls.gov/ooh/office-and-administrative-support/receptionists.htm): May 2025 median pay, 10th and 90th percentile wages, industry medians, 947,500 jobs in 2025 and projected openings, from OEWS data released 15 May 2026. Read 19 December 2026.
+- US Bureau of Labor Statistics, [Occupational Outlook Handbook: Receptionists](https://www.bls.gov/ooh/office-and-administrative-support/receptionists.htm): May 2025 median pay, 10th and 90th percentile wages and industry medians (OEWS data released 15 May 2026), plus 947,500 jobs in 2025 and projected openings (BLS Employment Projections, 2025–35). Read 19 December 2026.
 - BLS, [Employer Costs for Employee Compensation, September 2026](https://www.bls.gov/news.release/ecec.nr0.htm) (USDL-26-1860, released 16 December 2026): [Table 4, private industry by occupational group](https://www.bls.gov/news.release/ecec.t04.htm), and [Table 6, private industry by establishment size](https://www.bls.gov/news.release/ecec.t06.htm). Read 19 December 2026.
 - Callbrisk, [pricing](/pricing): published per-agent-hour ranges ("ranges, not a quote").
 
-Method: annual wages are hourly wages × 2,080 paid hours. Benefit rates are ECEC benefit costs minus paid leave, divided by wages and salaries, per hour worked. Working hours are 2,080 divided by (1 + paid leave ÷ wages). Coverage cost is staff needed × wage plus benefits. Figures are national; local wages differ, and none of this is a quote.`,
+Method: annual wages are hourly wages × 2,080 paid hours. Benefit rates are ECEC benefit costs minus paid leave, divided by wages and salaries plus paid leave, per hour worked. Working hours are 2,080 divided by (1 + paid leave ÷ wages). Coverage cost is staff needed × wage plus benefits. Figures are national; local wages differ, and none of this is a quote.`,
     relatedServices: ["virtual-receptionist", "answering-services", "after-hours-overflow"],
     faqs: [],
   },
