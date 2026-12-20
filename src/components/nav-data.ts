@@ -1,43 +1,67 @@
-import { industries, industryGroups, serviceCategories, services, technologies } from "@/data";
+import { answeringTradePath, getIndustry, getService } from "@/data";
 import type { IconName } from "./icons";
 
 export type NavLink = { name: string; href: string; icon?: IconName; description?: string };
-export type NavColumn = { title: string; href?: string; links: NavLink[] };
+export type NavMenu = { label: string; href: string; links: NavLink[]; all: NavLink };
 
-export function serviceColumns(): NavColumn[] {
-  const by = (cat: "sales" | "cx" | "back-office") =>
-    services
-      .filter((s) => s.category === cat)
-      .map((s) => ({ name: s.name, href: `/services/${s.slug}`, icon: s.icon }));
-  const columns: NavColumn[] = [
-    { title: serviceCategories.sales.label, links: by("sales") },
-    { title: serviceCategories.cx.label, links: [...by("cx"), ...by("back-office")] },
+/**
+ * The header shows a short menu (AUDIT-2026-12-19 fix plan, step 2): the main buyer services, a handful of
+ * industries, then Pricing, How it works and Guides, with Contact as the button. Every other page stays one
+ * click from its hub (/services, /industries, /technology, /blog) and from the footer.
+ */
+const serviceLink = (slug: string, name: string, description: string): NavLink => {
+  const s = getService(slug);
+  if (!s) throw new Error(`nav: unknown service ${slug}`);
+  return { name, href: `/services/${s.slug}`, icon: s.icon, description };
+};
+
+const industryLink = (slug: string, name: string, description: string): NavLink => {
+  const i = getIndustry(slug);
+  if (!i) throw new Error(`nav: unknown industry ${slug}`);
+  return { name, href: `/industries/${i.slug}`, icon: i.icon, description };
+};
+
+export const servicesMenu: NavMenu = {
+  label: "Services",
+  href: "/services",
+  links: [
+    serviceLink("answering-services", "Answering service", "Live agents answer in your name and reach on-call staff"),
+    serviceLink("virtual-receptionist", "Virtual receptionist", "Callers greeted, transferred and booked"),
+    serviceLink("appointment-setting", "Appointment setting", "Qualified sales meetings booked on your reps' calendars"),
+    serviceLink("telemarketing", "Telemarketing", "B2B and B2C calling programs inside the calling rules"),
+    serviceLink("outbound-call-center", "Outbound call center", "Calling campaigns for sales, follow-up and renewals"),
+    serviceLink("customer-service", "Customer service", "Phone, email, chat and SMS support teams"),
+  ],
+  all: { name: "All services", href: "/services" },
+};
+
+export const industriesMenu: NavMenu = {
+  label: "Industries",
+  href: "/industries",
+  links: [
+    industryLink("home-services", "Home improvement", "Lead sources checked; leads qualified and booked"),
+    industryLink("solar", "Solar", "Appointments and transfers screened before reps go"),
+    industryLink("roofing", "Roofing", "Storm and retail leads qualified, inspections booked"),
     {
-      title: serviceCategories.ai.label,
-      href: "/technology",
-      links: technologies.map((t) => ({ name: t.name, href: `/technology/${t.slug}`, icon: t.icon })),
+      name: "Real estate",
+      href: answeringTradePath("real-estate"),
+      icon: "home",
+      description: "Showing requests and listing calls captured",
     },
-  ];
-  // Skip any empty column.
-  return columns.filter((c) => c.links.length > 0);
-}
+    {
+      name: "Property management",
+      href: answeringTradePath("property-management"),
+      icon: "building",
+      description: "Tenant maintenance calls sorted by your rules",
+    },
+    industryLink("financial-services", "Lending & financial services", "Mortgage, loan, debt and tax lead follow-up"),
+  ],
+  all: { name: "All industries", href: "/industries" },
+};
 
-export function industryColumns(): NavColumn[] {
-  return (Object.keys(industryGroups) as (keyof typeof industryGroups)[])
-    .map((group) => ({
-      title: industryGroups[group],
-      links: industries
-        .filter((i) => i.group === group)
-        .map((i) => ({ name: i.name, href: `/industries/${i.slug}`, icon: i.icon })),
-    }))
-    .filter((c) => c.links.length > 0);
-}
-
-export const companyLinks: NavLink[] = [
-  { name: "How it works", href: "/how-it-works", description: "From discovery call to pilot to full program" },
-  { name: "Pricing", href: "/pricing", description: "Hourly, per-lead, pay-per-call and hybrid models" },
-  { name: "Compliance & security", href: "/compliance", description: "TCPA and Do Not Call rules, HIPAA with BAAs, PCI DSS card payments" },
-  { name: "Locations", href: "/locations", description: "Onshore, nearshore and offshore delivery models" },
-  { name: "About us", href: "/about", description: "How we work and what we believe" },
-  { name: "Blog & guides", href: "/blog", description: "Pricing, lead generation and call center outsourcing guides" },
+/** Plain top-level links after the two menus. Contact is the header button, not a link here. */
+export const primaryLinks: NavLink[] = [
+  { name: "Pricing", href: "/pricing" },
+  { name: "How it works", href: "/how-it-works" },
+  { name: "Guides", href: "/blog" },
 ];

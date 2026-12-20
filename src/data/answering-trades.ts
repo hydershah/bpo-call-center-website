@@ -522,6 +522,8 @@ Our [HVAC leads page](/industries/hvac) covers outbound work such as calling rep
 
 Agents treat any caller describing fire, injury or a crime in progress the same way: call 911 first.
 
+To write your own version of this table, with a middle tier for calls that can wait until morning but not for the normal repair queue, start from our [tiered maintenance emergency list](/blog/property-maintenance-emergency-list); it ends with a checklist to hand to the answering service.
+
 ## Tenant maintenance triage: the question order
 
 Agents ask in a fixed order so nothing gets missed and nothing gets over-escalated:

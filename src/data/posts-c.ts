@@ -1,7 +1,7 @@
 import type { Post } from "@/lib/types";
 
 /**
- * Guides added 15 Dec 2026 (new-pages queue rows 2–4), 18 Dec 2026 (row 5, mortgage lead generation laws) and 19 Dec 2026 (row 6, in-house vs virtual receptionist cost; BLS figures read 19 Dec). Kept in their own file so they do not collide with
+ * Guides added 15 Dec 2026 (new-pages queue rows 2–4), 18 Dec 2026 (row 5, mortgage lead generation laws), 19 Dec 2026 (row 6, in-house vs virtual receptionist cost; BLS figures read 19 Dec) and 20 Dec 2026 (row 18, property maintenance emergency list; statutes and agency pages read 20 Dec). Kept in their own file so they do not collide with
  * open edits to ./posts; ./index merges them into `posts` and `relatedPostSlugs`.
  * Vendor and carrier facts were read on each company's own pages on 15 December 2026.
  */
@@ -316,6 +316,8 @@ How to read the table:
 6. What reaches your software as a work order, and what arrives only as an email?
 7. If a freeze doubles calls mid-month, which rate applies, and when can you change plans?
 
+For the first question, our [property maintenance emergency list](/blog/property-maintenance-emergency-list) gives a three-tier starting point, the state habitability rules behind it and an after-hours script.
+
 Before go-live, set up and test the forwarding on your main number; our guide on [how to forward calls to an answering service](/blog/how-to-forward-calls-to-an-answering-service) lists the carrier codes and the test calls to place. For general small-business answering plans, see [the best answering services for small business](/blog/best-answering-services-small-business).
 
 ## Where Callbrisk fits
@@ -616,6 +618,185 @@ Method: annual wages are hourly wages × 2,080 paid hours. Benefit rates are ECE
     relatedServices: ["virtual-receptionist", "answering-services", "after-hours-overflow"],
     faqs: [],
   },
+  {
+    slug: "property-maintenance-emergency-list",
+    title: "What Is Considered a Maintenance Emergency? A Tiered List for Property Managers",
+    metaTitle: "Maintenance Emergency List for Property Managers",
+    metaDescription:
+      "Which tenant calls get an after-hours page: a three-tier maintenance emergency list, habitability rules, a call script and a checklist for your answering line.",
+    excerpt:
+      "A three-tier list that tells your answering line which tenant calls page the on-call tech tonight, which wait for the first morning dispatch and which become routine work orders, with the habitability rules behind it, an after-hours call script and a printable checklist.",
+    date: "2026-12-20",
+    category: "Guides",
+    primaryKeyword: "what is considered a maintenance emergency",
+    body: `A maintenance emergency is a condition that puts someone in danger, is causing property damage that grows by the hour, or leaves a unit without a service the law treats as basic, such as heat, water or a lock that works. If it can safely wait until the office opens, it is not an emergency, even when the tenant is upset.
+
+This page is for the property manager who decides which after-hours calls wake the on-call tech. It sorts tenant calls into three tiers, gives each tier one handling rule, and ends with a script and a checklist you can hand to whoever answers your line at night. It is published by Callbrisk, which answers property management lines. **General guidance, not legal advice:** your leases, local code and counsel set the final list. Every statute and agency page cited below was read on 20 December 2026.
+
+## Three tiers, three call-handling rules
+
+Most after-hours policies use two buckets, emergency and everything else. Two buckets fail on the calls in the middle: a building with no hot water, a smoke alarm that has stopped working, a refrigerator that died at 11 p.m. None of them justifies a 2 a.m. page, but none should sit in a queue for three days either. A middle tier fixes that.
+
+| Tier | The test | Call-handling rule | Who hears about it | What the tenant is told |
+|---|---|---|---|---|
+| **1. Emergency** | Danger to people now, damage spreading now, or the unit has lost heat, water or security | Page the on-call contact now; after 911 if anyone is in danger | On-call maintenance, then your backup ladder | Help is being contacted; what to do until someone calls back |
+| **2. Urgent** | Safe overnight, but cannot wait for the normal repair queue | Log it for the first dispatch of the morning; page only if it gets worse or meets a trigger you set | Morning maintenance lead, flagged at the top of the summary | It is logged as urgent and someone will call by the time you set |
+| **3. Routine** | Inconvenient, contained and not getting worse | Open a standard work order | Office, through your normal ticket queue | It is logged, with a reference number and the usual response time |
+
+The tier is decided by what is happening, not by how the caller sounds. A calm tenant describing water coming through a light fixture is Tier 1; an angry tenant whose dishwasher will not drain is Tier 3.
+
+## The maintenance emergency list, condition by condition
+
+The right-hand column matters as much as the tier. Most disputes about after-hours calls are really about when a routine problem has turned into an urgent one.
+
+| What the tenant reports | Tier | Moves up a tier when | First instruction to the tenant |
+|---|---|---|---|
+| Smell of gas, or hissing near a gas line | 1, safety first | Always Tier 1 | Leave on foot, use no switches or phones inside, call 911 and the gas utility from outside |
+| Carbon monoxide alarm sounding | 1, safety first | Always Tier 1 | Get everyone outside to fresh air, then call 911 |
+| Fire, smoke, sparks, or a burning smell from an outlet or panel | 1, safety first | Always Tier 1 | Leave and call 911; the page goes out after |
+| Water running that the tenant cannot stop: burst pipe, supply line, water through a ceiling or light fixture | 1 | Always Tier 1 | Close the fixture or main shutoff if they know where it is; keep away from wet outlets |
+| Sewage backing up through a drain, tub or toilet | 1 | Always Tier 1 | Stop using water in the unit |
+| Toilet not working in a unit with only one toilet | 1 | Always Tier 1 under most policies | Ask whether a second bathroom exists before paging |
+| No heat when it is colder outside than the threshold you set | 1 | Below your threshold, or a vulnerable occupant if your policy names one | Confirm the thermostat setting and the breaker before paging |
+| No heat when it is milder than your threshold | 2 | The forecast drops below the threshold overnight | Log for first dispatch |
+| No water to the unit | 1 | Always Tier 1 once a utility outage is ruled out | Ask whether neighbours have water too |
+| No hot water for the whole building | 2, or 1 where local code sets a hot water standard you treat as a page | Several units call, or your local rule says so | Log and attach every unit that calls to one incident |
+| No hot water in one unit | 2 | The water heater is leaking (then Tier 1, as active water) | Check for water on the floor near the heater |
+| Whole-unit power loss, utility outage ruled out | 1 | Always Tier 1 | Check the main breaker if they can do so safely |
+| One outlet, switch or light not working | 3 | It is warm, buzzing or smells burnt (then Tier 1) | Stop using it and log |
+| Exterior door, lock or ground-floor window will not secure, or break-in damage | 1 | Always Tier 1 | If anyone may still be inside, leave and call 911 |
+| Tenant locked out | 3, or your locksmith rule | Your policy offers paid lockout service | Give the locksmith or fee wording you supply |
+| Person stuck in an elevator | 1, safety first | Always Tier 1 | Call 911 and the elevator company's emergency line |
+| Elevator out, nobody trapped | 2 | It is the only elevator and a resident cannot use the stairs | Log; flag accessibility needs |
+| No cooling | 2 | Heat warning in effect, a local cooling rule, or a vulnerable occupant if your policy names one | Log; give your cooling-centre or fan wording if you have one |
+| Smoke or carbon monoxide alarm missing or not working, nothing sounding | 2 | Nobody can reach the unit by morning | Log as safety equipment, first dispatch |
+| Refrigerator or stove not working | 3, or 2 under your policy | Your state treats the appliance as a habitability item (see California below) | Log; note food loss if mentioned |
+| Roof leak during a storm | 1 if water is reaching living space, otherwise 2 | Water reaches ceilings, fixtures or wiring | Move belongings, catch the water, keep clear of fixtures |
+| Slow drain, dripping faucet, appliance fault, pests seen | 3 | Water is escaping onto floors (then Tier 1) | Log |
+| Noise or a neighbour dispute | Office message | A threat or a crime in progress (911) | Take the message; police matters go to 911 |
+
+Two rules sit above the whole table. If anyone describes injury, fire or danger to life, the first instruction is to call 911, and the page follows. And when several units in one building call about one failure, the agent adds each caller to the open incident, so the on-call tech gets one updated page rather than five separate ones.
+
+## Where the law sets the floor
+
+Habitability laws do not tell you which calls to page at night, but they decide which conditions you cannot leave in the routine queue. The examples below show how differently states write the floor; check the rules for every state and city where you manage units.
+
+| Where | What the rule says | What it means for your list | Primary text |
+|---|---|---|---|
+| California | A unit is untenantable if it substantially lacks items including waterproofing, working plumbing and gas, hot and cold running water, heating and electrical lighting. Since 1 January 2026, leases entered into, amended or extended on or after that date also need a working stove and refrigerator, with some housing types excepted | A dead landlord-supplied refrigerator in a California unit leased under the 2026 rule is a habitability item. Move it to Tier 2 so it is first in the morning queue | Civil Code §1941.1 |
+| Texas | The landlord must make a diligent effort to repair conditions that materially affect the physical health or safety of an ordinary tenant, and hot water devices that cannot supply water of at least 120°F, once the tenant gives notice and is current on rent. For the tenant's repair remedies there is a rebuttable presumption that seven days is a reasonable time, and notice counts as received when the landlord's agent or employee actually receives it | A logged after-hours call may matter to when a repair clock starts. Ask counsel how your call logs fit the notice rules before you set the tenant wording | Property Code §§92.052, 92.056 |
+| Florida | For units other than single-family homes and duplexes, unless agreed otherwise in writing, the landlord must make reasonable provision for locks and keys, and for working heat during winter, running water and hot water | Locks, heat, water and hot water all belong on your list for apartment buildings | Statutes §83.51 (2025) |
+| New York City | From 1 October to 31 May, indoor heat must reach 68°F between 6 a.m. and 10 p.m. when it is below 55°F outside, and 62°F overnight whatever the outdoor temperature. Hot water at a constant 120°F minimum is required all year | A ready-made heat threshold for the "no heat" row, and a reason to treat building-wide hot water loss as more than routine | HPD heat and hot water rules |
+| HUD-assisted housing | NSPIRE sorts deficiencies as life-threatening, severe, moderate or low. Life-threatening and severe items must generally be corrected within 24 hours of the inspection notice, moderate within 30 days and low within 60. Voucher-unit owners must fix life-threatening deficiencies within 24 hours of notification | These clocks run from an inspection notice, not a tenant's phone call, but they are a useful scale for setting your tiers | 24 CFR 5.711(c); 24 CFR 982.404(a)(3); HUD NSPIRE definitions |
+
+Local housing codes often go further than state law, especially on heat dates, temperatures and cooling. When a code sets a number, write that number into the list, so the agent applies the rule rather than a judgment call.
+
+### Safety calls follow the agencies' own advice
+
+For a suspected gas leak, [PHMSA's leak guidance](https://www.phmsa.dot.gov/safety-awareness/pipeline/pipeline-leak-recognition-and-what-do) is to leave on foot without hunting for the source and to call 911 from a safe place. For carbon monoxide, the [CPSC](https://www.cpsc.gov/Safety-Education/Safety-Education-Centers/Carbon-Monoxide-Information-Center) says to get outside to fresh air immediately and then call 911. For water, the speed matters beyond the repair itself: the [EPA's mold guide](https://www.epa.gov/mold/brief-guide-mold-moisture-and-your-home) says water-damaged areas should be dried within 24–48 hours to prevent mold, which is why a leak that is still running belongs in Tier 1 and not in the morning queue.
+
+## After-hours call script for the answering line
+
+Give the answering service wording, not just a list. These lines are a starting point; replace the bracketed parts with your own.
+
+**Opening**
+
+> "Thank you for calling [management company] after-hours maintenance. Is anyone hurt, or is there fire, smoke, or a smell of gas right now?"
+
+If yes: "If you smell gas, hang up, leave the building on foot and call 911 from outside. For anything else, please call 911 now." The agent then pages the on-call contact with what the caller reported.
+
+**Identify**
+
+> "Which property and unit are you calling about, and what is the best number to reach you tonight?"
+
+Read the number back. If the property is not on your list, take the details and flag the call for the office.
+
+**Describe and test**
+
+> "Tell me what is happening. Is it still happening now, and is it getting worse?"
+
+Then ask the one question that decides the tier: whether water is still running, whether the heat is off below your threshold, whether the door can be locked.
+
+**Tier 1 close**
+
+> "This is an emergency under [company]'s policy. I am contacting the on-call technician now. Until they call you, please [instruction from the table]. If anything changes, call this number back."
+
+**Tier 2 close**
+
+> "I have logged this as urgent. It is first on the list for the morning team, and someone will call you by [time]. If [the trigger, for example water reaching the floor], call back straight away and we will treat it as an emergency."
+
+**Tier 3 close**
+
+> "I have opened a work order, reference [number]. The office will contact you within [your usual response time]."
+
+**When the tenant insists it is an emergency**
+
+> "I understand this is hard to live with tonight. Under the policy I have to follow, it is logged as [urgent or routine] and goes to the morning team. If it changes, for example [the trigger], call back and I will page the on-call technician."
+
+Agents should not promise a repair time, agree to a rent reduction, or tell a tenant to hire their own contractor. Those answers belong to your office.
+
+## Printable checklist to hand to your answering service
+
+Fill this in once, keep a copy with your maintenance lead, and send changes in writing.
+
+**Coverage and contacts**
+
+- ☐ Hours the answering service covers the line (nights, weekends, holidays, overflow)
+- ☐ On-call contact for each property or region, with phone and text number
+- ☐ Backup ladder: who is tried second and third, and after how many minutes without a reply
+- ☐ Approved vendors by trade and property, and whether agents may call them directly
+- ☐ Spending limit an on-call tech or vendor may approve without the property manager
+
+**Thresholds the agent will apply**
+
+- ☐ Outdoor temperature below which no heat is Tier 1: ____°F (local code minimum: ____)
+- ☐ When no cooling becomes Tier 1 or 2: heat warning, a set temperature, or a named vulnerable occupant
+- ☐ Number of units reporting the same problem that makes it a building-wide incident: ____
+- ☐ States or cities where appliances, hot water or cooling are habitability items for your units
+
+**Wording**
+
+- ☐ The three tenant closings (Tier 1, 2 and 3) in your words
+- ☐ Lockout policy and any fee wording
+- ☐ What agents say about rent, deposits, lease terms and evictions (usually: take a message)
+- ☐ Fair housing reminder for leasing calls that arrive on the same line
+
+**What you receive**
+
+- ☐ How pages are sent (call, text or both) and what each page must contain: property, unit, callback number, what is happening, whether it is contained, entry permission
+- ☐ Where routine work orders go: your property management software, email, or both
+- ☐ Morning summary format and delivery time, grouped by property
+
+**Testing before go-live**
+
+- ☐ Test calls for a Tier 1 leak, a Tier 2 hot water outage, a Tier 3 slow drain, a lockout and a caller who will not give a unit number
+- ☐ The page, the work order and the morning summary for each test call checked against this list
+
+## Tell tenants the same rules
+
+The fewer surprises, the fewer arguments at 2 a.m. Put a short version of the tiers in the lease packet, the move-in email and the tenant portal. Example wording:
+
+> "For fire, smoke, a gas smell or anyone in danger, call 911 first. Call our after-hours line for water you cannot stop, sewage backing up, no heat when it is below [threshold], no water, no power to your unit, or a door or window that will not lock. Other requests, including appliances, slow drains and lockouts, are logged for the next business day; you will get a reference number."
+
+Use the same thresholds in this notice as in the answering service's list, so tenants and agents are working from one rulebook.
+
+## Where Callbrisk fits
+
+For property managers, Callbrisk covers the line at night, on weekends and when daytime calls overflow, as your proposal sets out. Agents work from your written emergency list, page your on-call contact or an approved vendor for true emergencies, and log urgent and routine requests for the morning. Billing is handle time per agent hour: $25–$45 onshore, $8–$18 nearshore or $6–$14 offshore, and the proposal states any minimum. The [property management answering service](/services/answering-services/property-management) page shows the triage order and a weekly cost example, and [our comparison of property management answering services](/blog/best-answering-services-property-management) prices the same month on per-minute, per-call and per-unit plans. Before you forward the line, [set up and test call forwarding](/blog/how-to-forward-calls-to-an-answering-service). When your list is ready, [send it with your door count](/contact) for a coverage plan, or read [how hourly billing works](/pricing).
+
+## Sources
+
+All read 20 December 2026:
+
+- California Civil Code [§1941.1](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=1941.1) (as amended by AB 628, effective 1 January 2026)
+- Texas Property Code [chapter 92](https://statutes.capitol.texas.gov/Docs/PR/htm/PR.92.htm), §§92.052 and 92.056
+- Florida Statutes [§83.51](https://www.flsenate.gov/Laws/Statutes/2025/83.51) (2025)
+- NYC Department of Housing Preservation and Development, [heat and hot water](https://www.nyc.gov/site/hpd/services-and-information/heat-and-hot-water-information.page)
+- 24 CFR [5.711](https://www.ecfr.gov/current/title-24/subtitle-A/part-5/subpart-G/section-5.711) and [982.404](https://www.law.cornell.edu/cfr/text/24/982.404); HUD, [NSPIRE terms and definitions](https://hud.gov/program_offices/public_indian_housing/reac/nspire/terms-and-definitions)
+- PHMSA, [pipeline leak recognition and what to do](https://www.phmsa.dot.gov/safety-awareness/pipeline/pipeline-leak-recognition-and-what-do); CPSC, [carbon monoxide information center](https://www.cpsc.gov/Safety-Education/Safety-Education-Centers/Carbon-Monoxide-Information-Center); EPA, [a brief guide to mold, moisture and your home](https://www.epa.gov/mold/brief-guide-mold-moisture-and-your-home)`,
+    relatedServices: ["answering-services/property-management", "after-hours-overflow", "answering-services"],
+    faqs: [],
+  },
 ];
 
 /** "Keep reading" links for the posts above, merged into relatedPostSlugs in ./index. */
@@ -644,5 +825,10 @@ export const relatedPostSlugsC: Record<string, string[]> = {
     "answering-service-cost",
     "best-answering-services-small-business",
     "how-to-forward-calls-to-an-answering-service",
+  ],
+  "property-maintenance-emergency-list": [
+    "best-answering-services-property-management",
+    "how-to-forward-calls-to-an-answering-service",
+    "answering-service-cost",
   ],
 };
