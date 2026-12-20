@@ -635,7 +635,7 @@ This page is for the property manager who decides which after-hours calls wake t
 
 ## Three tiers, three call-handling rules
 
-Most after-hours policies use two buckets, emergency and everything else. Two buckets fail on the calls in the middle: a building with no hot water, a smoke alarm that has stopped working, a refrigerator that died at 11 p.m. None of them justifies a 2 a.m. page, but none should sit in a queue for three days either. A middle tier fixes that.
+Many after-hours policies use two buckets, emergency and everything else. Two buckets fail on the calls in the middle: a building with no hot water, a smoke alarm that has stopped working, a refrigerator that died at 11 p.m. None of them justifies a 2 a.m. page, but none should sit in a queue for three days either. A middle tier fixes that.
 
 | Tier | The test | Call-handling rule | Who hears about it | What the tenant is told |
 |---|---|---|---|---|
@@ -647,7 +647,7 @@ The tier is decided by what is happening, not by how the caller sounds. A calm t
 
 ## The maintenance emergency list, condition by condition
 
-The right-hand column matters as much as the tier. Most disputes about after-hours calls are really about when a routine problem has turned into an urgent one.
+The right-hand column matters as much as the tier. Many disputes about after-hours calls are really about when a routine problem has turned into an urgent one.
 
 | What the tenant reports | Tier | Moves up a tier when | First instruction to the tenant |
 |---|---|---|---|
@@ -656,7 +656,7 @@ The right-hand column matters as much as the tier. Most disputes about after-hou
 | Fire, smoke, sparks, or a burning smell from an outlet or panel | 1, safety first | Always Tier 1 | Leave and call 911; the page goes out after |
 | Water running that the tenant cannot stop: burst pipe, supply line, water through a ceiling or light fixture | 1 | Always Tier 1 | Close the fixture or main shutoff if they know where it is; keep away from wet outlets |
 | Sewage backing up through a drain, tub or toilet | 1 | Always Tier 1 | Stop using water in the unit |
-| Toilet not working in a unit with only one toilet | 1 | Always Tier 1 under most policies | Ask whether a second bathroom exists before paging |
+| Toilet not working in a unit with only one toilet | 1 | Always Tier 1 when it is the only toilet | Ask whether a second bathroom exists before paging |
 | No heat when it is colder outside than the threshold you set | 1 | Below your threshold, or a vulnerable occupant if your policy names one | Confirm the thermostat setting and the breaker before paging |
 | No heat when it is milder than your threshold | 2 | The forecast drops below the threshold overnight | Log for first dispatch |
 | No water to the unit | 1 | Always Tier 1 once a utility outage is ruled out | Ask whether neighbours have water too |
@@ -683,9 +683,9 @@ Habitability laws do not tell you which calls to page at night, but they decide 
 
 | Where | What the rule says | What it means for your list | Primary text |
 |---|---|---|---|
-| California | A unit is untenantable if it substantially lacks items including waterproofing, working plumbing and gas, hot and cold running water, heating and electrical lighting. Since 1 January 2026, leases entered into, amended or extended on or after that date also need a working stove and refrigerator, with some housing types excepted | A dead landlord-supplied refrigerator in a California unit leased under the 2026 rule is a habitability item. Move it to Tier 2 so it is first in the morning queue | Civil Code §1941.1 |
-| Texas | The landlord must make a diligent effort to repair conditions that materially affect the physical health or safety of an ordinary tenant, and hot water devices that cannot supply water of at least 120°F, once the tenant gives notice and is current on rent. For the tenant's repair remedies there is a rebuttable presumption that seven days is a reasonable time, and notice counts as received when the landlord's agent or employee actually receives it | A logged after-hours call may matter to when a repair clock starts. Ask counsel how your call logs fit the notice rules before you set the tenant wording | Property Code §§92.052, 92.056 |
-| Florida | For units other than single-family homes and duplexes, unless agreed otherwise in writing, the landlord must make reasonable provision for locks and keys, and for working heat during winter, running water and hot water | Locks, heat, water and hot water all belong on your list for apartment buildings | Statutes §83.51 (2025) |
+| California | A unit is untenantable if it substantially lacks items including waterproofing, working plumbing and gas, hot and cold running water, heating and electrical lighting. Since 1 January 2026, leases entered into, amended or extended on or after that date also need a working stove and refrigerator, with some housing types excepted. A tenant may agree in the lease to supply and maintain their own refrigerator | A dead landlord-supplied refrigerator in a California unit leased under the 2026 rule is a habitability item. Move it to Tier 2 so it is first in the morning queue | Civil Code §1941.1 |
+| Texas | The landlord must make a diligent effort to repair conditions that materially affect the physical health or safety of an ordinary tenant, and hot water devices that cannot supply water of at least 120°F, once the tenant gives notice and is current on rent. Notice goes to the person or place where rent is normally paid, in writing if a written lease requires it. For the tenant's repair remedies there is a rebuttable presumption that seven days is a reasonable time, and the landlord has received notice when the landlord or its agent or employee actually receives it | A logged after-hours call may matter to when a repair clock starts. Ask counsel how your call logs fit the notice rules before you set the tenant wording | Property Code §§92.052, 92.056 |
+| Florida | For units other than single-family homes and duplexes, unless agreed otherwise in writing, the landlord must make reasonable provision for locks and keys, and for working heat during winter, running water and hot water | Locks, heat, water and hot water all belong on your list for apartment buildings | Statutes §83.51 (2026) |
 | New York City | From 1 October to 31 May, indoor heat must reach 68°F between 6 a.m. and 10 p.m. when it is below 55°F outside, and 62°F overnight whatever the outdoor temperature. Hot water at a constant 120°F minimum is required all year | A ready-made heat threshold for the "no heat" row, and a reason to treat building-wide hot water loss as more than routine | HPD heat and hot water rules |
 | HUD-assisted housing | NSPIRE sorts deficiencies as life-threatening, severe, moderate or low. Life-threatening and severe items must generally be corrected within 24 hours of the inspection notice, moderate within 30 days and low within 60. Voucher-unit owners must fix life-threatening deficiencies within 24 hours of notification | These clocks run from an inspection notice, not a tenant's phone call, but they are a useful scale for setting your tiers | 24 CFR 5.711(c); 24 CFR 982.404(a)(3); HUD NSPIRE definitions |
 
@@ -782,7 +782,7 @@ Use the same thresholds in this notice as in the answering service's list, so te
 
 ## Where Callbrisk fits
 
-For property managers, Callbrisk covers the line at night, on weekends and when daytime calls overflow, as your proposal sets out. Agents work from your written emergency list, page your on-call contact or an approved vendor for true emergencies, and log urgent and routine requests for the morning. Billing is handle time per agent hour: $25–$45 onshore, $8–$18 nearshore or $6–$14 offshore, and the proposal states any minimum. The [property management answering service](/services/answering-services/property-management) page shows the triage order and a weekly cost example, and [our comparison of property management answering services](/blog/best-answering-services-property-management) prices the same month on per-minute, per-call and per-unit plans. Before you forward the line, [set up and test call forwarding](/blog/how-to-forward-calls-to-an-answering-service). When your list is ready, [send it with your door count](/contact) for a coverage plan, or read [how hourly billing works](/pricing).
+For property managers, Callbrisk answers the line after hours and when daytime calls overflow, on the hours your proposal sets out. Agents work from your written emergency list, page your on-call contact or an approved vendor for true emergencies, and log urgent and routine requests for the morning. Billing is handle time per agent hour: $25–$45 onshore, $8–$18 nearshore or $6–$14 offshore, and the proposal states any minimum. The [property management answering service](/services/answering-services/property-management) page shows the triage order and a weekly cost example, and [our comparison of property management answering services](/blog/best-answering-services-property-management) prices the same month on per-minute, per-call and per-unit plans. Before you forward the line, [set up and test call forwarding](/blog/how-to-forward-calls-to-an-answering-service). When your list is ready, [send it with your door count](/contact) for a coverage plan, or read [how hourly billing works](/pricing).
 
 ## Sources
 
@@ -790,7 +790,7 @@ All read 20 December 2026:
 
 - California Civil Code [§1941.1](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=1941.1) (as amended by AB 628, effective 1 January 2026)
 - Texas Property Code [chapter 92](https://statutes.capitol.texas.gov/Docs/PR/htm/PR.92.htm), §§92.052 and 92.056
-- Florida Statutes [§83.51](https://www.flsenate.gov/Laws/Statutes/2025/83.51) (2025)
+- Florida Statutes [§83.51](https://www.flsenate.gov/Laws/Statutes/2026/83.51) (2026)
 - NYC Department of Housing Preservation and Development, [heat and hot water](https://www.nyc.gov/site/hpd/services-and-information/heat-and-hot-water-information.page)
 - 24 CFR [5.711](https://www.ecfr.gov/current/title-24/subtitle-A/part-5/subpart-G/section-5.711) and [982.404](https://www.law.cornell.edu/cfr/text/24/982.404); HUD, [NSPIRE terms and definitions](https://hud.gov/program_offices/public_indian_housing/reac/nspire/terms-and-definitions)
 - PHMSA, [pipeline leak recognition and what to do](https://www.phmsa.dot.gov/safety-awareness/pipeline/pipeline-leak-recognition-and-what-do); CPSC, [carbon monoxide information center](https://www.cpsc.gov/Safety-Education/Safety-Education-Centers/Carbon-Monoxide-Information-Center); EPA, [a brief guide to mold, moisture and your home](https://www.epa.gov/mold/brief-guide-mold-moisture-and-your-home)`,
