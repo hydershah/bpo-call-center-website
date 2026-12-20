@@ -159,6 +159,7 @@ const recentGroups: { title: string; links: ServiceLink[] }[] = [
   {
     title: "Answering and front desk",
     links: [
+      { name: "Maintenance emergency list for after-hours tenant calls", href: "/blog/property-maintenance-emergency-list" },
       { name: "In-house vs virtual receptionist: what each costs", href: "/blog/in-house-receptionist-vs-virtual-receptionist-cost" },
       { name: "Virtual receptionist services for small business", href: "/services/virtual-receptionist" },
       { name: "Real estate answering service for agents on showings", href: "/services/answering-services/real-estate" },

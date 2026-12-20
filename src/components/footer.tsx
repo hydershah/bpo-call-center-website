@@ -104,6 +104,7 @@ export function Footer() {
             <FooterColumn
               title="AI & Technology"
               links={[
+                { name: "AI & technology overview", href: "/technology" },
                 ...technologies.map((t) => ({ name: t.name, href: `/technology/${t.slug}` })),
                 ...locations.map((l) => ({ name: `${l.model} delivery`, href: `/locations/${l.slug}` })),
               ]}
