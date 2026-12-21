@@ -12,8 +12,14 @@ const customHost = (() => {
 const nextConfig: NextConfig = {
   poweredByHeader: false,
   async redirects() {
-    if (process.env.VERCEL_ENV !== "production") return [];
+    // Merged pages (audit step 3: one weak industry page per day into its hub). Permanent in every environment.
+    const merged = [
+      // 21 Dec 2026: /industries/education (0 impressions in 28 days, off the small-business/sales core) -> industries hub.
+      { source: "/industries/education", destination: "/industries", statusCode: 301 },
+    ];
+    if (process.env.VERCEL_ENV !== "production") return merged;
     return [
+      ...merged,
       {
         source: "/:path*",
         has: [{ type: "host" as const, value: "(?<sub>.+)\\.vercel\\.app" }],

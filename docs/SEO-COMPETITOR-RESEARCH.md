@@ -141,7 +141,7 @@ Sorted by estimated US organic traffic. Includes direct competitors (outbound/le
 | healthcare call center services | 250 | 0 | /industries/healthcare |
 | home insurance leads | 250 | 2 | /industries/home-insurance |
 | gutter leads | 250 | 0 | /industries/gutters |
-| education lead generation | 250 | 0 | /industries/education |
+| education lead generation | 250 | 0 | /industries/education (merged into /industries, 301, 21 Dec 2026) |
 | pay per call leads | 200 | 0 | /services/pay-per-call |
 | customer acquisition services | 200 | 5 | /services/customer-acquisition |
 | nearshore call center | 150 | 0 | /locations/latin-america |
