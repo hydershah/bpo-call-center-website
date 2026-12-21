@@ -908,7 +908,7 @@ Roofing leaks often become [water damage restoration](/services/answering-servic
     faqs: [
       {
         q: "How much does a towing answering service cost?",
-        a: `${PRICE_LINE("a towing line")} Live per-minute services publish plans from $44 to $759 a month plus per-minute overage, and AI services from $99 a month; the guide on this page works through a normal month and a storm month.`,
+        a: `${PRICE_LINE("a towing line")} Live answering services publish pay-as-you-go plans from $44 or $49 a month plus $1.37 to $2.99 a minute, and AI services start at $99 a month; the guide on this page works through a normal month and a storm month.`,
       },
       {
         q: "What happens when the police call for a tow?",
@@ -972,8 +972,8 @@ Federal law generally stops states regulating the prices, routes and services of
 | Rule | What it says | What it changes on the phone |
 |---|---|---|
 | [49 U.S.C. § 14501(c)(2)(C) and (c)(5)](${USC_14501}) | The federal limit on state regulation of motor carriers does not apply to state or local regulation of tow truck operations performed without the owner's prior consent. States may also require prior written authorization from the property owner or lessee, or their presence, for tows from private property. | Nonconsent tows follow state and local rules, so agents do not quote them from your cash price sheet |
-| [California Vehicle Code § 22658](${CA_22658}) | A private-property tow needs written authorization from the property owner or lessee, or their agent, who must be present to verify the violation (with a narrow exception for small residential rentals). The authorization lists the vehicle's make, model, VIN and plate, the authorizing person's name, title, address and phone, the reason, when the vehicle was first seen and when the tow was authorized. A vehicle not yet removed from the property and in transit must be released when the owner asks; a charge of up to half the regular towing fee is allowed once it is hooked up. The storage facility must accept cash or a valid bank credit card. | Agents collect the authorization fields on property-manager calls, page the driver at once on "you're hooking my car" calls, and read your payment wording to release callers |
-| [Florida Statutes § 715.07](${FL_715_07}) | For tows from private property without consent: the storage site must be open for redemption from 8 a.m. to 6 p.m. on days the company is open for towing and post a number for after-hours contact; on a phoned request the operator must return to the site within one hour. A tow in progress must stop if the owner seeks the vehicle back, for no more than half the posted rate. A towed vehicle must be released within one hour of the request, with a detailed receipt. | After-hours release calls are a page-now in Florida, and agents log the exact time of the request |
+| [California Vehicle Code § 22658](${CA_22658}) | A private-property tow needs written authorization from the property owner or lessee, or their agent, who must be present to verify the violation (with narrow exceptions for small residential rentals and for fire lanes, hydrants and blocked entrances under a written general authorization). The authorization lists the vehicle's make, model, VIN and plate, the authorizing person's name, title, address and phone, the reason, when the vehicle was first seen and when the tow was authorized. A vehicle not yet removed from the property and in transit must be released when the owner asks; a charge of up to half the regular towing fee is allowed once it is hooked up. The storage facility must accept cash or a valid bank credit card. | Agents collect the authorization fields on property-manager calls, page the driver at once on "you're hooking my car" calls, and read your payment wording to release callers |
+| [Florida Statutes § 715.07](${FL_715_07}) | For tows from private property without consent: the storage site must be open for redemption from 8 a.m. to 6 p.m. on days the company is open for towing and post a number for after-hours contact; on a phoned request the operator must return to the site within one hour. A tow in progress must stop if the owner seeks the vehicle back, and the vehicle is returned on payment of no more than half the posted rate. A towed vehicle must be released within one hour of the request, with a detailed receipt. | After-hours release calls are a page-now in Florida, and agents log the exact time of the request |
 | [Texas Occupations Code ch. 2308](${TX_2308}) | Consent tows, peace officer-initiated (incident management) tows and private property tows each need their own tow truck permit and operator license (§§ 2308.103–2308.105, 2308.153–2308.155). Nonconsent tow fees may not exceed the amounts set by state rule or by the city or county, and only listed fees may be charged (§ 2308.2065). | Agents classify the tow type first and page a driver who holds the right permit, from the roster you give us |
 
 ## What goes into the page to your driver
@@ -1009,16 +1009,16 @@ For comparison, here is what other services publish (read 21 Dec 2026):
 |---|---|---|
 | Specialty Answering Service | Live agents | Economy $44 a month plus $1.54 a minute; 500 minutes $649 (then $1.34); 1,000 minutes $1,199 (then $1.29); billed by the second |
 | MAP Communications | Live agents | Pay as you go $49 a month plus $1.37 a minute; 500 minutes $649 (then $1.28 a minute) |
-| PATLive | Live agents | Pay as you go $49 a month plus $2.99 a minute; 500 minutes $759 (then $1.79 a minute), plus taxes and fees |
-| CallJanice | AI | $149 a month for 150 minutes, then $1 a minute |
+| PATLive | Live agents | Pay as you go $49 a month plus $2.99 a minute; 500 minutes $759 (then $1.79 a minute); 1,000 minutes $1,499 (then $1.69 a minute); plus taxes and fees |
+| CallJanice | AI | $199 a month for 200 minutes, then $1 a minute, counted by the second; calls under 10 seconds and spam not billed |
 | Tow Deputy | AI | $99 a month for 290 calls, then $0.30 a call |
 
-As arithmetic only, on each provider's cheapest published plan for the volume, assuming four-minute calls because location and vehicle questions take time:
+As arithmetic only, using the prices above as published on 21 Dec 2026 and each provider's cheapest plan for the volume, assuming four-minute calls because location and vehicle questions take time (taxes, patching and add-on fees excluded):
 
 | Month | Minutes | Specialty Answering Service | MAP Communications | PATLive | CallJanice | Tow Deputy |
 |---|---|---|---|---|---|---|
 | Normal: 150 calls | 600 | $783 | $777 | $938 | $599 | $99 |
-| Storm: 400 calls | 1,600 | $1,973 | $2,057 | $2,728 | $1,599 | $132 |
+| Storm: 400 calls | 1,600 | $1,973 | $2,057 | $2,513 | $1,599 | $132 |
 
 On per-minute plans the bill climbs with the weather, so ask any provider what a storm month cost a customer like you, and whether time spent paging your driver is counted.
 
