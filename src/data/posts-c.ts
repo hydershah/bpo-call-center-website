@@ -152,7 +152,7 @@ The codes differ by carrier and line type, so the table below takes each one fro
 | Scheduled (time of day) | A phone system rule forwards at set hours, weekends and holidays | After-hours coverage without anyone remembering to dial a code |
 | Selective | Only calls from numbers on a list forward | Rarely for an answering service; useful for routing a few key callers |
 
-A common setup combines them: no-answer and busy forwarding during business hours for overflow, and all-call or scheduled forwarding after closing. Each type you turn on needs its own test.
+A common setup combines them: no-answer and busy forwarding during business hours for overflow, and all-call or scheduled forwarding after closing. Each type you turn on needs its own test. If you take calls from the road, for example while hooking up a vehicle, no-answer forwarding left on all day lets the service catch what you cannot pick up; our [towing answering service](/services/answering-services/towing) page shows how those calls are sorted.
 
 ## Carrier codes, from each carrier's own help page
 

@@ -1,7 +1,8 @@
 import type { Offering } from "@/lib/types";
 
 /**
- * Trade answering pages added 8 Dec 2026 (backlog CB-14): electrician, restoration, pest control, roofing.
+ * Trade answering pages added 8 Dec 2026 (backlog CB-14): electrician, restoration, pest control, roofing;
+ * towing added 21 Dec 2026 (new-pages-queue row 9).
  * Same model as answering-trades.ts. Billing wording is the neutral wording used on the hub and the
  * after-hours page: per agent hour at published ranges, with how time is counted, any minimum and any
  * night or holiday pricing stated in the written proposal. Competitor prices are as published on the
@@ -16,6 +17,11 @@ const EPA_MOLD = "https://www.epa.gov/mold/brief-guide-mold-moisture-and-your-ho
 const PHMSA_GAS = "https://www.phmsa.dot.gov/safety-awareness/pipeline/pipeline-leak-recognition-and-what-do";
 const MEDLINE_STINGS = "https://medlineplus.gov/ency/article/000033.htm";
 const MEDLINE_BEE = "https://medlineplus.gov/ency/article/002847.htm";
+const USC_14501 = "https://www.law.cornell.edu/uscode/text/49/14501";
+const CA_22658 = "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=VEH&sectionNum=22658";
+const FL_715_07 = "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0700-0799/0715/Sections/0715.07.html";
+const TX_2308 = "https://statutes.capitol.texas.gov/Docs/OC/htm/OC.2308.htm";
+const CT_STAY_IN_CAR = "https://portal.ct.gov/highwaysafetyoffice/traffic-safety-programs/stay-in-your-car";
 
 const PRICE_LINE = (trade: string) =>
   `Callbrisk prices programs per agent hour: $25–$45 onshore, $8–$18 nearshore and $6–$14 offshore. For ${trade}, your written proposal states how time is counted, any monthly minimum and whether nights or holidays are priced differently, before you commit.`;
@@ -805,5 +811,237 @@ Roofing leaks often become [water damage restoration](/services/answering-servic
 - Dena's, [roofing answering service](https://www.denasanswer.com/trades/roofing-answering-service/), read 8 Dec 2026.
 - HelloCaller, [AI answering service for roofers](https://hellocaller.ai/roofers/), read 8 Dec 2026.
 - Yapper, [roofing answering service](https://www.tryyapper.com/for/roofers), read 8 Dec 2026.`,
+  },
+
+  // ---------------------------------------------------------------------------
+  // Towing (queue row 9, added 21 Dec 2026). Statutes and price pages read 21 Dec 2026.
+  // ---------------------------------------------------------------------------
+  {
+    slug: "towing",
+    name: "Towing Answering Service",
+    category: "cx",
+    icon: "car",
+    shortDescription:
+      "Live agents pin down where the vehicle is, sort cash, motor-club, police, parking-enforcement and impound calls, and page your on-call driver by your rules.",
+    metaTitle: "Towing Answering Service for Tow Dispatch Calls",
+    metaDescription:
+      "Towing answering service: agents pin down the location, sort cash, motor-club, police and impound calls, and page your on-call driver by your rules.",
+    primaryKeyword: "towing answering service",
+    secondaryKeywords: [
+      "towing dispatch answering service",
+      "answering service for tow companies",
+      "tow truck answering service",
+      "after hours towing dispatch",
+    ],
+    h1: "Towing Answering Service for Roadside, Police and Impound Calls",
+    heroSubtitle:
+      "Callbrisk answers your tow line while your drivers are hooking up, on the road or asleep: agents work out who is calling and why, get a location a driver can find on the first try, page whoever is on call when your rules say so and answer impound questions from the lot details you give us. Programs are priced per agent hour at our published rates.",
+    overviewTitle: "What does a towing answering service do?",
+    benefitsTitle: "Why tow operators hand Callbrisk the phone",
+    processTitle: "How a towing answering line is set up",
+    guideTitle: "Tow calls: caller types, location, rules and cost",
+    intro: [
+      "A towing answering service puts live agents on a tow company's phone line. They answer in the company's name, sort each call by who is calling, capture a precise location and the vehicle's condition, page the on-call driver or dispatcher by your rules, and answer impound and release questions from your lot details. Callbrisk runs it per agent hour at the ranges on our [pricing page](/pricing).",
+      "A tow line carries callers who need very different handling. A stranded driver wants a truck and a price. An officer at a crash wants a wrecker now and no questions about payment. A property manager wants a car removed from a reserved space, which in many states is a regulated tow with paperwork. And the owner of a towed car wants to know where it is, what it costs and when the lot opens. Agents identify which call it is in the first few questions, because that decides everything that follows.",
+      "Agents never give mechanical advice, never negotiate with a motor club and never quote a price you have not written down. They read the roadside safety wording you approve, record the facts in the order your driver needs them and tell the caller exactly what happens next.",
+    ],
+    benefits: [
+      {
+        title: "A location your driver can find",
+        text: "Highway, direction of travel, mile marker or exit, garage level and clearance, gate codes: agents keep asking until the location would get a truck there without a callback.",
+      },
+      {
+        title: "Each caller type handled its own way",
+        text: "Cash callers, motor-club members, police, property managers, impound owners and transport accounts each have their own questions and their own destination.",
+      },
+      {
+        title: "Regulated tows kept off the cash price sheet",
+        text: "Police and parking-enforcement tows are logged and routed without a quote, so nobody on your line states a price that a fee schedule controls.",
+      },
+      {
+        title: "Impound calls answered from your lot details",
+        text: "Lot address, release hours, what to bring and accepted payment are read from your instructions, so your yard staff are not on the phone all night.",
+      },
+      {
+        title: "Storm nights logged in order",
+        text: "When ice or snow fills the line, agents log each job with its location and condition so dispatch can sequence trucks instead of returning voicemails.",
+      },
+    ],
+    included: [
+      "Greeting in your company name and a caller-type intake script built from your rules",
+      "Roadside safety wording you approve, read word for word before anything else",
+      "Location capture by setting: highway, street, garage, private lot or off-road",
+      "Vehicle condition questions: drivetrain, keys, rolling, damage, low clearance",
+      "On-call driver and dispatcher paging with backup and owner escalation, every page time-stamped",
+      "Private-property tow request intake with the authorization details your state asks for",
+      "Impound and release answers from your lot hours, documents and payment rules",
+      "Call recordings and a next-morning report of every job, page and release request",
+    ],
+    process: [
+      {
+        title: "Map your caller types",
+        text: "We list who calls your line, what each one needs and which calls page a driver now, go to the dispatcher or get answered from a script.",
+      },
+      {
+        title: "Load rosters, rules and lot details",
+        text: "On-call drivers by truck type, police and account contacts, your price sheet if you allow quotes, and impound hours, documents and payment rules.",
+      },
+      {
+        title: "Test every caller type",
+        text: "A highway breakdown, a police request, a parking-enforcement order, a midnight release request and a status check are placed as test calls before forwarding goes live.",
+      },
+      {
+        title: "Review after the first storm",
+        text: "We go through recordings and pages with you after the first busy night and tighten any question that sent a driver to the wrong place.",
+      },
+    ],
+    metrics: [
+      "Jobs paged and time to page",
+      "Pages accepted by the first driver called",
+      "Calls with location complete on the first pass (QA audited)",
+      "Calls by caller type and hour",
+      "Impound and release calls answered without a page",
+      "Storm-night volume and answer times",
+    ],
+    relatedIndustries: [],
+    relatedServices: ["answering-services", "after-hours-overflow", "answering-services/property-management"],
+    faqs: [
+      {
+        q: "How much does a towing answering service cost?",
+        a: `${PRICE_LINE("a towing line")} Live answering services publish pay-as-you-go plans from $44 or $49 a month plus $1.37 to $2.99 a minute, and AI services start at $99 a month; the guide on this page works through a normal month and a storm month.`,
+      },
+      {
+        q: "What happens when the police call for a tow?",
+        a: "Agents treat it as its own call type. They take the agency, the officer's name and callback number, the location, how many vehicles and whether lanes are blocked, then page or transfer to your on-call dispatcher at once. Price and payment questions are not part of that call, and the job is logged for your morning report.",
+      },
+      {
+        q: "Can agents take private property tow requests from property managers?",
+        a: "Yes, as a separate call type. Agents record the property, the person authorizing the tow and their title, the vehicle's make, model, plate and VIN if visible, where it is parked, when it was first seen and the reason. Several states set what that authorization must contain, so your script follows your state's list and your own contracts.",
+      },
+      {
+        q: "What do agents tell someone whose car was towed?",
+        a: "What you tell us to: the lot address, release hours, documents to bring and accepted payment, read from your instructions. If the caller asks for an after-hours release, agents follow your rule, which in some states has a time limit, and page the yard contact with the time of the request. Disputes about the tow itself go to your office.",
+      },
+      {
+        q: "Will agents quote my towing rates?",
+        a: "Only if you want them to, and only for consent tows: the hook-up, per-mile, winch and roadside prices you write down, read as written. Police-initiated and private-property tows are priced under state or local fee rules in many places, so agents do not quote them from your cash price sheet.",
+      },
+    ],
+    guide: `## Tow calls by caller type
+
+The first job on a tow line is working out who is calling. This is a typical starting sheet; your rules set the final version.
+
+| Caller | What the agent captures | Usually goes to | Price on the call? |
+|---|---|---|---|
+| Stranded driver (cash call): breakdown, flat, lockout, jump, slide-off | Location, vehicle and condition, where it should go, how they will pay, callback number | Page on-call driver | Only from your price sheet, if you allow quoting |
+| Motor-club member, or a club phoning about a job | Club name, PO or job number, member name, the same location and vehicle details | Dispatcher, by your club rules | Club terms; agents never negotiate |
+| Police, highway patrol or a crash scene | Agency, officer and callback number, location, number of vehicles, lanes blocked | Page or transfer to dispatcher at once | No |
+| Property manager or lot owner ordering a tow | Property, authorizing person and title, vehicle make, model, plate and VIN, where parked, time first seen, reason | Your private-property process | No |
+| "Your truck is hooking my car right now" | Location, plate, caller's name and number | Page the driver on that job at once | Your state's rule applies (see below) |
+| Owner of a towed vehicle | Plate or VIN, where it was towed from, when | Answered from your lot details; after-hours release requests paged | Only the posted fee schedule, read as written |
+| Body shop, dealer or auction transport | Both addresses, vehicle, keys, time window, account | Booked in your transport slots | By your account rates |
+| Heavy-duty or fleet account | Unit number, vehicle class, load, location, account reference | Page heavy-duty on-call | By your account rates |
+| "Where is my truck?" | Job or PO number, caller ID | ETA from the dispatcher, never a guess | n/a |
+
+If most of your club work arrives through a dispatch platform rather than by phone, the line mostly carries cash calls, police requests and impound questions, and the script is weighted that way.
+
+## Location capture, by setting
+
+A tow call without a usable location costs a callback, or a truck sent to the wrong side of a divided highway. Agents ask by setting:
+
+- **Interstate or highway:** route number, direction of travel, nearest mile marker or exit, right shoulder, median or a travel lane
+- **City street:** address or nearest cross streets, side of the street, a landmark the driver will see
+- **Parking garage:** garage name, level, entrance used, posted clearance height, which decides between a wheel-lift and a flatbed
+- **Private lot:** property name and address, row or space, gate or access code, who can let the driver in
+- **Off the pavement:** how far off the road, how deep in snow, mud or a ditch, whether the vehicle is upright, which decides whether a winch-out is enough
+
+Then the vehicle: year, make, model and color; two-wheel, all-wheel or four-wheel drive; keys present; whether it rolls and steers; lowered, damaged or leaking; and whether it is electric or hybrid, if your rules send a flatbed for those.
+
+## Roadside safety lines agents read
+
+Agents read the safety wording you approve, word for word, before anything commercial. Advice for stranded drivers differs between sources, so choose yours deliberately. The [Connecticut Department of Transportation's "Stay in Your Car" guidance](${CT_STAY_IN_CAR}) tells drivers stopped beside a highway to stay in the vehicle with seatbelts fastened and hazard lights on, keep passengers inside, and call 911 right away unless the vehicle is safely off the road and away from traffic.
+
+Most operators add two lines of their own: call 911 first if anyone is hurt or the vehicle is blocking a lane, and stay with the vehicle until the driver arrives unless it is unsafe to do so. Agents do not suggest repairs, jump-start steps or moving a disabled vehicle.
+
+## Rules that shape what agents say
+
+*General guidance, not legal advice. Cities and counties add their own rules; confirm your script with counsel.*
+
+Federal law generally stops states regulating the prices, routes and services of motor carriers, but it carves out tows done without the vehicle owner's consent. That is why a cash tow and a parking-enforcement tow are different calls on your line.
+
+| Rule | What it says | What it changes on the phone |
+|---|---|---|
+| [49 U.S.C. § 14501(c)(2)(C) and (c)(5)](${USC_14501}) | The federal limit on state regulation of motor carriers does not apply to state or local regulation of tow truck operations performed without the owner's prior consent. States may also require prior written authorization from the property owner or lessee, or their presence, for tows from private property. | Nonconsent tows follow state and local rules, so agents do not quote them from your cash price sheet |
+| [California Vehicle Code § 22658](${CA_22658}) | A private-property tow needs written authorization from the property owner or lessee, or their agent, who must be present to verify the violation (with narrow exceptions for small residential rentals and for fire lanes, hydrants and blocked entrances under a written general authorization). The authorization lists the vehicle's make, model, VIN and plate, the authorizing person's name, title, address and phone, the reason, when the vehicle was first seen and when the tow was authorized. A vehicle not yet removed from the property and in transit must be released when the owner asks; a charge of up to half the regular towing fee is allowed once it is hooked up. The storage facility must accept cash or a valid bank credit card. | Agents collect the authorization fields on property-manager calls, page the driver at once on "you're hooking my car" calls, and read your payment wording to release callers |
+| [Florida Statutes § 715.07](${FL_715_07}) | For tows from private property without consent: the storage site must be open for redemption from 8 a.m. to 6 p.m. on days the company is open for towing and post a number for after-hours contact; on a phoned request the operator must return to the site within one hour. A tow in progress must stop if the owner seeks the vehicle back, and the vehicle is returned on payment of no more than half the posted rate. A towed vehicle must be released within one hour of the request, with a detailed receipt. | After-hours release calls are a page-now in Florida, and agents log the exact time of the request |
+| [Texas Occupations Code ch. 2308](${TX_2308}) | Consent tows, peace officer-initiated (incident management) tows and private property tows each need their own tow truck permit and operator license (§§ 2308.103–2308.105, 2308.153–2308.155). Nonconsent tow fees may not exceed the amounts set by state rule or by the city or county, and only listed fees may be charged (§ 2308.2065). | Agents classify the tow type first and page a driver who holds the right permit, from the roster you give us |
+
+## What goes into the page to your driver
+
+Every page carries the same fields, so the driver can decide from the text alone:
+
+- **Caller type:** cash, motor club, police, property manager, owner of a towed vehicle, account
+- **Location** in the format for its setting, with any landmark
+- **Vehicle:** year, make, model, color, drivetrain, keys, rolls or not, damage
+- **Service needed:** tow, winch-out, lockout, jump, tire, fuel, transport
+- **Destination** and who will be there to receive the vehicle
+- **Safety:** anyone hurt, vehicle in a travel lane, caller alone, children or pets in the vehicle, weather
+- **Payment or reference:** cash, card, club PO, account or police request, and whether a price was read from your sheet
+
+## Sample call: a slide-off on a snowy highway at 11:50 p.m.
+
+1. Agent answers in your company name and asks what has happened.
+2. Caller: their car slid off the highway into a snowbank and will not drive out.
+3. Agent asks whether anyone is hurt and whether the car is in a travel lane. No one is hurt and the car is off the road, so the agent reads your safety wording: stay in the car with seatbelts on and hazards lit, and call 911 if that changes.
+4. Agent pins the location: the highway, northbound, just past a named exit, right shoulder, about six feet off the pavement.
+5. Agent records the vehicle: a small all-wheel-drive SUV, upright, keys in hand, nothing leaking.
+6. Caller is paying directly, so the agent reads your winch-out price from your sheet; the caller agrees.
+7. Agent pages your on-call driver with the location, the vehicle and "winch-out, AWD, off road"; the driver accepts and gives a time.
+8. Agent passes that time to the caller, and the morning report lists the call as "cash, winch-out, paged, accepted".
+
+## How pricing works for a towing line
+
+${PRICE_LINE("a towing line")} See [what the proposal states](/services/after-hours-overflow) for the full list.
+
+For comparison, here is what other services publish (read 21 Dec 2026):
+
+| Provider | Who answers | Published price |
+|---|---|---|
+| Specialty Answering Service | Live agents | Economy $44 a month plus $1.54 a minute; 500 minutes $649 (then $1.34); 1,000 minutes $1,199 (then $1.29); billed by the second |
+| MAP Communications | Live agents | Pay as you go $49 a month plus $1.37 a minute; 500 minutes $649 (then $1.28 a minute) |
+| PATLive | Live agents | Pay as you go $49 a month plus $2.99 a minute; 500 minutes $759 (then $1.79 a minute); 1,000 minutes $1,499 (then $1.69 a minute); plus taxes and fees |
+| CallJanice | AI | $199 a month for 200 minutes, then $1 a minute, counted by the second; calls under 10 seconds and spam not billed |
+| Tow Deputy | AI | $99 a month for 290 calls, then $0.30 a call |
+
+As arithmetic only, using the prices above as published on 21 Dec 2026 and each provider's cheapest plan for the volume, assuming four-minute calls because location and vehicle questions take time (taxes, patching and add-on fees excluded):
+
+| Month | Minutes | Specialty Answering Service | MAP Communications | PATLive | CallJanice | Tow Deputy |
+|---|---|---|---|---|---|---|
+| Normal: 150 calls | 600 | $783 | $777 | $938 | $599 | $99 |
+| Storm: 400 calls | 1,600 | $1,973 | $2,057 | $2,513 | $1,599 | $132 |
+
+On per-minute plans the bill climbs with the weather, so ask any provider what a storm month cost a customer like you, and whether time spent paging your driver is counted.
+
+## When a towing answering service is the wrong fit
+
+- **You want agents to negotiate with motor clubs or argue rates.** That belongs to your dispatcher or office.
+- **Nobody is on call.** If no truck will roll tonight, a clear voicemail message and a morning callback list may be all you need.
+- **Almost all your work arrives by dispatch platform.** If the phone rarely rings, a smaller overflow arrangement may fit better than full coverage.
+
+Tow requests from apartment and HOA lots usually come from property managers; see our [property management answering service](/services/answering-services/property-management) for how those lines are run, or [tell us how many calls you miss and when](/contact).
+
+## Sources
+
+- Callbrisk rates and pricing models: [callbrisk.com/pricing](/pricing), read 21 Dec 2026.
+- 49 U.S.C. § 14501, [Federal authority over intrastate transportation](${USC_14501}) (Cornell LII), read 21 Dec 2026.
+- California Vehicle Code [§ 22658](${CA_22658}), read 21 Dec 2026.
+- Florida Statutes [§ 715.07](${FL_715_07}), read 21 Dec 2026.
+- Texas Occupations Code [chapter 2308, Texas Towing and Booting Act](${TX_2308}), read 21 Dec 2026.
+- Connecticut Department of Transportation, Highway Safety Office, [Stay in Your Car](${CT_STAY_IN_CAR}), read 21 Dec 2026.
+- Specialty Answering Service, [pricing](https://www.specialtyansweringservice.net/pricing/), read 21 Dec 2026.
+- MAP Communications, [pricing](https://www.mapcommunications.com/pricing/), read 21 Dec 2026.
+- PATLive, [pricing](https://www.patlive.com/pricing/), read 21 Dec 2026.
+- CallJanice, [towing answering service](https://calljanice.ai/towing-answering-service/), read 21 Dec 2026.
+- Tow Deputy, [towing answering service](https://towdeputy.com/solutions/towing-answering-service/), read 21 Dec 2026.`,
   },
 ];

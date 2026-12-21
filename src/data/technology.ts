@@ -551,7 +551,6 @@ export const technologies: Offering[] = [
     relatedIndustries: [
       "retail-ecommerce",
       "home-services",
-      "education",
       "healthcare",
       "home-warranty",
       "legal",

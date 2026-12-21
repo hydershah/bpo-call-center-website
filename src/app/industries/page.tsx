@@ -8,7 +8,7 @@ import { buildMetadata, itemListSchema } from "@/lib/seo";
 export const metadata: Metadata = buildMetadata({
   title: "Industries: Lead Gen & Call Center Programs",
   description:
-    "Call center and lead generation programs for insurance, Medicare, mortgage, lending, solar, roofing, HVAC, home services, healthcare, legal, education and B2B.",
+    "Call center and lead generation programs for insurance, Medicare, mortgage, lending, solar, roofing, HVAC, home services, healthcare, legal and B2B.",
   path: "/industries",
 });
 
@@ -20,6 +20,8 @@ const changesMd = `| Industry group | What changes on the call | Rules that shap
 | Home services | In-home appointments with every decision-maker present; storm and seasonal surges | TCPA consent, state calling windows | [Roofing](/industries/roofing), [HVAC](/industries/hvac), [solar](/industries/solar) |
 | Healthcare and hearing | Older callers, reminders and recall; no clinical advice | Privacy rules, practice-approved scripts | [Patient acquisition](/industries/healthcare), [hearing aids](/industries/hearing-aids) |
 | Other | B2B meetings, legal inquiries, donor calls, retail support | ABA model rules for law firms, TSR charitable disclosures | [SaaS sales outsourcing](/industries/b2b-technology), [law firms](/industries/legal), [nonprofits](/industries/nonprofit) |
+
+Schools and training programs that need inquiry follow-up can use our [lead qualification](/services/lead-qualification) and [inbound call center](/services/inbound-call-center) services.
 
 Programs are billed per agent hour at the published ranges or per result; see [pricing](/pricing) and the federal rules summary on our [compliance page](/compliance).`;
 

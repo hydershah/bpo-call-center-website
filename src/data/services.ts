@@ -370,7 +370,6 @@ Our pricing page describes the hourly model as paying for productive agent time 
       "life-insurance",
       "debt-settlement",
       "b2b-technology",
-      "education",
     ],
     relatedServices: [
       "lead-generation",
@@ -975,7 +974,6 @@ Our pricing page describes the hourly model as paying for productive agent time 
       "commercial-lending",
       "financial-services",
       "healthcare",
-      "education",
     ],
     guideTitle: "Outsourced SDR or an in-house hire: cost and fit",
     guide: `## How an outsourced SDR program works at Callbrisk
@@ -1129,7 +1127,6 @@ Outsourcing is not always the right answer. Hire your own SDRs when the product 
       "solar",
       "home-security",
       "personal-lending",
-      "education",
       "retail-ecommerce",
       "aca-health-insurance",
     ],
@@ -1361,7 +1358,6 @@ Outsourcing is not always the right answer. Hire your own SDRs when the product 
       "healthcare",
       "retail-ecommerce",
       "home-services",
-      "education",
     ],
     relatedServices: [
       "customer-service",
@@ -1481,7 +1477,6 @@ Outsourcing is not always the right answer. Hire your own SDRs when the product 
       "financial-services",
       "home-warranty",
       "b2b-technology",
-      "education",
     ],
     relatedServices: [
       "inbound-call-center",
@@ -1599,7 +1594,7 @@ Outsourcing is not always the right answer. Hire your own SDRs when the product 
       "Chats handled per agent hour",
       "QA score on sampled transcripts",
     ],
-    relatedIndustries: ["retail-ecommerce", "b2b-technology", "education", "home-warranty"],
+    relatedIndustries: ["retail-ecommerce", "b2b-technology", "home-warranty"],
     relatedServices: ["customer-service", "after-hours-overflow", "ai-chatbots"],
     faqs: [
       {
@@ -1741,7 +1736,7 @@ One seat open all week is 168 hours, about 4.2 times a 40-hour schedule, before 
     intro: [
       "A telephone answering service puts live agents on your business line: they answer in your company name, take complete messages, book appointments and reach on-call staff by your rules. Callbrisk bills the minutes agents spend on your calls per agent hour: $25–$45 onshore, $8–$18 nearshore or $6–$14 offshore ([published ranges](/pricing), not a quote), plus any minimum your proposal sets.",
       "The value of a live answering service is in the call handling instructions. We document exactly how each call type is treated: which messages can wait until morning, which require an immediate call patch to the on-call technician or manager, who to try next if they do not answer, and how messages are delivered, whether by text, email or a call to your office. If you only need nights, weekends and busy periods covered, see our [after-hours and overflow coverage](/services/after-hours-overflow).",
-      "Callbrisk builds answering lines for owner-run and small-team businesses where the people who answer the phone are also the people doing the work: plumbers, HVAC and electrical contractors, roofers, restoration and pest control companies, property managers, builders, real estate offices and IT providers. Each trade page below shows the call types, dispatch rules and setup for that business. To compare per-minute, per-call and hourly pricing before you talk to anyone, read our [answering service cost guide](/blog/answering-service-cost).",
+      "Callbrisk builds answering lines for owner-run and small-team businesses where the people who answer the phone are also the people doing the work: plumbers, HVAC and electrical contractors, roofers, restoration and pest control companies, property managers, builders, real estate offices, IT providers and [tow operators](/services/answering-services/towing). Each trade page below shows the call types, dispatch rules and setup for that business. To compare per-minute, per-call and hourly pricing before you talk to anyone, read our [answering service cost guide](/blog/answering-service-cost).",
     ],
     benefits: [
       {
@@ -1971,6 +1966,7 @@ Every after-hours line starts with one decision per call type: page someone now,
 | Water, fire and mold restoration | Water still coming in, sewage backups, water reaching ceilings or outlets | Mold and odor inspections, adjuster and TPA calls routed to your coordinator | [Restoration answering service](/services/answering-services/restoration) |
 | Roofing | Water coming inside during rain, a sagging ceiling, a failed tarp | Hail and wind inspections booked by area, replacement estimates | [Roofing answering service](/services/answering-services/roofing) |
 | Pest control | Stinging-insect nests by a door, rodents in commercial kitchens you name (your rule) | Inspections and treatments booked on the route day, re-service requests | [Pest control answering service](/services/answering-services/pest-control) |
+| Towing | Stranded drivers wanting a truck, police and crash-scene requests, an owner asking for a release from your lot after hours (your rule) | Auction and dealer transports booked in your slots, impound questions answered from your lot details | [Towing answering service](/services/answering-services/towing) |
 
 Two calls never wait for your rules. A caller who smells gas is told to leave the building on foot and call 911 from a safe place, following [federal pipeline-safety guidance](https://www.phmsa.dot.gov/safety-awareness/pipeline/pipeline-leak-recognition-and-what-do). A caller whose carbon monoxide alarm is sounding, or who has headache, dizziness or nausea at home, is told to get to fresh air and call 911, following [CPSC guidance](https://www.cpsc.gov/Safety-Education/Safety-Education-Centers/Carbon-Monoxide-Information-Center). Agents then page your on-call person or log the call, depending on your rules.
 

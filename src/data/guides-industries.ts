@@ -489,8 +489,6 @@ As arithmetic only: one onshore agent for a month (about 173 hours) costs $4,333
 
 Related: [home warranty leads](/industries/home-warranty), [appointment setting](/services/appointment-setting) and [inbound call center services](/services/inbound-call-center).`,
   },
-  education: { updated: "2026-12-08" },
-
   healthcare: {
     updated: "2026-12-08",
     guideTitle: "Patient acquisition by phone: from inquiry to first visit",

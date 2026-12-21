@@ -488,8 +488,11 @@ Run a fixed batch with a measured gold set and agree three numbers before it sta
  * terms are set per proposal. The five original trade pages already state this; it-msp was updated to match.
  */
 export const tradeReviews: Record<string, Partial<Offering>> = Object.fromEntries(
-  ["plumbing", "hvac", "property-management", "contractors", "real-estate", "it-msp", "electrician", "restoration", "pest-control", "roofing"].map(
-    (slug) => [slug, { updated: slug === "real-estate" ? "2026-12-17" : slug === "it-msp" ? "2026-12-10" : "2026-12-08" }],
+  ["plumbing", "hvac", "property-management", "contractors", "real-estate", "it-msp", "electrician", "restoration", "pest-control", "roofing", "towing"].map(
+    (slug) => [
+      slug,
+      { updated: slug === "towing" ? "2026-12-21" : slug === "real-estate" ? "2026-12-17" : slug === "it-msp" ? "2026-12-10" : "2026-12-08" },
+    ],
   ),
 );
 
