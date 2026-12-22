@@ -468,7 +468,7 @@ Related: [customer retention services](/services/customer-retention), [upselling
   },
 
   "home-security": {
-    updated: "2026-12-08",
+    updated: "2026-12-22",
     guideTitle: "Home security leads: types, scripts and cost",
     guide: `## Lead types and what to book
 
@@ -485,9 +485,18 @@ Outbound sales calls to consumers follow the federal calling-hour and Do Not Cal
 
 ## Arithmetic
 
-As arithmetic only: one onshore agent for a month (about 173 hours) costs $4,333–$7,800 at the published range. If it books 35 installs or consultations held, each costs $124–$223.
+As arithmetic only: one onshore agent for a month (about 173 hours) costs $4,333–$7,800 at the published range. If it books 35 installs or consultations held, each costs $124–$223. The hourly ranges, and the per-appointment and hybrid options a dealer program can use instead, are set out on our [call center pricing page](/pricing).
 
-Related: [home warranty leads](/industries/home-warranty), [appointment setting](/services/appointment-setting) and [inbound call center services](/services/inbound-call-center).`,
+Related: [home warranty leads](/industries/home-warranty), [appointment setting](/services/appointment-setting) and [inbound call center services](/services/inbound-call-center).
+
+## Sources
+
+Read 22 December 2026 (eCFR current to 18 December 2026).
+
+- Federal Communications Commission, [47 CFR 64.1200](https://www.ecfr.gov/current/title-47/chapter-I/subchapter-B/part-64/subpart-L/section-64.1200): calling hours (c)(1), Do Not Call registry and company lists (c)(2) and (d), the established business relationship definition (f)(5), and (a)(2) and (a)(3), which require signed written consent before autodialed or prerecorded-voice telemarketing calls.
+- Federal Trade Commission, [Cooling-Off Rule, 16 CFR 429.1](https://www.ecfr.gov/current/title-16/chapter-I/subchapter-D/part-429/section-429.1) (the buyer's right to cancel a door-to-door sale until midnight of the third business day).
+- Federal Trade Commission, Telemarketing Sales Rule, [16 CFR 310.4](${TSR_310_4}) (Do Not Call and calling-time provisions for sellers and telemarketers).
+- Callbrisk, [pricing](/pricing).`,
   },
   healthcare: {
     updated: "2026-12-08",
@@ -594,7 +603,7 @@ Related: [customer retention-style outreach](/services/customer-retention), [inb
   },
 
   "retail-ecommerce": {
-    updated: "2026-12-08",
+    updated: "2026-12-22",
     guideTitle: "Retail and ecommerce support: peak-season staffing",
     guide: `## Contacts a retail program covers
 
@@ -607,7 +616,7 @@ Related: [customer retention-style outreach](/services/customer-retention), [inb
 
 ## Peak-season arithmetic
 
-As arithmetic only: if contacts double from 3,000 to 6,000 a month in November and December at 5 minutes each, the extra workload is 250 hours; at an assumed 80% occupancy, about 313 staffed hours, or $1,875–$4,375 offshore and $7,813–$14,063 onshore at the published ranges. Seats are released when volume falls in January.
+As arithmetic only: if contacts double from 3,000 to 6,000 a month in November and December at 5 minutes each, the extra workload is 250 hours; at an assumed 80% occupancy, about 313 staffed hours, or $1,875–$4,375 offshore and $7,813–$14,063 onshore at the published ranges. Seats are released when volume falls in January. [Callbrisk's pricing page](/pricing) shows the hourly range for each delivery model and what a proposal itemizes beyond the rate.
 
 ## Before peak
 
@@ -616,7 +625,14 @@ As arithmetic only: if contacts double from 3,000 to 6,000 a month in November a
 - Macros for the ten most common questions
 - Escalation path for damaged, lost and fraud-flagged orders
 
-Related: [live chat outsourcing](/services/live-chat-support), [customer service outsourcing](/services/customer-service) and [upselling and cross-selling](/services/upselling-cross-selling).`,
+Related: [live chat outsourcing](/services/live-chat-support), [customer service outsourcing](/services/customer-service) and [upselling and cross-selling](/services/upselling-cross-selling).
+
+## Sources
+
+Read 22 December 2026 (eCFR current to 18 December 2026).
+
+- Federal Communications Commission, [47 CFR 64.1200](https://www.ecfr.gov/current/title-47/chapter-I/subchapter-B/part-64/subpart-L/section-64.1200): paragraphs (a)(2) and (a)(3), which require signed written consent before autodialed or prerecorded-voice telemarketing calls, and (a)(10) on how a called party revokes consent.
+- Callbrisk, [pricing](/pricing).`,
   },
 
   "b2b-technology": {

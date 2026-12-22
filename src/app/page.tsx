@@ -47,7 +47,7 @@ const homeFaqs: FAQ[] = [
     a: "A call center outsourcing company provides trained agents, technology and management to handle your phone, SMS, email or chat conversations. That can mean outbound work such as lead generation, appointment setting and live transfers, or inbound work such as customer service, answering services and after-hours overflow, all reported against the KPIs you agree on.",
   },
   {
-    q: "How much does it cost to outsource a call center?",
+    q: "What should an outsourced call center program cost?",
     a: "Cost depends on the pricing model, team model and complexity. Typical per-agent-hour ranges run roughly $25–$45 for onshore agents, $8–$18 for nearshore and $6–$14 for offshore teams. Performance models such as per qualified lead, per appointment or pay-per-call shift more risk to the provider. We quote every program after a short discovery call.",
   },
   {
@@ -64,7 +64,7 @@ const homeFaqs: FAQ[] = [
   },
   {
     q: "How do you handle TCPA and Do Not Call compliance?",
-    a: "Our standard procedure for outbound programs is to scrub against the National Do Not Call Registry, state lists and your internal list before dialing, record consent language and source for each lead, apply calling-hour controls by time zone, and use call recording and disclosure language approved by your legal team. Programs follow the rules that apply to your industry. We don't give legal advice, so your counsel signs off on scripts.",
+    a: "Our standard procedure for outbound programs is to compare every number with the internal do-not-call list you keep, any state lists that apply and the National Do Not Call Registry before dialing, record consent language and source for each lead, apply calling-hour controls by time zone, and use call recording and disclosure language approved by your legal team. Programs follow the rules that apply to your industry. We don't give legal advice, so your counsel signs off on scripts.",
   },
 ];
 
@@ -159,6 +159,7 @@ const recentGroups: { title: string; links: ServiceLink[] }[] = [
   {
     title: "Answering and front desk",
     links: [
+      { name: "Locksmith answering service for lockouts and ownership checks", href: "/services/answering-services/locksmith" },
       { name: "Towing answering service for roadside, police and impound calls", href: "/services/answering-services/towing" },
       { name: "Maintenance emergency list for after-hours tenant calls", href: "/blog/property-maintenance-emergency-list" },
       { name: "In-house vs virtual receptionist: what each costs", href: "/blog/in-house-receptionist-vs-virtual-receptionist-cost" },

@@ -7,7 +7,7 @@ import type { Offering } from "@/lib/types";
  */
 
 const BLS_CSR = "https://www.bls.gov/ooh/office-and-administrative-support/customer-service-representatives.htm";
-const BLS_ECEC = "https://www.bls.gov/news.release/ecec.nr0.htm";
+const BLS_ECEC_T5 = "https://www.bls.gov/news.release/ecec.t05.htm";
 const TSR_310_4 = "https://www.ecfr.gov/current/title-16/chapter-I/subchapter-C/part-310/section-310.4";
 const TSR_310_5 = "https://www.ecfr.gov/current/title-16/chapter-I/subchapter-C/part-310/section-310.5";
 const TCPA_64_1200 = "https://www.ecfr.gov/current/title-47/chapter-I/subchapter-B/part-64/subpart-L/section-64.1200";
@@ -252,7 +252,7 @@ Calls can also be turned into same-call hand-offs; see how [live transfers](/ser
   },
 
   telesales: {
-    updated: "2026-12-08",
+    updated: "2026-12-22",
     guideTitle: "Telesales outsourcing: what agents do and what you must supply",
     guide: `## Telesales, telemarketing and appointment setting compared
 
@@ -271,15 +271,26 @@ Calls can also be turned into same-call hand-offs; see how [live transfers](/ser
 - Verification steps for the sale, such as a recorded confirmation where your program uses one
 - Refund, cancellation and delivery terms agents must state
 
+Those items are the inputs to the script and training stage; our [step-by-step outline of a Callbrisk program](/how-it-works) shows where each one is used, from discovery to the pilot decision.
+
 ## Rules every outbound sales call follows
 
-Under the FTC's Telemarketing Sales Rule, an outbound sales caller must tell the person, promptly, who the seller is, that the purpose is to sell, and what is on offer ([16 CFR 310.4(d)](${TSR_310_4})). Without prior consent, home calls are limited to the permitted window (from 8 in the morning until 9 at night in the called person's time zone), and listed numbers are removed using a Do Not Call download that is at most 31 days old ([47 CFR 64.1200](${TCPA_64_1200})). Sellers and telemarketers keep call records for five years ([16 CFR 310.5](${TSR_310_5})). Our [compliance page](/compliance) explains how programs are set up; your counsel approves the script.
+Under the FTC's Telemarketing Sales Rule, an outbound sales caller must tell the person, promptly, who the seller is, that the purpose is to sell, and what is on offer ([16 CFR 310.4(d)](${TSR_310_4})). Without prior consent, home calls are limited to the permitted window (from 8 in the morning until 9 at night in the called person's time zone), and listed numbers are removed using a Do Not Call download no older than 31 days ([47 CFR 64.1200](${TCPA_64_1200})). Call records must be retained by both the seller and the telemarketer for five years ([16 CFR 310.5](${TSR_310_5})). Our [compliance page](/compliance) explains how programs are set up; your counsel approves the script.
 
 ## Cost per sale, worked through
 
 At 40 hours a week, one agent works about 173 hours a month: $4,333–$7,800 onshore, $1,387–$3,120 nearshore or $1,040–$2,427 offshore. Cost per sale is that figure divided by closed sales. As arithmetic only: a $3,000 month with 60 sales is $50 a sale; with 30 sales it is $100. Programs can also be priced as a hybrid, a lower hourly base plus a per-sale bonus, as the [pricing page](/pricing) describes.
 
-Inbound order lines are covered on our [inbound call center services](/services/inbound-call-center) page.`,
+Inbound order lines are covered on our [inbound call center services](/services/inbound-call-center) page. To get a cost-per-sale estimate for your own offer, [tell us the product, price point and list size](/contact).
+
+## Sources
+
+Read 22 December 2026 (eCFR current to 18 December 2026).
+
+- Federal Trade Commission, Telemarketing Sales Rule, [16 CFR 310.4(d)](${TSR_310_4}) (prompt oral disclosures on outbound sales calls and upsells).
+- Federal Trade Commission, Telemarketing Sales Rule, [16 CFR 310.5](${TSR_310_5}) (records kept for 5 years).
+- Federal Communications Commission, [47 CFR 64.1200](${TCPA_64_1200}) (the residential calling window and how recent the Do Not Call registry copy must be).
+- Callbrisk, [pricing](/pricing).`,
   },
 
   "customer-acquisition": {
@@ -308,7 +319,7 @@ Customer acquisition cost (CAC) is what you spend to win one customer. For the p
 - A named owner on your side for leads that come back as poor fit
 - Weekly review of win rate by lead source, so the program can drop sources that do not convert
 
-Per-hour, per-result and hybrid options are compared on our [pricing page](/pricing).`,
+Agree these rules before the first dial; on Callbrisk programs they are settled in the discovery and set-up steps, and the [five steps from discovery to scale](/how-it-works) show when each one is signed off. Per-hour, per-result and hybrid options are compared on our [pricing page](/pricing).`,
   },
 
   "upselling-cross-selling": {
@@ -373,11 +384,11 @@ Retention calls pair naturally with [upselling and cross-selling](/services/upse
   },
 
   "customer-service": {
-    updated: "2026-12-08",
+    updated: "2026-12-22",
     guideTitle: "Customer service outsourcing: cost, channels and set-up",
     guide: `## What in-house customer service costs per hour
 
-A fair comparison starts with what one in-house representative costs for each hour of work. The Bureau of Labor Statistics put the [median wage for customer service representatives](${BLS_CSR}) at $21.53 an hour in May 2025, with the lowest-paid tenth under $15.27 and the highest-paid tenth over $30.57. For full-time private-industry workers, wages are 68.5% of what employers spend per hour worked, and benefits make up the rest ([BLS employer costs release, June 2026 data](${BLS_ECEC})).
+A fair comparison starts with what one in-house representative costs for each hour of work. The Bureau of Labor Statistics put the [median wage for customer service representatives](${BLS_CSR}) at $21.53 an hour in May 2025, with the lowest-paid tenth under $15.27 and the highest-paid tenth over $30.57. For full-time private-industry workers, wages are 68.5% of what employers spend per hour worked, and benefits make up the rest ([BLS employer costs, table 5, September 2026 data](${BLS_ECEC_T5})).
 
 | In-house wage level (May 2025) | Wage + benefits per hour (÷ 0.685) | Per month, 173 hours |
 |---|---|---|
@@ -400,10 +411,18 @@ Those figures leave out recruiting, training, supervision, quality checks, phone
 
 1. **Discovery.** Contact reasons, volumes by hour, current response times and the systems involved.
 2. **Knowledge transfer.** Your knowledge base, policies and the answers agents must never give.
-3. **Pilot.** A defined slice of contacts, with targets agreed before it starts.
+3. **Pilot.** A defined slice of contacts, with targets agreed before it starts. Our page on [how a Callbrisk pilot is scoped, trained and reviewed](/how-it-works) lists what you supply at each step.
 4. **Review.** Pilot results against targets, then a decision to expand, adjust or stop.
 
-Agreements usually track first-contact resolution, response time by channel and customer satisfaction; the measures are listed above this guide. For retention calls and offers on service contacts, see [customer retention services](/services/customer-retention).`,
+Agreements usually track first-contact resolution, response time by channel and customer satisfaction; the measures are listed above this guide. For retention calls and offers on service contacts, see [customer retention services](/services/customer-retention). If you already know your monthly contacts by channel and your busiest hours, [send them with your quote request](/contact) and the proposal will be sized to them.
+
+## Sources
+
+Read 22 December 2026.
+
+- Pay for customer service representatives in May 2025 (median and the 10th and 90th percentile hourly wage): [BLS Occupational Outlook Handbook](${BLS_CSR}).
+- Wage share of total compensation for full-time private-industry workers in September 2026: [BLS ECEC, table 5](${BLS_ECEC_T5}).
+- Callbrisk, [pricing](/pricing).`,
   },
 
   "data-annotation": {
@@ -488,10 +507,10 @@ Run a fixed batch with a measured gold set and agree three numbers before it sta
  * terms are set per proposal. The five original trade pages already state this; it-msp was updated to match.
  */
 export const tradeReviews: Record<string, Partial<Offering>> = Object.fromEntries(
-  ["plumbing", "hvac", "property-management", "contractors", "real-estate", "it-msp", "electrician", "restoration", "pest-control", "roofing", "towing"].map(
+  ["plumbing", "hvac", "property-management", "contractors", "real-estate", "it-msp", "electrician", "restoration", "pest-control", "roofing", "towing", "locksmith"].map(
     (slug) => [
       slug,
-      { updated: slug === "towing" ? "2026-12-21" : slug === "real-estate" ? "2026-12-17" : slug === "it-msp" ? "2026-12-10" : "2026-12-08" },
+      { updated: slug === "locksmith" ? "2026-12-22" : slug === "towing" ? "2026-12-21" : slug === "real-estate" ? "2026-12-17" : slug === "it-msp" ? "2026-12-10" : "2026-12-08" },
     ],
   ),
 );
