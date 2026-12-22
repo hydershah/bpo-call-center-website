@@ -493,7 +493,7 @@ Related: [home warranty leads](/industries/home-warranty), [appointment setting]
 
 Read 22 December 2026 (eCFR current to 18 December 2026).
 
-- Federal Communications Commission, [47 CFR 64.1200](https://www.ecfr.gov/current/title-47/chapter-I/subchapter-B/part-64/subpart-L/section-64.1200): calling hours (c)(1), Do Not Call registry and company lists (c)(2) and (d), the established business relationship definition (f)(5), and (a)(2) and (a)(3), which require signed written consent before autodialed or prerecorded-voice telemarketing calls.
+- Federal Communications Commission, [47 CFR 64.1200](https://www.ecfr.gov/current/title-47/chapter-I/subchapter-B/part-64/subpart-L/section-64.1200): calling hours (c)(1), Do Not Call registry and company lists (c)(2) and (d), the established business relationship definition (f)(5), (a)(2), which requires prior express written consent (a signed agreement, defined in (f)(9)) before autodialed or prerecorded-voice telemarketing calls to cell phones, and (a)(3), which requires the same consent before prerecorded-voice telemarketing calls to home landlines.
 - Federal Trade Commission, [Cooling-Off Rule, 16 CFR 429.1](https://www.ecfr.gov/current/title-16/chapter-I/subchapter-D/part-429/section-429.1) (the buyer's right to cancel a door-to-door sale until midnight of the third business day).
 - Federal Trade Commission, Telemarketing Sales Rule, [16 CFR 310.4](${TSR_310_4}) (Do Not Call and calling-time provisions for sellers and telemarketers).
 - Callbrisk, [pricing](/pricing).`,
@@ -631,7 +631,7 @@ Related: [live chat outsourcing](/services/live-chat-support), [customer service
 
 Read 22 December 2026 (eCFR current to 18 December 2026).
 
-- Federal Communications Commission, [47 CFR 64.1200](https://www.ecfr.gov/current/title-47/chapter-I/subchapter-B/part-64/subpart-L/section-64.1200): paragraphs (a)(2) and (a)(3), which require signed written consent before autodialed or prerecorded-voice telemarketing calls, and (a)(10) on how a called party revokes consent.
+- Federal Communications Commission, [47 CFR 64.1200](https://www.ecfr.gov/current/title-47/chapter-I/subchapter-B/part-64/subpart-L/section-64.1200): paragraph (a)(2), which requires prior express written consent (a signed agreement, defined in (f)(9)) before autodialed or prerecorded-voice telemarketing calls to cell phones; (a)(3), which requires the same consent before prerecorded-voice telemarketing calls to home landlines; and (a)(10) on how a called party revokes consent.
 - Callbrisk, [pricing](/pricing).`,
   },
 

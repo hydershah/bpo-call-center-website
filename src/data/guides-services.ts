@@ -275,7 +275,7 @@ Those items are the inputs to the script and training stage; our [step-by-step o
 
 ## Rules every outbound sales call follows
 
-Under the FTC's Telemarketing Sales Rule, an outbound sales caller must tell the person, promptly, who the seller is, that the purpose is to sell, and what is on offer ([16 CFR 310.4(d)](${TSR_310_4})). Without prior consent, home calls are limited to the permitted window (from 8 in the morning until 9 at night in the called person's time zone), and listed numbers are removed using a Do Not Call download no older than 31 days ([47 CFR 64.1200](${TCPA_64_1200})). Call records must be retained by both the seller and the telemarketer for five years ([16 CFR 310.5](${TSR_310_5})). Our [compliance page](/compliance) explains how programs are set up; your counsel approves the script.
+Under the FTC's Telemarketing Sales Rule, an outbound sales caller must tell the person, promptly, who the seller is, that the purpose is to sell, and what is on offer ([16 CFR 310.4(d)](${TSR_310_4})). Without prior consent, home calls are limited to the permitted window (from 8 in the morning until 9 at night in the called person's time zone), and listed numbers are removed using a Do Not Call download no older than 31 days ([47 CFR 64.1200](${TCPA_64_1200})). Call records must be kept for five years, and unless a written agreement assigns that duty to one of them, the seller and the telemarketer are both responsible ([16 CFR 310.5](${TSR_310_5})). Our [compliance page](/compliance) explains how programs are set up; your counsel approves the script.
 
 ## Cost per sale, worked through
 
@@ -288,7 +288,7 @@ Inbound order lines are covered on our [inbound call center services](/services/
 Read 22 December 2026 (eCFR current to 18 December 2026).
 
 - Federal Trade Commission, Telemarketing Sales Rule, [16 CFR 310.4(d)](${TSR_310_4}) (prompt oral disclosures on outbound sales calls and upsells).
-- Federal Trade Commission, Telemarketing Sales Rule, [16 CFR 310.5](${TSR_310_5}) (records kept for 5 years).
+- Federal Trade Commission, Telemarketing Sales Rule, [16 CFR 310.5](${TSR_310_5}) (records kept for 5 years; paragraph (e) on splitting the duty by written agreement).
 - Federal Communications Commission, [47 CFR 64.1200](${TCPA_64_1200}) (the residential calling window and how recent the Do Not Call registry copy must be).
 - Callbrisk, [pricing](/pricing).`,
   },
