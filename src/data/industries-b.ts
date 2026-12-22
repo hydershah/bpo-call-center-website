@@ -795,7 +795,7 @@ export const industriesB: Industry[] = [
     compliance: [
       "Some states license alarm companies and, in some cases, individual sales staff; we confirm with you which roles our agents may perform in each state before calling.",
       "In-home sales can trigger cancellation rights under the FTC Cooling-Off Rule and state home-solicitation laws, and automatic renewals must follow state automatic-renewal laws.",
-      "Outbound campaigns are scrubbed against the National DNC Registry, state lists and internal lists; existing customers may fall under the established business relationship exception for a limited time.",
+      "Before an outbound campaign dials, every number is compared with state do-not-call lists, the National DNC Registry and the do-not-call list you keep; existing customers may fall under the established business relationship exception for a limited time.",
       "Autodialed or prerecorded marketing calls and texts to cell phones require prior express written consent, which we verify before dialing.",
     ],
     relatedServices: [

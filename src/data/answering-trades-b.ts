@@ -2,7 +2,7 @@ import type { Offering } from "@/lib/types";
 
 /**
  * Trade answering pages added 8 Dec 2026 (backlog CB-14): electrician, restoration, pest control, roofing;
- * towing added 21 Dec 2026 (new-pages-queue row 9).
+ * towing added 21 Dec 2026 (new-pages-queue row 9); locksmith added 22 Dec 2026 (row 10).
  * Same model as answering-trades.ts. Billing wording is the neutral wording used on the hub and the
  * after-hours page: per agent hour at published ranges, with how time is counted, any minimum and any
  * night or holiday pricing stated in the written proposal. Competitor prices are as published on the
@@ -22,6 +22,10 @@ const CA_22658 = "https://leginfo.legislature.ca.gov/faces/codes_displaySection.
 const FL_715_07 = "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0700-0799/0715/Sections/0715.07.html";
 const TX_2308 = "https://statutes.capitol.texas.gov/Docs/OC/htm/OC.2308.htm";
 const CT_STAY_IN_CAR = "https://portal.ct.gov/highwaysafetyoffice/traffic-safety-programs/stay-in-your-car";
+const CA_6980_55 = "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=BPC&sectionNum=6980.55";
+const BSIS_GUIDE = "https://www.bsis.ca.gov/forms_pubs/locksmith.pdf";
+const WI_DATCP = "https://datcp.wi.gov/Pages/Publications/HiringALocksmith470.aspx";
+const NHTSA_HEATSTROKE = "https://www.nhtsa.gov/campaign/heatstroke";
 
 const PRICE_LINE = (trade: string) =>
   `Callbrisk prices programs per agent hour: $25–$45 onshore, $8–$18 nearshore and $6–$14 offshore. For ${trade}, your written proposal states how time is counted, any monthly minimum and whether nights or holidays are priced differently, before you commit.`;
@@ -943,7 +947,7 @@ The first job on a tow line is working out who is calling. This is a typical sta
 | Heavy-duty or fleet account | Unit number, vehicle class, load, location, account reference | Page heavy-duty on-call | By your account rates |
 | "Where is my truck?" | Job or PO number, caller ID | ETA from the dispatcher, never a guess | n/a |
 
-If most of your club work arrives through a dispatch platform rather than by phone, the line mostly carries cash calls, police requests and impound questions, and the script is weighted that way.
+If most of your club work arrives through a dispatch platform rather than by phone, the line mostly carries cash calls, police requests and impound questions, and the script is weighted that way. Companies that only open cars and never tow handle lockouts differently, with ownership questions in place of drivetrain ones; see our [locksmith answering service](/services/answering-services/locksmith).
 
 ## Location capture, by setting
 
@@ -1043,5 +1047,238 @@ Tow requests from apartment and HOA lots usually come from property managers; se
 - PATLive, [pricing](https://www.patlive.com/pricing/), read 21 Dec 2026.
 - CallJanice, [towing answering service](https://calljanice.ai/towing-answering-service/), read 21 Dec 2026.
 - Tow Deputy, [towing answering service](https://towdeputy.com/solutions/towing-answering-service/), read 21 Dec 2026.`,
+  },
+
+  // ---------------------------------------------------------------------------
+  // Locksmith (queue row 10, added 22 Dec 2026). Statute, regulator pages and price pages read 22 Dec 2026.
+  // ---------------------------------------------------------------------------
+  {
+    slug: "locksmith",
+    name: "Locksmith Answering Service",
+    category: "cx",
+    icon: "lock",
+    shortDescription:
+      "Live agents sort car, home and business lockouts from rekeys and key jobs, ask the ownership questions you set and page your on-call locksmith by your rules.",
+    metaTitle: "Locksmith Answering Service for Lockout Calls",
+    metaDescription:
+      "Locksmith answering service: agents sort car, home and business lockouts, ask who owns the property, check nobody is trapped inside and page your on-call tech.",
+    primaryKeyword: "locksmith answering service",
+    secondaryKeywords: [
+      "answering service for locksmiths",
+      "locksmith dispatch service",
+      "after hours locksmith answering service",
+      "locksmith call answering",
+    ],
+    h1: "Locksmith Answering Service for Lockouts, Rekeys and Key Calls",
+    heroSubtitle:
+      "Callbrisk answers your lock and key line while your technicians are on a job or off for the night: agents find out what is locked and where, ask whether anyone is shut inside, collect the ownership details your policy requires, page whoever is on call and book rekeys, installs and key work for the next opening. Programs are priced per agent hour at our published rates.",
+    overviewTitle: "What does a locksmith answering service do?",
+    benefitsTitle: "Why locksmiths let Callbrisk take the calls",
+    processTitle: "How a locksmith answering line is set up",
+    guideTitle: "Locksmith calls: lockouts, ownership checks, rules and cost",
+    intro: [
+      "A locksmith answering service puts live agents on a locksmith's phone line. They answer in the company's name, separate lockouts from planned work, ask the ownership and identification questions the owner has written down, page the on-call technician when a call qualifies, and book the rest. Callbrisk runs it per agent hour at the ranges on our [pricing page](/pricing).",
+      "Most of a locksmith's after-hours calls are lockouts, and they come in three kinds that need different questions: a car in a parking lot or on a street, a house or apartment door, and a business that cannot open in the morning. Each one starts with the same check, whether a child, a pet or a vulnerable person is shut inside, because that answer sends the caller to 911 before anything else happens.",
+      "The second thing that sets a lock line apart is trust. Opening a door for the wrong person is the worst mistake a locksmith can make, so agents never promise entry. They take the caller's name, the address or vehicle and how the caller will show it is theirs, tell the caller what the technician will ask to see on arrival, and leave the final check to your technician.",
+    ],
+    benefits: [
+      {
+        title: "Lockouts answered while they are still yours",
+        text: "A locked-out caller rings the next number within minutes. A live answer in your company name, with a time from your on-call technician, keeps the job.",
+      },
+      {
+        title: "Ownership questions asked before anyone drives out",
+        text: "Agents ask how the caller will prove the car or home is theirs and tell them what ID to have ready, so fewer trips end at a door your technician cannot open.",
+      },
+      {
+        title: "Trapped-person calls sent to 911 first",
+        text: "When a child, pet or vulnerable adult is locked in, agents read your emergency wording and then page your technician, with the time logged.",
+      },
+      {
+        title: "Only your prices, read as written",
+        text: "Service-call fee, after-hours charge and lockout prices come from your sheet. Agents never improvise a number or a starting price.",
+      },
+      {
+        title: "Daytime work booked, not lost",
+        text: "Rekeys after a move, lock changes, key and fob replacements and safe work are booked into your schedule where access is provided, or logged for a callback.",
+      },
+    ],
+    included: [
+      "Greeting in your company name and an intake script built from your job types",
+      "Trapped-person check on every lockout, with your 911 wording read first",
+      "Lockout intake by setting: vehicle, home or apartment, business, safe",
+      "Ownership and ID questions written to your policy and your state's rules",
+      "On-call technician paging with backup and owner escalation, every page time-stamped",
+      "Your service-call fee, after-hours charge and lockout prices read only as written",
+      "Rekey, install, key and fob jobs booked where access is provided, or logged for a callback",
+      "Call recordings and a next-morning report of every lockout, page and booking",
+    ],
+    process: [
+      {
+        title: "List your job types and rules",
+        text: "We write down which calls page a technician now, which wait for the morning, which you decline, and the ownership questions for each kind of lockout.",
+      },
+      {
+        title: "Load rosters, prices and areas",
+        text: "On-call technicians by area and by skill (automotive keys, safes, access control), your price sheet if you allow quotes, and the towns you cover.",
+      },
+      {
+        title: "Test the hard calls",
+        text: "A car lockout with a child inside, a renter with no ID on them, a caller asking to open a door that is not theirs and a 2 a.m. office lockout are placed as test calls before forwarding goes live.",
+      },
+      {
+        title: "Review the first weeks",
+        text: "We go through recordings and pages with you, check every declined or refused call against your policy and tighten the questions that slowed a technician down.",
+      },
+    ],
+    metrics: [
+      "Lockouts paged and time to page",
+      "Pages accepted by the first technician called",
+      "Calls with ownership questions complete (QA audited)",
+      "Calls by job type and hour",
+      "Daytime jobs booked or logged for callback",
+      "Calls declined under your policy, with the reason",
+    ],
+    relatedIndustries: [],
+    relatedServices: ["answering-services", "after-hours-overflow", "answering-services/property-management"],
+    faqs: [
+      {
+        q: "How much does a locksmith answering service cost?",
+        a: `${PRICE_LINE("a locksmith line")} Live answering services publish plans from $44 or $49 a month plus $1.37 to $2.99 a minute, and AI services list plans from $30 to $99 a month with minutes included; the guide on this page works through a normal month and a cold-snap month.`,
+      },
+      {
+        q: "How do agents check that the caller owns the car or home?",
+        a: "They cannot see ID over the phone, so they collect what your policy asks for: the caller's full name and callback number, the exact address or the vehicle's make, model and plate, and how the caller will show it is theirs, such as a driver's license with that address or the registration. Agents tell the caller what your technician will ask to see. The check itself happens on site.",
+      },
+      {
+        q: "What happens if a child or pet is locked in a car?",
+        a: "Agents tell the caller to call 911 right away, reading the wording you approve, and then page your on-call technician as an emergency with the location. They do not wait for ownership details before sending that page, and they log the time of each step for your morning report.",
+      },
+      {
+        q: "Will agents quote my lockout prices?",
+        a: "Only if you want them to, and only the prices you write down: your service-call or trip fee, any after-hours charge and your car and home lockout prices. Agents add your wording that the price is confirmed after the technician sees the lock, and they never quote a price for drilling or replacing a lock.",
+      },
+      {
+        q: "Can agents turn down a suspicious request?",
+        a: "Yes, by your rules. If a caller cannot give the address, wants a door opened for someone who will not be there, or asks to open a car or safe that belongs to someone else, agents follow the script you set: decline politely, take a callback number, or pass the call to your on-call manager. They never argue, and every such call is listed in the morning report.",
+      },
+    ],
+    guide: `## Lock and key calls by caller type
+
+A lock line carries very different calls. This is a typical starting sheet; your rules set the final version.
+
+| Caller | What the agent captures | Usually goes to | Price on the call? |
+|---|---|---|---|
+| Child, pet or vulnerable adult locked in a vehicle or room | Location, who is inside, whether the engine is running, callback number | Caller told to call 911 now; emergency page to on-call technician | No |
+| Driver locked out of a car | Location, year, make, model and color, keys visible or lost, whether the car is the caller's own | Page on-call technician | Only from your price sheet, if you allow quoting |
+| Resident locked out of a house or apartment | Address, unit, door and lock type, whether the caller lives there and has ID inside or on them | Page on-call technician | Only from your price sheet |
+| Tenant calling about a rental | Address, unit, name on the lease, property manager's name | Your landlord or property-manager rule: page, call the manager first, or decline | By your rule |
+| Business that cannot open, or a failed electronic lock | Business name and address, caller's role, door or system type, opening time | Page commercial on-call | By account rates |
+| Lost or broken car key, or a fob that stopped working | Year, make and model, keys left, where the car is | Booked, or paged if your rules say so | Only from your price sheet |
+| Rekey after a move, lock change or new install | Address, number of doors, lock brand if known, preferred times | Booked in your schedule where access is provided | Only from your price sheet |
+| Safe that will not open | Safe type and location, who owns it, business or residence | Business-hours booking or on-call by your rule | No |
+| Lock damaged in a break-in | Address, what was damaged, whether police have been called, whether the door can be secured | Page on-call technician | No |
+| "Where is my technician?" | Job reference, address, caller ID | ETA from the technician or dispatcher, never a guess | n/a |
+
+## Ownership and ID questions on the phone
+
+An agent cannot see a driver's license, so the phone part of the check is about collecting details and setting expectations. Your technician does the actual verification on site. A common split looks like this:
+
+| Job | What the agent asks and records | What the technician checks on arrival (your policy) |
+|---|---|---|
+| Car lockout | Caller's name and callback number, vehicle make, model, color and plate, whether the car is registered to the caller | Photo ID matching the registration or insurance card found in the car |
+| Home lockout | Caller's name, the full address, whether the caller lives there, where their ID is | Photo ID with the address, or mail, a lease or a utility bill once inside |
+| Apartment or rental | Name on the lease, unit number, the property manager's name | Your rule: ID with the address, or the manager's approval |
+| Business | Business name, caller's role, a second contact who can confirm | Business ID or confirmation from the contact on file |
+| Safe | Who owns the safe and where it is | Proof of ownership of the premises |
+
+Some answers mean the agent slows down and follows your script instead of booking: the caller cannot give the full address, the person who lives there will not be present, the caller wants a lock opened for someone else, or the caller asks for a car or safe that is not theirs to be opened. Agents never promise entry and never say a door "will be opened", only that a technician will come and check.
+
+## Someone shut inside
+
+Lockouts with a person or animal inside are the one call type that skips your price sheet and ownership questions. The [National Highway Traffic Safety Administration](${NHTSA_HEATSTROKE}) tells anyone who sees a child alone in a locked car to act immediately and call 911, and warns that a child's body temperature rises three to five times faster than an adult's. Agents read your 911 wording first, then send an emergency page with the location, and stay on the line if your script asks them to.
+
+The same order applies to anyone vulnerable locked in a room or a home: 911 first, your technician second. Agents never tell a caller to break a window or force a door.
+
+## Rules that shape what agents say
+
+*General guidance, not legal advice. Licensing and work-order rules differ by state and city; confirm your script with counsel and your licensing board.*
+
+| Rule or regulator | What it says | What it changes on the phone |
+|---|---|---|
+| [California Business and Professions Code § 6980.55](${CA_6980_55}) | A locksmith who opens a residence or business must record the requester's name, address, phone number, date of birth and driver's license or ID number, with the street address and the requester's signature, on a work order kept for two years. Making a key that opens a vehicle needs the requester's name, date of birth and license or ID number, and the vehicle's registration or ID number. | In California, agents tell callers the technician will need photo ID and a signature, and take the name, address or vehicle details so the work order can be completed on site |
+| [California Bureau of Security and Investigative Services consumer guide](${BSIS_GUIDE}) | Tells consumers to ask the dispatcher for an estimate of the charges, to ask to see the company license and the locksmith's photo ID, and to get a receipt with the company name and license number. | Callers may ask for your license number and an estimate; agents give both from your instructions |
+| [Wisconsin consumer protection fact sheet on hiring a locksmith](${WI_DATCP}) | Tells consumers to ask for the legal business name when a company answers with a generic phrase such as "locksmith services", notes that most legitimate locksmiths give a phone estimate for lockouts, and tells consumers to expect the locksmith to ask them for ID. It also tells them to ask about night charges, mileage and minimum service-call fees. | Agents answer in your legal business name, read your full lockout price and any extra fees, and tell the caller to have ID ready |
+
+## Quoting a lockout without surprises
+
+Consumer guides tell people to think about calling a different locksmith if the price changes between the phone estimate and the technician's arrival, so the words agents use matter. A price sheet that works on the phone has four lines: the service-call or trip fee, any after-hours or holiday charge, the price for a standard car lockout and the price for a standard home lockout. Agents read those as written, add your sentence that the price is confirmed once the technician sees the lock, and record what was read so the technician knows what the caller was told. Drilling, lock replacement and high-security locks are never priced on the call.
+
+## What goes into the page to your technician
+
+Every page carries the same fields, so the technician can decide from the text alone:
+
+- **Job type:** car, home, apartment, business or safe lockout; key or fob; rekey; break-in repair
+- **Trapped person or animal:** yes or no, and whether 911 was called
+- **Location:** address and unit, or the parking lot, level and space for a vehicle
+- **Lock or vehicle:** door and lock type, or year, make, model and color
+- **Ownership:** caller's name, whether they live there or own the vehicle, what ID they say they will show
+- **Price read:** which lines from your sheet the caller heard, if any
+- **Callback number** and how long the caller can wait
+
+## Sample call: a renter locked out at 1:15 a.m.
+
+1. Agent answers in your company name and asks what has happened.
+2. Caller: they stepped out to the car and the apartment door locked behind them; their wallet and phone charger are inside.
+3. Agent asks whether anyone is inside the apartment. No one is, so this is a standard home lockout.
+4. Agent takes the address and unit, the caller's name and the name on the lease, which is the caller's.
+5. Because the caller's ID is inside, the agent reads your policy: the technician will open the door and then check the ID and something with the address before leaving.
+6. Agent reads your after-hours home lockout price and your sentence that it is confirmed when the technician sees the lock; the caller agrees.
+7. Agent pages your on-call technician with "home lockout, renter, ID inside, price read"; the technician accepts and gives a time.
+8. Agent passes that time to the caller, and the morning report lists the call as "home lockout, paged, accepted, ID to check on site".
+
+## How pricing works for a locksmith line
+
+${PRICE_LINE("a locksmith line")} See [what the proposal states](/services/after-hours-overflow) for the full list.
+
+For comparison, here is what other services publish (read 22 Dec 2026):
+
+| Provider | Who answers | Published price |
+|---|---|---|
+| Specialty Answering Service | Live agents | Economy $44 a month plus $1.54 a minute; 220 minutes $269 (then $1.44); 500 minutes $649 (then $1.34); 1,000 minutes $1,199 (then $1.29); billed by the second |
+| MAP Communications | Live agents | Pay as you go $49 a month plus $1.37 a minute; 125 minutes $179 (then $1.30); 250 minutes $339 (then $1.28); 500 minutes $649 (then $1.28) |
+| PATLive | Live agents | Pay as you go $49 a month plus $2.99 a minute; 300 minutes $479 (then $1.89); 500 minutes $759 (then $1.79); 1,000 minutes $1,499 (then $1.69); plus taxes and fees |
+| Wakeman | AI | $99 a month for 250 minutes, then 45¢ a minute; $249 for 750 minutes, then 35¢; spam calls not billed |
+| LobbyStack | AI | $30 a month for 150 minutes, then $0.20 a minute; $100 for 500 minutes, then $0.18; spam and calls under 10 seconds not counted |
+
+As arithmetic only, using the prices above as published on 22 Dec 2026 and each provider's cheapest plan for the volume, assuming three-minute calls because location and ownership questions take time (taxes, patching and add-on fees excluded):
+
+| Month | Minutes | Specialty Answering Service | MAP Communications | PATLive | Wakeman | LobbyStack |
+|---|---|---|---|---|---|---|
+| Normal: 120 calls | 360 | $470.60 | $479.80 | $592.40 | $148.50 | $72.00 |
+| Cold snap: 300 calls | 900 | $1,185.00 | $1,161.00 | $1,475.00 | $301.50 | $172.00 |
+
+Frozen locks, dead fobs and holiday travel push lockout calls up in bursts, so ask any provider what a busy month cost a customer like you, and whether the minutes spent paging your technician are counted.
+
+## When a locksmith answering service is the wrong fit
+
+- **You want agents to diagnose locks or talk callers through opening one.** That belongs to your technicians.
+- **Nobody is on call.** If no one will drive out tonight, a clear message and a morning callback list may be all you need.
+- **You will not write down an ownership policy.** Agents need your rules for renters, absent owners and business doors; without them, every edge case becomes a page to you.
+
+Landlords and property managers who cover tenant lockouts can see how those lines run on our [property management answering service](/services/answering-services/property-management); car lockouts that end up needing a tow are covered on the [towing answering service](/services/answering-services/towing) page. Or [tell us how many lockout calls you miss and when](/contact).
+
+## Sources
+
+- Callbrisk rates and pricing models: [callbrisk.com/pricing](/pricing), read 22 Dec 2026.
+- California Business and Professions Code [§ 6980.55](${CA_6980_55}), read 22 Dec 2026.
+- California Bureau of Security and Investigative Services, [Consumer guide to locksmith companies](${BSIS_GUIDE}), read 22 Dec 2026.
+- Wisconsin Department of Agriculture, Trade and Consumer Protection, [Hiring a locksmith](${WI_DATCP}), read 22 Dec 2026.
+- National Highway Traffic Safety Administration, [Child heatstroke prevention](${NHTSA_HEATSTROKE}), read 22 Dec 2026.
+- Specialty Answering Service, [pricing](https://www.specialtyansweringservice.net/pricing/), read 22 Dec 2026.
+- MAP Communications, [pricing](https://www.mapcommunications.com/pricing/), read 22 Dec 2026.
+- PATLive, [pricing](https://www.patlive.com/pricing/), read 22 Dec 2026.
+- Wakeman, [locksmith answering service](https://wakeman.ai/answering-service/locksmith), read 22 Dec 2026.
+- LobbyStack, [pricing](https://lobbystack.com/pricing/), read 22 Dec 2026.`,
   },
 ];
