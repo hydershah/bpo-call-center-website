@@ -8,37 +8,119 @@ export const posts: Post[] = [
     metaDescription:
       "Answering service cost by model: per-minute, per-call, AI and per-agent-hour prices from vendors' own pages, with worked bills at 50, 200 and 600 calls.",
     excerpt:
-      "Published answering service prices from six vendors' own pricing pages, what pushes a bill up, the same month priced four ways, and the call volume at which paying per agent hour starts to beat paying per minute.",
+      "A sourced table of answering service prices from 11 providers' own pricing pages as of 23 December 2026, how each one counts minutes and calls, the same month priced several ways, and the call volume at which paying per agent hour starts to beat paying per minute.",
     date: "2026-12-08",
-    updated: "2026-12-15",
+    updated: "2026-12-23",
     category: "Pricing",
     primaryKeyword: "answering service cost",
-    body: `An answering service costs $1.09–$1.95 a receptionist minute at the per-minute vendors priced below, $7–$10 a call on per-call bundles, or a flat $199 a month for an AI receptionist (pricing pages re-checked 15 December 2026). Callbrisk bills per agent hour of handle time instead: $25–$45 onshore, $8–$18 nearshore, $6–$14 offshore (published ranges, not a quote).
+    body: `An answering service costs $1.09–$2.99 a receptionist minute on the live per-minute plans priced below, $7–$10 a call on per-call bundles, or a flat $199 a month for an AI receptionist (pricing pages re-checked 23 December 2026). Callbrisk bills per agent hour of handle time instead: $25–$45 onshore, $8–$18 nearshore, $6–$14 offshore (published ranges, not a quote).
 
-Those headline numbers hide most of the difference between two bills. The unit you are billed in, how each call is rounded, what counts as billable work and whether there is a minimum decide what you actually pay. This guide sets out what vendors publish, what moves the total, and one month of calls priced at five vendors, with the arithmetic shown.
+Those headline numbers hide most of the difference between two bills. The unit you are billed in, how each call is rounded, what counts as billable work and whether there is a minimum decide what you actually pay. This guide sets out what vendors publish, how each one counts a minute or a call, what moves the total, and one month of calls priced at five vendors, with the arithmetic shown.
 
-## What do answering services charge? Published prices
+## What do answering services charge? Published prices as of 23 December 2026
 
-Every figure below comes from the vendor's own pricing page, first read on 8 December 2026 and re-checked on 15 December 2026, when none had changed. Prices change; check the page before you buy.
+Each row below was copied from the provider's own pricing page on 23 December 2026. Prices are monthly, in US dollars, before tax. Where a page does not say how calls are rounded, the table says "not stated" rather than guessing. Callbrisk publishes this guide and appears in the last row; the order is not a ranking.
 
-| Provider | Model | Published price | Billing detail |
-|---|---|---|---|
-| [Specialty Answering Service](https://specialtyansweringservice.net/pricing/) | Per minute | $44 a month plus $1.54 a minute; bundles from 100 minutes for $159 to 10,000 minutes for $10,599, with extra minutes at $1.09–$1.44 | Billed by the second; no setup fee; call patching $0.10 a minute |
-| [AnswerMTI](https://www.answermti.com/pricing/) | Per minute | $47 a month plus $1.37 a minute; $177 with 125 minutes (then $1.30); $296 with 225 minutes (then $1.28) | 7-day free trial |
-| [AnswerFirst](https://answerfirst.com/pricing/) | Per minute | $30 a month plus $1.60–$1.95 a minute, the rate falling with usage | One-second billing; no extra fee for nights, weekends or holidays |
-| [Smith.ai](https://smith.ai/pricing) (human receptionists) | Per call | $300 for 30 calls, $810 for 90, $2,100 for 300; extra calls $11.50, $10.50 or $8.50 | No setup fee; spam not charged; add-ons per call, such as $1.50 to book an appointment |
-| [ReceptionHQ](https://www.receptionhq.com/pricing/) | Per call or per minute, by plan | Message taking from $25 a month; transfers from $40; scheduling and CRM work from $50 | Billed by the second on per-minute plans; surcharge outside 5am–7pm MST on weekdays |
-| [NextPhone](https://www.getnextphone.com/pricing) (AI) | Flat monthly | $199, $299 or $599 a month, unlimited inbound calls | No per-minute charges or overage fees |
-| [HelpSquad](https://helpsquad.com/pricing/) (dedicated assistant) | Per hour | $10–$13 an hour for full-time patient-facing voice work | 20 hours a week minimum; part-time quoted separately; healthcare-focused |
-| [Callbrisk](/pricing) | Per agent hour of handle time | $25–$45 onshore, $8–$18 nearshore, $6–$14 offshore | Bills the time agents spend on your calls; any minimum and night or holiday pricing are set in your proposal |
+### Live receptionist plans
+
+| Provider | Plan | Monthly price | Included | Overage | Billing increment (as published) | Source |
+|---|---|---|---|---|---|---|
+| Specialty Answering Service | Economy | $44 | None | $1.54 a minute | 1 second (billed by the second) | [pricing page](https://specialtyansweringservice.net/pricing/) |
+| Specialty Answering Service | 100 Minute | $159 | 100 minutes | $1.44 a minute | 1 second | [pricing page](https://specialtyansweringservice.net/pricing/) |
+| Specialty Answering Service | 220 Minute | $269 | 220 minutes | $1.44 a minute | 1 second | [pricing page](https://specialtyansweringservice.net/pricing/) |
+| Specialty Answering Service | 500 Minute | $649 | 500 minutes | $1.34 a minute | 1 second | [pricing page](https://specialtyansweringservice.net/pricing/) |
+| Specialty Answering Service | 1,000 Minute | $1,199 | 1,000 minutes | $1.29 a minute | 1 second | [pricing page](https://specialtyansweringservice.net/pricing/) |
+| Specialty Answering Service | 2,500 Minute | $2,929 | 2,500 minutes | $1.19 a minute | 1 second | [pricing page](https://specialtyansweringservice.net/pricing/) |
+| Specialty Answering Service | 5,000 Minute | $5,649 | 5,000 minutes | $1.19 a minute | 1 second | [pricing page](https://specialtyansweringservice.net/pricing/) |
+| Specialty Answering Service | 10,000 Minute | $10,599 | 10,000 minutes | $1.09 a minute | 1 second | [pricing page](https://specialtyansweringservice.net/pricing/) |
+| AnswerMTI | Business | $47 | None | $1.37 a minute | Not stated | [pricing page](https://www.answermti.com/pricing/) |
+| AnswerMTI | Growth | $177 | 125 minutes | $1.30 a minute | Not stated | [pricing page](https://www.answermti.com/pricing/) |
+| AnswerMTI | Premium | $296 | 225 minutes | $1.28 a minute | Not stated | [pricing page](https://www.answermti.com/pricing/) |
+| MAP Communications | Pay As You Go | $49 | None | $1.37 a minute | Not stated | [pricing page](https://www.mapcommunications.com/pricing/) |
+| MAP Communications | Business | $179 | 125 minutes | $1.30 a minute | Not stated | [pricing page](https://www.mapcommunications.com/pricing/) |
+| MAP Communications | Enterprise | $339 | 250 minutes | $1.28 a minute | Not stated | [pricing page](https://www.mapcommunications.com/pricing/) |
+| MAP Communications | Premium | $649 | 500 minutes | $1.28 a minute | Not stated | [pricing page](https://www.mapcommunications.com/pricing/) |
+| PATLive | Pay as you go | $49 | None | $2.99 a minute | Not stated; only time live on the call is billed | [pricing page](https://www.patlive.com/pricing/) |
+| PATLive | 50 minutes | $99 | 50 minutes | $2.29 a minute | Not stated | [pricing page](https://www.patlive.com/pricing/) |
+| PATLive | 100 minutes | $189 | 100 minutes | $2.09 a minute | Not stated | [pricing page](https://www.patlive.com/pricing/) |
+| PATLive | 200 minutes | $349 | 200 minutes | $1.99 a minute | Not stated | [pricing page](https://www.patlive.com/pricing/) |
+| PATLive | 300 minutes | $479 | 300 minutes | $1.89 a minute | Not stated | [pricing page](https://www.patlive.com/pricing/) |
+| PATLive | 500 minutes | $759 | 500 minutes | $1.79 a minute | Not stated | [pricing page](https://www.patlive.com/pricing/) |
+| AnswerFirst | Pay as you go | $30 | None | $1.60–$1.95 a minute, falling with usage | 1 second | [pricing page](https://answerfirst.com/pricing/) |
+| Moneypenny | 50 minutes | $165 | 50 minutes | $2.85 a minute | Rounded up to the next 30 seconds, after adding up to 180 seconds of wrap-up | [pricing page](https://www.moneypenny.com/us/pricing) |
+| Moneypenny | 100 minutes | $265 | 100 minutes | $2.65 a minute | As above | [pricing page](https://www.moneypenny.com/us/pricing) |
+| Moneypenny | 250 minutes | $555 | 250 minutes | $2.39 a minute | As above | [pricing page](https://www.moneypenny.com/us/pricing) |
+| Moneypenny | 500 minutes | $985 | 500 minutes | $2.09 a minute | As above | [pricing page](https://www.moneypenny.com/us/pricing) |
+| Smith.ai | Starter | $300 | 30 calls | $11.50 a call | Per call | [pricing page](https://smith.ai/pricing) |
+| Smith.ai | Basic | $810 | 90 calls | $10.50 a call | Per call | [pricing page](https://smith.ai/pricing) |
+| Smith.ai | Pro | $2,100 | 300 calls | $8.50 a call | Per call | [pricing page](https://smith.ai/pricing) |
+| ReceptionHQ | MessageExpress | From $25 | By tier | $1.99 per call answered on the pay-as-you-go tier | Per call | [pricing page](https://www.receptionhq.com/pricing/) |
+| ReceptionHQ | ReceptionistPlus | From $40 | By tier | Not stated on the pricing page | Per call | [pricing page](https://www.receptionhq.com/pricing/) |
+| ReceptionHQ | MyAssistant and MyDiary | From $50 | By tier | Not stated on the pricing page | 1 second (exact seconds) | [pricing page](https://www.receptionhq.com/pricing/) |
+
+### AI receptionist and dedicated-agent plans
+
+| Provider | Plan | Monthly price | Included | Overage | Billing increment (as published) | Source |
+|---|---|---|---|---|---|---|
+| Moneypenny AI Receptionist | 50 calls | $99 | 50 calls | $2.39 a call | Per call | [pricing page](https://www.moneypenny.com/us/pricing) |
+| Moneypenny AI Receptionist | 100 calls | $199 | 100 calls | $2.19 a call | Per call | [pricing page](https://www.moneypenny.com/us/pricing) |
+| Moneypenny AI Receptionist | 250 calls | $435 | 250 calls | $1.89 a call | Per call | [pricing page](https://www.moneypenny.com/us/pricing) |
+| Moneypenny AI Receptionist | 500 calls | $775 | 500 calls | $1.69 a call | Per call | [pricing page](https://www.moneypenny.com/us/pricing) |
+| NextPhone | Pro | $199 | Unlimited inbound calls | None | Flat monthly; no per-minute charge | [pricing page](https://www.getnextphone.com/pricing) |
+| NextPhone | Growth | $299 | Unlimited inbound calls | None | Flat monthly | [pricing page](https://www.getnextphone.com/pricing) |
+| NextPhone | Scale | $599 | Unlimited inbound calls | None | Flat monthly | [pricing page](https://www.getnextphone.com/pricing) |
+| LobbyStack | Starter | $30 | 150 voice minutes | $0.20 a minute | Not stated; calls under 10 seconds not counted | [pricing page](https://lobbystack.com/pricing/) |
+| LobbyStack | Pro | $100 | 500 voice minutes | $0.18 a minute | Not stated; calls under 10 seconds not counted | [pricing page](https://lobbystack.com/pricing/) |
+| HelpSquad (dedicated assistant) | Core roles, full-time (front desk, scheduling, intake, patient-facing phone) | $8–$13 an hour | Hours worked | n/a | Hours actually worked, billed in arrears | [pricing page](https://helpsquad.com/pricing/) |
+| Callbrisk | Answering, per agent hour | $25–$45 an hour onshore, $8–$18 nearshore, $6–$14 offshore | Handle time on your calls | n/a | How handle time is measured is set in your proposal | [pricing page](/pricing) |
 
 Want your own month priced this way? [Send Callbrisk last month's call count and average call length](/contact) for a written quote that states the rate, any minimum and how handle time is measured.
+
+## How do answering services count minutes and calls?
+
+The increment is only half of the rule. What else is added to a call, and which calls are left out, moves a bill just as much. This is what each page says, read on 23 December 2026.
+
+| Provider | After-call work (wrap-up) | Spam, wrong numbers, short calls | Nights, weekends, holidays | Other charges named on the page |
+|---|---|---|---|---|
+| Specialty Answering Service | Not stated | Not stated | Not stated in the page text | Patching $0.10 a minute; IVR and voicemail $0.15 a minute; sub-accounts $10 a month; no setup fee |
+| AnswerMTI | Says you pay only for time agents spend on the phone with your callers | Not stated | 24/7/365 included; no surcharge stated | Says no plan feature costs extra |
+| MAP Communications | Not stated | Not stated | 24/7 coverage on every plan; no surcharge listed, though the page's general advice says after-hours or holiday support can add cost | None listed |
+| PATLive | Not billed: no charge for after-call notes, message entry or wrap-up | Not stated | No night or weekend fees; holidays included | Plus government taxes and fees |
+| AnswerFirst | Not stated | Not stated | No extra fee for nights, weekends or holidays | Possible one-time fee for complex setups; extra forwarding numbers $3 a month |
+| Moneypenny (live) | Up to 180 seconds per call is billed | Spam, telemarketing, automated and silent calls all count; time callers wait for a receptionist is not charged | Same price as weekdays | Sub-accounts $25 a month and extra lines $5 a month from 1 January 2027 |
+| Smith.ai | Per call, so call length does not change the price | Spam and unsolicited sales calls not charged on lines that pass caller ID | A 2 a.m. call costs the same as a 2 p.m. call | Add-ons per call, such as $1.50 to book an appointment |
+| ReceptionHQ | Not stated | Not stated | Surcharge outside 5am–7pm MST, Monday to Friday, and on US federal holidays | Prices plus sales tax |
+| NextPhone | Flat price | Spam and wrong numbers not billed | Included | No setup fee |
+| LobbyStack | Not stated | Spam and calls under 10 seconds not counted; wrong numbers, robocalls, hang-ups and pocket dials use no minutes | Included on paid plans | Transfer attempts and SMS segments $0.02 each beyond the allowance |
+| HelpSquad | Hours worked | n/a (staffed hours) | Same hourly rate for nights and weekends on full-time schedules | 20 hours a week minimum per assistant; 3-month initial term |
+| Callbrisk | Handle time is the agent time spent on your calls | Spam and wrong-number calls are not billed | Set in your written proposal | Any monthly minimum and setup cost are set in your proposal |
+
+### What the increment does to one 65-second call
+
+A short message call is where rounding shows. The rate of $1.50 a minute below is an illustration, not any vendor's price; the increments are the ones vendors publish or that consumer guides tell buyers to ask about (Ruby's guide names 1-, 6- and 12-second intervals as examples).
+
+| Billing increment | Billed time for a 65-second call | Extra over real talk time | 200 such calls at $1.50 a minute |
+|---|---|---|---|
+| 1 second | 65 seconds | 0% | $325.00 |
+| 6 seconds | 66 seconds | 1.5% | $330.00 |
+| 30 seconds | 90 seconds | 38.5% | $450.00 |
+| Full minute | 120 seconds | 84.6% | $600.00 |
+
+The arithmetic: billed seconds × 200 ÷ 60 × $1.50. If 60 seconds of wrap-up is added before rounding to the next 30 seconds, the same call is billed as 150 seconds, and 200 of them come to $750.00. That is why the wrap-up column matters as much as the increment column.
+
+### Method and date
+
+- **What was read:** each provider's own pricing page, plus ReceptionHQ's after-hours FAQ for its surcharge hours, all opened on 23 December 2026. Earlier versions of this table were read on 8 and 15 December 2026.
+- **What is listed:** plan name, monthly price, what the plan includes, the overage rate and the billing increment, worded as the provider publishes them. "Not stated" means the page we read did not say.
+- **What was left out:** annual-prepay discounts, free trials and promotions, enterprise and custom-quote plans, PATLive's larger bundles (1,000 to 5,000 minutes, behind its "show larger plans" link), chat-only and outbound plans, and Ruby, whose pricing page shows two sets of plan prices without a billing term we could tie to each set.
+- **Callbrisk's row:** answering is billed as handle time per agent hour at the published ranges, and spam and wrong-number calls are not billed. How handle time is measured, any minimum and any night, weekend or holiday rate are set in a written proposal and are not published.
+- **Prices change.** This is a snapshot as of 23 December 2026. Check the provider's page before you buy; when we re-read the pages, the date above changes with them.
 
 ## How do answering services bill: per minute, per call or per hour?
 
 ### Per minute
 
-You buy a monthly bundle of receptionist minutes, or pay a small base fee and a rate for every minute. It suits short calls. The catch is rounding: AnswerFirst's pricing page notes that a 65-second call billed in half-minute or full-minute steps is charged as 90 or 120 seconds. Ask whether the time an agent spends writing up a message after the caller hangs up is billed as well. Moneypenny's US pricing page answers both openly: live plans bill receptionist time plus up to 180 seconds of wrap-up per call, rounded up to the next 30 seconds, and every answered call counts, spam and silent calls included. Moneypenny also costs more per minute than the per-minute vendors in the table above: its live plans start at $165 for 50 minutes, about $3.30 a minute, with extra minutes on that plan at $2.85.
+You buy a monthly bundle of receptionist minutes, or pay a small base fee and a rate for every minute. It suits short calls. The catch is rounding: AnswerFirst's pricing page notes that a 65-second call billed in half-minute or full-minute steps is charged as 90 or 120 seconds. Ask whether the time an agent spends writing up a message after the caller hangs up is billed as well. Moneypenny's US pricing page answers both openly: live plans bill receptionist time plus up to 180 seconds of wrap-up per call, rounded up to the next 30 seconds, and every answered call counts, spam and silent calls included. Moneypenny's smallest live plan is $165 for 50 minutes, about $3.30 a minute, with extra minutes on that plan at $2.85, and wrap-up counts toward those minutes.
 
 ### Per call
 
@@ -68,7 +150,7 @@ You pay for agent time on your program, shared or dedicated. This is how outsour
 
 ## How much does an answering service cost per month? One month priced at five vendors
 
-To compare models, price the same calls under each. The assumptions below are **illustrative**, chosen to show the arithmetic, not a forecast: every call takes 3 billable minutes, and the cheapest published plan (including overage) is used for each vendor.
+To compare models, price the same calls under each. The assumptions below are **illustrative**, chosen to show the arithmetic, not a forecast: every call takes 3 billable minutes, and the cheapest published plan (including overage) is used for each vendor, at the prices in the table above as of 23 December 2026.
 
 | Calls a month | Minutes | AnswerMTI | Specialty Answering Service | AnswerFirst | Smith.ai (per call) | NextPhone (AI) | Callbrisk onshore (before any minimum) |
 |---|---|---|---|---|---|---|---|
@@ -85,7 +167,7 @@ How each figure is built:
 - **NextPhone.** $199 Pro plan, unlimited inbound calls, at every volume.
 - **Callbrisk.** Handle time ÷ 60 × the hourly rate, treating the 3 minutes a call as handle time. 150 minutes is 2.5 agent hours: 2.5 × $25–$45 = $62.50–$112.50 onshore, $20–$45 nearshore, $15–$35 offshore. 600 minutes is 10 hours: $250–$450 onshore, $80–$180 nearshore, $60–$140 offshore. 1,800 minutes is 30 hours: $750–$1,350 onshore, $240–$540 nearshore, $180–$420 offshore. These figures come before any minimum, which your proposal sets; add it if your proposal includes one.
 
-Three things stand out. At 3 minutes a call, per-minute plans beat per-call plans at every volume here; per-call plans win only when calls run long. Among the per-minute, per-call and AI plans, AI is cheapest on price at every volume, so the question is which calls you can trust to it. Callbrisk's onshore range sits below the per-minute vendors at these volumes before any minimum; the minimum in your proposal decides whether that holds for a small line. And the gap between per-minute vendors widens with volume: at 1,800 minutes, the lowest per-minute bill ($2,231) and the highest ($3,540) are $1,309 a month apart.
+Three things stand out. At 3 minutes a call, per-minute plans beat per-call plans at every volume here; per-call plans win only when calls run long. Among the per-minute, per-call and AI plans, AI is cheapest on price at every volume, so the question is which calls you can trust to it. Callbrisk's column is handle time at the published ranges before any minimum; the minimum in your proposal and how handle time is measured decide the real figure, so read it as arithmetic, not a quote. And the gap between per-minute vendors widens with volume: at 1,800 minutes, the lowest per-minute bill ($2,231) and the highest ($3,540) are $1,309 a month apart.
 
 ## When is paying per agent hour cheaper than paying per minute?
 
@@ -116,7 +198,7 @@ For phone coverage alone, usually yes. The US Bureau of Labor Statistics puts th
 | Per-call answering service (Smith.ai) | $1,965 | Per-call add-ons such as $1.50 to book an appointment |
 | Callbrisk, handle time per agent hour | $250–$450 onshore, $80–$180 nearshore, $60–$140 offshore | Any monthly minimum your proposal sets; ranges, not a quote |
 
-The comparison flips when the phone is only part of the job. A receptionist who also greets visitors, files and runs the office is doing work no answering service replaces, so compare the phone share of that salary, not all of it.
+The comparison flips when the phone is only part of the job. A receptionist who also greets visitors, files and runs the office is doing work no answering service replaces, so compare the phone share of that salary, not all of it. For the full hire-or-outsource sum, with benefit costs from BLS employer-cost data, the number of hires it takes to staff 40, 60 or all 168 hours of a week, and a cost per call, read [what an in-house receptionist costs next to a virtual receptionist](/blog/in-house-receptionist-vs-virtual-receptionist-cost).
 
 ## How can you lower your answering service bill?
 
@@ -129,7 +211,7 @@ The comparison flips when the phone is only part of the job. A receptionist who 
 
 ## When does Callbrisk's per-hour billing fit?
 
-Callbrisk bills answering lines per agent hour for handle time, the time agents spend on your calls, at the [published rates](/pricing): $25–$45 onshore, $8–$18 nearshore and $6–$14 offshore. The minimum is set per proposal: before you commit, your written proposal states the agent location and rate, any monthly minimum, any setup cost and whether nights or holidays are priced differently. That suits:
+Callbrisk bills answering lines per agent hour for handle time, the time agents spend on your calls, at the [published rates](/pricing): $25–$45 onshore, $8–$18 nearshore and $6–$14 offshore. Spam and wrong-number calls are not billed. The minimum is set per proposal: before you commit, your written proposal states the agent location and rate, any monthly minimum, any setup cost and whether nights or holidays are priced differently. That suits:
 
 - businesses whose calls need agents to book, dispatch or log work in their own software;
 - steady daytime volume or [overflow on your busiest hours](/services/after-hours-overflow);
@@ -154,19 +236,22 @@ To compare eight named services on their own published prices and billing rules,
 
 ## Sources
 
-Vendor pages read 8 December 2026 and re-checked 15 December 2026; BLS and Moneypenny read 15 December 2026.
+Every page below was opened on 23 December 2026. Vendor pricing pages were first read on 8 December 2026 and re-checked on 15 and 23 December 2026.
 
-- Specialty Answering Service, [pricing](https://specialtyansweringservice.net/pricing/).
+- Specialty Answering Service, [pricing](https://specialtyansweringservice.net/pricing/) (plans, overage, per-second billing, patching).
 - AnswerMTI, [pricing](https://www.answermti.com/pricing/).
-- AnswerFirst, [pricing](https://answerfirst.com/pricing/).
+- MAP Communications, [pricing](https://www.mapcommunications.com/pricing/).
+- PATLive, [pricing](https://www.patlive.com/pricing/) (plans and what is not billed).
+- AnswerFirst, [pricing](https://answerfirst.com/pricing/) (one-second billing; no night, weekend or holiday fee).
+- Moneypenny, [US pricing](https://www.moneypenny.com/us/pricing) (live and AI plans; wrap-up, rounding and spam rules).
 - Smith.ai, [plans and pricing](https://smith.ai/pricing).
-- ReceptionHQ, [pricing](https://www.receptionhq.com/pricing/) and [after-hours FAQ](https://www.receptionhq.com/service/live-call-answering/after-hours-virtual-receptionist/) (surcharge outside 5am–7pm MST, Monday to Friday).
+- ReceptionHQ, [pricing](https://www.receptionhq.com/pricing/) and [after-hours FAQ](https://www.receptionhq.com/service/live-call-answering/after-hours-virtual-receptionist/) (surcharge outside 5am–7pm MST, Monday to Friday, and on US federal holidays).
 - NextPhone, [pricing](https://www.getnextphone.com/pricing).
+- LobbyStack, [pricing](https://lobbystack.com/pricing/).
 - HelpSquad, [pricing](https://helpsquad.com/pricing/).
-- Ruby, [How much does an answering service cost?](https://www.ruby.com/how-much-does-an-answering-service-cost) (dedicated agents billed by the hour).
-- Moneypenny, [US pricing](https://www.moneypenny.com/us/pricing) (plan prices and how live minutes are counted).
+- Ruby, [How much does an answering service cost?](https://www.ruby.com/how-much-does-an-answering-service-cost) (dedicated agents billed by the hour; billing intervals to ask about).
 - US Bureau of Labor Statistics, [Occupational Outlook Handbook: Receptionists](https://www.bls.gov/ooh/office-and-administrative-support/receptionists.htm) (2025 median pay).
-- Callbrisk, [pricing](/pricing).`,
+- Callbrisk, [pricing](/pricing) (published hourly ranges; spam and wrong-number calls not billed).`,
     relatedServices: ["answering-services", "after-hours-overflow", "answering-services/it-msp"],
     faqs: [
       {
@@ -179,7 +264,7 @@ Vendor pages read 8 December 2026 and re-checked 15 December 2026; BLS and Money
       },
       {
         q: "Do answering services charge for spam calls?",
-        a: "It depends on the vendor, so ask before you sign. Smith.ai's pricing page says it does not charge for spam on forwarded lines that pass caller ID, while Moneypenny's US pricing page says every answered call counts, including spam and silent calls. Callbrisk bills handle time per agent hour, and your proposal states how that time is measured; ask how short spam and wrong-number calls are treated.",
+        a: "It depends on the vendor, so ask before you sign. Smith.ai's pricing page says it does not charge for spam on forwarded lines that pass caller ID, while Moneypenny's US pricing page says every answered call counts, including spam and silent calls. Callbrisk does not bill spam or wrong-number calls; it bills handle time per agent hour on real callers, and your proposal states how that time is measured.",
       },
       {
         q: "Why is my per-minute answering bill higher than expected?",
