@@ -28,6 +28,7 @@ export const industriesB: Industry[] = [
     intro: [
       "Solar leads are homeowners who have shown interest in installing solar and agreed to be contacted. Qualified solar leads go further: an agent has confirmed they own the home, pay a meaningful monthly electric bill, have a usable roof with limited shade, meet basic credit or financing requirements, and will sit down with every decision-maker present.",
       "We run speed-to-lead follow-up on web and aged leads, solar live transfers to virtual closers, and solar appointment setting backed by confirmation calls. Agents handle early questions, like how net metering works in general terms or whether an older roof needs attention, and leave pricing, savings and financing to your reps.",
+      "You can start either way: buy pre-qualified solar appointments from us, or have our agents set them from the web and aged leads you already own.",
     ],
     challenges: [
       {

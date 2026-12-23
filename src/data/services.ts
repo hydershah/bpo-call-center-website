@@ -664,7 +664,7 @@ Our pricing page describes the hourly model as paying for productive agent time 
     intro: [
       "Pay per call is a performance marketing model in which a business pays for each qualified inbound phone call rather than for clicks or form leads. A call qualifies when it meets agreed rules: minimum duration, approved geography, accepted hours and a non-duplicate caller. Callbrisk answers and screens campaign calls billed per qualifying call or per agent hour.",
       "The model has two sides. Call buyers are the businesses that answer and pay for calls, such as insurance agencies, law firms or home service companies. Pay per call publishers are the marketers that generate calls through search, social, TV, direct mail or call centers. Call tracking software sits between them, assigning numbers, routing calls in real time and recording whether each call converted.",
-      "For buyers, we run pay per call campaigns that generate pay per call leads through compliant media and live agent screening, then route callers to your floor. Publishers can also send traffic to our agents for qualification before transfer. Every call carries tracking data on source, duration and caller ID, so billing questions are settled by data instead of debate.",
+      "Callbrisk works both sides of a call program: we supply inbound calls, and we answer and qualify the calls your own campaigns produce. For buyers, we run pay per call campaigns that generate pay per call leads through compliant media and live agent screening, then route callers to your floor. Publishers can also send traffic to our agents for qualification before transfer. Every call carries tracking data on source, duration and caller ID, so billing questions are settled by data instead of debate.",
     ],
     benefits: [
       {
@@ -1820,7 +1820,7 @@ One seat open all week is 168 hours, about 4.2 times a 40-hour schedule, before 
       },
       {
         q: "How much does an answering service cost?",
-        a: "Answering services are usually sold by the minute or by the call, often as a monthly bundle. Callbrisk bills per agent hour for the time agents spend on your calls: $25–$45 onshore, $8–$18 nearshore and $6–$14 offshore, with any minimum set in your proposal. Cost depends on call volume, call length, coverage hours and how much agents do on each call. Our [answering service cost guide](/blog/answering-service-cost) compares published prices by model.",
+        a: "Answering services are usually sold by the minute or by the call, often as a monthly bundle. Callbrisk bills per agent hour for the time agents spend on your calls: $25–$45 onshore, $8–$18 nearshore and $6–$14 offshore, with any minimum set in your proposal. Spam and wrong-number calls are not billed. Cost depends on call volume, call length, coverage hours and how much agents do on each call. Our [answering service cost guide](/blog/answering-service-cost) compares published prices by model.",
       },
       {
         q: "What is call patching in an answering service?",

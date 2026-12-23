@@ -100,6 +100,10 @@ const pricingFaqs: FAQ[] = [
     a: "Setup depends on program scope. Some programs may carry a one-time onboarding fee, for example where custom integrations, licensed agents or extensive training are needed. Any setup cost is itemized in your proposal before you commit.",
   },
   {
+    q: "Are spam and wrong-number calls billed?",
+    a: "No. On answering lines, spam calls and wrong numbers are left out of your billable time. You pay for the time agents spend on your real callers.",
+  },
+  {
     q: "What is the difference between pay-per-lead and pay-per-call?",
     a: "Pay-per-lead charges for a contact record that meets agreed criteria, which your team then follows up. Pay-per-call charges for a live phone conversation, usually transferred in real time, that lasts longer than a set billable duration. Pay-per-call can cost more per unit but may convert faster because the prospect is already on the line.",
   },
