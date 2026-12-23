@@ -29,7 +29,7 @@ const monthMd = `| One full-time agent, about 173 hours a month (40 × 52 ÷ 12)
 | [Nearshore](/locations/latin-america) | $8–$18 | $1,387–$3,120 |
 | [Offshore](/locations/philippines) | $6–$14 | $1,040–$2,427 |
 
-For comparison, an in-house customer service representative at the [May 2025 median wage](https://www.bls.gov/ooh/office-and-administrative-support/customer-service-representatives.htm) of $21.53 an hour costs about $31.43 an hour once benefits are added (wages are 68.5% of full-time employer costs in the [BLS employer-cost release for June 2026](https://www.bls.gov/news.release/ecec.nr0.htm)), or about $5,448 a month before recruiting, supervision, software and turnover. The [call center outsourcing cost guide](/blog/call-center-outsourcing-cost) works through the full comparison, and [onshore, nearshore and offshore delivery](/locations) explains the trade-offs.`;
+For comparison, an in-house customer service representative at the [May 2025 median wage](https://www.bls.gov/ooh/office-and-administrative-support/customer-service-representatives.htm) of $21.53 an hour costs about $31.43 an hour once benefits are added (wages are 68.5% of full-time employer costs in the [BLS employer-cost release for September 2026, table 5](https://www.bls.gov/news.release/ecec.t05.htm)), or about $5,448 a month before recruiting, supervision, software and turnover. The [call center outsourcing cost guide](/blog/call-center-outsourcing-cost) works through the full comparison, and [onshore, nearshore and offshore delivery](/locations) explains the trade-offs.`;
 
 const fitMd = `| Your goal | Program | Usually billed |
 |---|---|---|
@@ -159,6 +159,7 @@ const recentGroups: { title: string; links: ServiceLink[] }[] = [
   {
     title: "Answering and front desk",
     links: [
+      { name: "Garage door answering service for broken springs and stuck doors", href: "/services/answering-services/garage-door" },
       { name: "Locksmith answering service for lockouts and ownership checks", href: "/services/answering-services/locksmith" },
       { name: "Towing answering service for roadside, police and impound calls", href: "/services/answering-services/towing" },
       { name: "Maintenance emergency list for after-hours tenant calls", href: "/blog/property-maintenance-emergency-list" },
@@ -184,7 +185,7 @@ const recentGroups: { title: string; links: ServiceLink[] }[] = [
   {
     title: "Costs, support and lending rules",
     links: [
-      { name: "Answering service cost by pricing model", href: "/blog/answering-service-cost" },
+      { name: "Answering service prices and billing increments, as of 23 Dec 2026", href: "/blog/answering-service-cost" },
       { name: "IT and MSP after-hours answering service", href: "/services/answering-services/it-msp" },
       { name: "Live chat outsourcing for support and sales", href: "/services/live-chat-support" },
       { name: "Mortgage lead generation laws and calling rules", href: "/blog/mortgage-lead-generation-laws" },

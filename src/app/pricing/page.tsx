@@ -127,7 +127,7 @@ Under every model, any one-time setup cost is itemized in your proposal before y
 const inhouseMd = `Comparing a vendor's hourly rate with an employee's hourly wage understates what the employee costs. Two public figures give a fairer starting point:
 
 - The Bureau of Labor Statistics reports a [median wage of $21.53 an hour](https://www.bls.gov/ooh/office-and-administrative-support/customer-service-representatives.htm) for customer service representatives (May 2025).
-- For full-time private-industry workers, wages are 68.5% of what employers spend per hour worked; benefits are the other 31.5% ([BLS employer costs for employee compensation, June 2026 data, released 9 September 2026](https://www.bls.gov/news.release/ecec.nr0.htm)).
+- For full-time private-industry workers, wages are 68.5% of what employers spend per hour worked; benefits are the other 31.5% ([BLS employer costs for employee compensation, September 2026 data, table 5, released 16 December 2026](https://www.bls.gov/news.release/ecec.t05.htm)).
 
 | Cost per hour | In-house representative at the median wage | Callbrisk, onshore | Callbrisk, nearshore | Callbrisk, offshore |
 |---|---|---|---|---|

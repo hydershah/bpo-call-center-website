@@ -2,7 +2,7 @@ import type { Offering } from "@/lib/types";
 
 /**
  * Trade answering pages added 8 Dec 2026 (backlog CB-14): electrician, restoration, pest control, roofing;
- * towing added 21 Dec 2026 (new-pages-queue row 9); locksmith added 22 Dec 2026 (row 10).
+ * towing added 21 Dec 2026 (new-pages-queue row 9); locksmith added 22 Dec 2026 (row 10); garage door added 23 Dec 2026 (row 11).
  * Same model as answering-trades.ts. Billing wording is the neutral wording used on the hub and the
  * after-hours page: per agent hour at published ranges, with how time is counted, any minimum and any
  * night or holiday pricing stated in the written proposal. Competitor prices are as published on the
@@ -26,6 +26,10 @@ const CA_6980_55 = "https://leginfo.legislature.ca.gov/faces/codes_displaySectio
 const BSIS_GUIDE = "https://www.bsis.ca.gov/forms_pubs/locksmith.pdf";
 const WI_DATCP = "https://datcp.wi.gov/Pages/Publications/HiringALocksmith470.aspx";
 const NHTSA_HEATSTROKE = "https://www.nhtsa.gov/campaign/heatstroke";
+const ECFR_1211 = "https://www.ecfr.gov/current/title-16/chapter-II/subchapter-B/part-1211";
+const CPSC_PUB523 = "https://www.cpsc.gov/s3fs-public/pdfs/garage.pdf";
+const DASMA_TDS167 = "https://www.dasma.com/wp-content/uploads/2023/04/TDS167.pdf";
+const OVERHEAD_SAFETY = "https://www.overheaddoor.com/about-garage-doors/garage-door-safety-information";
 
 const PRICE_LINE = (trade: string) =>
   `Callbrisk prices programs per agent hour: $25–$45 onshore, $8–$18 nearshore and $6–$14 offshore. For ${trade}, your written proposal states how time is counted, any monthly minimum and whether nights or holidays are priced differently, before you commit.`;
@@ -1266,7 +1270,7 @@ Frozen locks, dead fobs and holiday travel push lockout calls up in bursts, so a
 - **Nobody is on call.** If no one will drive out tonight, a clear message and a morning callback list may be all you need.
 - **You will not write down an ownership policy.** Agents need your rules for renters, absent owners and business doors; without them, every edge case becomes a page to you.
 
-Landlords and property managers who cover tenant lockouts can see how those lines run on our [property management answering service](/services/answering-services/property-management); car lockouts that end up needing a tow are covered on the [towing answering service](/services/answering-services/towing) page. Or [tell us how many lockout calls you miss and when](/contact).
+Landlords and property managers who cover tenant lockouts can see how those lines run on our [property management answering service](/services/answering-services/property-management); car lockouts that end up needing a tow are covered on the [towing answering service](/services/answering-services/towing) page, and calls about a garage door that will not lock or open are sorted on the [garage door answering service](/services/answering-services/garage-door) page. Or [tell us how many lockout calls you miss and when](/contact).
 
 ## Sources
 
@@ -1280,5 +1284,227 @@ Landlords and property managers who cover tenant lockouts can see how those line
 - PATLive, [pricing](https://www.patlive.com/pricing/), read 22 Dec 2026.
 - Wakeman, [locksmith answering service](https://wakeman.ai/answering-service/locksmith), read 22 Dec 2026.
 - LobbyStack, [pricing](https://lobbystack.com/pricing/), read 22 Dec 2026.`,
+  },
+
+  // ---------------------------------------------------------------------------
+  // Garage door (queue row 11, added 23 Dec 2026). eCFR, CPSC, DASMA, Overhead Door and price pages read 23 Dec 2026.
+  // ---------------------------------------------------------------------------
+  {
+    slug: "garage-door",
+    name: "Garage Door Answering Service",
+    category: "cx",
+    icon: "wrench",
+    shortDescription:
+      "Live agents separate cars shut in by broken springs and doors stuck open at night from opener and estimate calls, read your spring safety wording and page your on-call tech.",
+    metaTitle: "Garage Door Answering Service for Stuck Doors",
+    metaDescription:
+      "Garage door answering service: agents flag cars trapped by a broken spring and doors stuck open at night, read your safety wording and page on-call techs.",
+    primaryKeyword: "garage door answering service",
+    secondaryKeywords: [
+      "answering service for garage door companies",
+      "garage door repair answering service",
+      "after hours garage door answering service",
+      "garage door dispatch service",
+    ],
+    h1: "Garage Door Answering Service for Broken Springs and Stuck Doors",
+    heroSubtitle:
+      "Callbrisk answers your garage door line when your technicians are up a ladder or home for the night: agents learn what the door is doing and whether a car is shut in, read your spring safety wording before anything else, page the on-call technician for the problems you list and schedule opener work, tune-ups and new door estimates into your next free slots. You pay per agent hour, at the rates we publish.",
+    overviewTitle: "What does a garage door answering service do?",
+    benefitsTitle: "Why door companies hand their phones to Callbrisk",
+    processTitle: "How a garage door answering line is set up",
+    guideTitle: "Garage door calls: emergencies, spring safety, intake and cost",
+    intro: [
+      "A garage door answering service staffs a garage door company's phone with live agents who pick up under the company's name, work out from the caller's description whether the door problem is an emergency under the owner's rules, read the owner's safety wording when a spring or cable has failed, page the on-call technician for the calls that qualify and schedule everything else. Callbrisk charges for it per agent hour, using the ranges published on our [pricing page](/pricing).",
+      "Garage door calls are unusual because the dangerous part is often the one the caller wants to fix. A homeowner who heard a bang and now cannot open the door is tempted to lift it by hand, pull the release cord or tighten something above the door. Door manufacturers tell people not to do any of that, so the first job on a broken-spring call is to stop the caller from touching the door, and only then to sort out when a technician can come.",
+      "The second thing that sets a door line apart is that urgency comes from what the door is blocking, not from the repair itself. The same snapped spring is a morning booking for a retiree with a second car and a page right now for a nurse whose only car is shut in before a shift. A door stuck open overnight is a security call, not a comfort one. Agents ask those questions on every call, so your on-call technician is woken for the right reasons.",
+    ],
+    benefits: [
+      {
+        title: "Safety wording read before the booking",
+        text: "On every spring, cable or off-track call, agents read your approved warning first: leave the door where it is, keep people and pets clear, and do not touch springs, cables or brackets.",
+      },
+      {
+        title: "Shut-in cars and open doors paged by your rules",
+        text: "Agents ask whether a vehicle is trapped and whether the door will close and lock, then page your on-call tech for the cases you mark urgent and log the rest for the first window.",
+      },
+      {
+        title: "The truck leaves with the right parts",
+        text: "Door type, width, spring type, opener brand and what the caller heard go into the job notes, so the technician can load springs, cables or an opener before driving out.",
+      },
+      {
+        title: "Estimates booked while the caller is interested",
+        text: "New door and opener enquiries get a measured-estimate appointment where access to your calendar is provided, or a callback with the size and style already noted.",
+      },
+      {
+        title: "Your fee sheet, nothing improvised",
+        text: "If you allow it, agents read your service-call fee and any after-hours charge from your sheet. They never price a spring, a door or an opener on their own.",
+      },
+    ],
+    included: [
+      "Calls answered under your company name, with intake questions written around your door and opener work",
+      "Your spring and cable safety wording, read on every broken-spring, cable or off-track call",
+      "Vehicle-trapped and door-will-not-close questions on every repair call, with your paging rules",
+      "Injury or person-under-door calls sent to 911 first, then paged",
+      "Door, spring and opener details captured for the technician's truck",
+      "Pages to the on-call technician, then a backup, then the owner, each with a logged time",
+      "Repair visits, tune-ups and measured estimates scheduled in your calendar if you give access, otherwise listed for a callback",
+      "Recorded calls plus a morning summary of pages, bookings and safety warnings given",
+    ],
+    process: [
+      {
+        title: "Write your urgent list",
+        text: "We record which door problems page a technician tonight, which wait for the first window, which you refer elsewhere, and the safety wording you want read for springs, cables and doors off their tracks.",
+      },
+      {
+        title: "Load rosters, areas and prices",
+        text: "On-call technicians by area, who handles commercial rolling doors, the towns and gated communities you cover, and your service-call and after-hours fees if you allow agents to read them.",
+      },
+      {
+        title: "Test the hard calls",
+        text: "A broken spring with a car inside at 6 a.m., a door stuck open at midnight, a caller who wants to lift the door by hand and a door that came down on a parked car are run as practice calls before your number is forwarded.",
+      },
+      {
+        title: "Tune it after launch",
+        text: "Together we listen back to early calls, compare every page with your urgent list and trim intake questions your technicians never use.",
+      },
+    ],
+    metrics: [
+      "Urgent calls paged, and minutes from answer to page",
+      "Share of pages the first technician on the rota accepts",
+      "Calls where the safety wording was read (QA audited)",
+      "Calls by problem type and hour",
+      "Repair visits and estimates booked or logged for callback",
+      "Calls referred elsewhere under your rules, with the reason",
+    ],
+    relatedIndustries: ["home-services"],
+    relatedServices: ["answering-services", "after-hours-overflow", "answering-services/locksmith"],
+    faqs: [
+      {
+        q: "How much does a garage door answering service cost?",
+        a: `${PRICE_LINE("a garage door line")} Garage door answering plans we read on 23 December 2026 run from pay-per-call AI at $0.50 a call plus $0.89 a minute, through $99 to $249 AI plans, to live receptionists at $1.60–$2.85 a minute or $8.50–$11.50 a call beyond a bundle; the guide on this page prices an ordinary month and a busy one on each.`,
+      },
+      {
+        q: "What do agents tell a caller whose garage door spring has broken?",
+        a: "They read your approved wording, which usually follows the door industry's own warning: do not open or close the door, by hand or with the opener, until the spring is replaced; keep people, children and pets away from the door; and do not try to remove, adjust or repair springs, cables or brackets. Then they collect the details and book or page by your rules.",
+      },
+      {
+        q: "Can agents help a caller get their car out?",
+        a: "No. With a broken spring the door is carrying weight the spring no longer holds, so agents never coach anyone to lift it or to pull the release cord. They find out when the caller needs the car, page your on-call technician if your rules treat a shut-in car as urgent, and give the caller the time your technician gives.",
+      },
+      {
+        q: "Is a garage door stuck open at night an emergency?",
+        a: "That is your call, and many companies make it a page. Agents ask whether the door will close at all, whether the garage leads into the house and whether anything valuable is inside, then follow your rule: page now, offer the first morning window, or both. Agents never suggest a fix for the door.",
+      },
+      {
+        q: "What if the door closed on someone or will not reverse?",
+        a: "If a person is hurt or caught, agents tell the caller to call 911 at once, using your wording, and then page your technician. If nobody is hurt but the door does not reverse when something is in its path, agents tell the caller to stop using the opener until a technician has checked it, which matches the Consumer Product Safety Commission's advice, and book the visit as a safety repair.",
+      },
+    ],
+    guide: `## Garage door calls by what the door is doing
+
+Most garage door calls describe a symptom, not a part. Agents sort by what the caller can see and what the door is blocking. Treat it as a draft that your own rules replace.
+
+| What the caller reports | Questions the agent asks | Usually goes to | Safety wording read? |
+|---|---|---|---|
+| Someone hurt by the door, or caught under it | Is the person still caught, is anyone with them, address | 911 first, in your wording; then an emergency page to the on-call technician | Yes, your 911 wording |
+| Loud bang, door will not open, car inside | When the car is needed, is there another way to get where they are going, door position | Page on-call if your rules treat a shut-in car as urgent; otherwise first morning window | Yes, spring wording |
+| Door stuck open and will not close at night | Does the garage connect to the house, can the inside door be locked, what is in the garage | Your rule: page now, or first window with the caller told what the technician will check | Yes, if a spring or cable is mentioned |
+| Door hanging crooked, off its track or a cable dangling | Door position, is anything under it, is a car parked partly inside | Page on-call or first window by your rule | Yes, keep clear and do not move the door |
+| Door came down on a parked car | Is anyone hurt, is the car stuck, is the door still on its tracks | Page on-call; caller told not to move the car or door until the technician says so, by your wording | Yes |
+| Door closes, touches something and does not go back up | Has anyone been hurt, how old is the opener, does it happen every time | Safety repair booked as soon as your rules allow; caller told to stop using the opener | Yes, stop using the opener |
+| Opener hums or clicks but the door does not move | Did the caller hear a bang earlier, are springs visible and in one piece | Booked; paged only if a car is shut in | Yes, if a spring may be broken |
+| Remote or keypad stopped working, door works from the wall button | Opener brand, when it started | Booked for the next opening, or your callback list | No |
+| Commercial rolling or sectional door will not open or close | Business name and address, door type, opening or closing time, is the building secure | Page commercial on-call by account rules | Yes, if a spring or cable is mentioned |
+| Tune-up, noisy door, new door or new opener | Address, door size and style, opener age, preferred times | Booked as a visit or measured estimate where access is provided | No |
+| Customer checking on a booked visit | Name or address on the booking | Arrival time as given by your dispatcher or technician; agents do not estimate | n/a |
+
+## What the door industry tells callers about broken springs
+
+The springs that counterbalance a garage door are under heavy tension whether the door is open or closed, which is why the safety wording agents read comes from the door makers themselves rather than from the agent's own judgment.
+
+- The Door & Access Systems Manufacturers Association's [inspection checklist for sectional doors](${DASMA_TDS167}) says that if a spring is broken, the door should not be operated until the spring is replaced, and that springs, cables, brackets and their mounting surfaces should not be removed, repaired or adjusted except by a trained door systems technician.
+- [Overhead Door's safety page](${OVERHEAD_SAFETY}) tells owners not to attempt to repair cables or springs, because they are under high tension and need special tools.
+- The [Consumer Product Safety Commission's garage door safety alert](${CPSC_PUB523}) explains why a damaged door is dangerous to stand near: a door that is badly out of balance can crash to the floor and strike someone beneath it, and doors that bind or stick should be serviced by a professional.
+
+On the phone that becomes four short instructions, read in your words: leave the door where it is; do not use the opener or the release cord to move it; keep children, pets and cars clear of the doorway; and wait for the technician. Agents do not diagnose which spring has failed or whether the door is safe to use, and they never describe how to wind, unwind or replace a spring.
+
+## Doors that will not reverse
+
+Reversal failures are less dramatic than a snapped spring, but they are the problem the federal rule was written for. Under [16 CFR Part 1211](${ECFR_1211}), residential garage door openers made for sale in the United States on or after 1 January 1993 must start reversing a closing door within 2 seconds of contact with an obstruction, and must also have a second safeguard: a connection for a photo eye or edge sensor, a built-in secondary device, or a wall control that has to be held down for the door to close. The CPSC's alert tells owners to test the reverse with a 2x4 laid in the door's path, and if the door does not reverse, to disengage the opener until it is adjusted, repaired or replaced.
+
+That shapes three things on a door line. A caller who says the door "touched the car and kept going" is booked as a safety repair, not a routine one, and told to stop using the opener until your technician has looked at it. A caller with an opener they believe predates 1993 is noted as a replacement estimate lead, because the opener may lack the protection the rule now requires, though only your technician can confirm that. And a caller whose door reverses before it reaches the floor every time is usually a photo eye that is blocked or out of line; agents book it and leave the cause to your technician, unless your rules let them read a simple check.
+
+## What goes into the job notes
+
+Garage door work depends on parts, so the notes matter more than on most answering lines. Every booking or page carries the same fields:
+
+- **Problem in the caller's words:** what they saw or heard, and when
+- **Door position now:** closed, open, partly open, crooked or off its track
+- **Vehicle shut in:** yes or no, and when the caller needs it
+- **Door:** residential or commercial; single or double width; sectional, one-piece or rolling; material if known
+- **Springs, if the caller can see them:** above the door on a bar (torsion) or along the side tracks (extension), and whether one looks broken
+- **Opener:** brand, rough age, and whether the wall button still works
+- **Access:** gate or community code, side door, where the technician should park
+- **Safety wording read:** yes or no, and any warning the caller ignored
+- **Callback number** and the earliest and latest time that works
+
+For a new door or opener estimate, agents add the opening's width and height if the caller has measured, the style or color they have in mind, whether the old opener stays and whether photos can be sent to your office.
+
+## Sample call: a broken spring at 6:40 a.m.
+
+1. The agent picks up with your company greeting and asks what the door is doing.
+2. Caller: there was a loud bang last night, and now the door will not open; the car is inside and the caller starts work at 8:30.
+3. Agent asks whether anyone is hurt or under the door. No one is.
+4. Agent reads your spring wording: leave the door closed, do not pull the release cord or try to lift it, keep the children out of the garage.
+5. Agent records the address, a double sectional door, a torsion bar above the door that "looks split", and a five-year-old opener.
+6. Your rules page a technician for a shut-in car before 9 a.m., so the agent pages: "broken spring suspected, car inside, needed by 8:30, safety wording read".
+7. The technician accepts and gives 7:45. If you allow it, the agent reads your service-call fee and your wording that the repair price is confirmed on site.
+8. The caller hears the arrival time, and the morning summary records it as "spring, car trapped, paged, accepted, wording read".
+
+## How pricing works for a garage door line
+
+${PRICE_LINE("a garage door line")} The [after-hours page](/services/after-hours-overflow) lists everything a proposal covers.
+
+Other services publish these prices (read 23 December 2026). The three AI services listed have pages written for garage door companies; the live services price all trades alike.
+
+| Provider | Who answers | Published price | Counting rule as published |
+|---|---|---|---|
+| AnswerFirst | Live agents | $30 a month plus $1.60–$1.95 a minute, the rate falling with usage | One-second billing; no extra fee for nights, weekends or holidays |
+| Moneypenny | Live agents | 50 minutes $165 (then $2.85); 100 minutes $265 (then $2.65); 250 minutes $555 (then $2.39); 500 minutes $985 (then $2.09) | Up to 180 seconds of wrap-up added, rounded up to the next 30 seconds; spam counts |
+| Smith.ai | Live agents | 30 calls $300 (then $11.50); 90 calls $810 (then $10.50); 300 calls $2,100 (then $8.50) | Per call; spam not charged on lines that pass caller ID |
+| Wakeman | AI | 250 minutes for $99 a month (then 45¢ a minute); 750 minutes for $249 (then 35¢) | Spam never billed |
+| Callbook | AI | $149 a month for 300 minutes, then $0.40 a minute | Not stated on the garage door page |
+| AlloEva | AI | No monthly fee; $0.50 per call answered plus $0.89 a minute, capped at $4.95 a call | Billed per second; robocalls, silent calls and hang-ups free |
+
+As arithmetic only, using those prices and the lowest-cost plan each provider offers at that volume, with two-and-a-half-minute calls because door, spring and opener questions take time (taxes, wrap-up time and add-ons excluded; AnswerFirst shown at both ends of its rate band):
+
+| Month | Calls | Minutes | AnswerFirst | Moneypenny | Smith.ai | Wakeman | Callbook | AlloEva |
+|---|---|---|---|---|---|---|---|---|
+| Ordinary: 100 calls | 100 | 250 | $430.00–$517.50 | $555.00 | $915.00 | $99.00 | $149.00 | $272.50 |
+| Busy: 260 calls | 260 | 650 | $1,070.00–$1,297.50 | $1,298.50 | $2,100.00 | $249.00 | $289.00 | $708.50 |
+
+How the busy month is built: Moneypenny's 500-minute plan plus 150 minutes at $2.09; Smith.ai's 300-call plan covers 260 calls; Wakeman's $249 plan covers 650 minutes; Callbook $149 plus 350 minutes at $0.40; AlloEva 260 × ($0.50 + 2.5 × $0.89). In the ordinary month Smith.ai is the 90-call plan plus 10 calls at $10.50. Ask any provider whether time spent paging your technician or reading safety wording is counted, and what a month with a run of spring failures cost a customer like you.
+
+## When this service does not suit a door company
+
+- **You expect agents to guide repairs.** Spring, cable and track work belongs to your technicians, and agents will not coach it.
+- **No technician takes night calls.** Then a message, the safety warning and an early-morning callback list cover most of what an answering line would.
+- **You sell doors but do not service them.** If most calls are showroom questions, a sales line with estimate booking fits better than an emergency triage script.
+
+Companies that also open locked homes and cars can compare the ownership checks on the [locksmith answering service](/services/answering-services/locksmith); property managers who get door calls from tenants can see how those are triaged in [tenant call handling for property managers](/services/answering-services/property-management). To price your own line, [send us your missed-call count and the hours those calls land in](/contact).
+
+## Sources
+
+- Callbrisk hourly ranges: [callbrisk.com/pricing](/pricing), read 23 Dec 2026.
+- Electronic Code of Federal Regulations, [16 CFR Part 1211, Safety Standard for Automatic Residential Garage Door Operators](${ECFR_1211}) (§ 1211.1 effective date, § 1211.6 entrapment protection, § 1211.7 reversal within 2 seconds), read 23 Dec 2026.
+- U.S. Consumer Product Safety Commission, [Safety Alert: Non-Reversing Automatic Garage Door Openers Are a Hazard (Pub. 523)](${CPSC_PUB523}), read 23 Dec 2026.
+- Door & Access Systems Manufacturers Association, [Technical Data Sheet #167: Residential Sectional Garage Door and Electric Operator Checklist](${DASMA_TDS167}), read 23 Dec 2026.
+- Overhead Door, [Garage door safety information](${OVERHEAD_SAFETY}), read 23 Dec 2026.
+- AnswerFirst, [pricing](https://answerfirst.com/pricing/), read 23 Dec 2026.
+- Moneypenny, [US pricing](https://www.moneypenny.com/us/pricing), read 23 Dec 2026.
+- Smith.ai, [pricing](https://smith.ai/pricing), read 23 Dec 2026.
+- Wakeman, [garage door answering service](https://wakeman.ai/answering-service/garage-door), read 23 Dec 2026.
+- Callbook, [garage door answering service](https://getcallbook.com/industries/garage-door), read 23 Dec 2026.
+- AlloEva, [answering service for garage door companies](https://alloeva.com/en/for/garage-doors), read 23 Dec 2026.`,
   },
 ];

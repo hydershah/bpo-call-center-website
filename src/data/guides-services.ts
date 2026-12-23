@@ -507,10 +507,10 @@ Run a fixed batch with a measured gold set and agree three numbers before it sta
  * terms are set per proposal. The five original trade pages already state this; it-msp was updated to match.
  */
 export const tradeReviews: Record<string, Partial<Offering>> = Object.fromEntries(
-  ["plumbing", "hvac", "property-management", "contractors", "real-estate", "it-msp", "electrician", "restoration", "pest-control", "roofing", "towing", "locksmith"].map(
+  ["plumbing", "hvac", "property-management", "contractors", "real-estate", "it-msp", "electrician", "restoration", "pest-control", "roofing", "towing", "locksmith", "garage-door"].map(
     (slug) => [
       slug,
-      { updated: slug === "locksmith" ? "2026-12-22" : slug === "towing" ? "2026-12-21" : slug === "real-estate" ? "2026-12-17" : slug === "it-msp" ? "2026-12-10" : "2026-12-08" },
+      { updated: slug === "garage-door" ? "2026-12-23" : slug === "locksmith" ? "2026-12-22" : slug === "towing" ? "2026-12-21" : slug === "real-estate" ? "2026-12-17" : slug === "it-msp" ? "2026-12-10" : "2026-12-08" },
     ],
   ),
 );
@@ -556,7 +556,7 @@ Callbrisk bills the agent time spent on your calls at $25–$45 an hour onshore,
 
 The arithmetic is handle minutes ÷ 60 × the hourly rate: 900 minutes is 15 hours, and 15 × $25 = $375 while 15 × $45 = $675. Your own call log gives better inputs than these examples: count last month's answered calls and multiply by a realistic average length.
 
-For comparison, the US Bureau of Labor Statistics puts the 2025 median pay for receptionists at [$18.27 an hour, or $38,010 a year](${BLS_RECEPTIONISTS}). That is about $3,170 a month in wages alone, before payroll taxes, benefits and cover for breaks and leave, and one full-time person is at the desk for roughly 40 of the 168 hours in a week. To compare per-minute, per-call and flat-rate AI plans from other vendors on the same calls, see [what an answering service costs per month by pricing model](/blog/answering-service-cost).
+For comparison, the US Bureau of Labor Statistics puts the 2025 median pay for receptionists at [$18.27 an hour, or $38,010 a year](${BLS_RECEPTIONISTS}). That is about $3,170 a month in wages alone, before payroll taxes, benefits and cover for breaks and leave, and one full-time person is at the desk for roughly 40 of the 168 hours in a week; the [in-house vs virtual receptionist cost comparison](/blog/in-house-receptionist-vs-virtual-receptionist-cost) adds benefits and the hires needed for longer hours. To compare per-minute, per-call and flat-rate AI plans from other vendors on the same calls, see [what an answering service costs per month by pricing model](/blog/answering-service-cost).
 
 Want the same table built from your own numbers? [Send Callbrisk your monthly call count and average call length](/contact) and you get a written proposal with the rate, any minimum and how handle time is measured.
 
@@ -576,6 +576,7 @@ Every answering line runs on a written list of what gets patched through now and
 | Construction | Site problems from active customers | New project inquiries | [Contractor answering service](/services/answering-services/contractors) |
 | Real estate | Hot buyer calls on a listing | Showing reschedules, general questions | [Realtor virtual receptionist](/services/answering-services/real-estate) |
 | IT and MSPs | Outage for a contracted client | Password resets, new requests | [IT answering service](/services/answering-services/it-msp) |
+| Garage doors | Car shut in by a broken spring, door stuck open overnight | Opener tune-ups, new door estimates | [Garage door answering service](/services/answering-services/garage-door) |
 
 ## How do you forward your calls to an answering service?
 
