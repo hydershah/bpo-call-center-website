@@ -1315,7 +1315,7 @@ Landlords and property managers who cover tenant lockouts can see how those line
     guideTitle: "Garage door calls: emergencies, spring safety, intake and cost",
     intro: [
       "A garage door answering service staffs a garage door company's phone with live agents who pick up under the company's name, work out from the caller's description whether the door problem is an emergency under the owner's rules, read the owner's safety wording when a spring or cable has failed, page the on-call technician for the calls that qualify and schedule everything else. Callbrisk charges for it per agent hour, using the ranges published on our [pricing page](/pricing).",
-      "Garage door calls are unusual because the dangerous part is often the one the caller wants to fix. A homeowner who heard a bang and now cannot open the door is tempted to lift it by hand, pull the release cord or tighten something above the door. Door manufacturers tell people not to do any of that, so the first job on a broken-spring call is to stop the caller from touching the door, and only then to sort out when a technician can come.",
+      "Garage door calls are unusual because the dangerous part is often the one the caller wants to fix. A homeowner who heard a bang and now cannot open the door is tempted to lift it by hand, pull the release cord or tighten something above the door. The door industry's own checklist says a door with a broken spring should not be operated until the spring is replaced, and that springs, cables and brackets are work for a trained technician, so the first job on a broken-spring call is to stop the caller from touching the door, and only then to sort out when a technician can come.",
       "The second thing that sets a door line apart is that urgency comes from what the door is blocking, not from the repair itself. The same snapped spring is a morning booking for a retiree with a second car and a page right now for a nurse whose only car is shut in before a shift. A door stuck open overnight is a security call, not a comfort one. Agents ask those questions on every call, so your on-call technician is woken for the right reasons.",
     ],
     benefits: [
@@ -1344,7 +1344,7 @@ Landlords and property managers who cover tenant lockouts can see how those line
       "Calls answered under your company name, with intake questions written around your door and opener work",
       "Your spring and cable safety wording, read on every broken-spring, cable or off-track call",
       "Vehicle-trapped and door-will-not-close questions on every repair call, with your paging rules",
-      "Injury or person-under-door calls sent to 911 first, then paged",
+      "Callers reporting an injury or someone caught under the door told to call 911 first, then your on-call technician paged",
       "Door, spring and opener details captured for the technician's truck",
       "Pages to the on-call technician, then a backup, then the owner, each with a logged time",
       "Repair visits, tune-ups and measured estimates scheduled in your calendar if you give access, otherwise listed for a callback",
@@ -1381,7 +1381,7 @@ Landlords and property managers who cover tenant lockouts can see how those line
     faqs: [
       {
         q: "How much does a garage door answering service cost?",
-        a: `${PRICE_LINE("a garage door line")} Garage door answering plans we read on 23 December 2026 run from pay-per-call AI at $0.50 a call plus $0.89 a minute, through $99 to $249 AI plans, to live receptionists at $1.60–$2.85 a minute or $8.50–$11.50 a call beyond a bundle; the guide on this page prices an ordinary month and a busy one on each.`,
+        a: `${PRICE_LINE("a garage door line")} Garage door answering plans we read on 23 December 2026 run from pay-per-call AI at $0.50 a call plus $0.89 a minute, through $99 to $299 AI plans, to live receptionists at $1.60–$2.85 a minute or $8.50–$11.50 a call beyond a bundle; the guide on this page prices an ordinary month and a busy one on each.`,
       },
       {
         q: "What do agents tell a caller whose garage door spring has broken?",
@@ -1432,7 +1432,7 @@ On the phone that becomes four short instructions, read in your words: leave the
 
 Reversal failures are less dramatic than a snapped spring, but they are the problem the federal rule was written for. Under [16 CFR Part 1211](${ECFR_1211}), residential garage door openers made for sale in the United States on or after 1 January 1993 must start reversing a closing door within 2 seconds of contact with an obstruction, and must also have a second safeguard: a connection for a photo eye or edge sensor, a built-in secondary device, or a wall control that has to be held down for the door to close. The CPSC's alert tells owners to test the reverse with a 2x4 laid in the door's path, and if the door does not reverse, to disengage the opener until it is adjusted, repaired or replaced.
 
-That shapes three things on a door line. A caller who says the door "touched the car and kept going" is booked as a safety repair, not a routine one, and told to stop using the opener until your technician has looked at it. A caller with an opener they believe predates 1993 is noted as a replacement estimate lead, because the opener may lack the protection the rule now requires, though only your technician can confirm that. And a caller whose door reverses before it reaches the floor every time is usually a photo eye that is blocked or out of line; agents book it and leave the cause to your technician, unless your rules let them read a simple check.
+That shapes three things on a door line. A caller who says the door "touched the car and kept going" is booked as a safety repair, not a routine one, and told to stop using the opener until your technician has looked at it. A caller with an opener they believe predates 1993 is noted as a replacement estimate lead, because the opener may lack the protection the rule now requires, though only your technician can confirm that. And a caller whose door reverses before it reaches the floor every time is booked for a visit; agents do not guess at the cause or suggest a fix, which is your technician's job.
 
 ## What goes into the job notes
 
@@ -1472,18 +1472,18 @@ Other services publish these prices (read 23 December 2026). The three AI servic
 | AnswerFirst | Live agents | $30 a month plus $1.60–$1.95 a minute, the rate falling with usage | One-second billing; no extra fee for nights, weekends or holidays |
 | Moneypenny | Live agents | 50 minutes $165 (then $2.85); 100 minutes $265 (then $2.65); 250 minutes $555 (then $2.39); 500 minutes $985 (then $2.09) | Up to 180 seconds of wrap-up added, rounded up to the next 30 seconds; spam counts |
 | Smith.ai | Live agents | 30 calls $300 (then $11.50); 90 calls $810 (then $10.50); 300 calls $2,100 (then $8.50) | Per call; spam not charged on lines that pass caller ID |
-| Wakeman | AI | 250 minutes for $99 a month (then 45¢ a minute); 750 minutes for $249 (then 35¢) | Spam never billed |
-| Callbook | AI | $149 a month for 300 minutes, then $0.40 a minute | Not stated on the garage door page |
+| Wakeman | AI | 250 minutes for $99 a month (then 45¢ a minute); 750 minutes for $249 (then 35¢) | Each call rounded up to the next whole minute; spam never billed |
+| Callbook | AI | $149 a month for 300 minutes, then $0.40 a minute; $299 for 750 minutes, then $0.40 | Each call rounded up to the next whole minute |
 | AlloEva | AI | No monthly fee; $0.50 per call answered plus $0.89 a minute, capped at $4.95 a call | Billed per second; robocalls, silent calls and hang-ups free |
 
-As arithmetic only, using those prices and the lowest-cost plan each provider offers at that volume, with two-and-a-half-minute calls because door, spring and opener questions take time (taxes, wrap-up time and add-ons excluded; AnswerFirst shown at both ends of its rate band):
+As arithmetic only, using those prices and the lowest-cost plan each provider offers at that volume, with two-and-a-half-minute calls because door, spring and opener questions take time, billed as 3 minutes where a provider rounds each call up to the whole minute (taxes, wrap-up time and add-ons excluded; AnswerFirst shown at both ends of its rate band):
 
 | Month | Calls | Minutes | AnswerFirst | Moneypenny | Smith.ai | Wakeman | Callbook | AlloEva |
 |---|---|---|---|---|---|---|---|---|
-| Ordinary: 100 calls | 100 | 250 | $430.00–$517.50 | $555.00 | $915.00 | $99.00 | $149.00 | $272.50 |
-| Busy: 260 calls | 260 | 650 | $1,070.00–$1,297.50 | $1,298.50 | $2,100.00 | $249.00 | $289.00 | $708.50 |
+| Ordinary: 100 calls | 100 | 250 | $430.00–$517.50 | $555.00 | $915.00 | $121.50 | $149.00 | $272.50 |
+| Busy: 260 calls | 260 | 650 | $1,070.00–$1,297.50 | $1,298.50 | $2,100.00 | $259.50 | $311.00 | $708.50 |
 
-How the busy month is built: Moneypenny's 500-minute plan plus 150 minutes at $2.09; Smith.ai's 300-call plan covers 260 calls; Wakeman's $249 plan covers 650 minutes; Callbook $149 plus 350 minutes at $0.40; AlloEva 260 × ($0.50 + 2.5 × $0.89). In the ordinary month Smith.ai is the 90-call plan plus 10 calls at $10.50. Ask any provider whether time spent paging your technician or reading safety wording is counted, and what a month with a run of spring failures cost a customer like you.
+How the busy month is built: Moneypenny's 500-minute plan plus 150 minutes at $2.09; Smith.ai's 300-call plan covers 260 calls; Wakeman and Callbook bill 260 calls as 780 rounded minutes, so Wakeman is its $249 plan plus 30 minutes at 35¢ and Callbook its $299 plan plus 30 minutes at $0.40; AlloEva 260 × ($0.50 + 2.5 × $0.89). In the ordinary month Smith.ai is the 90-call plan plus 10 calls at $10.50, Wakeman bills 300 rounded minutes ($99 plus 50 minutes at 45¢), and Callbook's 300 rounded minutes fit its $149 plan. Ask any provider whether time spent paging your technician or reading safety wording is counted, and what a month with a run of spring failures cost a customer like you.
 
 ## When this service does not suit a door company
 
@@ -1503,8 +1503,8 @@ Companies that also open locked homes and cars can compare the ownership checks 
 - AnswerFirst, [pricing](https://answerfirst.com/pricing/), read 23 Dec 2026.
 - Moneypenny, [US pricing](https://www.moneypenny.com/us/pricing), read 23 Dec 2026.
 - Smith.ai, [pricing](https://smith.ai/pricing), read 23 Dec 2026.
-- Wakeman, [garage door answering service](https://wakeman.ai/answering-service/garage-door), read 23 Dec 2026.
-- Callbook, [garage door answering service](https://getcallbook.com/industries/garage-door), read 23 Dec 2026.
+- Wakeman, [garage door answering service](https://wakeman.ai/answering-service/garage-door) and [pricing](https://wakeman.ai/pricing) (per-call rounding), read 23 Dec 2026.
+- Callbook, [garage door answering service](https://getcallbook.com/industries/garage-door) and [pricing](https://getcallbook.com/pricing) (plans and per-call rounding), read 23 Dec 2026.
 - AlloEva, [answering service for garage door companies](https://alloeva.com/en/for/garage-doors), read 23 Dec 2026.`,
   },
 ];

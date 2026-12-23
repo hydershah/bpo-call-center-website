@@ -71,7 +71,7 @@ Each row below was copied from the provider's own pricing page on 23 December 20
 | NextPhone | Scale | $599 | Unlimited inbound calls | None | Flat monthly | [pricing page](https://www.getnextphone.com/pricing) |
 | LobbyStack | Starter | $30 | 150 voice minutes | $0.20 a minute | Not stated; calls under 10 seconds not counted | [pricing page](https://lobbystack.com/pricing/) |
 | LobbyStack | Pro | $100 | 500 voice minutes | $0.18 a minute | Not stated; calls under 10 seconds not counted | [pricing page](https://lobbystack.com/pricing/) |
-| HelpSquad (dedicated assistant) | Patient-facing voice, full-time | $10–$13 an hour | Hours worked | n/a | Hours actually worked, billed in arrears | [pricing page](https://helpsquad.com/pricing/) |
+| HelpSquad (dedicated assistant) | Core roles, full-time (front desk, scheduling, intake, patient-facing phone) | $8–$13 an hour | Hours worked | n/a | Hours actually worked, billed in arrears | [pricing page](https://helpsquad.com/pricing/) |
 | Callbrisk | Answering, per agent hour | $25–$45 an hour onshore, $8–$18 nearshore, $6–$14 offshore | Handle time on your calls | n/a | How handle time is measured is set in your proposal | [pricing page](/pricing) |
 
 Want your own month priced this way? [Send Callbrisk last month's call count and average call length](/contact) for a written quote that states the rate, any minimum and how handle time is measured.
@@ -84,7 +84,7 @@ The increment is only half of the rule. What else is added to a call, and which 
 |---|---|---|---|---|
 | Specialty Answering Service | Not stated | Not stated | Not stated in the page text | Patching $0.10 a minute; IVR and voicemail $0.15 a minute; sub-accounts $10 a month; no setup fee |
 | AnswerMTI | Says you pay only for time agents spend on the phone with your callers | Not stated | 24/7/365 included; no surcharge stated | Says no plan feature costs extra |
-| MAP Communications | Not stated | Not stated | 24/7 coverage on every plan; no surcharge stated | None listed |
+| MAP Communications | Not stated | Not stated | 24/7 coverage on every plan; no surcharge listed, though the page's general advice says after-hours or holiday support can add cost | None listed |
 | PATLive | Not billed: no charge for after-call notes, message entry or wrap-up | Not stated | No night or weekend fees; holidays included | Plus government taxes and fees |
 | AnswerFirst | Not stated | Not stated | No extra fee for nights, weekends or holidays | Possible one-time fee for complex setups; extra forwarding numbers $3 a month |
 | Moneypenny (live) | Up to 180 seconds per call is billed | Spam, telemarketing, automated and silent calls all count; time callers wait for a receptionist is not charged | Same price as weekdays | Sub-accounts $25 a month and extra lines $5 a month from 1 January 2027 |
@@ -112,7 +112,7 @@ The arithmetic: billed seconds × 200 ÷ 60 × $1.50. If 60 seconds of wrap-up i
 
 - **What was read:** each provider's own pricing page, plus ReceptionHQ's after-hours FAQ for its surcharge hours, all opened on 23 December 2026. Earlier versions of this table were read on 8 and 15 December 2026.
 - **What is listed:** plan name, monthly price, what the plan includes, the overage rate and the billing increment, worded as the provider publishes them. "Not stated" means the page we read did not say.
-- **What was left out:** annual-prepay discounts, free trials and promotions, enterprise and custom-quote plans, chat-only and outbound plans, and Ruby, whose pricing page shows two sets of plan prices without a billing term we could tie to each set.
+- **What was left out:** annual-prepay discounts, free trials and promotions, enterprise and custom-quote plans, PATLive's larger bundles (1,000 to 5,000 minutes, behind its "show larger plans" link), chat-only and outbound plans, and Ruby, whose pricing page shows two sets of plan prices without a billing term we could tie to each set.
 - **Callbrisk's row:** answering is billed as handle time per agent hour at the published ranges, and spam and wrong-number calls are not billed. How handle time is measured, any minimum and any night, weekend or holiday rate are set in a written proposal and are not published.
 - **Prices change.** This is a snapshot as of 23 December 2026. Check the provider's page before you buy; when we re-read the pages, the date above changes with them.
 
