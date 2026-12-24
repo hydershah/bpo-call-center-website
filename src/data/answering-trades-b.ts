@@ -1514,7 +1514,7 @@ Companies that also open locked homes and cars can compare the ownership checks 
   },
 
   // ---------------------------------------------------------------------------
-  // Snow removal (queue row 19, added 24 Dec 2026). NYC DSNY, MEMA, CDC, ESFI and price pages read 24 Dec 2026.
+  // Snow removal (queue row 19, added 24 Dec 2026). NYC DSNY, Mass.gov (MEMA/DFS/OPSI), CDC, ESFI and price pages read 24 Dec 2026.
   // ---------------------------------------------------------------------------
   {
     slug: "snow-removal",
@@ -1608,7 +1608,7 @@ Companies that also open locked homes and cars can compare the ownership checks 
     faqs: [
       {
         q: "How much does a snow removal answering service cost?",
-        a: `${PRICE_LINE("a snow removal line")} Plans we read on 24 December 2026 run from AI services at $29–$349 a month to live receptionists at $44 a month plus $1.54 a minute, or $300 for 30 calls; the guide on this page prices a quiet month and a month with one storm week on each.`,
+        a: `${PRICE_LINE("a snow removal line")} Plans we read on 24 December 2026 run from AI services at $29–$499 a month to live receptionists at $44 a month plus $1.54 a minute, or $300 for 30 calls; the guide on this page prices a quiet month and a month with one storm week on each.`,
       },
       {
         q: "What happens when a caller says someone slipped on a lot we cleared?",
@@ -1633,10 +1633,10 @@ On a storm day the first question is who is calling and what they are owed. This
 
 | Caller | What the agent asks | Usually goes to | Instruction read first? |
 |---|---|---|---|
-| Anyone reporting a person hurt after a fall, or someone who cannot get up | Is the person breathing and responsive, is someone with them, exact location | 911 first, in your wording; then an immediate page to the owner with an incident note | Yes, your 911 wording |
-| A commercial tenant or manager reporting a sagging roof, cracking sounds or doors that suddenly will not close | Is anyone still inside, which building, when it started | Leave the building and call 911 from outside; then page the owner | Yes, evacuation wording |
+| Anyone reporting a person hurt after a fall, or someone who cannot get up | Exact location, whether someone is with the person | 911 first, in your wording; then an immediate page to the owner with an incident note | Yes, your 911 wording |
+| A commercial tenant or manager reporting a sagging roof, cracking or popping sounds, or doors that pop open or stick | Is anyone still inside, which building, when it started | Leave the building and call 911 from outside; then page the owner | Yes, evacuation wording |
 | A caller who sees a power line on the ground in a lot or driveway | Where the line is, whether anything or anyone is touching it | Stay at least 35 feet away and call 911; page the crew lead so no truck is sent near it | Yes, downed-line wording |
-| Someone waiting in a running car that is buried in snow | Is the tailpipe clear, is anyone feeling unwell | Told to make sure the tailpipe is free of snow; 911 if anyone feels ill; then logged | Yes, tailpipe wording |
+| Someone waiting in a running car that is buried in snow | Where the car is, whether anyone feels unwell | Told that snow blocking the tailpipe can let carbon monoxide build up inside; 911 if anyone feels ill; then logged | Yes, tailpipe wording |
 | Seasonal contract customer: lot or walks not done yet | Account name or address, what is still uncleared, opening time | Logged to the route list in contract-tier order; paged only if your rules say a deadline is at risk | No |
 | Property manager or HOA: salt needed before opening, re-push after drifting | Site, area affected, deadline | Crew lead paged by account rules, or logged for the next pass | No |
 | Per-push or per-event customer asking for a visit | Address, depth on the ground, scope wanted | Logged and confirmed against your per-push terms | No |
@@ -1647,11 +1647,11 @@ On a storm day the first question is who is calling and what they are owed. This
 
 ## Safety lines agents read
 
-Agents read your approved wording; it is based on public guidance, and none of it asks a caller to inspect anything themselves.
+Agents read your approved wording, based on the public guidance below. They do not ask callers to inspect a roof, a line or any damage themselves.
 
-- **Possible roof collapse.** The Massachusetts Emergency Management Agency's [roof collapse safety page](${MEMA_ROOF}) lists warning signs such as a sagging roof, creaking or popping sounds, and doors that pop open or stick, and tells people who see them to leave the building immediately and call 911 from outside.
+- **Possible roof collapse.** Massachusetts' [roof collapse safety page](${MEMA_ROOF}), from its emergency management agency and fire and building safety offices, lists warning signs such as a sagging roof, creaking or popping sounds, and doors that pop open or are hard to open, and tells people who see them to leave the building immediately and call 911 from outside.
 - **Downed power lines.** The Electrical Safety Foundation's [downed-line guidance](${ESFI_DOWNED}) says to assume every downed line is live, to keep at least 35 feet away and to call 911.
-- **A car buried in snow.** The CDC's [winter storm safety message](${CDC_TAILPIPE}) warns that a tailpipe blocked by snow can fill a car with carbon monoxide, which has no smell or color, so agents tell a caller in a running car to make sure the tailpipe is clear.
+- **A car buried in snow.** The CDC's [winter storm safety message](${CDC_TAILPIPE}) warns that if snow blocks a tailpipe, carbon monoxide, which has no smell or color, can build up quickly inside the vehicle. Agents pass that warning to a caller sitting in a running car buried in snow and tell them to call 911 if anyone feels ill.
 
 Agents do not tell callers whether a walk is safe to use, how to treat ice themselves or whether a roof needs clearing; those questions go to you.
 
@@ -1698,7 +1698,7 @@ For an incident report, agents add the date and time it happened, the exact spot
 
 ${PRICE_LINE("a snow removal line")} The [after-hours page](/services/after-hours-overflow) lists everything a proposal covers.
 
-Because Callbrisk bills handle time, a quiet week uses few billable hours and a storm week uses as many as its calls take. As arithmetic only, with 3.5-minute calls: an ordinary week of 25 calls is 87.5 handle minutes, or $36.46–$65.63 onshore; a storm week of 200 calls is 700 minutes (11.67 hours), or $291.67–$525.00 onshore, $93.33–$210.00 nearshore and $70.00–$163.33 offshore. Spam and wrong-number calls are not billed. Those figures come before any minimum, and how handle time is measured is set in your proposal.
+Because Callbrisk bills handle time, a quiet week uses few billable hours and a storm week uses as many as its calls take. As arithmetic only, with 3.5-minute calls: an ordinary week of 25 calls is 87.5 handle minutes, or $36.46–$65.63 onshore; a storm week of 200 calls is 700 minutes (11.67 hours), or $291.67–$525.00 onshore, $93.33–$210.00 nearshore and $70.00–$163.33 offshore. On the month assumptions used in the comparison below, a quiet month is 350 handle minutes ($145.83–$262.50 onshore) and a month with one storm week is 962.5 minutes ($401.04–$721.88 onshore). Spam and wrong-number calls are not billed. Those figures come before any minimum, and how handle time is measured is set in your proposal.
 
 Other services publish these prices (read 24 December 2026). Goodcall and Dialzara have pages written for snow removal companies; the others price every trade alike.
 
@@ -1714,7 +1714,7 @@ Other services publish these prices (read 24 December 2026). Goodcall and Dialza
 
 As arithmetic only: an ordinary week brings 25 calls and a storm week 200; every call lasts 3.5 minutes, billed as 4 where a provider rounds each call up to the whole minute; for Goodcall every call is counted as a different caller, the most it can be. A quiet month is four ordinary weeks (100 calls, 350 minutes); a storm month swaps one of them for a storm week (275 calls, 962.5 minutes). Taxes, patching and add-ons are excluded.
 
-| Provider | Quiet month | Storm month, on the plan that fits it | Storm month, left on the quiet month's plan | What the storm week added |
+| Provider | Quiet month | Storm month, on the plan that fits it | Storm month, left on the quiet month's plan | What the storm week added, on the plan that fits |
 |---|---|---|---|---|
 | Specialty Answering Service | $456.20 | $1,199.00 | $1,338.20 | $742.80 |
 | PATLive | $573.50 | $1,499.00 | $1,731.13 | $925.50 |
@@ -1740,7 +1740,7 @@ Contractors who also handle roofs after heavy snow can see how leak and storm-da
 
 - Callbrisk hourly ranges: [callbrisk.com/pricing](/pricing), read 24 Dec 2026.
 - New York City Department of Sanitation, [Snow and ice removal laws](${NYC_DSNY}) (sidewalk timeframes, four-foot path, fines), read 24 Dec 2026.
-- Massachusetts Emergency Management Agency, [Roof collapse and snow removal safety information](${MEMA_ROOF}), read 24 Dec 2026.
+- Commonwealth of Massachusetts (Office of Public Safety and Inspections, Department of Fire Services and Massachusetts Emergency Management Agency), [Roof collapse and snow removal safety information](${MEMA_ROOF}), read 24 Dec 2026.
 - Electrical Safety Foundation, [Downed power line safety](${ESFI_DOWNED}), read 24 Dec 2026.
 - Centers for Disease Control and Prevention, [Clear snow from tailpipes](${CDC_TAILPIPE}), read 24 Dec 2026.
 - Specialty Answering Service, [pricing](https://www.specialtyansweringservice.net/pricing/), read 24 Dec 2026.

@@ -1038,7 +1038,7 @@ Read 24 December 2026 (eCFR current to 22 December 2026).
       },
       {
         q: "Are B2B cold calls subject to the Do Not Call Registry?",
-        a: "The National Do Not Call Registry protects home and wireless numbers that people register, and the Telemarketing Sales Rule exempts most calls to businesses, apart from its rules against misrepresentation and calls selling nondurable office or cleaning supplies. Many professionals list a personal cell phone, though, and states can keep their own lists: Texas runs a state no-call list that callers must honor within 60 days of a number appearing on it. We scrub numbers that could be personal lines and honor every do-not-call request, whether or not a rule requires it.",
+        a: "The National Do Not Call Registry protects home and wireless numbers that people register, and the Telemarketing Sales Rule exempts most calls to businesses, apart from its rules against misrepresentation and calls selling nondurable office or cleaning supplies. Many professionals list a personal cell phone, though, and states can keep their own lists: in Texas, telemarketers may not call a number once it has been on the state no-call list for more than 60 days. We scrub numbers that could be personal lines and honor every do-not-call request, whether or not a rule requires it.",
       },
       {
         q: "How long does it take for an outsourced SDR team to ramp?",

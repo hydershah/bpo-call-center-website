@@ -920,7 +920,7 @@ How to read the table:
 
 - **"From" prices are floors.** Belkins, CIENCE and Abstrakt publish starting prices, and Callbox labels its figure an estimate. Treat them as the lowest price you are likely to see, not the likely one.
 - **The scope differs from row to row.** Belkins's pay-per-appointment product runs email and LinkedIn only; Insource Leads, Workava and SalesRoads describe calling programs; Martal counts qualified leads rather than meetings; Smith.ai books inbound callers and does no prospecting. A lower price can mean a narrower job.
-- **One vendor's pages can disagree.** Callbox's own cost guide, updated 20 October 2026, cites $16,000 to $32,000 a month per pod on a minimum one-quarter contract, against the $7,667 estimate and the six-month FAQ answer. Workava's FAQ calls its plans month to month, while its contract-terms answer describes a three-month initial term. Ask which figure goes into your contract.
+- **One vendor's pages can disagree.** Callbox's own cost guide, updated 20 October 2026, cites $16,000 to $32,000 a month per pod on a minimum one-quarter contract, against the $7,667 estimate and the six-month FAQ answer. Workava's homepage advertises month-to-month work, while its pricing page sets a three-month initial term that renews in three-month blocks. Ask which figure goes into your contract.
 - **Several vendors publish no number.** SalesHive, Leadium, SalesAR and Operatix ask for a call or a budget range instead, so they are not in the table.
 
 ## Monthly plans converted to a cost per held meeting
@@ -1118,7 +1118,7 @@ Every page below was opened on 24 December 2026. Pricing pages for Belkins, Inso
 
 - Belkins, [pay-per-appointment pricing](https://belkins.io/pay-per-appointment) and [B2B appointment setting costs and pricing models](https://belkins.io/blog/appointment-setting-costs-pricing-models).
 - Insource Leads, [pricing](https://insourceleads.com/pricing) (Cold Call Program and Managed GTM).
-- Workava, [managed outbound pricing](https://workava.com/pricing/managed-outbound) (plans, meeting fees, FAQ and contract terms).
+- Workava, [managed outbound pricing](https://workava.com/pricing/managed-outbound) (plans, meeting fees and contract terms) and [homepage](https://workava.com/) (month-to-month claim).
 - CIENCE, [pricing](https://www.cience.com/pricing) (fees, bonus rule and setup).
 - Abstrakt, [Outbound BDR](https://www.abstraktmg.com/outbound-bdr/) (price, add-ons and terms).
 - Callbox, [pricing](https://www.callboxinc.com/lead-generation-pricing/), [FAQ](https://www.callboxinc.com/faqs/) and [B2B appointment setting cost guide](https://www.callboxinc.com/lead-generation/b2b-appointment-setting-pricing/).
