@@ -2,7 +2,8 @@ import type { Offering } from "@/lib/types";
 
 /**
  * Trade answering pages added 8 Dec 2026 (backlog CB-14): electrician, restoration, pest control, roofing;
- * towing added 21 Dec 2026 (new-pages-queue row 9); locksmith added 22 Dec 2026 (row 10); garage door added 23 Dec 2026 (row 11).
+ * towing added 21 Dec 2026 (new-pages-queue row 9); locksmith added 22 Dec 2026 (row 10); garage door added 23 Dec 2026 (row 11);
+ * snow removal added 24 Dec 2026 (row 19).
  * Same model as answering-trades.ts. Billing wording is the neutral wording used on the hub and the
  * after-hours page: per agent hour at published ranges, with how time is counted, any minimum and any
  * night or holiday pricing stated in the written proposal. Competitor prices are as published on the
@@ -30,6 +31,10 @@ const ECFR_1211 = "https://www.ecfr.gov/current/title-16/chapter-II/subchapter-B
 const CPSC_PUB523 = "https://www.cpsc.gov/s3fs-public/pdfs/garage.pdf";
 const DASMA_TDS167 = "https://www.dasma.com/wp-content/uploads/2023/04/TDS167.pdf";
 const OVERHEAD_SAFETY = "https://www.overheaddoor.com/about-garage-doors/garage-door-safety-information";
+const NYC_DSNY = "https://www.nyc.gov/site/dsny/what-we-do/snow-response/snow-laws.page";
+const MEMA_ROOF = "https://www.mass.gov/info-details/roof-collapse-and-snow-removal-safety-information";
+const ESFI_DOWNED = "https://www.esfi.org/downed-power-line-electrical-safety-downed-and-dangerous/";
+const CDC_TAILPIPE = "https://www.cdc.gov/natural-disasters/psa-toolkit/clear-snow-from-tailpipes.html";
 
 const PRICE_LINE = (trade: string) =>
   `Callbrisk prices programs per agent hour: $25–$45 onshore, $8–$18 nearshore and $6–$14 offshore. For ${trade}, your written proposal states how time is counted, any monthly minimum and whether nights or holidays are priced differently, before you commit.`;
@@ -808,7 +813,7 @@ As arithmetic only: a storm month of 400 calls at three minutes each is 1,200 mi
 - **You have no crew who will tarp at night.** Then leaks can only be logged for the morning.
 - **You want outbound calls to past inquiries.** That is [roofing lead generation](/industries/roofing), not an answering line.
 
-Roofing leaks often become [water damage restoration](/services/answering-services/restoration) jobs; [tell us about your call volume and storm season](/contact) and we will suggest coverage hours and a delivery option.
+Roofing leaks often become [water damage restoration](/services/answering-services/restoration) jobs, and roofers who plow and salt in winter can see how storm-day calls are sorted by contract on the [snow removal answering service](/services/answering-services/snow-removal) page; [tell us about your call volume and storm season](/contact) and we will suggest coverage hours and a delivery option.
 
 ## Sources
 
@@ -1506,5 +1511,244 @@ Companies that also open locked homes and cars can compare the ownership checks 
 - Wakeman, [garage door answering service](https://wakeman.ai/answering-service/garage-door) and [pricing](https://wakeman.ai/pricing) (per-call rounding), read 23 Dec 2026.
 - Callbook, [garage door answering service](https://getcallbook.com/industries/garage-door) and [pricing](https://getcallbook.com/pricing) (plans and per-call rounding), read 23 Dec 2026.
 - AlloEva, [answering service for garage door companies](https://alloeva.com/en/for/garage-doors), read 23 Dec 2026.`,
+  },
+
+  // ---------------------------------------------------------------------------
+  // Snow removal (queue row 19, added 24 Dec 2026). NYC DSNY, Mass.gov (MEMA/DFS/OPSI), CDC, ESFI and price pages read 24 Dec 2026.
+  // ---------------------------------------------------------------------------
+  {
+    slug: "snow-removal",
+    name: "Snow Removal Answering Service",
+    category: "cx",
+    icon: "snowflake",
+    shortDescription:
+      "Live agents sort storm-day calls by contract tier, log every lot and driveway with its trigger and deadline, route slip-and-fall reports to the owner and read 911 wording when lives are at risk.",
+    metaTitle: "Snow Removal Answering Service for Storm Days",
+    metaDescription:
+      "Snow removal answering service: agents sort storm calls by contract tier, log each site's trigger and deadline and route slip-and-fall reports to the owner.",
+    primaryKeyword: "snow removal answering service",
+    secondaryKeywords: [
+      "snow plow answering service",
+      "snow removal dispatch",
+      "answering service for snow plowing companies",
+      "snow and ice management answering service",
+    ],
+    h1: "Snow Removal Answering Service for Storm Surges and Contract Accounts",
+    heroSubtitle:
+      "Callbrisk answers your snow line while every driver is out pushing: agents find out whether the caller holds a seasonal contract, a per-push account or nothing at all, log the site with its trigger depth and opening deadline, route injury and damage reports to you by your rules and keep one-time requests in a separate queue. You pay per agent hour, at the rates we publish.",
+    overviewTitle: "What does a snow removal answering service do?",
+    benefitsTitle: "Why plow and salting contractors hand the phones to Callbrisk",
+    processTitle: "How a snow removal answering line is set up",
+    guideTitle: "Snow removal calls: contract tiers, incidents, site notes and storm-week cost",
+    intro: [
+      "A snow removal answering service puts live agents on a plowing and salting company's line. They answer in the company's name, check whether the caller is a contract customer, record the property with its scope and the deadline the customer is working to, hand storm-day requests to the route list in the order the owner sets, and pass injury and damage reports straight to the owner. Callbrisk bills for it per agent hour, at the ranges on our [pricing page](/pricing).",
+      "Snow work runs on a calendar unlike most trades. For weeks the phone barely rings, then a storm lands overnight and every commercial account, homeowner and property manager calls in the same few hours, most of them asking a version of the same question: when will my lot be done? The owner is driving a truck at that moment, not sitting at a desk, so the line has to sort callers by what they are owed under their contract without promising arrival times nobody has given.",
+      "The other job is paperwork. Snow contractors live with slip-and-fall reports and damage claims: a tenant who fell on a walk, a plow that clipped a mailbox or a curb. Those calls go to the owner with the facts recorded in the caller's own words, and agents say nothing about fault, coverage or what happens next. When a caller describes someone hurt, a roof that is sagging or a power line on the ground, agents give 911 instructions first.",
+    ],
+    benefits: [
+      {
+        title: "Contract customers ahead of the queue",
+        text: "Agents ask for the account name or service address first, match it to your customer list and route seasonal, per-push and one-time callers the way your tiers say.",
+      },
+      {
+        title: "A site list your drivers can work from",
+        text: "Every storm call is logged with the address, what is being cleared, the trigger written in the contract and any opening time, so routes can be re-sequenced instead of callbacks returned.",
+      },
+      {
+        title: "Incident reports kept clean",
+        text: "Falls and damage reports reach you with the date, time, spot and conditions as the caller describes them. Agents do not apologize for, explain or discuss liability.",
+      },
+      {
+        title: "Status answers only from your dispatcher",
+        text: "Callers asking when the plow will come hear the window your dispatcher has given, or that their site is on today's list. Agents never guess at a time.",
+      },
+      {
+        title: "One-time requests handled by your rule",
+        text: "Non-contract callers can be waitlisted, quoted from your price sheet, booked for after the storm or politely declined, as you decide before the season starts.",
+      },
+    ],
+    included: [
+      "Calls answered under your company name, with intake written around contract tiers and service scope",
+      "Customer list checks by account name or address, so contract callers are recognized on the first question",
+      "Site notes with scope, size, trigger depth and deadline for every storm-day request",
+      "Callers reporting an injury, a sagging roof or a downed power line given 911 instructions first, then you paged",
+      "Slip-and-fall and property damage reports routed to the owner with the caller's account recorded word for word",
+      "Pages to the crew lead, then a backup, then the owner, each with a logged time",
+      "Pre-season site visits and contract quotes booked in your calendar where access is provided, otherwise listed for a callback",
+      "Recorded calls plus a summary after each storm of requests, incidents, pages and waitlisted callers",
+    ],
+    process: [
+      {
+        title: "Write your tiers and storm rules",
+        text: "We record who counts as seasonal, per-push and one-time, the order each tier is served, which calls page someone mid-storm and what agents say about one-time work while snow is falling.",
+      },
+      {
+        title: "Load your customer and site list",
+        text: "Account names, service addresses, scope per site, the trigger depth and deadlines in each contract, gate codes and the crew lead for each route, refreshed before the season and whenever accounts change.",
+      },
+      {
+        title: "Rehearse the bad nights",
+        text: "A clinic lot that must be open by 7 a.m., a tenant who slipped on a walk, a caller sitting in a car buried to the tailpipe and a homeowner with no contract who wants to be first are run as practice calls before your number is forwarded.",
+      },
+      {
+        title: "Review after the first storm",
+        text: "We listen back to the first storm's calls with you, compare each page with your rules and cut questions your drivers never needed.",
+      },
+    ],
+    metrics: [
+      "Storm-day calls by tier and hour",
+      "Minutes from answer to page on incident and life-safety calls",
+      "Site notes completed with scope, trigger and deadline (QA audited)",
+      "Incident reports routed to the owner, with time sent",
+      "One-time callers waitlisted, quoted or declined under your rules",
+      "Pre-season visits and contract quotes booked or logged for callback",
+    ],
+    relatedIndustries: ["home-services"],
+    relatedServices: ["answering-services", "after-hours-overflow", "answering-services/roofing"],
+    faqs: [
+      {
+        q: "How much does a snow removal answering service cost?",
+        a: `${PRICE_LINE("a snow removal line")} Plans we read on 24 December 2026 run from AI services at $29–$499 a month to live receptionists at $44 a month plus $1.54 a minute, or $300 for 30 calls; the guide on this page prices a quiet month and a month with one storm week on each.`,
+      },
+      {
+        q: "What happens when a caller says someone slipped on a lot we cleared?",
+        a: "If anyone is hurt and needs help, agents tell the caller to call 911 first. Then they take the report: who called, the date and time, the exact spot, what the caller says happened and the conditions they describe. The report goes to you, by page or in the morning, under your rule. Agents do not comment on fault, insurance or whether the area had been treated.",
+      },
+      {
+        q: "Can agents tell customers when the plow will arrive?",
+        a: "Only what your dispatcher or driver has said. During a storm, agents can confirm that a site is on the day's list and pass along a window if one has been given. They do not estimate times, and requests to move up the list go to whoever you name.",
+      },
+      {
+        q: "Will agents take one-time requests from people without a contract?",
+        a: "That is your decision before the season starts. Common choices are a waitlist served after contract sites, a quote read from your price sheet, a booking for the day after the storm, or a polite no while snow is falling. Agents follow the rule you set.",
+      },
+      {
+        q: "Do agents know each customer's trigger depth?",
+        a: "Only if you give it to us. Many contracts name the snowfall depth that starts a visit. If your customer list includes that trigger, agents record it on each storm call so the request and the contract line up; if not, agents note the depth the caller reports and leave the decision to you.",
+      },
+    ],
+    guide: `## Snow removal calls by caller type
+
+On a storm day the first question is who is calling and what they are owed. This is a starting table; your own tiers and rules replace it.
+
+| Caller | What the agent asks | Usually goes to | Instruction read first? |
+|---|---|---|---|
+| Anyone reporting a person hurt after a fall, or someone who cannot get up | Exact location, whether someone is with the person | 911 first, in your wording; then an immediate page to the owner with an incident note | Yes, your 911 wording |
+| A commercial tenant or manager reporting a sagging roof, cracking or popping sounds, or doors that pop open or stick | Is anyone still inside, which building, when it started | Leave the building and call 911 from outside; then page the owner | Yes, evacuation wording |
+| A caller who sees a power line on the ground in a lot or driveway | Where the line is, whether anything or anyone is touching it | Stay at least 35 feet away and call 911; page the crew lead so no truck is sent near it | Yes, downed-line wording |
+| Someone waiting in a running car that is buried in snow | Where the car is, whether anyone feels unwell | Told that snow blocking the tailpipe can let carbon monoxide build up inside; 911 if anyone feels ill; then logged | Yes, tailpipe wording |
+| Seasonal contract customer: lot or walks not done yet | Account name or address, what is still uncleared, opening time | Logged to the route list in contract-tier order; paged only if your rules say a deadline is at risk | No |
+| Property manager or HOA: salt needed before opening, re-push after drifting | Site, area affected, deadline | Crew lead paged by account rules, or logged for the next pass | No |
+| Per-push or per-event customer asking for a visit | Address, depth on the ground, scope wanted | Logged and confirmed against your per-push terms | No |
+| Homeowner with no contract during a storm | Address, driveway size, deadline | Your rule: waitlist, quote from your sheet, next-day booking or a polite no | No |
+| Report of a fall with no injury needing care, or plow damage to a car, mailbox, curb or lawn | Date and time, exact spot, what happened in the caller's words, photos available | The owner, by page or in the morning under your rule; no comment on fault | No |
+| Pre-season contract inquiry | Property type, size, scope, start date | Site visit or quote callback booked | No |
+| Invoice or billing question | Account and invoice number | Office, next business day | No |
+
+## Safety lines agents read
+
+Agents read your approved wording, based on the public guidance below. They do not ask callers to inspect a roof, a line or any damage themselves.
+
+- **Possible roof collapse.** Massachusetts' [roof collapse safety page](${MEMA_ROOF}), from its emergency management agency and fire and building safety offices, lists warning signs such as a sagging roof, creaking or popping sounds, and doors that pop open or are hard to open, and tells people who see them to leave the building immediately and call 911 from outside.
+- **Downed power lines.** The Electrical Safety Foundation's [downed-line guidance](${ESFI_DOWNED}) says to assume every downed line is live, to keep at least 35 feet away and to call 911.
+- **A car buried in snow.** The CDC's [winter storm safety message](${CDC_TAILPIPE}) warns that if snow blocks a tailpipe, carbon monoxide, which has no smell or color, can build up quickly inside the vehicle. Agents pass that warning to a caller sitting in a running car buried in snow and tell them to call 911 if anyone feels ill.
+
+Agents do not tell callers whether a walk is safe to use, how to treat ice themselves or whether a roof needs clearing; those questions go to you.
+
+## Deadlines callers will mention
+
+Many commercial callers are working against an opening time; property owners in some cities are working against a sidewalk rule. New York City's Department of Sanitation, for example, publishes [these clearing timeframes](${NYC_DSNY}) for sidewalks:
+
+| Snowfall ends | Sidewalk must be cleared |
+|---|---|
+| 7:00 a.m. to 4:59 p.m. | Within 4 hours |
+| 5:00 p.m. to 8:59 p.m. | Within 14 hours |
+| 9:00 p.m. to 6:59 a.m. | By 11:00 a.m. |
+
+The same page sets fines of $100 for a first offense, $150 for a second and $250 after that, and says the cleared path must be at least four feet wide. Other cities set their own rules. Agents record the deadline the caller states and your rules decide the priority; they do not explain local law to callers.
+
+## What goes into the site notes
+
+Every storm-day request, page and booking carries the same fields, so a dispatcher can re-order routes from the list alone:
+
+- **Account:** name on the contract, or "no contract"
+- **Tier:** seasonal, per-push, per-event or one-time, as your list shows it
+- **Service address** and property type: home, retail lot, office, clinic, apartment or HOA
+- **Scope:** driveway, parking lot, sidewalks, stairs and ramps, salt or other de-icing
+- **Size:** car spaces, driveway length or square footage, if the caller knows it
+- **Trigger depth** from the contract, if you set one, and the depth the caller reports on the ground
+- **Deadline:** opening time, shift change or a city sidewalk rule the caller mentions
+- **Obstacles:** parked cars, gates and codes, fire hydrants, curbs or stakes to avoid
+- **Callback number** and the best time to reach someone on site
+
+For an incident report, agents add the date and time it happened, the exact spot, what the caller says happened, the conditions they describe, whether anyone was hurt, whether photos exist and whether the caller has already contacted anyone else about it.
+
+## Sample call: a clinic lot at 5:10 a.m.
+
+1. The agent answers with your greeting and asks for the account name or service address.
+2. Caller: the office manager of a medical clinic on your seasonal list; about four inches fell overnight and the clinic opens at 7:00.
+3. The agent finds the account, sees the contract trigger you loaded and notes that the reported depth is above it.
+4. The agent records the scope (front lot, walkway, entrance ramp, salt), a staff car already parked in the lot and the 7:00 deadline.
+5. Your rules page the crew lead when a seasonal site with a morning opening is not cleared two hours before it opens, so the agent pages: "clinic, seasonal, 4 in reported, opens 7:00, car in lot".
+6. The crew lead replies with 6:15. The agent calls the manager back with that time and nothing more.
+7. The manager adds that a patient slipped on the ramp yesterday afternoon. The agent asks whether anyone needs help now (no), takes the details in the manager's words and sends them to you as a separate incident report.
+8. The storm summary records "seasonal site paged, accepted 6:15; incident report sent to owner".
+
+## How pricing works for a snow removal line
+
+${PRICE_LINE("a snow removal line")} The [after-hours page](/services/after-hours-overflow) lists everything a proposal covers.
+
+Because Callbrisk bills handle time, a quiet week uses few billable hours and a storm week uses as many as its calls take. As arithmetic only, with 3.5-minute calls: an ordinary week of 25 calls is 87.5 handle minutes, or $36.46–$65.63 onshore; a storm week of 200 calls is 700 minutes (11.67 hours), or $291.67–$525.00 onshore, $93.33–$210.00 nearshore and $70.00–$163.33 offshore. On the month assumptions used in the comparison below, a quiet month is 350 handle minutes ($145.83–$262.50 onshore) and a month with one storm week is 962.5 minutes ($401.04–$721.88 onshore). Spam and wrong-number calls are not billed. Those figures come before any minimum, and how handle time is measured is set in your proposal.
+
+Other services publish these prices (read 24 December 2026). Goodcall and Dialzara have pages written for snow removal companies; the others price every trade alike.
+
+| Provider | Who answers | Published price | Counting rule as published | What a surge does to the plan |
+|---|---|---|---|---|
+| Specialty Answering Service | Live agents | Economy $44 a month plus $1.54 a minute; 100 minutes $159, 220 minutes $269 (then $1.44); 500 minutes $649 (then $1.34); 1,000 minutes $1,199 (then $1.29) | Billed by the second; patching $0.10 a minute | Month to month; plans can be adjusted or cancelled at any time |
+| PATLive | Live agents | Pay as you go $49 plus $2.99 a minute; 200 minutes $349 (then $1.99); 300 minutes $479 (then $1.89); 500 minutes $759 (then $1.79); 1,000 minutes $1,499 (then $1.69); plus taxes and fees | Receptionist time on the call; notes and wrap-up not charged; rounding not stated | No contracts; upgrade or downgrade without fees |
+| Smith.ai | Live agents | 30 calls $300 (then $11.50); 90 calls $810 (then $10.50); 300 calls $2,100 (then $8.50) | Per call; spam not charged on lines that pass caller ID | Extra calls billed at the plan's overage rate |
+| Goodcall | AI | Starter $79 for 100 unique customers (then 79¢ each); Growth $129 for 500 (then 26¢); Scale $299 for 2,000 (then 15¢) | Per unique caller per month: the same number calling five times counts once; spam and wrong numbers not counted | Extra callers billed per customer |
+| Dialzara | AI | Lite $29 for 60 minutes ($0.48 after); Pro $99 for 220 ($0.45); Plus $199 for 500 ($0.40); Elite $349 for 1,000 ($0.35) | Live talk time, tracked to the second, not rounded up | At zero minutes callers go to voicemail unless auto-recharge is on or minutes are bought |
+| Wakeman | AI | $99 for 250 minutes (then 45¢ a minute); $249 for 750 minutes (then 35¢) | Each call rounded up to the next whole minute; spam never billed | Answering pauses at the monthly spending limit you set |
+| Callbook | AI | $149 for 300 minutes (then $0.40); $299 for 750 (then $0.40); $499 for 1,500 (then $0.35) | Each call rounded up to the next whole minute | No contract; extra minutes at the plan's rate |
+
+As arithmetic only: an ordinary week brings 25 calls and a storm week 200; every call lasts 3.5 minutes, billed as 4 where a provider rounds each call up to the whole minute; for Goodcall every call is counted as a different caller, the most it can be. A quiet month is four ordinary weeks (100 calls, 350 minutes); a storm month swaps one of them for a storm week (275 calls, 962.5 minutes). Taxes, patching and add-ons are excluded.
+
+| Provider | Quiet month | Storm month, on the plan that fits it | Storm month, left on the quiet month's plan | What the storm week added, on the plan that fits |
+|---|---|---|---|---|
+| Specialty Answering Service | $456.20 | $1,199.00 | $1,338.20 | $742.80 |
+| PATLive | $573.50 | $1,499.00 | $1,731.13 | $925.50 |
+| Smith.ai | $915.00 | $2,100.00 | $2,752.50 | $1,185.00 |
+| Goodcall | $79.00 | $129.00 | $217.25 | $50.00 |
+| Dialzara | $157.50 | $349.00 | $433.13 | $191.50 |
+| Wakeman | $166.50 | $371.50 | $481.50 | $205.00 |
+| Callbook | $189.00 | $439.00 | $469.00 | $250.00 |
+
+How the rows are built: Specialty Answering Service is the 220-minute plan in a quiet month ($269 + 130 × $1.44) and the 1,000-minute plan in a storm month; left on 220 minutes, the storm month is $269 + 742.5 × $1.44. PATLive is the 300-minute plan plus 50 minutes at $1.89, then the 1,000-minute plan; left on 300 minutes it is $479 + 662.5 × $1.89. Smith.ai is the 90-call plan plus 10 calls at $10.50, then the 300-call plan; left on 90 calls it is $810 + 185 × $10.50. Goodcall's Starter covers 100 callers; 275 callers fit Growth, or cost $79 + 175 × 79¢ on Starter. Dialzara is Pro plus 130 minutes at $0.45, then Elite; left on Pro it is $99 + 742.5 × $0.45. Wakeman bills 400 and 1,100 rounded minutes: $99 + 150 × 45¢, then $249 + 350 × 35¢, or $99 + 850 × 45¢ left on the smaller plan. Callbook bills the same rounded minutes: $149 + 100 × $0.40, then $299 + 350 × $0.40, or $149 + 800 × $0.40 left on Solo.
+
+The third column is the one to ask about. Storms are not booked in advance, so a bundle chosen for an ordinary month meets the storm at overage rates, and two of the AI plans stop answering at a limit unless you have planned for it. Ask any provider what happens to calls when an allowance runs out mid-storm, and what a storm week cost a customer like you.
+
+## When this service does not suit a snow contractor
+
+- **You want agents to decide whether a site needs a visit.** Trigger calls and route order belong to you and your dispatcher; agents record what callers report.
+- **Every account is on a fixed route with no callers.** If customers rarely phone during storms, a voicemail greeting and a morning callback list may be enough.
+- **You want incidents argued on the phone.** Agents take reports and pass them on; responding to a claim is your job and your insurer's.
+
+Contractors who also handle roofs after heavy snow can see how leak and storm-damage calls are sorted on the [roofing answering service](/services/answering-services/roofing) page, and property managers who send winter calls your way can compare [tenant call handling for property managers](/services/answering-services/property-management). To price your own line, [send us last winter's call count and the storm days it came from](/contact).
+
+## Sources
+
+- Callbrisk hourly ranges: [callbrisk.com/pricing](/pricing), read 24 Dec 2026.
+- New York City Department of Sanitation, [Snow and ice removal laws](${NYC_DSNY}) (sidewalk timeframes, four-foot path, fines), read 24 Dec 2026.
+- Commonwealth of Massachusetts (Office of Public Safety and Inspections, Department of Fire Services and Massachusetts Emergency Management Agency), [Roof collapse and snow removal safety information](${MEMA_ROOF}), read 24 Dec 2026.
+- Electrical Safety Foundation, [Downed power line safety](${ESFI_DOWNED}), read 24 Dec 2026.
+- Centers for Disease Control and Prevention, [Clear snow from tailpipes](${CDC_TAILPIPE}), read 24 Dec 2026.
+- Specialty Answering Service, [pricing](https://www.specialtyansweringservice.net/pricing/), read 24 Dec 2026.
+- PATLive, [pricing](https://www.patlive.com/pricing/), read 24 Dec 2026.
+- Smith.ai, [pricing](https://smith.ai/pricing), read 24 Dec 2026.
+- Goodcall, [ice and snow removal answering service](https://www.goodcall.com/answering-services/ice-and-snow-removal) and [pricing](https://www.goodcall.com/pricing), read 24 Dec 2026.
+- Dialzara, [AI answering service for snow removal companies](https://dialzara.com/industries/snow-removal) and [pricing](https://dialzara.com/pricing) (minute tracking and what happens at zero minutes), read 24 Dec 2026.
+- Wakeman, [pricing](https://wakeman.ai/pricing) (per-call rounding and the monthly limit), read 24 Dec 2026.
+- Callbook, [pricing](https://getcallbook.com/pricing) (plans and per-call rounding), read 24 Dec 2026.`,
   },
 ];

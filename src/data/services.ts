@@ -984,7 +984,7 @@ You supply the ideal customer profile, the qualification criteria a meeting must
 
 ## Hiring an SDR versus outsourcing: one month compared
 
-The Bureau of Labor Statistics has no SDR job title. The closest national series is "sales representatives of services" (SOC 41-3091), whose May 2025 hourly wages were $22.92 at the 25th percentile and $33.65 at the median. Wages are 68.5% of what employers spend per hour worked on full-time private-industry staff; benefits make up the rest (BLS, June 2026). Dividing each wage by 0.685 gives the employer's hourly compensation cost.
+The Bureau of Labor Statistics has no SDR job title. The closest national series is "sales representatives of services" (SOC 41-3091), whose May 2025 hourly wages were $22.92 at the 25th percentile and $33.65 at the median. Wages are 68.5% of what employers spend per hour worked on full-time private-industry staff; benefits make up the rest (BLS, September 2026). Dividing each wage by 0.685 gives the employer's hourly compensation cost.
 
 | | Hourly cost | 160 hours |
 |---|---|---|
@@ -1008,9 +1008,15 @@ Outsourcing is not always the right answer. Hire your own SDRs when the product 
 
 ## Sources
 
-- U.S. Bureau of Labor Statistics, [OEWS May 2025, national estimates for SOC 41-3091](https://data.bls.gov/oesprofile/?areas=INDUSTRY%2CSTATE%2CMSA&major_group=410000&measure=01&occupation=413091) (hourly wage percentiles), read 8 Dec 2026.
-- BLS employer-cost release (ECEC) with June 2026 data, published 9 Sep 2026: [news release summary](https://www.bls.gov/news.release/ecec.nr0.htm), full-time private-industry wage share 68.5%; read 8 Dec 2026.
-- Callbrisk rates and pricing models: [callbrisk.com/pricing](/pricing), read 8 Dec 2026.
+Read 24 December 2026 (eCFR current to 22 December 2026).
+
+- BLS wage survey: [OEWS May 2025, national estimates for SOC 41-3091](https://data.bls.gov/oesprofile/?areas=INDUSTRY%2CSTATE%2CMSA&major_group=410000&measure=01&occupation=413091): $22.92 an hour at the 25th percentile and $33.65 at the median. First read 8 December 2026; re-checked on [O*NET OnLine's wage page for 41-3091](https://www.onetonline.org/link/localwages/41-3091.00), which republishes the BLS 2025 figures, because bls.gov refuses automated page reads from our workspace.
+- BLS compensation survey: [ECEC, September 2026, table 5](https://www.bls.gov/news.release/ecec.t05.htm) (USDL-26-1860, released 16 December 2026): wages and salaries are 68.5% of total compensation for full-time private-industry workers ($37.31 of $54.48 an hour).
+- The Bridge Group, [SDR Models, Motions & Metrics: 2025 Research Report](https://www.bridgegroupinc.com/research/2025-sdr-models-metrics-report-the-bridge-group): median annual SDR attrition of 40% in 2024, the basis for this page's point that turnover in the role is high.
+- Federal Communications Commission, [47 CFR 64.1200](https://www.ecfr.gov/current/title-47/chapter-I/subchapter-B/part-64/subpart-L/section-64.1200): paragraph (c)(2) protects residential subscribers on the national Do Not Call registry, (d) requires a company-specific do-not-call list for telemarketing calls to residential subscribers, and (e) applies both rules to wireless numbers.
+- Federal Trade Commission, Telemarketing Sales Rule, [16 CFR 310.6(b)(7)](https://www.ecfr.gov/current/title-16/chapter-I/subchapter-C/part-310/section-310.6): business-to-business calls fall outside most of the rule, but not its misrepresentation provisions in 310.3(a)(2) and (a)(4), and not calls selling nondurable office or cleaning supplies.
+- Texas Business and Commerce Code, [section 304.051](https://texas.public.law/statutes/tex._bus._and_com._code_section_304.051) (the Texas no-call list) and [section 304.052](https://texas.public.law/statutes/tex._bus._and_com._code_section_304.052) (a listed number may not be called once it has been on the current list for over 60 days).
+- Callbrisk rates and pricing models: [callbrisk.com/pricing](/pricing).
 `,
     relatedServices: [
       "appointment-setting",
@@ -1032,7 +1038,7 @@ Outsourcing is not always the right answer. Hire your own SDRs when the product 
       },
       {
         q: "Are B2B cold calls subject to the Do Not Call Registry?",
-        a: "The National Do Not Call Registry covers personal phone numbers, and most business-to-business calls are exempt from the Telemarketing Sales Rule, with limited exceptions. However, many professionals list personal cell phones, and some state laws are broader. We scrub numbers that could be personal lines and honor every do-not-call request, whether or not a rule requires it.",
+        a: "The National Do Not Call Registry protects home and wireless numbers that people register, and the Telemarketing Sales Rule exempts most calls to businesses, apart from its rules against misrepresentation and calls selling nondurable office or cleaning supplies. Many professionals list a personal cell phone, though, and states can keep their own lists: in Texas, telemarketers may not call a number once it has been on the state no-call list for more than 60 days. We scrub numbers that could be personal lines and honor every do-not-call request, whether or not a rule requires it.",
       },
       {
         q: "How long does it take for an outsourced SDR team to ramp?",
@@ -1736,7 +1742,7 @@ One seat open all week is 168 hours, about 4.2 times a 40-hour schedule, before 
     intro: [
       "A telephone answering service puts live agents on your business line: they answer in your company name, take complete messages, book appointments and reach on-call staff by your rules. Callbrisk bills the minutes agents spend on your calls per agent hour: $25–$45 onshore, $8–$18 nearshore or $6–$14 offshore ([published ranges](/pricing), not a quote), plus any minimum your proposal sets.",
       "The value of a live answering service is in the call handling instructions. We document exactly how each call type is treated: which messages can wait until morning, which require an immediate call patch to the on-call technician or manager, who to try next if they do not answer, and how messages are delivered, whether by text, email or a call to your office. If you only need nights, weekends and busy periods covered, see our [after-hours and overflow coverage](/services/after-hours-overflow).",
-      "Callbrisk builds answering lines for owner-run and small-team businesses where the people who answer the phone are also the people doing the work: plumbers, HVAC and electrical contractors, roofers, restoration and pest control companies, property managers, builders, real estate offices, IT providers, [tow operators](/services/answering-services/towing), [locksmiths who take lockout calls at night](/services/answering-services/locksmith) and [garage door companies fielding broken-spring and stuck-door calls](/services/answering-services/garage-door). Each trade page below shows the call types, dispatch rules and setup for that business. To compare per-minute, per-call and hourly pricing before you talk to anyone, read our [answering service cost guide](/blog/answering-service-cost).",
+      "Callbrisk builds answering lines for owner-run and small-team businesses where the people who answer the phone are also the people doing the work: plumbers, HVAC and electrical contractors, roofers, restoration and pest control companies, property managers, builders, real estate offices, IT providers, [tow operators](/services/answering-services/towing), [locksmiths who take lockout calls at night](/services/answering-services/locksmith), [garage door companies fielding broken-spring and stuck-door calls](/services/answering-services/garage-door) and [snow removal contractors sorting storm-day calls by contract](/services/answering-services/snow-removal). Each trade page below shows the call types, dispatch rules and setup for that business. To compare per-minute, per-call and hourly pricing before you talk to anyone, read our [answering service cost guide](/blog/answering-service-cost).",
     ],
     benefits: [
       {
@@ -1969,6 +1975,7 @@ Every after-hours line starts with one decision per call type: page someone now,
 | Towing | Stranded drivers wanting a truck, police and crash-scene requests, an owner asking for a release from your lot after hours (your rule) | Auction and dealer transports booked in your slots, impound questions answered from your lot details | [Towing answering service](/services/answering-services/towing) |
 | Locksmiths | Car, home and business lockouts, and a child or pet locked in a car (after the caller is told to ring 911) | Rekeys, lock changes, key and fob jobs booked for the next opening | [Locksmith answering service](/services/answering-services/locksmith) |
 | Garage door companies | A car shut in behind a door with a broken spring, a door that will not close at night (your rule) | Opener and remote problems, tune-ups and new door estimates booked | [Garage door answering service](/services/answering-services/garage-door) |
+| Snow removal contractors | A contract site not cleared before its opening time, a fall or injury report (911 first if someone is hurt) | One-time requests waitlisted or quoted by your rule, pre-season site visits booked | [Snow removal answering service](/services/answering-services/snow-removal) |
 
 Two calls never wait for your rules. A caller who smells gas is told to leave the building on foot and call 911 from a safe place, following [federal pipeline-safety guidance](https://www.phmsa.dot.gov/safety-awareness/pipeline/pipeline-leak-recognition-and-what-do). A caller whose carbon monoxide alarm is sounding, or who has headache, dizziness or nausea at home, is told to get to fresh air and call 911, following [CPSC guidance](https://www.cpsc.gov/Safety-Education/Safety-Education-Centers/Carbon-Monoxide-Information-Center). Agents then page your on-call person or log the call, depending on your rules.
 
