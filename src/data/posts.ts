@@ -885,49 +885,79 @@ Read 13 December 2026.
       "Appointment Setting Services Cost: Pricing Models and What Drives Price",
     metaTitle: "Appointment Setting Services Cost: Pricing Guide",
     metaDescription:
-      "Appointment setting prices from 7 vendors' own pages, read Dec 2026: per appointment, monthly and per hour, plus how to convert each to cost per held meeting.",
+      "Appointment setting prices from 10 vendors' own pages as of 24 Dec 2026: per appointment, per seat and retainer, converted to cost per held meeting.",
     excerpt:
-      "Published appointment setting prices from seven vendors' own pricing pages, what each figure includes, an hourly rate converted into cost per held appointment, and the setup fees and minimum terms to ask about.",
+      "Published appointment setting prices from 10 vendors' own pricing pages as of 24 December 2026, what each price includes and leaves out, seat and retainer prices converted to cost per held meeting, and the setup fees and minimum terms to ask about.",
     date: "2026-12-05",
-    updated: "2026-12-11",
+    updated: "2026-12-24",
     category: "Pricing",
     primaryKeyword: "appointment setting services cost",
-    body: `Vendor pricing pages read on 11 December 2026 price pay-per-appointment B2B programs at $650–$1,500 per qualified appointment and entry prices for one managed SDR or pod from $3,500 to $7,667 a month (larger programs cost more). Callbrisk bills per agent hour: $25–$45 onshore, $8–$18 nearshore, $6–$14 offshore (ranges, not a quote; exact price in a written proposal). Per-appointment and hybrid prices are also set in the proposal.
+    body: `Appointment setting vendors' own pricing pages, opened on 24 December 2026, price pay-per-appointment B2B programs at $650–$1,500 per qualified meeting, and one managed SDR or campaign pod from $3,500 a month (plus $500 per held meeting) up to $11,950 per four-week engagement. Callbrisk bills per agent hour: $25–$45 onshore, $8–$18 nearshore, $6–$14 offshore (ranges, not a quote; exact price in a written proposal). Per-appointment and hybrid prices are also set in the proposal.
 
-Those figures are hard to compare as they stand. One vendor quotes a price per meeting, another a monthly program fee, a third a fee per caller plus a bonus, and each one moves risk between you and the vendor in a different way. The number that matters is your cost per held, qualified appointment. This guide lists what vendors publish, converts an hourly rate into that number with the arithmetic shown, and covers the setup fees, minimum terms and questions that separate a reliable quote from an optimistic one.
+Those figures are hard to compare as they stand. One vendor quotes a price per meeting, another a monthly program fee, a third a fee per caller plus a bonus, and each one moves risk between you and the vendor in a different way. The number that matters is your cost per held, qualified appointment. This guide lists what vendors publish, converts seat, retainer and hourly prices into that number with the arithmetic shown, and covers the setup fees, minimum terms and questions that separate a reliable quote from an optimistic one.
 
-## Published appointment setting prices (read 11 Dec 2026)
+## Published appointment setting prices as of 24 December 2026
 
-Every figure below comes from the vendor's own pricing page, read on 11 December 2026. Prices change; check the page before you buy.
+Each row below was taken from the vendor's own pricing page on 24 December 2026, and the link in the last column is the page it came from. Prices are in US dollars, before tax. Rows are grouped by pricing model; the order is not a ranking. Callbrisk publishes this guide and appears in the last row.
 
-| Vendor | Pricing model | Published figure | What the figure includes or leaves out | Source |
-|---|---|---|---|---|
-| Belkins | Pay per appointment | From $750 per appointment, plus a $1,500 one-time setup fee; packages start at 10 appointments | Email and LinkedIn outreach run by one specialist; this product does not include cold calling. Missed calls are rescheduled and stay in your package | [Pay-per-appointment page](https://belkins.io/pay-per-appointment) |
-| Insource Leads | Pay per attended appointment | $650 per appointment plus $695 setup; 30-appointment pilot at $19,500 plus setup | U.S.-based callers on a cold-call program. Stricter criteria, such as confirmed budget or timeframe, are quoted as add-ons | [Pricing](https://insourceleads.com/pricing) |
-| Workava | Performance only, or SDR fee plus meeting fee | $1,500 per qualified attended meeting for the first 10, then $1,000; or $3,500 a month for one SDR plus $500 per qualified attended meeting | SDR plans include list building, direct-dial data, dialer and SDR management. No setup fee on the performance plan. Three-month initial term | [Managed outbound pricing](https://workava.com/pricing/managed-outbound) |
-| CIENCE | Fee per SDR plus fixed monthly fees | $2,000 a month campaign team and $499 a month platform, plus from $1,750 per offshore SDR or $3,500 per U.S. or Europe SDR, per month | A bonus is added when an SDR hits a held-meeting target. A one-time setup fee applies; its amount is not published. Month to month | [Pricing](https://www.cience.com/pricing) |
-| Abstrakt | Flat monthly program | From $5,000 a month | U.S.-based BDR team, tools and data included; phone, email, LinkedIn and direct mail. Add-ons raise the price | [Outbound BDR](https://www.abstraktmg.com/outbound-bdr/) |
-| Callbox | Subscription per campaign pod | $7,667 a month for one pod, shown as an estimate; exact price after a consultation | Dedicated SDR with a supporting team, contact data and multichannel outreach. Its FAQ says most programs have a six-month minimum term; its pricing page says no commitment is required | [Pricing](https://www.callboxinc.com/lead-generation-pricing/), [FAQ](https://www.callboxinc.com/faqs/) |
-| Smith.ai | Inbound calls, per call plus booking add-on | $300 a month for 30 calls ($11.50 per extra call); booking an appointment adds $1.50 per call | Live receptionists answering inbound calls and booking them onto your calendar. No outbound prospecting | [Plans and pricing](https://smith.ai/pricing) |
-| Callbrisk | Per agent hour; per qualified appointment or hybrid on request | $25–$45 onshore, $8–$18 nearshore, $6–$14 offshore per agent hour | Ranges, not a quote. Any setup fee is itemized in the proposal, as are per-appointment and hybrid prices | [Pricing](/pricing) |
+| Vendor | Pricing model | Published price (as of 24 Dec 2026) | What the price includes | What it excludes or adds | Source |
+|---|---|---|---|---|---|
+| Belkins | Per appointment | From $750 per appointment, plus a $1,500 one-time setup fee; packages start at 10 appointments | Email and LinkedIn outreach run by one specialist, reply handling and booking into your calendar. No-shows and meetings that miss the agreed criteria go back into the package | No cold calling in this product. The setup fee is not refundable, and the package is delivered within six months of launch | [Pay-per-appointment page](https://belkins.io/pay-per-appointment) |
+| Insource Leads, Cold Call Program | Per appointment | $650 per standard qualified appointment, plus $695 setup; 30-appointment pilot at $19,500 plus setup | Attended, qualified meetings from U.S.-based SDRs on a cold-call program | Stricter criteria (confirmed timeframe, budget or project) are quoted as add-ons | [Pricing](https://insourceleads.com/pricing) |
+| Workava, 100% Performance | Per appointment | $1,500 per qualified attended meeting for the first 10 over the life of the engagement, then $1,000 | No monthly base and no setup fee | The $1,500 rate applies to the first 10 meetings in total, not each month | [Managed outbound pricing](https://workava.com/pricing/managed-outbound) |
+| Workava, managed SDR | Per seat plus a fee per meeting | $3,500 a month for 1 SDR plus $500 per qualified attended meeting; $6,500 for 2 SDRs with 3 meetings included; $10,000 for 3 SDRs with 8 included | Recruiting, list building, verified direct-dial data, dialing technology, scripts, daily management and coaching, meeting booking and confirmation | The 4–6+ meetings a month per SDR it quotes are an operating target, not a guarantee | [Managed outbound pricing](https://workava.com/pricing/managed-outbound) |
+| CIENCE | Per seat plus fixed monthly fees | $2,000 a month campaign team and $499 a month platform, plus from $1,750 per offshore SDR or $3,500 per U.S. or Europe SDR, per month | Campaign management, a platform with contact data, email and calling (75,000 credits a month), and a setup that builds the target list and four campaigns | A one-time setup fee whose amount is not published, and a bonus on top of the SDR fee once an SDR reaches 60% of a held-meeting target | [Pricing](https://www.cience.com/pricing) |
+| Insource Leads, Managed GTM | Per seat (fractional BDR) | $4,950 per service period for the first BDR, labelled a Q4 promotion; $3,500 for each additional BDR; plus $695 setup | U.S.-based fractional BDRs, multichannel outreach, warm-handoff appointments and committed monthly appointment quotas | The length of a service period is not stated next to this price | [Pricing](https://insourceleads.com/pricing) |
+| SalesRoads | Per seat, priced by team size | $11,950 per four-week engagement for 1 SDR; $16,750 for 2 SDRs ($8,375 each) | Dedicated SDRs not shared across accounts, a support team, playbook and data operations, work inside your CRM, call recording and coaching | Larger teams cost less per SDR on its scale; no long-term commitment, per the page | [Pricing](https://salesroads.com/pricing/) |
+| Abstrakt | Monthly retainer | From $5,000 a month | U.S.-based BDR team, tools and data; phone, email, direct mail and LinkedIn; an appointment number agreed in writing before launch | Add-ons: Inbound SDR at $1,000 a month on a one-year agreement or $1,500 month to month, Brand Boost at $500. Enterprise teams are priced custom | [Outbound BDR](https://www.abstraktmg.com/outbound-bdr/) |
+| Callbox | Monthly retainer per campaign pod | $7,667 a month for one pod, labelled an estimate; exact price after a consultation | One SDR plus a team of six, multichannel outreach, contact data, a campaign manager and weekly reporting | Its FAQ puts most programs on a six-month minimum term | [Pricing](https://www.callboxinc.com/lead-generation-pricing/), [FAQ](https://www.callboxinc.com/faqs/) |
+| Martal | Monthly retainer (flat fee) | Calculator example: 2 fractional reps for $96,000 in year one, sized for up to 10 qualified leads a month; plans are quoted to your goal | Sales reps, hiring and ramp, an account manager, outbound tools and B2B data | Counts qualified leads, not held meetings; starts with a three-month pilot, then runs monthly | [Pricing](https://martal.ca/pricing/) |
+| Leads at Scale | Monthly retainer | Says full-service programs start around $3,000 a month and can run past $10,000, and that its own programs fall in that range | U.S.-based callers; it plans on about one qualified appointment per 100 calls | A range, not a rate card; the price is confirmed in a written proposal | [Pricing](https://leadsatscale.com/pricing) |
+| Smith.ai | Inbound calls, per call plus a booking fee | $300 a month for 30 calls ($11.50 per extra call); booking an appointment adds $1.50 per call | Live receptionists answering your inbound calls and booking them onto your calendar | No outbound prospecting | [Plans and pricing](https://smith.ai/pricing) |
+| Callbrisk | Per agent hour; per appointment or hybrid on request | $25–$45 onshore, $8–$18 nearshore, $6–$14 offshore per agent hour | Published ranges for the agent's time on your program | Not a quote. Any setup fee is itemized in the proposal, as are per-appointment and hybrid prices, which are not published | [Pricing](/pricing) |
 
 How to read the table:
 
-- **"From" prices are floors.** Belkins, CIENCE and Callbox say the final figure depends on your market and scope, and Abstrakt's price rises with add-ons. Treat them as the lowest price you are likely to see, not the likely one.
-- **The scope differs from row to row.** Belkins's pay-per-appointment product runs email and LinkedIn only; Insource Leads and Workava are built around calling; Smith.ai books inbound callers and does no prospecting. A lower price can mean a narrower job.
-- **Convert seat prices to a monthly total.** On CIENCE's published figures, one offshore SDR costs $2,000 + $499 + $1,750 = $4,249 a month, and one U.S. or Europe SDR costs $2,000 + $499 + $3,500 = $5,999 a month, before any bonus or setup fee.
-- **Sources can disagree.** Callbox's own cost guide, updated 20 October 2026, cites $16,000 to $32,000 a month per pod, well above the $7,667 estimate on its pricing page. Ask which figure applies to your scope.
-- **Many large vendors publish no price.** SalesHive and Leadium quote on a call, so they are not in the table.
+- **"From" prices are floors.** Belkins, CIENCE and Abstrakt publish starting prices, and Callbox labels its figure an estimate. Treat them as the lowest price you are likely to see, not the likely one.
+- **The scope differs from row to row.** Belkins's pay-per-appointment product runs email and LinkedIn only; Insource Leads, Workava and SalesRoads describe calling programs; Martal counts qualified leads rather than meetings; Smith.ai books inbound callers and does no prospecting. A lower price can mean a narrower job.
+- **One vendor's pages can disagree.** Callbox's own cost guide, updated 20 October 2026, cites $16,000 to $32,000 a month per pod on a minimum one-quarter contract, against the $7,667 estimate and the six-month FAQ answer. Workava's FAQ calls its plans month to month, while its contract-terms answer describes a three-month initial term. Ask which figure goes into your contract.
+- **Several vendors publish no number.** SalesHive, Leadium, SalesAR and Operatix ask for a call or a budget range instead, so they are not in the table.
+
+## Monthly plans converted to a cost per held meeting
+
+A seat or retainer price only compares with a per-appointment price once it is divided by the meetings it produces. The table assumes 6 or 10 held, qualified meetings in a month. Ten is the median monthly quota for in-house SDRs in The Bridge Group's 2025 research; six stands for a slower month. These are illustrations, not any vendor's forecast or result.
+
+| Vendor and plan | Monthly cost used | At 6 held meetings | At 10 held meetings |
+|---|---|---|---|
+| Workava, 1 SDR ($3,500 plus $500 a meeting) | $6,500 at 6 meetings; $8,500 at 10 | $1,083.33 | $850.00 |
+| CIENCE, 1 offshore SDR, before bonus and setup | $4,249 ($2,000 + $499 + $1,750) | $708.17 | $424.90 |
+| CIENCE, 1 U.S. or Europe SDR, before bonus and setup | $5,999 ($2,000 + $499 + $3,500) | $999.83 | $599.90 |
+| Abstrakt, starting price | $5,000 | $833.33 | $500.00 |
+| Callbox, 1 pod at its estimate | $7,667 | $1,277.83 | $766.70 |
+| Martal, calculator example (2 fractional reps) | $8,000 ($96,000 ÷ 12) | $1,333.33 | $800.00 |
+| SalesRoads, 1 SDR | $12,945.83 ($11,950 × 13 ÷ 12) | $2,157.64 | $1,294.58 |
+
+For comparison, the per-appointment rows cost $650 (Insource Leads), from $750 (Belkins) and $1,000–$1,500 (Workava) per meeting before setup fees. Insource Leads' Managed GTM row is left out of this table because its service period is not defined next to the price. Callbrisk's hourly ranges are converted the same way in the worked example further down.
+
+### Method and date
+
+- **How vendors were chosen.** The seven vendors in the 11 December 2026 version of this guide were re-read, and further appointment setting companies were found through a web search for appointment setting pricing on 24 December 2026. A vendor is listed only if its own pricing page shows a number.
+- **What was excluded.** Vendors with no published figure (SalesHive, Leadium, SalesAR, Operatix); Upcall, whose published price is per lead called rather than per meeting; LinkedIn-only subscriptions; enterprise and custom tiers; and figures from directories, review sites and other vendors' guides, which appear only in the next section.
+- **How figures were normalised.** Four-week prices become monthly by multiplying by 13 four-week periods and dividing by 12 months: $11,950 × 13 ÷ 12 = $12,945.83. Seat prices are added to the vendor's fixed monthly fees. Cost per meeting is the monthly cost divided by held meetings: $5,999 ÷ 10 = $599.90. Fees charged per meeting are added before dividing: $3,500 + 6 × $500 = $6,500, and $6,500 ÷ 6 = $1,083.33. Hourly rates are multiplied by 160 hours: 160 × $25 = $4,000, and $4,000 ÷ 10 = $400.
+- **Setup fees spread over a package.** Belkins's starter package is 10 × $750 + $1,500 = $9,000, or $900 a meeting. Insource Leads' pilot is $19,500 + $695 = $20,195, or $673.17 a meeting across 30.
+- **What the conversions leave out.** Bonuses (CIENCE pays one once an SDR reaches 60% of target, and the target is set per program), setup fees whose amount is not published, data you buy separately and your own team's time.
+- **Callbrisk's row** comes only from the published per-agent-hour ranges on [our pricing page](/pricing).
+- **Prices change.** This is a snapshot as of 24 December 2026; the previous version was read on 11 December 2026. Check the vendor's page before you buy.
 
 ## What published roundups say
 
 Several vendor guides publish general ranges rather than their own rates. They are useful for orientation, not as quotes:
 
-- SalesBread's November 2026 guide puts hourly programs at $16–$50+ an hour, monthly retainers at $3,000–$10,000+, pay per appointment at $100–$500, pay per qualified meeting at $300–$750+, and hybrids at a $2,000–$4,000 base plus $150–$400 per meeting.
+- SalesBread's guide, dated 19 November 2026, puts hourly programs at $16–$50+ an hour, monthly retainers at $3,000–$10,000+, pay per appointment at $100–$500, pay per qualified meeting at $300–$750+, and hybrids at a $2,000–$4,000 base plus $150–$400 per meeting.
 - Belkins's guide to pricing models puts a basic retainer at about $2,000 a month and a comprehensive one at $5,000–$10,000, with hourly rates from about $25 for basic work to $60 or more for specialized industries.
-- Callbox's guide, citing Hit Rate Solutions (2026), gives $25 to $75 an hour for hourly programs.
+- Callbox's guide, citing Hit Rate Solutions (2026), gives $25 to $75 an hour, or $2,000 to $10,000 a month, for hourly and retainer providers.
 
-None of these guides publishes a sourced range for B2C appointments, such as in-home estimates or insurance reviews. If that is your market, ask each vendor for its price per held appointment against your lead source, and how it handles consent and Do Not Call rules.
+These guides are written about B2B meetings. If you book consumer appointments, such as in-home estimates or insurance reviews, ask each vendor for its price per held appointment against your lead source, and how it handles consent and Do Not Call rules.
 
 ## The four appointment setting pricing models
 
@@ -1031,11 +1061,11 @@ What the arithmetic does not show is who carries the risk. In a slow month the h
 
 ## Setup fees, minimums and contract terms
 
-The headline price rarely shows the whole commitment. From the vendor pages above:
+The headline price rarely shows the whole commitment. From the vendor pages in the table, as of 24 December 2026:
 
 - **Setup fees** range from none (Workava's performance plan) to $695 (Insource Leads) and $1,500 (Belkins). CIENCE charges a setup fee but does not publish the amount.
 - **Minimum purchases** include a 10-appointment starter package (Belkins) and a 30-appointment pilot (Insource Leads).
-- **Minimum terms** range from month to month (CIENCE) to a three-month initial term that renews in three-month blocks (Workava) and a six-month minimum for most programs per Callbox's FAQ (its pricing page says no commitment is required).
+- **Minimum terms** run from month to month (CIENCE, Insource Leads, SalesRoads) through a three-month pilot (Martal) and a three-month initial term that renews in three-month blocks (Workava's contract terms) to a six-month minimum for most programs (Callbox's FAQ). Abstrakt offers 13-month, 7-month or 45-day-out terms, priced by commitment.
 
 At Callbrisk, any setup fee depends on program scope and is itemized in your proposal before you commit, and contract length and notice are set per proposal. A pilot with its length, volume, KPIs and pricing agreed up front is available; see [how Callbrisk prices programs](/pricing).
 
@@ -1084,18 +1114,21 @@ If your offer, ICP and qualification criteria are proven, pay per appointment or
 
 ## Sources
 
-All read 11 December 2026.
+Every page below was opened on 24 December 2026. Pricing pages for Belkins, Insource Leads, Workava, CIENCE, Abstrakt, Callbox and Smith.ai were first read on 11 December 2026; SalesRoads, Martal and Leads at Scale were added on 24 December 2026.
 
 - Belkins, [pay-per-appointment pricing](https://belkins.io/pay-per-appointment) and [B2B appointment setting costs and pricing models](https://belkins.io/blog/appointment-setting-costs-pricing-models).
-- Insource Leads, [pricing](https://insourceleads.com/pricing).
-- Workava, [managed outbound pricing](https://workava.com/pricing/managed-outbound).
-- CIENCE, [pricing](https://www.cience.com/pricing).
-- Abstrakt, [Outbound BDR](https://www.abstraktmg.com/outbound-bdr/).
+- Insource Leads, [pricing](https://insourceleads.com/pricing) (Cold Call Program and Managed GTM).
+- Workava, [managed outbound pricing](https://workava.com/pricing/managed-outbound) (plans, meeting fees, FAQ and contract terms).
+- CIENCE, [pricing](https://www.cience.com/pricing) (fees, bonus rule and setup).
+- Abstrakt, [Outbound BDR](https://www.abstraktmg.com/outbound-bdr/) (price, add-ons and terms).
 - Callbox, [pricing](https://www.callboxinc.com/lead-generation-pricing/), [FAQ](https://www.callboxinc.com/faqs/) and [B2B appointment setting cost guide](https://www.callboxinc.com/lead-generation/b2b-appointment-setting-pricing/).
+- SalesRoads, [pricing](https://salesroads.com/pricing/).
+- Martal, [pricing](https://martal.ca/pricing/).
+- Leads at Scale, [pricing](https://leadsatscale.com/pricing).
 - Smith.ai, [plans and pricing](https://smith.ai/pricing).
 - SalesBread, [appointment setting services cost](https://salesbread.com/appointment-setting-services-cost/).
 - The Bridge Group, [SDR Models, Motions & Metrics: 2025 Research Report](https://www.bridgegroupinc.com/research/2025-sdr-models-metrics-report-the-bridge-group).
-- SalesHive, [pricing](https://saleshive.com/pricing/); Leadium, [pricing](https://www.leadium.com/pricing) (no published figure).
+- No published figure: SalesHive, [pricing](https://saleshive.com/pricing/); Leadium, [pricing](https://www.leadium.com/pricing); SalesAR, [packages](https://salesar.io/packages); Operatix, [pricing](https://operatix.net/pricing/). Per lead called, not per meeting: Upcall, [pricing](https://www.upcall.com/pricing).
 - Callbrisk, [pricing](/pricing).`,
     relatedServices: [
       "appointment-setting",
@@ -1105,7 +1138,7 @@ All read 11 December 2026.
     faqs: [
       {
         q: "How much does appointment setting cost?",
-        a: "Vendor pricing pages read on 11 December 2026 show $650–$1,500 per qualified appointment on pay-per-appointment plans and entry prices for one managed SDR or pod from $3,500 to $7,667 a month, before setup fees and per-meeting fees. Callbrisk bills per agent hour at $25–$45 onshore, $8–$18 nearshore and $6–$14 offshore; these are ranges, not a quote, and per-appointment or hybrid prices are set in a written proposal. Compare quotes on cost per held, qualified appointment.",
+        a: "Vendor pricing pages read on 24 December 2026 show $650–$1,500 per qualified meeting on pay-per-appointment plans, and one managed SDR or campaign pod from $3,500 a month plus $500 per held meeting up to $11,950 per four weeks, before setup fees. Callbrisk bills per agent hour at $25–$45 onshore, $8–$18 nearshore and $6–$14 offshore; these are ranges, not a quote, and per-appointment or hybrid prices are set in a written proposal. Compare quotes on cost per held, qualified appointment.",
       },
       {
         q: "Is pay per appointment better than a retainer?",
@@ -1113,7 +1146,7 @@ All read 11 December 2026.
       },
       {
         q: "What is a qualified appointment?",
-        a: "A qualified appointment is a scheduled meeting with a prospect who meets criteria you define in advance, such as industry, company size or homeownership, decision-making authority, a real need and a realistic timeline. Put the definition in writing, decide whether the meeting must actually be held to count, and agree how disputed or no-show meetings are replaced or credited.",
+        a: "A qualified appointment is a meeting on your calendar with someone who meets criteria you set in advance, such as industry, company size or homeownership, decision-making authority, a real need and a realistic timeline. Put the definition in writing, decide whether the meeting must actually be held to count, and agree how disputed or no-show meetings are replaced or credited.",
       },
       {
         q: "Why do appointment setting prices vary so much?",

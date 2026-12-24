@@ -159,6 +159,7 @@ const recentGroups: { title: string; links: ServiceLink[] }[] = [
   {
     title: "Answering and front desk",
     links: [
+      { name: "Snow removal answering service for storm days and contract accounts", href: "/services/answering-services/snow-removal" },
       { name: "Garage door answering service for broken springs and stuck doors", href: "/services/answering-services/garage-door" },
       { name: "Locksmith answering service for lockouts and ownership checks", href: "/services/answering-services/locksmith" },
       { name: "Towing answering service for roadside, police and impound calls", href: "/services/answering-services/towing" },
@@ -174,7 +175,7 @@ const recentGroups: { title: string; links: ServiceLink[] }[] = [
   {
     title: "Outbound calling and appointments",
     links: [
-      { name: "What appointment setting costs, per hour or per meeting", href: "/blog/appointment-setting-cost" },
+      { name: "Appointment setting prices from 10 vendors, as of 24 Dec 2026", href: "/blog/appointment-setting-cost" },
       { name: "Buying solar appointments vs setting your own", href: "/blog/buying-solar-appointments-vs-setting-your-own" },
       { name: "Lead qualification process for phone leads", href: "/blog/lead-qualification-process" },
       { name: "What pay per call is and how calls are billed", href: "/blog/what-is-pay-per-call" },
