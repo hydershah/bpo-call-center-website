@@ -3,7 +3,7 @@ import type { Offering } from "@/lib/types";
 /**
  * Trade answering pages added 8 Dec 2026 (backlog CB-14): electrician, restoration, pest control, roofing;
  * towing added 21 Dec 2026 (new-pages-queue row 9); locksmith added 22 Dec 2026 (row 10); garage door added 23 Dec 2026 (row 11);
- * snow removal added 24 Dec 2026 (row 19).
+ * snow removal added 24 Dec 2026 (row 19); appliance repair added 25 Dec 2026 (row 20).
  * Same model as answering-trades.ts. Billing wording is the neutral wording used on the hub and the
  * after-hours page: per agent hour at published ranges, with how time is counted, any minimum and any
  * night or holiday pricing stated in the written proposal. Competitor prices are as published on the
@@ -35,6 +35,13 @@ const NYC_DSNY = "https://www.nyc.gov/site/dsny/what-we-do/snow-response/snow-la
 const MEMA_ROOF = "https://www.mass.gov/info-details/roof-collapse-and-snow-removal-safety-information";
 const ESFI_DOWNED = "https://www.esfi.org/downed-power-line-electrical-safety-downed-and-dangerous/";
 const CDC_TAILPIPE = "https://www.cdc.gov/natural-disasters/psa-toolkit/clear-snow-from-tailpipes.html";
+const FDA_FRIDGE = "https://www.fda.gov/food/emergencies/power-outages-key-tips-consumers-about-food-safety";
+const GE_WASHER_SHUTOFF = "https://products.geappliances.com/appliance/gea-support-search-content?contentId=22260";
+const GE_DISHWASHER_SHUTOFF = "https://products.geappliances.com/appliance/gea-support-search-content?contentId=22259";
+const GE_MODEL = "https://www.geappliances.com/ge/find-model-serial-number/";
+const WHIRLPOOL_MODEL = "https://producthelp.whirlpool.com/FAQ/Where_is_my_Model_and_Serial_Number_Located%3F";
+const ECFR_700_10 = "https://www.ecfr.gov/current/title-16/chapter-I/subchapter-G/part-700/section-700.10";
+const ECFR_700_11 = "https://www.ecfr.gov/current/title-16/chapter-I/subchapter-G/part-700/section-700.11";
 
 const PRICE_LINE = (trade: string) =>
   `Callbrisk prices programs per agent hour: $25–$45 onshore, $8–$18 nearshore and $6–$14 offshore. For ${trade}, your written proposal states how time is counted, any monthly minimum and whether nights or holidays are priced differently, before you commit.`;
@@ -1750,5 +1757,262 @@ Contractors who also handle roofs after heavy snow can see how leak and storm-da
 - Dialzara, [AI answering service for snow removal companies](https://dialzara.com/industries/snow-removal) and [pricing](https://dialzara.com/pricing) (minute tracking and what happens at zero minutes), read 24 Dec 2026.
 - Wakeman, [pricing](https://wakeman.ai/pricing) (per-call rounding and the monthly limit), read 24 Dec 2026.
 - Callbook, [pricing](https://getcallbook.com/pricing) (plans and per-call rounding), read 24 Dec 2026.`,
+  },
+
+  // ---------------------------------------------------------------------------
+  // Appliance repair (queue row 20, added 25 Dec 2026). PHMSA, FDA, CDC, 16 CFR 700, GE Appliances, Whirlpool and price pages read 25 Dec 2026.
+  // ---------------------------------------------------------------------------
+  {
+    slug: "appliance-repair",
+    name: "Appliance Repair Answering Service",
+    category: "cx",
+    icon: "wrench",
+    shortDescription:
+      "Live agents take the model and serial number, sort warranty, service-contract and paying callers by your rules, give gas and leak instructions first and book diagnostic visits.",
+    metaTitle: "Appliance Repair Answering Service for Shops",
+    metaDescription:
+      "Appliance repair answering service: agents capture model and serial numbers, sort warranty from paid calls, read gas and leak wording and book visits.",
+    primaryKeyword: "appliance repair answering service",
+    secondaryKeywords: [
+      "answering service for appliance repair",
+      "appliance repair call answering",
+      "after hours appliance repair answering service",
+      "appliance repair dispatch service",
+    ],
+    h1: "Appliance Repair Answering Service for Warranty, Leak and Same-Day Calls",
+    heroSubtitle:
+      "Callbrisk answers your appliance repair line while your technicians are behind a range or under a dishwasher: agents find out what the appliance is doing, take the brand, model and serial number, learn who is paying for the repair, read your gas and water-leak wording when it applies, and book the diagnostic visit or page your on-call tech by your rules. You pay per agent hour, at the rates we publish.",
+    overviewTitle: "What does an appliance repair answering service do?",
+    benefitsTitle: "Why appliance repair shops hand the phones to Callbrisk",
+    processTitle: "How an appliance repair answering line is set up",
+    guideTitle: "Appliance repair calls: safety lines, model numbers, warranty routing and cost",
+    intro: [
+      "An appliance repair answering service puts live agents on a repair company's phone line. They answer in the company's name, record the brand, model and serial number and what the appliance is doing, find out whether a manufacturer's warranty, a separately bought service plan or the customer is paying, and then book a diagnostic visit or page the on-call technician under the owner's rules. Callbrisk bills for it per agent hour, at the ranges on our [pricing page](/pricing).",
+      "Two things make an appliance line different from most trade lines. The first is the part number problem: a technician who arrives without the right board, pump or igniter makes a second trip, and the model number that decides which part to load is printed on a tag the caller has usually never looked at. Agents tell callers where that tag tends to be and wait while they read it out.",
+      "The second is the payer. The same washer that will not drain can be a manufacturer's warranty job, a dispatch from a home warranty company with its own claim number and service fee, a service contract the customer bought at the store, or a paid visit at your diagnostic fee. Each has its own paperwork and some you may not take at all, so agents ask before booking, never after.",
+    ],
+    benefits: [
+      {
+        title: "The model and serial number on every ticket",
+        text: "Agents ask for the brand, model and serial number, tell callers where the tag usually sits on that kind of appliance, and note any error code shown on the display.",
+      },
+      {
+        title: "Warranty and paid calls kept apart",
+        text: "Every caller is asked who is paying. Manufacturer warranty, service-contract, home-warranty and paying customers are booked, referred or declined by the list you give us.",
+      },
+      {
+        title: "Gas and leak wording read first",
+        text: "A caller who smells gas is told to leave and call 911 from outside before anything else. A leaking washer or dishwasher gets your shut-off wording before the booking questions.",
+      },
+      {
+        title: "Same-day requests sorted by your rules",
+        text: "A refrigerator that has stopped cooling, a leak that will not stop and an oven that died before a family meal are flagged the way you choose; routine repairs fill your next open slots.",
+      },
+      {
+        title: "Your fees only, never a repair quote",
+        text: "If you allow it, agents read your diagnostic or service-call fee from your sheet. They do not guess what a repair will cost or whether replacing the appliance makes more sense.",
+      },
+    ],
+    included: [
+      "Calls answered under your company name, with intake written around the appliances and brands you service",
+      "Brand, model number, serial number, error code and symptom captured on every repair call",
+      "Payer questions on every call: manufacturer warranty, service contract or home warranty claim, or paying customer",
+      "Gas-smell callers told to leave and call 911 from outside first; leak callers given your shut-off wording",
+      "Same-day and on-call rules applied to refrigeration failures, active leaks and the cases you mark urgent",
+      "Pages to the on-call technician, then a backup, then the owner, each with a logged time",
+      "Diagnostic visits booked in your calendar if you give access, otherwise listed for a callback",
+      "Recorded calls plus a morning summary of bookings, pages, warranty claims and safety wording given",
+    ],
+    process: [
+      {
+        title: "Write your payer and brand list",
+        text: "We record which brands you service, which manufacturers and home warranty companies you take work from, which you decline, your diagnostic fee and what agents say to each kind of caller.",
+      },
+      {
+        title: "Set the urgent list and safety wording",
+        text: "You decide which failures page a technician, which get a same-day slot and which wait, and approve the wording agents read for gas smells, leaks and smoke.",
+      },
+      {
+        title: "Rehearse the awkward calls",
+        text: "A caller who cannot find the model tag, a home warranty dispatch with a claim number, a dishwasher leaking onto a wood floor and a gas range that smells wrong are run as practice calls before your number is forwarded.",
+      },
+      {
+        title: "Tune it after launch",
+        text: "Together we listen back to early calls, check that tickets carried the right model numbers and drop intake questions your technicians never use.",
+      },
+    ],
+    metrics: [
+      "Repair calls by appliance type, payer and hour",
+      "Tickets with a model and serial number captured (QA audited)",
+      "Calls where gas or leak wording was read",
+      "Urgent calls paged, and minutes from answer to page",
+      "Diagnostic visits booked or logged for callback",
+      "Warranty and service-plan callers referred elsewhere under your rules, with the reason",
+    ],
+    relatedIndustries: ["home-services"],
+    relatedServices: ["answering-services", "after-hours-overflow", "answering-services/plumbing"],
+    faqs: [
+      {
+        q: "How much does an appliance repair answering service cost?",
+        a: `${PRICE_LINE("an appliance repair line")} Plans we read on 25 December 2026 work out at $94.80–$383 a month on AI services and $556.60–$2,100 on live services for the two months priced on this page; the guide below prices an ordinary month and a busy one on each.`,
+      },
+      {
+        q: "What do agents tell a caller who smells gas near a range or dryer?",
+        a: "To leave the home on foot without flipping light switches, pulling plugs or starting a car, and to call 911 from outside, then the gas utility. Leaving on foot, avoiding sparks and calling 911 from a safe place follow the federal pipeline safety agency's guidance. Agents then log the call and page you by your rules. They do not book a visit to look at the appliance until the caller is safe.",
+      },
+      {
+        q: "Can agents tell a caller whether their warranty covers the repair?",
+        a: "No. Agents record who the caller believes is paying, the brand, the purchase date and any claim or contract number, then book, refer or decline by your list. Whether a repair is covered is for the manufacturer or the plan company to decide.",
+      },
+      {
+        q: "What if the caller cannot find the model number?",
+        a: "Agents tell them where the tag usually is for that type of appliance, such as inside the door frame on many washers and dryers or on the tub frame of a dishwasher, and wait while they look. If the tag cannot be found, the ticket says so, with the brand and rough age, so your technician knows before driving out.",
+      },
+      {
+        q: "Do agents book home warranty company dispatches?",
+        a: "Only for the companies you tell us you work with. Agents record the company, the claim or work-order number and any service fee the caller says they owe under the plan, and send the rest to your office.",
+      },
+    ],
+    guide: `## Appliance repair calls by what the caller reports
+
+Most callers describe a symptom, not a fault. Agents sort calls by what the appliance is doing and whether anyone or anything is at risk. This is a starting table; your own rules replace it.
+
+| What the caller reports | What the agent asks | Usually goes to | Wording read first? |
+|---|---|---|---|
+| A gas smell near a range, cooktop, oven or gas dryer | Nothing beyond the address, once the caller is outside | Leave on foot and call 911 from outside, then the gas company; then a page or log to you by your rule | Yes, gas wording |
+| Smoke, flames or sparks from an appliance | Is anyone hurt, is there a fire | 911 first, in your wording; then a page to the owner | Yes, your 911 wording |
+| Washer or dishwasher leaking and not stopping | Where the water is, whether it is near outlets or cords, whether the supply valve can be reached | Shut-off wording, then a page or same-day slot by your rule | Yes, shut-off and standing-water wording |
+| Refrigerator or freezer stopped cooling | How long ago, is the light on, is the freezer still cold, brand and model | Same-day request or page by your rule | Yes, keep the doors closed |
+| Oven or range will not heat (no gas smell) | Gas or electric, error code, any event the caller is cooking for | Next opening, or same day by your rule | No |
+| Washer will not drain or spin; dryer runs but will not heat | Brand, model, error code, gas or electric dryer | Booked diagnostic | No |
+| Home warranty company dispatch | Warranty company, claim or work-order number, service fee owed | Booked if you take that company; otherwise referred back by your wording | No |
+| Caller with a manufacturer's warranty | Brand, model, serial, purchase date, where bought | Booked or referred, by the brands you are authorized for | No |
+| Parts status on an open job | Name, address or work-order number | The status your office has entered; agents do not estimate arrival dates | No |
+| Repair-or-replace question | Brand and rough age | Diagnostic booked; agents give no repair-or-replace advice | No |
+
+## Safety lines agents read
+
+Agents read your approved wording, based on the public guidance below. They do not ask callers to inspect wiring, gas lines or the inside of an appliance.
+
+- **Gas smell.** The federal Pipeline and Hazardous Materials Safety Administration's [leak guidance](${PHMSA_GAS}) tells people to leave the area on foot, not to operate electrical switches, pull plugs or start vehicles, and to call 911 from a safe place, then notify the pipeline company or local emergency number. Because the guidance also says not to use a phone at the leak, agents keep that call short: leave first, then call 911 and the gas utility from outside.
+- **Leaking washer or dishwasher.** GE Appliances' support pages say a washer's water shuts off at the hot and cold valves behind it, turned clockwise until they stop ([washer](${GE_WASHER_SHUTOFF})), that a dishwasher's valve is usually under the kitchen sink on the line branching off the hot supply ([dishwasher](${GE_DISHWASHER_SHUTOFF})), and that if those valves cannot be found or do not work, the water to the whole house has to be turned off. Agents read your version of that, and if the caller can reach a valve safely, they wait while it is closed.
+- **Water near outlets or cords.** The CDC's [electrical hazard guidance](${CDC_ELECTRICAL}) says that when wiring or appliances are wet, no one should step into standing water to reach the main power switch, and an electrician should be called to turn it off; it also says never to use an appliance while standing in water. Agents pass that on and do not ask a caller to unplug an appliance standing in water.
+- **Refrigerator not cooling.** The FDA's [power outage food safety tips](${FDA_FRIDGE}) say an unopened refrigerator keeps food cold for about 4 hours, that a refrigerator should hold 40°F or below, and that perishable food above 40°F for two hours or more should be discarded. Agents tell callers to keep the doors shut until the technician arrives and leave food decisions to the caller.
+
+## Who is paying: the question asked on every repair call
+
+Federal warranty rules treat a warranty and a service contract differently: under [16 CFR 700.11](${ECFR_700_11}), a written warranty is part of the sale at no extra cost, while an agreement that costs extra or is made after the purchase is a service contract. Appliance shops see both, plus claims sent by home warranty companies. Agents record which one the caller has, then follow your list.
+
+| Caller says | What the agent records | Usually goes to |
+|---|---|---|
+| "It is still under the manufacturer's warranty" | Brand, model, serial number, purchase date, where it was bought | Booked if you service that brand under warranty; otherwise referred to the manufacturer by your wording |
+| "I bought an extended plan or protection plan" | Plan company, contract number, any claim number already issued | Booked if you work with that company; otherwise the caller is told to contact the plan company first |
+| "My home warranty company sent me to you" | Warranty company, claim or work-order number, the service fee the caller says the plan sets | Booked if you take that company's work; the fee is collected the way you specify |
+| "I will pay for it" | Brand, model, rough age, symptom | Booked at your diagnostic or service-call fee, read from your sheet if you allow it |
+| "I am not sure" | Brand and purchase date if known | Booked as a paid visit unless the caller confirms coverage, or held for your office, by your rule |
+
+Callers sometimes ask whether a repair by an independent shop will void their warranty. Agents do not answer that; it goes to you. For background, the FTC's rule at [16 CFR 700.10](${ECFR_700_10}) generally bars a warrantor from making a warranty's continued validity depend on using only authorized repair service for work the warranty does not cover, unless that service is free or the FTC has granted a waiver; the warrantor can still deny coverage for damage it can show that service caused.
+
+## Where callers find the model number
+
+The model and serial number decide which part goes on the truck, and most callers have never seen the tag. Whirlpool's [model number guide](${WHIRLPOOL_MODEL}) lists these common spots; GE Appliances runs a similar [locator by product](${GE_MODEL}), and other brands differ, so agents treat this as a first suggestion.
+
+| Appliance | Where agents suggest looking first |
+|---|---|
+| Front-load washer or dryer | Rim of the door opening, inside the door |
+| Top-load washer | Under the lid, on the tub rim |
+| Built-in dishwasher | Left side of the tub frame, with the door open |
+| Top- or bottom-freezer and French-door refrigerators | Inside the fresh-food section, on the left wall |
+| Side-by-side refrigerator | Inside the fresh-food section, on the right wall |
+| Range | Frame of the oven or of the storage drawer |
+| Over-the-range microwave | Front frame, with the door open |
+
+If the caller still cannot find it, the ticket records the brand, the rough age and "model not found", so your technician can decide whether to call ahead.
+
+## What goes into the ticket
+
+Every booking or page carries the same fields:
+
+- **Appliance and fuel:** refrigerator, freezer, washer, dryer (gas or electric), dishwasher, range or cooktop (gas or electric), oven, microwave, disposal
+- **Brand, model and serial number,** or "not found" with the brand and rough age
+- **Symptom in the caller's words** and any error code on the display
+- **Payer:** manufacturer warranty, service contract, home warranty claim or paying customer, with any claim or contract number
+- **Safety wording read:** gas, leak, standing water or none, and whether the caller closed a valve
+- **Access:** gate or building code, parking, pets, where the appliance sits
+- **Callback number** and the earliest and latest time that works
+
+## Sample call: a dishwasher leaking at 7:50 p.m.
+
+1. The agent answers with your greeting and asks what the appliance is doing.
+2. Caller: the dishwasher is leaking from the bottom of the door onto a wood floor, and it is still running.
+3. The agent asks whether the water is near outlets or cords (no) and reads your wording: stop the cycle if the controls can be reached without standing in water, then close the valve under the sink, usually on the line off the hot-water supply, turning it clockwise.
+4. The caller closes the valve and the leak stops. The agent notes "valve closed by caller".
+5. The agent asks who is paying. The caller has a home warranty and a claim number from the warranty company, which is on your accepted list.
+6. The agent asks for the model tag; the caller finds it on the left side of the tub frame and reads out the brand, model and serial.
+7. Your rules give a leak that has stopped the first morning slot, so the agent books 8:00 to 10:00 and records the claim number and the service fee the caller says the plan sets.
+8. The morning summary lists "dishwasher leak, valve closed, home warranty claim, booked 8–10".
+
+## How pricing works for an appliance repair line
+
+${PRICE_LINE("an appliance repair line")} The [after-hours page](/services/after-hours-overflow) lists everything a proposal covers.
+
+As arithmetic only, counting the minutes agents spend on your calls at 3.5 minutes a call: an ordinary month of 120 calls is 420 minutes (7 agent hours), or $175–$315 onshore, $56–$126 nearshore and $42–$98 offshore; a busy month of 240 calls is 840 minutes (14 hours), or $350–$630 onshore, $112–$252 nearshore and $84–$196 offshore. Spam and wrong-number calls are not billed. Those figures come before any minimum your proposal sets.
+
+Other services publish these prices (read 25 December 2026). AnswerForce, Dialzara, Goodcall and Callbook have pages written for appliance repair companies; the others price every trade alike.
+
+| Provider | Who answers | Published price | Counting rule as published | Source |
+|---|---|---|---|---|
+| AnswerForce | Live agents | 200 minutes $349 plus a $75 setup fee (then $2 a minute); 300 minutes $389 (then $1.85); 500 minutes $669 (then $1.85) | Every interaction rounded up to the whole minute | [Plans](https://www.answerforce.com/plans-direct) |
+| Specialty Answering Service | Live agents | $44 a month plus $1.54 a minute; 220 minutes $269 (then $1.44); 500 minutes $649 (then $1.34); 1,000 minutes $1,199 (then $1.29) | Billed by the second; patching $0.10 a minute | [Pricing](https://specialtyansweringservice.net/pricing/) |
+| PATLive | Live agents | 300 minutes $479 (then $1.89); 500 minutes $759 (then $1.79); 1,000 minutes $1,499 (then $1.69); plus government taxes and fees | Live time on your calls; after-call notes not charged; rounding not stated | [Pricing](https://www.patlive.com/pricing/) |
+| MAP Communications | Live agents | 125 minutes $179 (then $1.30); 250 minutes $339 (then $1.28); 500 minutes $649 (then $1.28) | Rounding not stated | [Pricing](https://www.mapcommunications.com/pricing/) |
+| Smith.ai | Live agents | 30 calls $300 (then $11.50); 90 calls $810 (then $10.50); 300 calls $2,100 (then $8.50) | Per call; spam not charged on lines that pass caller ID | [Pricing](https://smith.ai/pricing/receptionists) |
+| Dialzara | AI | $29 for 60 minutes ($0.48 after); $99 for 220 ($0.45); $199 for 500 ($0.40); $349 for 1,000 ($0.35) | Live talk time, tracked to the second; at zero minutes callers go to voicemail unless more are bought | [Pricing](https://dialzara.com/pricing) |
+| Goodcall | AI | $79 for 100 unique customers (then 79¢ each); $129 for 500 (then 26¢); $299 for 2,000 (then 15¢) | Per unique caller per month; spam and wrong numbers not counted | [Pricing](https://www.goodcall.com/pricing) |
+| Callbook | AI | $149 for 300 minutes (then $0.40); $299 for 750 (then $0.40); $499 for 1,500 (then $0.35) | Each call rounded up to the next whole minute | [Pricing](https://getcallbook.com/pricing) |
+
+As arithmetic only, using the same 3.5-minute calls (billed as 4 where a provider rounds each call up to the whole minute; Goodcall counts every call as a different caller, the most it can be) and the lowest-cost published plan at each volume, before taxes, setup fees, patching and add-ons:
+
+| Provider | Ordinary month: 120 calls | Busy month: 240 calls |
+|---|---|---|
+| AnswerForce | $669.00 | $1,520.00 |
+| Specialty Answering Service | $557.00 | $1,104.60 |
+| PATLive | $705.80 | $1,367.60 |
+| MAP Communications | $556.60 | $1,084.20 |
+| Smith.ai | $1,125.00 | $2,100.00 |
+| Dialzara | $189.00 | $335.00 |
+| Goodcall | $94.80 | $129.00 |
+| Callbook | $221.00 | $383.00 |
+| Callbrisk onshore, handle time | $175–$315 | $350–$630 |
+
+How the rows are built: AnswerForce bills 480 and 960 rounded minutes on its 500-minute plan ($669, then $669 + 460 × $1.85). Specialty Answering Service is its 220-minute plan plus 200 minutes at $1.44 ($557), then its 500-minute plan plus 340 minutes at $1.34. PATLive is its 300-minute plan plus 120 minutes at $1.89, then its 500-minute plan plus 340 minutes at $1.79. MAP is its 250-minute plan plus 170 minutes at $1.28, then its 500-minute plan plus 340 minutes at $1.28. Smith.ai is its 90-call plan plus 30 calls at $10.50, then its 300-call plan. Dialzara is $99 plus 200 minutes at $0.45, then $199 plus 340 minutes at $0.40. Goodcall is $79 plus 20 callers at 79¢, then its $129 plan. Callbook bills 480 and 960 rounded minutes: $149 plus 180 minutes at $0.40, then $299 plus 210 minutes at $0.40. PATLive and MAP do not say on these pages how calls are rounded, so no rounding is assumed for them.
+
+The AI plans are cheapest on these numbers. Before choosing any provider, listen to how it handles a caller who says "I smell gas" or "it is still leaking", ask how many questions its intake asks before booking, and ask what a month with a run of refrigerator failures cost a customer like you.
+
+## When this service does not suit an appliance shop
+
+- **You want agents to diagnose or quote repairs.** Diagnosis and repair-or-replace advice belong to your technicians; agents take details and book.
+- **Almost all your work comes as home warranty dispatches through a portal.** If few customers phone you directly, a portal and a callback list may be enough.
+- **No one goes out after hours.** Then a message, the safety wording and a first-thing callback list cover most of what a live line would at night.
+
+Shops that also take plumbing calls can compare how burst pipes and leaks are triaged on the [plumbing answering service](/services/answering-services/plumbing), and heating and cooling contractors can see no-heat and no-cool rules on the [HVAC answering service](/services/answering-services/hvac). To price your own line, [send us your monthly call count and how many of those calls are warranty work](/contact).
+
+## Sources
+
+- Callbrisk hourly ranges: [callbrisk.com/pricing](/pricing), read 25 Dec 2026.
+- Pipeline and Hazardous Materials Safety Administration, [Pipeline leak recognition and what to do](${PHMSA_GAS}), read 25 Dec 2026 through a web-reading service (the site refuses scripted reads from our workspace).
+- U.S. Food and Drug Administration, [Power outages: key tips for consumers about food safety](${FDA_FRIDGE}), read 25 Dec 2026.
+- Centers for Disease Control and Prevention, [What to do to protect yourself from electrical hazards](${CDC_ELECTRICAL}), read 25 Dec 2026.
+- Federal Trade Commission, [16 CFR 700.10](${ECFR_700_10}) (prohibited tying) and [16 CFR 700.11](${ECFR_700_11}) (written warranty and service contract distinguished), read 25 Dec 2026 through the eCFR API (current to 22 Dec 2026).
+- GE Appliances, [washer water shut-off location](${GE_WASHER_SHUTOFF}), [dishwasher water shut-off location](${GE_DISHWASHER_SHUTOFF}) and [model and serial number locator](${GE_MODEL}), read 25 Dec 2026.
+- Whirlpool, [Where is my model and serial number located?](${WHIRLPOOL_MODEL}), read 25 Dec 2026.
+- AnswerForce, [plans](https://www.answerforce.com/plans-direct) and [appliance repair answering service](https://answerforce.com/industries/appliance-repair), read 25 Dec 2026.
+- Specialty Answering Service, [pricing](https://specialtyansweringservice.net/pricing/), read 25 Dec 2026.
+- PATLive, [pricing](https://www.patlive.com/pricing/), read 25 Dec 2026.
+- MAP Communications, [pricing](https://www.mapcommunications.com/pricing/), read 25 Dec 2026 through a web-reading service (the site refuses scripted reads).
+- Smith.ai, [receptionist pricing](https://smith.ai/pricing/receptionists), read 25 Dec 2026.
+- Dialzara, [AI answering service for appliance repair](https://dialzara.com/industries/appliance-repair) and [pricing](https://dialzara.com/pricing) (minute tracking and what happens at zero minutes), read 25 Dec 2026.
+- Goodcall, [appliance repair answering service](https://www.goodcall.com/answering-services/appliance-repair-call) and [pricing](https://www.goodcall.com/pricing), read 25 Dec 2026.
+- Callbook, [appliance repair answering service](https://getcallbook.com/industries/appliance-repair) and [pricing](https://getcallbook.com/pricing) (plans and per-call rounding), read 25 Dec 2026.`,
   },
 ];

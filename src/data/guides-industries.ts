@@ -10,6 +10,14 @@ const MEDICARE_PERIODS = "https://www.medicare.gov/basics/get-started-with-medic
 const HC_DATES = "https://www.healthcare.gov/quick-guide/dates-and-deadlines/";
 const TSR_310_4 = "https://www.ecfr.gov/current/title-16/chapter-I/subchapter-C/part-310/section-310.4";
 const TCPA_64_1200 = "https://www.ecfr.gov/current/title-47/chapter-I/subchapter-B/part-64/subpart-L/section-64.1200";
+const MCD_438_104 = "https://www.ecfr.gov/current/title-42/chapter-IV/subchapter-C/part-438/subpart-C/section-438.104";
+const MCD_435_916 = "https://www.ecfr.gov/current/title-42/chapter-IV/subchapter-C/part-435/subpart-J/section-435.916";
+const MCD_431_10 = "https://www.ecfr.gov/current/title-42/chapter-IV/subchapter-C/part-431/subpart-A/section-431.10";
+const MCD_438_10 = "https://www.ecfr.gov/current/title-42/chapter-IV/subchapter-C/part-438/subpart-A/section-438.10";
+const PL_119_21 = "https://www.govinfo.gov/content/pkg/PLAW-119publ21/html/PLAW-119publ21.htm";
+const HIPAA_164_502 = "https://www.ecfr.gov/current/title-45/subtitle-A/subchapter-C/part-164/subpart-E/section-164.502";
+const HIPAA_164_514 = "https://www.ecfr.gov/current/title-45/subtitle-A/subchapter-C/part-164/subpart-E/section-164.514";
+const HIPAA_164_308 = "https://www.ecfr.gov/current/title-45/subtitle-A/subchapter-C/part-164/subpart-C/section-164.308";
 
 export const industryGuides: Record<string, Partial<Industry>> = {
   medicare: {
@@ -70,7 +78,7 @@ Licensed agents discuss plans and enroll. Related pages: [Medicare call center s
   },
 
   medicaid: {
-    updated: "2026-12-08",
+    updated: "2026-12-25",
     guideTitle: "Running Medicaid member outreach",
     guide: `## Which calls a Medicaid program covers
 
@@ -88,11 +96,36 @@ Licensed agents discuss plans and enroll. Related pages: [Medicare call center s
 3. Members who need help with documents are given the exact next step; eligibility questions go to the state or your eligibility team.
 4. Weekly reports show reached, renewed and not-reached members so you can change channel for the last group.
 
+## Renewal deadlines a member line works to
+
+| Rule | What it says | Where it comes from |
+|---|---|---|
+| Renewal frequency | Members whose eligibility uses MAGI income rules are renewed once every 12 months | [42 CFR 435.916(a)(1)](${MCD_435_916}) |
+| Renewal form | If the state cannot renew from data it holds, it sends a pre-filled form and allows at least 30 days to respond | [42 CFR 435.916(a)(3)(i)](${MCD_435_916}) |
+| After a procedural termination | A member terminated for not returning the form who sends it within 90 days (or a longer period the state sets) is reconsidered without a new application | [42 CFR 435.916(a)(3)(iii)](${MCD_435_916}) |
+| Six-month renewals | For many adults in the ACA expansion group, renewals scheduled from the first quarter after 31 December 2026 happen every 6 months | [Public Law 119-21, section 71107](${PL_119_21}) |
+| Community engagement | Expansion adults who are not exempt (exemptions include pregnant and postpartum women, parents and caregivers of a child 13 or under or of a disabled person, and people who are medically frail) must show community engagement, such as 80 hours a month of work, from no later than that quarter; a state that cannot verify it must give the member 30 calendar days after a notice to show compliance; a state granted a good-faith exemption can delay the requirement, but not past 31 December 2028 | [Public Law 119-21, section 71119](${PL_119_21}) |
+
+Dates from your state notices come first: agents read the member's own due date from your system and never estimate one.
+
 ## Staffing arithmetic
 
 As arithmetic only: a renewal campaign with 6 agents at 40 hours a week for 6 weeks is 1,440 agent hours: $36,000–$64,800 onshore, $11,520–$25,920 nearshore or $8,640–$20,160 offshore at the published ranges.
 
-Calls to members follow consent and calling-hour rules ([47 CFR 64.1200](${TCPA_64_1200})) and your contract's outreach limits; see our [compliance page](/compliance). Inbound member lines run as an [inbound call center program](/services/inbound-call-center); see also [customer service outsourcing](/services/customer-service) and our [ACA Open Enrollment](/industries/aca-health-insurance) page.`,
+Calls to members follow consent and calling-hour rules ([47 CFR 64.1200](${TCPA_64_1200})) and your contract's outreach limits; see our [compliance page](/compliance). Inbound member lines run as an [inbound call center program](/services/inbound-call-center); see also [customer service outsourcing](/services/customer-service) and our [ACA Open Enrollment](/industries/aca-health-insurance) page.
+
+## Sources
+
+Read 25 December 2026 (eCFR current to 22 December 2026). The eCFR text was read through its public API, because the eCFR website refuses automated page reads from our workspace.
+
+- Centers for Medicare & Medicaid Services, [42 CFR 438.104](${MCD_438_104}): paragraph (b)(1)(v) bars managed care plans, including their contractors, from door-to-door, telephone, email, texting or other cold-call marketing; paragraph (a) defines marketing as communication with a beneficiary not enrolled in that plan, which is why calls to a plan's own members are not cold-call marketing.
+- CMS, [42 CFR 435.916](${MCD_435_916}): 12-month renewals for MAGI-based eligibility, the pre-filled renewal form with at least 30 days to respond, and the 90-day reconsideration period after a termination for not returning it.
+- CMS, [42 CFR 431.10](${MCD_431_10}): paragraph (c) lets the Medicaid agency delegate eligibility determinations only to listed government agencies, such as the Exchange, never to a private contractor.
+- CMS, [42 CFR 438.10](${MCD_438_10}): paragraph (d)(4) requires free oral interpretation in all non-English languages, and (d)(5) requires plans to tell enrollees it is available.
+- Public Law 119-21, signed 4 July 2025, [enrolled text on GovInfo](${PL_119_21}): section 71107 (6-month redeterminations for the expansion group) and section 71119 (community engagement requirement, 30-day notice period, exemption ending no later than 31 December 2028).
+- HHS (the federal health department), HIPAA Privacy and Security Rules: [45 CFR 164.502(b)](${HIPAA_164_502}) (minimum necessary), [45 CFR 164.514(h)](${HIPAA_164_514}) (verifying identity and authority before a disclosure) and [45 CFR 164.308(a)(4)](${HIPAA_164_308}) (information access management).
+- Federal Communications Commission, [47 CFR 64.1200](${TCPA_64_1200}): paragraph (a)(1) requires prior express consent for autodialed or prerecorded-voice calls to cell phones, other than calls made for an emergency purpose.
+- Callbrisk, [pricing](/pricing).`,
   },
 
   "final-expense": {

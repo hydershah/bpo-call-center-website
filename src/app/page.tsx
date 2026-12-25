@@ -159,6 +159,7 @@ const recentGroups: { title: string; links: ServiceLink[] }[] = [
   {
     title: "Answering and front desk",
     links: [
+      { name: "Appliance repair answering service for leaks, warranty calls and model numbers", href: "/services/answering-services/appliance-repair" },
       { name: "Snow removal answering service for storm days and contract accounts", href: "/services/answering-services/snow-removal" },
       { name: "Garage door answering service for broken springs and stuck doors", href: "/services/answering-services/garage-door" },
       { name: "Locksmith answering service for lockouts and ownership checks", href: "/services/answering-services/locksmith" },
