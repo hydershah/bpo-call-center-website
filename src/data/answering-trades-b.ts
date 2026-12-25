@@ -1858,7 +1858,7 @@ Contractors who also handle roofs after heavy snow can see how leak and storm-da
       },
       {
         q: "What do agents tell a caller who smells gas near a range or dryer?",
-        a: "To leave the home on foot without flipping light switches, pulling plugs or starting a car, and to call 911 from outside, then the gas utility. That follows the federal pipeline safety agency's guidance. Agents then log the call and page you by your rules. They do not book a visit to look at the appliance until the caller is safe.",
+        a: "To leave the home on foot without flipping light switches, pulling plugs or starting a car, and to call 911 from outside, then the gas utility. Leaving on foot, avoiding sparks and calling 911 from a safe place follow the federal pipeline safety agency's guidance. Agents then log the call and page you by your rules. They do not book a visit to look at the appliance until the caller is safe.",
       },
       {
         q: "Can agents tell a caller whether their warranty covers the repair?",
@@ -1894,14 +1894,14 @@ Most callers describe a symptom, not a fault. Agents sort calls by what the appl
 
 Agents read your approved wording, based on the public guidance below. They do not ask callers to inspect wiring, gas lines or the inside of an appliance.
 
-- **Gas smell.** The federal Pipeline and Hazardous Materials Safety Administration's [leak guidance](${PHMSA_GAS}) tells people to leave the area on foot, not to operate electrical switches, pull plugs or start vehicles, and to call 911 from a safe place before notifying the gas company or local emergency number. Because the guidance also says not to use a phone near the leak, agents keep that call short: leave first, then call from outside.
+- **Gas smell.** The federal Pipeline and Hazardous Materials Safety Administration's [leak guidance](${PHMSA_GAS}) tells people to leave the area on foot, not to operate electrical switches, pull plugs or start vehicles, and to call 911 from a safe place, then notify the pipeline company or local emergency number. Because the guidance also says not to use a phone at the leak, agents keep that call short: leave first, then call 911 and the gas utility from outside.
 - **Leaking washer or dishwasher.** GE Appliances' support pages say a washer's water shuts off at the hot and cold valves behind it, turned clockwise until they stop ([washer](${GE_WASHER_SHUTOFF})), that a dishwasher's valve is usually under the kitchen sink on the line branching off the hot supply ([dishwasher](${GE_DISHWASHER_SHUTOFF})), and that if those valves cannot be found or do not work, the water to the whole house has to be turned off. Agents read your version of that, and if the caller can reach a valve safely, they wait while it is closed.
-- **Water near outlets or cords.** The CDC's [electrical hazard guidance](${CDC_ELECTRICAL}) says not to enter standing water to reach a power switch, and to have an electrician turn power off if equipment is wet. Agents pass that on and do not ask a caller to unplug an appliance standing in water.
+- **Water near outlets or cords.** The CDC's [electrical hazard guidance](${CDC_ELECTRICAL}) says that when wiring or appliances are wet, no one should step into standing water to reach the main power switch, and an electrician should be called to turn it off; it also says never to use an appliance while standing in water. Agents pass that on and do not ask a caller to unplug an appliance standing in water.
 - **Refrigerator not cooling.** The FDA's [power outage food safety tips](${FDA_FRIDGE}) say an unopened refrigerator keeps food cold for about 4 hours, that a refrigerator should hold 40°F or below, and that perishable food above 40°F for two hours or more should be discarded. Agents tell callers to keep the doors shut until the technician arrives and leave food decisions to the caller.
 
 ## Who is paying: the question asked on every repair call
 
-Federal warranty rules treat a warranty and a service contract differently: under [16 CFR 700.11](${ECFR_700_11}), a written warranty comes with the product at no extra cost, while a service contract is bought separately. Appliance shops see both, plus claims sent by home warranty companies. Agents record which one the caller has, then follow your list.
+Federal warranty rules treat a warranty and a service contract differently: under [16 CFR 700.11](${ECFR_700_11}), a written warranty is part of the sale at no extra cost, while an agreement that costs extra or is made after the purchase is a service contract. Appliance shops see both, plus claims sent by home warranty companies. Agents record which one the caller has, then follow your list.
 
 | Caller says | What the agent records | Usually goes to |
 |---|---|---|
@@ -1911,7 +1911,7 @@ Federal warranty rules treat a warranty and a service contract differently: unde
 | "I will pay for it" | Brand, model, rough age, symptom | Booked at your diagnostic or service-call fee, read from your sheet if you allow it |
 | "I am not sure" | Brand and purchase date if known | Booked as a paid visit unless the caller confirms coverage, or held for your office, by your rule |
 
-Callers sometimes ask whether a repair by an independent shop will void their warranty. Agents do not answer that; it goes to you. For background, the FTC's rule at [16 CFR 700.10](${ECFR_700_10}) generally bars a warrantor from making a warranty's continued validity depend on using only authorized repair service for work the warranty does not cover, unless that service is free or the FTC has granted a waiver.
+Callers sometimes ask whether a repair by an independent shop will void their warranty. Agents do not answer that; it goes to you. For background, the FTC's rule at [16 CFR 700.10](${ECFR_700_10}) generally bars a warrantor from making a warranty's continued validity depend on using only authorized repair service for work the warranty does not cover, unless that service is free or the FTC has granted a waiver; the warrantor can still deny coverage for damage it can show that service caused.
 
 ## Where callers find the model number
 
@@ -1945,7 +1945,7 @@ Every booking or page carries the same fields:
 
 1. The agent answers with your greeting and asks what the appliance is doing.
 2. Caller: the dishwasher is leaking from the bottom of the door onto a wood floor, and it is still running.
-3. The agent asks whether the water is near outlets or cords (no) and reads your wording: stop the cycle, then close the valve under the sink, usually on the line off the hot-water supply, turning it clockwise.
+3. The agent asks whether the water is near outlets or cords (no) and reads your wording: stop the cycle if the controls can be reached without standing in water, then close the valve under the sink, usually on the line off the hot-water supply, turning it clockwise.
 4. The caller closes the valve and the leak stops. The agent notes "valve closed by caller".
 5. The agent asks who is paying. The caller has a home warranty and a claim number from the warranty company, which is on your accepted list.
 6. The agent asks for the model tag; the caller finds it on the left side of the tub frame and reads out the brand, model and serial.

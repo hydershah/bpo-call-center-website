@@ -234,7 +234,7 @@ export const industriesA: Industry[] = [
     servicesTitle: "Call center services Medicaid programs use",
     intro: [
       "Medicaid call center outsourcing gives managed care plans and program partners extra trained agents for application help, renewals and member questions. Callbrisk staffs these programs per agent hour, at $25–$45 onshore, $8–$18 nearshore or $6–$14 offshore, handling inbound calls and approved outreach with HIPAA-aligned workflows and the scripts your state contract requires.",
-      "Medicaid volume is driven by renewals as much as new applications. When a state cannot renew a member from data it already holds, it mails a renewal form with at least 30 days to respond, and a member who never sends it back can be terminated for that reason alone (42 CFR 435.916). A federal law signed on 4 July 2025 (Public Law 119-21) adds two changes for many adults in the ACA expansion group, starting no later than the first quarter after 31 December 2026: eligibility renewed every 6 months instead of every 12, and a community engagement requirement, such as 80 hours a month of work, as a condition of coverage. Plain-language outreach before each deadline helps eligible people stay covered.",
+      "Medicaid volume is driven by renewals as much as new applications. When a state cannot renew a member from data it already holds, it sends a pre-filled renewal form with at least 30 days to respond, and a member who never sends it back can be terminated for that reason alone (42 CFR 435.916). A federal law signed on 4 July 2025 (Public Law 119-21) adds two changes for many adults in the ACA expansion group, starting no later than the first quarter after 31 December 2026: eligibility renewed every 6 months instead of every 12, and a community engagement requirement, such as 80 hours a month of work, as a condition of coverage. Plain-language outreach before each deadline helps eligible people stay covered.",
     ],
     challenges: [
       {
@@ -296,7 +296,7 @@ export const industriesA: Industry[] = [
       },
       {
         q: "How can a call center reduce Medicaid procedural disenrollment?",
-        a: "A procedural termination is one made because the renewal form or requested information never came back, not because the member was found ineligible; a member who returns the form within 90 days must be reconsidered without a new application (42 CFR 435.916). Outreach calls before the renewal date confirm addresses, explain which documents are needed and direct members to the fastest submission channel. Follow-up calls after packets are mailed reach members who haven't responded, giving them a chance to complete renewal before their coverage ends.",
+        a: "A procedural termination is one made because the renewal form or requested information never came back, not because the member was found ineligible; a member who returns the form within 90 days of the termination, or a longer period the state sets, must be reconsidered without a new application (42 CFR 435.916). Outreach calls before the renewal date confirm addresses, explain which documents are needed and direct members to the fastest submission channel. Follow-up calls after packets are mailed reach members who haven't responded, giving them a chance to complete renewal before their coverage ends.",
       },
       {
         q: "Which languages can Medicaid member services cover?",
