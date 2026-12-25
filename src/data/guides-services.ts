@@ -507,10 +507,10 @@ Run a fixed batch with a measured gold set and agree three numbers before it sta
  * terms are set per proposal. The five original trade pages already state this; it-msp was updated to match.
  */
 export const tradeReviews: Record<string, Partial<Offering>> = Object.fromEntries(
-  ["plumbing", "hvac", "property-management", "contractors", "real-estate", "it-msp", "electrician", "restoration", "pest-control", "roofing", "towing", "locksmith", "garage-door", "snow-removal"].map(
+  ["plumbing", "hvac", "property-management", "contractors", "real-estate", "it-msp", "electrician", "restoration", "pest-control", "roofing", "towing", "locksmith", "garage-door", "snow-removal", "appliance-repair"].map(
     (slug) => [
       slug,
-      { updated: slug === "snow-removal" ? "2026-12-24" : slug === "garage-door" ? "2026-12-23" : slug === "locksmith" ? "2026-12-22" : slug === "towing" ? "2026-12-21" : slug === "real-estate" ? "2026-12-17" : slug === "it-msp" ? "2026-12-10" : "2026-12-08" },
+      { updated: slug === "appliance-repair" ? "2026-12-25" : slug === "snow-removal" ? "2026-12-24" : slug === "garage-door" ? "2026-12-23" : slug === "locksmith" ? "2026-12-22" : slug === "towing" ? "2026-12-21" : slug === "real-estate" ? "2026-12-17" : slug === "it-msp" ? "2026-12-10" : "2026-12-08" },
     ],
   ),
 );
@@ -578,6 +578,7 @@ Every answering line runs on a written list of what gets patched through now and
 | IT and MSPs | Outage for a contracted client | Password resets, new requests | [IT answering service](/services/answering-services/it-msp) |
 | Garage doors | Car shut in by a broken spring, door stuck open overnight | Opener tune-ups, new door estimates | [Garage door answering service](/services/answering-services/garage-door) |
 | Snow removal | A contract site still uncleared before its opening time, an injury or damage report | One-time requests, pre-season quotes | [Snow removal answering service](/services/answering-services/snow-removal) |
+| Appliance repair | A gas smell near a range or dryer (911 first), a washer or dishwasher leak that will not stop | Diagnostic visits with the model number taken, warranty and home warranty claims | [Appliance repair answering service](/services/answering-services/appliance-repair) |
 
 ## How do you forward your calls to an answering service?
 

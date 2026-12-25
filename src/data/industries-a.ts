@@ -234,7 +234,7 @@ export const industriesA: Industry[] = [
     servicesTitle: "Call center services Medicaid programs use",
     intro: [
       "Medicaid call center outsourcing gives managed care plans and program partners extra trained agents for application help, renewals and member questions. Callbrisk staffs these programs per agent hour, at $25–$45 onshore, $8–$18 nearshore or $6–$14 offshore, handling inbound calls and approved outreach with HIPAA-aligned workflows and the scripts your state contract requires.",
-      "Medicaid volume is driven by renewals as much as new applications. Members who miss a renewal notice or a document request can lose coverage for procedural reasons, and federal changes enacted in 2025 add work-reporting requirements and more frequent eligibility checks for many expansion adults. Proactive, plain-language outreach helps eligible people stay covered.",
+      "Medicaid volume is driven by renewals as much as new applications. When a state cannot renew a member from data it already holds, it mails a renewal form with at least 30 days to respond, and a member who never sends it back can be terminated for that reason alone (42 CFR 435.916). A federal law signed on 4 July 2025 (Public Law 119-21) adds two changes for many adults in the ACA expansion group, starting no later than the first quarter after 31 December 2026: eligibility renewed every 6 months instead of every 12, and a community engagement requirement, such as 80 hours a month of work, as a condition of coverage. Plain-language outreach before each deadline helps eligible people stay covered.",
     ],
     challenges: [
       {
@@ -273,10 +273,10 @@ export const industriesA: Industry[] = [
       },
     ],
     compliance: [
-      "Federal Medicaid managed care rules prohibit plans from cold-call marketing to potential enrollees, so our outbound work focuses on current members and applicants as your contract allows.",
-      "Member calls involve protected health information; we use HIPAA-aligned workflows, including identity verification, role-based access and minimum-necessary data handling.",
-      "Calls and texts to enrollees still raise TCPA consent questions, so we follow the consent rules and calling windows your program's counsel defines.",
-      "State contracts often set language-access, recording and reporting standards, and we configure scripts, QA and reports to match them.",
+      "Federal Medicaid managed care rules bar plans, and the contractors working for them, from door-to-door, telephone, email, texting or other cold-call marketing to potential enrollees (42 CFR 438.104), so our outbound work focuses on current members and applicants as your contract allows.",
+      "Member calls involve protected health information; we use HIPAA-aligned workflows, including identity verification, role-based access and minimum-necessary data handling. Those are the safeguards named in HIPAA's minimum-necessary, verification and access-management standards (45 CFR 164.502(b), 164.514(h) and 164.308(a)(4)).",
+      "Autodialed or prerecorded-voice calls to cell phones need the called person's prior express consent unless made for an emergency purpose (47 CFR 64.1200(a)(1)), so we follow the consent rules and calling windows your program's counsel defines.",
+      "Federal rules require free oral interpretation in every non-English language, not only the ones a state lists as prevalent (42 CFR 438.10(d)); state contracts can add recording and reporting standards, and we configure scripts, QA and reports to match them.",
     ],
     relatedServices: [
       "inbound-call-center",
@@ -288,7 +288,7 @@ export const industriesA: Industry[] = [
     faqs: [
       {
         q: "What does a Medicaid enrollment call center do?",
-        a: "A Medicaid enrollment call center answers applicant and member questions, explains which documents the state needs, reminds members about upcoming renewals and resolves plan issues such as ID cards or provider changes. Final eligibility decisions are always made by the state Medicaid agency. Outsourced teams typically support managed care plans, community partners and program administrators during busy renewal cycles.",
+        a: "A Medicaid enrollment call center answers applicant and member questions, explains which documents the state needs, reminds members about upcoming renewals and resolves plan issues such as ID cards or provider changes. Final eligibility decisions are made by the state Medicaid agency, or by another government agency it delegates them to, never by a call center (42 CFR 431.10). Outsourced teams typically support managed care plans, community partners and program administrators during busy renewal cycles.",
       },
       {
         q: "Can Medicaid managed care plans make outbound calls?",
@@ -296,7 +296,7 @@ export const industriesA: Industry[] = [
       },
       {
         q: "How can a call center reduce Medicaid procedural disenrollment?",
-        a: "Most procedural losses happen when members never see or answer renewal requests. Outreach calls before the renewal date confirm addresses, explain which documents are needed and direct members to the fastest submission channel. Follow-up calls after packets are mailed reach members who haven't responded, giving them a chance to complete renewal before their coverage ends.",
+        a: "A procedural termination is one made because the renewal form or requested information never came back, not because the member was found ineligible; a member who returns the form within 90 days must be reconsidered without a new application (42 CFR 435.916). Outreach calls before the renewal date confirm addresses, explain which documents are needed and direct members to the fastest submission channel. Follow-up calls after packets are mailed reach members who haven't responded, giving them a chance to complete renewal before their coverage ends.",
       },
       {
         q: "Which languages can Medicaid member services cover?",
