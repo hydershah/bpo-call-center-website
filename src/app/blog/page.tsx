@@ -32,7 +32,7 @@ const pathsMd = `| If you are trying to... | Read first | Then |
 | Decide what kind of call center you need | [Inbound vs outbound call centers](/blog/inbound-vs-outbound-call-center) | [How to choose a call center outsourcing company](/blog/how-to-choose-call-center-outsourcing-company) |
 | Turn more leads into sales calls | [Lead qualification process](/blog/lead-qualification-process) | [Lead generation services](/services/lead-generation) |
 | Find leads in a specific trade or market | [Roofing leads](/blog/how-to-get-roofing-leads), [HVAC leads](/blog/how-to-get-hvac-leads), [mortgage leads](/blog/how-to-generate-mortgage-leads), [mortgage trigger leads](/blog/mortgage-trigger-leads) | [Industry programs](/industries) |
-| Check whether a mortgage lead deal or calling practice is legal | [Mortgage lead generation laws](/blog/mortgage-lead-generation-laws) | [Mortgage calling programs](/industries/mortgage) |`;
+| Check whether a mortgage lead deal or calling practice is legal | [Mortgage lead generation laws](/blog/mortgage-lead-generation-laws) | [Phone lead generation programs](/services/lead-generation) |`;
 
 export default function BlogIndex() {
   const posts = sortedPosts();

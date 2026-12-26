@@ -47,7 +47,7 @@ const rulesMd = `| Rule | What it requires, in short | Source |
 | AI and prerecorded voices | The FCC treats voices made by AI as "artificial" for TCPA purposes, so prerecorded-call consent rules apply | [FCC 24-17](https://docs.fcc.gov/public/attachments/FCC-24-17A1.pdf) |
 | Debt relief fees | No fee until at least one debt is settled or changed under a signed agreement and a payment is made under it | [16 CFR 310.4(a)(5)](${E310_4}) |
 
-States add their own rules, such as shorter calling windows, attempt limits and registration for telemarketers, so programs load state rules per campaign. Industry pages cover sector rules, for example [Medicare TPMO requirements](/industries/medicare), the [debt relief fee rule](/industries/debt-settlement) and [charitable calling](/industries/nonprofit). If you buy leads or appointments, check which company the consent names: the TCPA's written-consent definition authorizes calls by "the seller", which our guide to [buying solar appointments or setting your own](/blog/buying-solar-appointments-vs-setting-your-own) works through for installers.`;
+States add their own rules, such as shorter calling windows, attempt limits and registration for telemarketers, so programs load state rules per campaign. Industry pages cover sector rules, for example the [debt relief fee rule](/industries/debt-settlement) and [charitable calling](/industries/nonprofit). If you buy leads or appointments, check which company the consent names: the TCPA's written-consent definition authorizes calls by "the seller", which our guide to [buying solar appointments or setting your own](/blog/buying-solar-appointments-vs-setting-your-own) works through for installers.`;
 
 export default function CompliancePage() {
   return (

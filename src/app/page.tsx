@@ -159,6 +159,7 @@ const recentGroups: { title: string; links: ServiceLink[] }[] = [
   {
     title: "Answering and front desk",
     links: [
+      { name: "Auto repair answering service for tow-ins, VINs and approval calls", href: "/services/answering-services/auto-repair" },
       { name: "Appliance repair answering service for leaks, warranty calls and model numbers", href: "/services/answering-services/appliance-repair" },
       { name: "Snow removal answering service for storm days and contract accounts", href: "/services/answering-services/snow-removal" },
       { name: "Garage door answering service for broken springs and stuck doors", href: "/services/answering-services/garage-door" },
@@ -191,13 +192,12 @@ const recentGroups: { title: string; links: ServiceLink[] }[] = [
       { name: "IT and MSP after-hours answering service", href: "/services/answering-services/it-msp" },
       { name: "Live chat outsourcing for support and sales", href: "/services/live-chat-support" },
       { name: "Mortgage lead generation laws and calling rules", href: "/blog/mortgage-lead-generation-laws" },
-      { name: "Mortgage leads: calling rules, costs and qualifying", href: "/industries/mortgage" },
     ],
   },
 ];
 
 // Industry tabs: a featured set; the full list lives on /industries.
-const featuredIndustrySlugs = ["roofing", "hvac", "home-services", "mortgage", "solar", "medicare", "final-expense", "healthcare"];
+const featuredIndustrySlugs = ["roofing", "hvac", "home-services", "solar", "final-expense", "healthcare"];
 
 const funnel = [
   { title: "Your list, scrubbed", text: "DNC and consent checks before anyone dials." },

@@ -26,7 +26,7 @@ Programs fall into three groups. Each link opens the page that explains how that
 | Inbound and support | Answer sales and service lines, chats and after-hours calls in your company name, following your rules | [Inbound call center](/services/inbound-call-center), [customer service](/services/customer-service), [live chat](/services/live-chat-support), [answering service](/services/answering-services), [after-hours and overflow](/services/after-hours-overflow) |
 | Account growth | Call existing customers about renewals, cancellations and add-ons | [Customer retention](/services/customer-retention), [upselling and cross-selling](/services/upselling-cross-selling) |
 
-Industry pages show how scripts, screening questions and calling rules change by vertical, from [Medicare call centers](/industries/medicare) to [home services](/industries/home-services).
+Industry pages show how scripts, screening questions and calling rules change by vertical, from [roofing](/industries/roofing) to [home services](/industries/home-services).
 
 ## What Callbrisk does not do
 

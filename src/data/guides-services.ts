@@ -202,7 +202,7 @@ Callbrisk bills transfers that pass the agreed billable duration; the price per 
 
 If you buy agent hours instead of transfers, divide the month's cost by billable transfers to compare. As arithmetic only, not a forecast: 160 onshore hours cost $4,000–$7,200; if they produce 120 billable transfers, each costs $33–$60.
 
-Insurance agencies, carriers and IMOs can see how transfer programs run by line on our [Medicare call center](/industries/medicare) and [final expense call center](/industries/final-expense) pages. For the consent and calling-hour rules behind outbound transfer programs, see [our compliance approach](/compliance).`,
+Insurance agencies, carriers and IMOs can see how transfer programs run by line on our [final expense call center](/industries/final-expense) page. For the consent and calling-hour rules behind outbound transfer programs, see [our compliance approach](/compliance).`,
   },
 
   "pay-per-call": {
@@ -507,10 +507,10 @@ Run a fixed batch with a measured gold set and agree three numbers before it sta
  * terms are set per proposal. The five original trade pages already state this; it-msp was updated to match.
  */
 export const tradeReviews: Record<string, Partial<Offering>> = Object.fromEntries(
-  ["plumbing", "hvac", "property-management", "contractors", "real-estate", "it-msp", "electrician", "restoration", "pest-control", "roofing", "towing", "locksmith", "garage-door", "snow-removal", "appliance-repair"].map(
+  ["plumbing", "hvac", "property-management", "contractors", "real-estate", "it-msp", "electrician", "restoration", "pest-control", "roofing", "towing", "locksmith", "garage-door", "snow-removal", "appliance-repair", "auto-repair"].map(
     (slug) => [
       slug,
-      { updated: slug === "appliance-repair" ? "2026-12-25" : slug === "snow-removal" ? "2026-12-24" : slug === "garage-door" ? "2026-12-23" : slug === "locksmith" ? "2026-12-22" : slug === "towing" ? "2026-12-21" : slug === "real-estate" ? "2026-12-17" : slug === "it-msp" ? "2026-12-10" : "2026-12-08" },
+      { updated: slug === "auto-repair" ? "2026-12-26" : slug === "appliance-repair" ? "2026-12-25" : slug === "snow-removal" ? "2026-12-24" : slug === "garage-door" ? "2026-12-23" : slug === "locksmith" ? "2026-12-22" : slug === "towing" ? "2026-12-21" : slug === "real-estate" ? "2026-12-17" : slug === "it-msp" ? "2026-12-10" : "2026-12-08" },
     ],
   ),
 );
@@ -579,6 +579,7 @@ Every answering line runs on a written list of what gets patched through now and
 | Garage doors | Car shut in by a broken spring, door stuck open overnight | Opener tune-ups, new door estimates | [Garage door answering service](/services/answering-services/garage-door) |
 | Snow removal | A contract site still uncleared before its opening time, an injury or damage report | One-time requests, pre-season quotes | [Snow removal answering service](/services/answering-services/snow-removal) |
 | Appliance repair | A gas smell near a range or dryer (911 first), a washer or dishwasher leak that will not stop | Diagnostic visits with the model number taken, warranty and home warranty claims | [Appliance repair answering service](/services/answering-services/appliance-repair) |
+| Auto repair | A driver broken down and asking for a tow to you, a customer phoning back to approve added work (to your advisor) | Diagnostic and maintenance bookings with the VIN taken, status questions | [Auto repair answering service](/services/answering-services/auto-repair) |
 
 ## How do you forward your calls to an answering service?
 

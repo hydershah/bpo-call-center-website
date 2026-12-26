@@ -3,7 +3,7 @@ import type { Offering } from "@/lib/types";
 /**
  * Trade answering pages added 8 Dec 2026 (backlog CB-14): electrician, restoration, pest control, roofing;
  * towing added 21 Dec 2026 (new-pages-queue row 9); locksmith added 22 Dec 2026 (row 10); garage door added 23 Dec 2026 (row 11);
- * snow removal added 24 Dec 2026 (row 19); appliance repair added 25 Dec 2026 (row 20).
+ * snow removal added 24 Dec 2026 (row 19); appliance repair added 25 Dec 2026 (row 20); auto repair added 26 Dec 2026 (row 21).
  * Same model as answering-trades.ts. Billing wording is the neutral wording used on the hub and the
  * after-hours page: per agent hour at published ranges, with how time is counted, any minimum and any
  * night or holiday pricing stated in the written proposal. Competitor prices are as published on the
@@ -42,6 +42,13 @@ const GE_MODEL = "https://www.geappliances.com/ge/find-model-serial-number/";
 const WHIRLPOOL_MODEL = "https://producthelp.whirlpool.com/FAQ/Where_is_my_Model_and_Serial_Number_Located%3F";
 const ECFR_700_10 = "https://www.ecfr.gov/current/title-16/chapter-I/subchapter-G/part-700/section-700.10";
 const ECFR_700_11 = "https://www.ecfr.gov/current/title-16/chapter-I/subchapter-G/part-700/section-700.11";
+const CA_9884_9 = "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=BPC&sectionNum=9884.9";
+const FL_559_905 = "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0500-0599/0559/Sections/0559.905.html";
+const FL_559_909 = "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0500-0599/0559/Sections/0559.909.html";
+const OH_109_4_3_13 = "https://codes.ohio.gov/ohio-administrative-code/rule-109:4-3-13";
+const ECFR_565 = "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-V/part-565";
+const NHTSA_RECALLS = "https://www.nhtsa.gov/recalls";
+const USC_30120 = "https://www.govinfo.gov/content/pkg/USCODE-2023-title49/html/USCODE-2023-title49-subtitleVI-partA-chap301-subchapII-sec30120.htm";
 
 const PRICE_LINE = (trade: string) =>
   `Callbrisk prices programs per agent hour: $25–$45 onshore, $8–$18 nearshore and $6–$14 offshore. For ${trade}, your written proposal states how time is counted, any monthly minimum and whether nights or holidays are priced differently, before you commit.`;
@@ -334,7 +341,7 @@ As arithmetic only: 120 calls a month at an average of three minutes is 360 minu
       "Calls by hour, including surge days",
       "Adjuster and TPA calls routed",
     ],
-    relatedIndustries: ["home-insurance", "roofing", "home-services"],
+    relatedIndustries: ["roofing", "home-services"],
     relatedServices: ["answering-services", "after-hours-overflow", "answering-services/plumbing"],
     faqs: [
       {
@@ -730,7 +737,7 @@ As arithmetic only: 150 calls a month at two and a half minutes each is 375 minu
       "Calls by hour, including storm days",
       "Message accuracy (QA audited)",
     ],
-    relatedIndustries: ["roofing", "gutters", "home-insurance"],
+    relatedIndustries: ["roofing", "gutters"],
     relatedServices: ["answering-services", "after-hours-overflow", "answering-services/contractors"],
     faqs: [
       {
@@ -1274,7 +1281,7 @@ As arithmetic only, using the prices above as published on 22 Dec 2026 and each 
 | Normal: 120 calls | 360 | $470.60 | $479.80 | $592.40 | $148.50 | $72.00 |
 | Cold snap: 300 calls | 900 | $1,185.00 | $1,161.00 | $1,475.00 | $301.50 | $172.00 |
 
-Frozen locks, dead fobs and holiday travel push lockout calls up in bursts, so ask any provider what a busy month cost a customer like you, and whether the minutes spent paging your technician are counted.
+Frozen locks, dead fobs and holiday travel push lockout calls up in bursts, so ask any provider what a busy month cost a customer like you, and whether the minutes spent paging your technician are counted. Ask, too, how each call is rounded: our guide to [answering service prices and how each provider counts minutes](/blog/answering-service-cost) shows the same 65-second call billed as anything from 65 to 120 seconds, depending on the increment.
 
 ## When a locksmith answering service is the wrong fit
 
@@ -2014,5 +2021,244 @@ Shops that also take plumbing calls can compare how burst pipes and leaks are tr
 - Dialzara, [AI answering service for appliance repair](https://dialzara.com/industries/appliance-repair) and [pricing](https://dialzara.com/pricing) (minute tracking and what happens at zero minutes), read 25 Dec 2026.
 - Goodcall, [appliance repair answering service](https://www.goodcall.com/answering-services/appliance-repair-call) and [pricing](https://www.goodcall.com/pricing), read 25 Dec 2026.
 - Callbook, [appliance repair answering service](https://getcallbook.com/industries/appliance-repair) and [pricing](https://getcallbook.com/pricing) (plans and per-call rounding), read 25 Dec 2026.`,
+  },
+
+  // ---------------------------------------------------------------------------
+  // Auto repair (queue row 21, added 26 Dec 2026). California B&P 9884.9, Florida 559.905/559.909, Ohio Adm. Code 109:4-3-13,
+  // 49 CFR 565, 49 USC 30120, NHTSA recalls, 16 CFR 700.10 and every price page read 26 Dec 2026.
+  // ---------------------------------------------------------------------------
+  {
+    slug: "auto-repair",
+    name: "Auto Repair Answering Service",
+    category: "cx",
+    icon: "wrench",
+    shortDescription:
+      "Live agents take the year, make, model and VIN, book diagnostic and maintenance slots, log tow-ins and after-hours drop-offs, and pass every estimate or approval call to your advisor.",
+    metaTitle: "Auto Repair Answering Service With Live Agents",
+    metaDescription:
+      "Auto repair answering service: live agents take the VIN and symptom, book diagnostic and maintenance slots, log tow-ins and send approvals to advisors.",
+    primaryKeyword: "auto repair answering service",
+    secondaryKeywords: [
+      "answering service for auto repair shops",
+      "auto repair shop answering service",
+      "mechanic answering service",
+      "after hours answering service for auto repair",
+    ],
+    h1: "Auto Repair Answering Service for Bookings, Tow-Ins and Status Calls",
+    heroSubtitle:
+      "Callbrisk answers your shop's phone while advisors write repair orders and technicians are under a lift. Agents take the year, make, model and VIN, book diagnostic and maintenance time, log tow-ins and after-hours drop-offs, and hand every estimate or approval call to your advisor. You pay per agent hour for time spent on your calls.",
+    overviewTitle: "What does an auto repair answering service do?",
+    benefitsTitle: "Why independent repair shops hand the phones to Callbrisk",
+    processTitle: "How an auto repair answering line is set up",
+    guideTitle: "Auto repair calls: routing, estimate rules, VINs, tow-ins and cost",
+    intro: [
+      "An auto repair answering service puts live agents on an independent shop's phone line. They answer in the shop's name, write down the vehicle (year, make, model, mileage and VIN) and what the driver is noticing, book a diagnostic or maintenance slot, record tow-in and after-hours drop-off details, and send anything about price, approval or diagnosis to a service advisor. Callbrisk bills for it per agent hour, at the ranges on our [pricing page](/pricing).",
+      "Two things set a repair shop's line apart. The first is that the money conversation is regulated. In the three states whose rules we read for this page, a customer is entitled to an estimate on all but small jobs, or to be told of the right to one, and going more than a small margin over that estimate needs the customer's consent first (California allows no margin at all). So agents never give an estimate or say \"go ahead\" on anyone's behalf; they take the details and put the approval call in front of the advisor who will record it.",
+      "The second is that one line carries two very different callers: drivers trying to get a car in, and customers asking whether theirs is ready. A shop that stops for every status call loses bay time, and one that lets them ring out loses the customer. Agents answer status calls only from what your office has entered and turn the rest into messages.",
+    ],
+    benefits: [
+      {
+        title: "The vehicle on every ticket",
+        text: "Year, make, model, mileage and the 17-character VIN, read from the windshield or the registration card, plus the symptom in the driver's own words and any warning light that is on.",
+      },
+      {
+        title: "Estimates and approvals left to your advisors",
+        text: "Agents do not price a repair, judge whether a car is safe to drive or accept a yes to extra work. Those calls go to the advisor you name, with the repair order number attached.",
+      },
+      {
+        title: "Tow-ins and night drop-offs logged",
+        text: "Where the car is coming from, who is towing it, where the keys were left, what the owner wants checked and a callback number the owner will actually answer.",
+      },
+      {
+        title: "Maintenance booked by job length",
+        text: "Oil changes, tire rotations, alignments and state inspections fill the slots you set for each job, as waiters or drop-offs, so the morning plan holds.",
+      },
+      {
+        title: "Status calls answered from your board, not guessed",
+        text: "If your office has entered a status, agents read it. If not, the caller gets a promise of a callback from the advisor, never an invented finish time.",
+      },
+    ],
+    included: [
+      "Calls answered under your shop name, using your service menu, hours and booking rules",
+      "Year, make, model, mileage, VIN and symptom captured on every repair call",
+      "Diagnostic, maintenance and inspection appointments booked in your calendar if you give access, otherwise listed for a callback",
+      "Tow-in and after-hours drop-off details: pickup location, towing company, key drop, what to check and the owner's callback number",
+      "First-contact wording you approve, such as your diagnostic fee and how towing is charged",
+      "Estimate, approval and complaint calls routed to the advisor or owner you name, by your rules",
+      "Status answers given only from what your office has entered where agents can see it",
+      "Recorded calls, with messages sent by text or email the way you choose",
+    ],
+    process: [
+      {
+        title: "Write your menu and booking rules",
+        text: "We record the work you take and turn down, how long each job is booked for, waiter and drop-off limits, your diagnostic fee and which makes or jobs you send elsewhere.",
+      },
+      {
+        title: "Set the first-contact wording and routing",
+        text: "You approve what agents say about estimates, diagnostic charges and towing, who gets approval calls and complaints, and which calls page someone after hours.",
+      },
+      {
+        title: "Rehearse the awkward calls",
+        text: "A driver stranded on a shoulder, a customer phoning back to approve extra work, a caller who cannot find the VIN and a price shopper asking what brakes cost are run as practice calls before your number is forwarded.",
+      },
+      {
+        title: "Tune it after launch",
+        text: "Together we listen back to early calls, check that repair orders opened with the right vehicle and VIN, and cut questions your advisors never use.",
+      },
+    ],
+    metrics: [
+      "Calls by type: new repair, maintenance, status, tow-in, approval and complaint",
+      "Tickets opened with a full VIN, or marked VIN not found",
+      "Bookings by job type, waiter or drop-off",
+      "Tow-ins and after-hours drop-offs logged, with callback numbers",
+      "Approval calls handed to an advisor, and minutes from answer to handoff",
+      "Status calls answered from your board versus sent as messages",
+    ],
+    relatedIndustries: [],
+    relatedServices: ["answering-services", "after-hours-overflow", "answering-services/towing"],
+    faqs: [
+      {
+        q: "How much does an auto repair answering service cost?",
+        a: `${PRICE_LINE("an auto repair line")} Plans we read on 26 December 2026 come to $118.50–$479 a month on AI services and $783–$2,100 on live services for the two months priced on this page; the guide below shows how each figure is built.`,
+      },
+      {
+        q: "Can agents give a customer an estimate or approve extra work?",
+        a: "No. Agents can read a menu price you publish, such as an oil change or an inspection, but they do not estimate repairs or take a yes to added work. In California, for example, an oral consent to go over the estimate has to be noted on the work order with the date, time, who approved it, the number called and the added parts, labor and total, so that call belongs with your advisor.",
+      },
+      {
+        q: "What do agents ask a caller whose car is being towed in?",
+        a: "Where the car is now and whether the driver is somewhere safe, who is towing it, the year, make, model and plate, what happened, where the keys will be left, what the owner wants checked and a callback number. If anyone is hurt or the car is in a traffic lane, agents tell the caller to call 911 first, in the wording you approve.",
+      },
+      {
+        q: "Can agents tell a customer whether their car is ready?",
+        a: "Only from a status your office has entered where agents can see it. Otherwise they take the repair order number or the vehicle, promise a callback from the advisor and send the message straight away. They never estimate a finish time.",
+      },
+      {
+        q: "What do agents say about recalls and warranties?",
+        a: "Recall callers are pointed to NHTSA's lookup by VIN and to a dealer for that brand, unless you tell us you do the work. Federal law generally makes the manufacturer remedy a recalled defect without charge, though not on vehicles first sold more than 15 years before the notice. Questions about whether your work affects a warranty go to you, in your wording.",
+      },
+    ],
+    guide: `## Auto repair calls by what the caller needs
+
+Callers rarely know what is wrong; they know what the car is doing and how soon they need it back. Agents sort calls by that, and by whether anyone is at risk. This is a starting table; your rules replace it.
+
+| What the caller says | What the agent asks | Usually goes to | Your wording read first? |
+|---|---|---|---|
+| The car will not start, or broke down and needs a tow to you | Where the car is, whether the driver is safe, vehicle, roadside cover | Tow-in logged; the tow company you name or the caller's roadside plan; page by your rule | Yes, 911 first if anyone is hurt or in a lane |
+| A warning light, noise, smell or leak, car still running | The symptom in their words, when it started, mileage, whether a light is flashing | Diagnostic slot; agents do not judge whether the car is safe to drive | No |
+| Brakes, steering or overheating | What they notice and whether they are driving right now | Your rule: first opening, or arrange a tow instead of driving in | Yes, your brake and overheating line |
+| Oil change, tires, alignment, state inspection | Vehicle, mileage, wait or drop off | Booked in slots by job length | No |
+| Dropping the car off after closing | Plate, where the keys go, what to check, callback number | Logged for the first advisor in the morning | Yes, your drop-off wording |
+| "Is my car ready?" | Name, repair order number or vehicle | The status your office entered; otherwise a message to the advisor | No |
+| Calling back to approve or decline added work | Name, repair order number | The advisor, by page or callback; agents record nothing as an approval | No |
+| "How much for brakes?" | Vehicle and what they have been told | A menu price if you publish one, otherwise a diagnostic booking or an advisor callback | No |
+| A recall notice in the mail | VIN | NHTSA's recall lookup and a dealer for that brand, unless you do recall work | No |
+| Extended service contract or warranty claim | Contract company, contract or claim number | Booked or referred by your list; the advisor handles the authorization | No |
+| Parts supplier, tow company or fleet account | Account, repair order, what they need | Routed by your list | No |
+
+Shops that run their own trucks can see how roadside, police and impound calls are sorted on our [towing answering service](/services/answering-services/towing).
+
+Callers sometimes ask whether having an independent shop do the work will cost them their warranty. Agents leave that answer to you. For background, the FTC's rule at [16 CFR 700.10](${ECFR_700_10}) bars a warrantor from making a warranty's continued validity depend on authorized repair service or authorized parts for work the warranty does not cover, unless that service or part is provided free under the warranty or the FTC has granted a waiver; a warrantor can still deny coverage for a defect or damage it can show the unauthorized service or part caused.
+
+## Estimate rules by state, and where agents stop
+
+Estimate and authorization rules are state law, and they differ. These are the three state texts we read for this page; check your own state with counsel.
+
+| State and text | What the text requires | What it means for the phone line |
+|---|---|---|
+| California, [Business and Professions Code 9884.9](${CA_9884_9}) | A written estimated price for a specific job, and no work or charges before the customer authorizes it. Going over the estimate needs the customer's oral or written consent, obtained after the shortfall is known and before the extra work. An oral consent is noted on the work order with the date, time, name of the person authorizing, telephone number called, the added parts and labor and the total. | Approval calls go to the advisor who writes that note. A customer phoning back to say yes gets a callback, not a recorded approval. |
+| Florida, [Statutes 559.905](${FL_559_905}) and [559.909](${FL_559_909}) | When requested work will cost the customer more than $150, the shop prepares a written estimate before diagnostic work or repair and presents a disclosure on which the customer chooses whether to receive one. Leaving a car while the shop is closed, or letting someone else deliver it, is an implied partial waiver; once diagnosis is done, the shop must promptly notify the customer, who authorizes, changes or cancels orally or in writing. Without that authorization, the bill may not exceed the written estimate by more than $10 or 10 percent, whichever is greater, up to $50. | Night drop-offs and tow-ins need a callback number the owner will answer the next day. Florida's estimate form asks for year, make, model, odometer reading and tag number, so the ticket carries all five. |
+| Ohio, [Administrative Code 109:4-3-13](${OH_109_4_3_13}) | Where a car arrives without face-to-face contact before work starts, and outside the after-hours drop-off case that has its own form, the shop must tell the consumer at the first contact of the right to a written or oral estimate. At first contact it must also disclose any charge not directly related to the repair that it will impose whether or not the repair is done, and how towing will be charged if it tows. Additional necessary work costing 10 percent or more of an estimate the consumer asked for needs oral or written authorization. | If the first contact is a call our agents take, they can read your approved estimate-rights sentence, your diagnostic charge and your towing charge basis. |
+
+None of this is legal advice. A shop in another state starts from its own statute, and your counsel signs off on the wording agents read.
+
+## Reading the VIN over the phone
+
+The VIN decides which parts and procedures fit, and most callers have never read one aloud. Federal rules make it 17 characters long and, on passenger cars and on trucks and multipurpose vehicles up to 4,536 kg gross vehicle weight rating, inside the passenger compartment, readable through the glass by someone standing outside next to the left windshield pillar ([49 CFR 565.13 and 565.23](${ECFR_565}), paragraphs (b) and (f)). NHTSA's [recall page](${NHTSA_RECALLS}) tells owners to look on the lower left of the windshield, and says the VIN is also on the registration card and may be on the insurance card.
+
+The same rules leave out the letters I, O and Q (paragraph (g)), so when a caller reads "O", agents write a zero and read the full VIN back in short groups. If the caller cannot get to the car, the ticket records the plate and "VIN not read", and the advisor decides whether that holds up the booking.
+
+## What goes into the ticket
+
+Every booking, tow-in or message carries the same fields:
+
+- **Vehicle:** year, make, model, engine if the caller knows it, mileage, plate and VIN (or "not read")
+- **Concern in the caller's words,** any warning light, and whether the car is drivable in the caller's view
+- **Visit type:** diagnostic, maintenance, inspection, tow-in, after-hours drop-off or a return on earlier work
+- **Wording read:** 911, brakes or overheating, estimate rights, diagnostic fee, towing charge, or none
+- **Payer:** the customer, an extended service contract (with the company and number) or a fleet account
+- **Keys and access:** where the keys are left and who may authorize work, if the owner names someone else
+- **Callback number** and the hours the owner can be reached
+
+## Sample call: a tow-in at 9:40 p.m.
+
+1. The agent answers with your greeting. The caller says her car lost power on the way home and she has had it towed to a gas station near your shop.
+2. The agent asks whether she is somewhere safe (yes, inside the station) and whether anyone was hurt (no).
+3. She has roadside cover. Under your rule, the agent gives her your shop address to pass to her roadside company and notes that the car will arrive after closing.
+4. The agent takes the year, make, model and plate, and the VIN from the windshield as she reads it through the glass, writing the "O" she reads as a zero.
+5. The shop is in Ohio, and your rules have agents read your estimate wording on every first call: she has the right to a written or oral estimate, and your diagnostic charge is stated as you wrote it. She chooses a written estimate.
+6. The agent records where the keys will be left, that the check engine light came on before the power loss, and a mobile number she will answer from 8 a.m.
+7. Your rules do not page anyone for a tow-in that is already arranged, so the call is logged as a tow-in for the first advisor, with the estimate choice noted.
+
+## How pricing works for an auto repair line
+
+${PRICE_LINE("an auto repair line")} The [after-hours page](/services/after-hours-overflow) lists everything a proposal covers.
+
+As arithmetic only, counting the minutes agents spend on your calls at 4 minutes a call (vehicle and VIN questions take time): an ordinary month of 150 calls is 600 minutes (10 agent hours), or $250–$450 onshore, $80–$180 nearshore and $60–$140 offshore; a busy month of 300 calls is 1,200 minutes (20 hours), or $500–$900 onshore, $160–$360 nearshore and $120–$280 offshore. Spam and wrong-number calls are not billed. Those figures come before any minimum your proposal sets.
+
+Other services publish these prices, as of 26 Dec 2026. Dialzara, Goodcall and Callbook have pages written for auto repair shops; the live services price every trade alike.
+
+| Provider | Who answers | Published price | Counting rule as published | Source |
+|---|---|---|---|---|
+| AnswerForce | Live agents | 200 minutes $349 plus a $75 setup fee (then $2 a minute); 300 minutes $389 (then $1.85); 500 minutes $669 (then $1.85) | Every interaction rounded up to the whole minute; the first 30 interactions under 30 seconds each billing cycle are free | [Plans](https://www.answerforce.com/plans-direct) |
+| Specialty Answering Service | Live agents | $44 a month plus $1.54 a minute; 100 minutes $159 (then $1.44); 220 minutes $269 (then $1.44); 500 minutes $649 (then $1.34); 1,000 minutes $1,199 (then $1.29) | Billed by the second; patching $0.10 a minute | [Pricing](https://specialtyansweringservice.net/pricing/) |
+| PATLive | Live agents | 300 minutes $479 (then $1.89); 500 minutes $759 (then $1.79); 1,000 minutes $1,499 (then $1.69); plus government taxes and fees | Live time on your calls; after-call notes and wrap-up not charged; rounding not stated | [Pricing](https://www.patlive.com/pricing/) |
+| Smith.ai | Live agents | 30 calls $300 (then $11.50); 90 calls $810 (then $10.50); 300 calls $2,100 (then $8.50) | Per call; spam and wrong numbers not counted on lines that pass caller ID | [Pricing](https://smith.ai/pricing/receptionists) |
+| Dialzara | AI | $29 for 60 minutes ($0.48 after); $99 for 220 ($0.45); $199 for 500 ($0.40); $349 for 1,000 ($0.35) | Live talk time, tracked to the second, partial minutes not rounded up | [Pricing](https://dialzara.com/pricing) |
+| Goodcall | AI | $79 for 100 unique customers (then 79¢ each); $129 for 500 (then 26¢); $299 for 2,000 (then 15¢) | One phone number counts once a month; spam and wrong numbers not counted | [Pricing](https://www.goodcall.com/pricing) |
+| Callbook | AI | $149 for 300 minutes (then $0.40); $299 for 750 (then $0.40); $499 for 1,500 (then $0.35); from $899 for 3,000 (then $0.30) | Each call rounded up to the next whole minute | [Pricing](https://getcallbook.com/pricing) |
+
+As arithmetic only, using the same 4-minute calls and the lowest-cost published plan at each volume, before taxes, setup fees, patching and add-ons (Goodcall is priced as if every call came from a different number, the most it can be; a shop with many repeat status callers would pay less there):
+
+| Provider | Ordinary month: 150 calls | Busy month: 300 calls |
+|---|---|---|
+| AnswerForce | $854.00 | $1,964.00 |
+| Specialty Answering Service | $783.00 | $1,457.00 |
+| PATLive | $938.00 | $1,837.00 |
+| Smith.ai | $1,440.00 | $2,100.00 |
+| Dialzara | $239.00 | $419.00 |
+| Goodcall | $118.50 | $129.00 |
+| Callbook | $269.00 | $479.00 |
+| Callbrisk onshore, handle time | $250–$450 | $500–$900 |
+
+How the rows are built: AnswerForce is its 500-minute plan plus 100 minutes at $1.85, then plus 700 minutes. Specialty Answering Service is its 500-minute plan plus 100 minutes at $1.34, then its 1,000-minute plan plus 200 minutes at $1.29. PATLive is its 500-minute plan plus 100 minutes at $1.79, then its 1,000-minute plan plus 200 minutes at $1.69. Smith.ai is its 90-call plan plus 60 calls at $10.50, then its 300-call plan. Dialzara is $199 plus 100 minutes at $0.40, then $349 plus 200 minutes at $0.35. Goodcall is $79 plus 50 callers at 79¢, then its $129 plan. Callbook is $149 plus 300 minutes at $0.40, then $299 plus 450 minutes at $0.40. Every call here lasts exactly 4 minutes, so rounding changes nothing; on real calls, rounding every call to the next full minute adds billed time beyond what was actually spoken.
+
+On these numbers the AI plans are the cheapest of the outside services, and Callbrisk's onshore handle-time range is below every live service in the table, before any minimum your proposal sets. Whichever service you test, call it as a customer: say you want to approve the extra work your advisor phoned about, ask what a brake job costs, and see whether it books, quotes or hands you to a person.
+
+## When this service does not suit a repair shop
+
+- **You want the phone answered by someone who can sell and approve work.** That is a service advisor's job, and the state rules above put the approval record with the shop.
+- **Most of your customers book online and get status texts from your shop software.** Then the phone carries little, and a voicemail with a quick callback list may be enough.
+- **Nobody acts on an after-hours call until morning.** A recorded message with your drop-off instructions covers most of what a live line would at night.
+
+To price your own line, [send us last month's call count and how many of those calls were status checks](/contact).
+
+## Sources
+
+- Callbrisk hourly ranges: [callbrisk.com/pricing](/pricing), read 26 Dec 2026.
+- California Business and Professions Code [section 9884.9](${CA_9884_9}), read 26 Dec 2026 through a web-reading service (the legislature's site refuses scripted reads from our workspace).
+- Florida Statutes [559.905](${FL_559_905}) (written estimate and disclosure, implied partial waiver) and [559.909](${FL_559_909}) (notice of added charges, $10 or 10 percent up to $50), 2026 Florida Statutes, read 26 Dec 2026.
+- Ohio Administrative Code [rule 109:4-3-13](${OH_109_4_3_13}), effective 21 March 2026, paragraphs (B) and (C)(2), (C)(6) and (C)(7), read 26 Dec 2026.
+- 49 CFR part 565, [vehicle identification number requirements](${ECFR_565}), sections 565.13 and 565.23, read 26 Dec 2026 through the eCFR API (current to 22 Dec 2026).
+- National Highway Traffic Safety Administration, [Check for recalls](${NHTSA_RECALLS}), read 26 Dec 2026 through a web-reading service.
+- 49 USC [30120](${USC_30120}), subsections (a)(1) and (g)(1), remedy without charge and the 15-year limit, read 26 Dec 2026.
+- Federal Trade Commission, [16 CFR 700.10](${ECFR_700_10}) (prohibited tying), read 26 Dec 2026 through the eCFR API.
+- AnswerForce, [plans](https://www.answerforce.com/plans-direct), read 26 Dec 2026.
+- Specialty Answering Service, [pricing](https://specialtyansweringservice.net/pricing/), read 26 Dec 2026.
+- PATLive, [pricing](https://www.patlive.com/pricing/), read 26 Dec 2026.
+- Smith.ai, [receptionist pricing](https://smith.ai/pricing/receptionists), read 26 Dec 2026.
+- Dialzara, [automotive answering service for repair shops](https://dialzara.com/industries/auto-repair) and [pricing](https://dialzara.com/pricing) (how minutes are counted), read 26 Dec 2026.
+- Goodcall, [AI answering services for auto repair](https://www.goodcall.com/answering-services/ai-answering-services-auto-repair) and [pricing](https://www.goodcall.com/pricing), read 26 Dec 2026.
+- Callbook, [auto repair answering service](https://getcallbook.com/industries/automotive) and [pricing](https://getcallbook.com/pricing) (plans and per-call rounding), read 26 Dec 2026.`,
   },
 ];
