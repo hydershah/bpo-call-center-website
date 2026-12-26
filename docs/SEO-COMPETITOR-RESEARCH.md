@@ -118,7 +118,7 @@ Sorted by estimated US organic traffic. Includes direct competitors (outbound/le
 | roofing leads | 1,200 | 5 | /industries/roofing |
 | customer service outsourcing | 1,000 | 22 | /services/customer-service |
 | insurance leads | 1,000 | 7 | Insurance industry pages |
-| mortgage leads | 1,000 | 23 | /industries/mortgage |
+| mortgage leads | 1,000 | 23 | /industries/mortgage (merged into /services/lead-generation, 301, 26 Dec 2026) |
 | outsourced customer service | 900 | 10 | /services/customer-service |
 | hvac leads | 900 | 2 | /industries/hvac |
 | outbound call center services | 800 | 1 | /services/outbound-call-center |
@@ -134,12 +134,12 @@ Sorted by estimated US organic traffic. Includes direct competitors (outbound/le
 | appointment setting company | 500 | 17 | /services/appointment-setting |
 | b2b appointment setting | 450 | 3 | /services/appointment-setting, /industries/b2b-technology |
 | cold calling services | 450 | 4 | /services/cold-calling |
-| medicare leads | 400 | 3 | /industries/medicare |
+| medicare leads | 400 | 3 | /industries/medicare (merged into /industries, 301, 26 Dec 2026) |
 | outsourced sdr | 350 | 12 | /services/cold-calling |
 | upselling and cross selling | 350 | 5 | /services/upselling-cross-selling |
 | customer retention services | 300 | 24 | /services/customer-retention |
 | healthcare call center services | 250 | 0 | /industries/healthcare |
-| home insurance leads | 250 | 2 | /industries/home-insurance |
+| home insurance leads | 250 | 2 | /industries/home-insurance (merged into /industries, 301, 26 Dec 2026) |
 | gutter leads | 250 | 0 | /industries/gutters |
 | education lead generation | 250 | 0 | /industries/education (merged into /industries, 301, 21 Dec 2026) |
 | pay per call leads | 200 | 0 | /services/pay-per-call |

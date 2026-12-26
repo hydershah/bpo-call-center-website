@@ -85,7 +85,7 @@ export const technologies: Offering[] = [
       "Escalation reasons and intent recognition accuracy",
       "Cost per resolved conversation",
     ],
-    relatedIndustries: ["auto-insurance", "home-services", "solar", "hvac", "healthcare", "mortgage"],
+    relatedIndustries: ["auto-insurance", "home-services", "solar", "hvac", "healthcare"],
     relatedServices: ["ai-chatbots", "lead-qualification", "after-hours-overflow"],
     faqs: [
       {
@@ -315,7 +315,6 @@ export const technologies: Offering[] = [
     relatedIndustries: [
       "auto-insurance",
       "final-expense",
-      "home-insurance",
       "solar",
       "home-security",
       "home-services",
@@ -429,10 +428,8 @@ export const technologies: Offering[] = [
       "Time from call to coaching",
     ],
     relatedIndustries: [
-      "medicare",
       "final-expense",
       "debt-settlement",
-      "mortgage",
       "healthcare",
       "financial-services",
     ],

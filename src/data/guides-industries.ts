@@ -6,7 +6,6 @@ import type { Industry } from "@/lib/types";
  * Prices are arithmetic on the published per-agent-hour ranges; dates and rules link to the primary source.
  */
 
-const MEDICARE_PERIODS = "https://www.medicare.gov/basics/get-started-with-medicare/get-more-coverage/joining-a-plan";
 const HC_DATES = "https://www.healthcare.gov/quick-guide/dates-and-deadlines/";
 const TSR_310_4 = "https://www.ecfr.gov/current/title-16/chapter-I/subchapter-C/part-310/section-310.4";
 const TCPA_64_1200 = "https://www.ecfr.gov/current/title-47/chapter-I/subchapter-B/part-64/subpart-L/section-64.1200";
@@ -20,35 +19,6 @@ const HIPAA_164_514 = "https://www.ecfr.gov/current/title-45/subtitle-A/subchapt
 const HIPAA_164_308 = "https://www.ecfr.gov/current/title-45/subtitle-A/subchapter-C/part-164/subpart-C/section-164.308";
 
 export const industryGuides: Record<string, Partial<Industry>> = {
-  medicare: {
-    updated: "2026-12-08",
-    guideTitle: "Planning Medicare call center capacity",
-    guide: `## The Medicare calendar in one table
-
-| Period | Dates | What callers can do | What it means for staffing |
-|---|---|---|---|
-| Annual Enrollment Period | October 15 – December 7 | Join, switch or drop Medicare Advantage and drug plans | Peak seats; ramp before October 15 |
-| Medicare Advantage Open Enrollment | January 1 – March 31 | People already in Medicare Advantage can switch plans once or return to Original Medicare | Smaller, steadier queue |
-| Initial enrollment | Around the 65th birthday | Join a plan when first eligible | Year-round turning-65 follow-up |
-| Special Enrollment Periods | When a qualifying event happens | Change plans after a move, loss of coverage and other events | Screening for a valid election period matters most |
-
-Dates are from [Medicare.gov's enrollment periods page](${MEDICARE_PERIODS}), read 8 December 2026.
-
-## AEP seat arithmetic
-
-As arithmetic only, not a quote: 10 screener seats at 50 hours a week for eight weeks, roughly the length of AEP, is 4,000 agent hours. At the published ranges that is $100,000–$180,000 onshore, $32,000–$72,000 nearshore or $24,000–$56,000 offshore. Because the seats are released after December 7, January carries none of that cost. Your proposal sets the real seat count from last year's call curve.
-
-## Hand-off checklist for each call
-
-1. TPMO disclaimer read within the first minute, on a recorded line
-2. Part A and Part B status, ZIP and county, current coverage confirmed
-3. Valid election period identified, or the caller logged and thanked
-4. Licensed agent conferenced in; the screener stays until they answer
-5. Lead source and outcome written to your CRM
-
-Programs usually combine [inbound call center seats](/services/inbound-call-center) for response-ad lines with [live transfers](/services/live-transfers) to licensed agents and [after-hours overflow](/services/after-hours-overflow) for evening ad spots. See how consent and recording are handled on our [compliance page](/compliance).`,
-  },
-
   "aca-health-insurance": {
     updated: "2026-12-08",
     guideTitle: "Planning for ACA Open Enrollment",
@@ -74,7 +44,7 @@ As arithmetic only: 8 seats at 45 hours a week across the 11 weeks from November
 - Consent to be transferred, recorded on the call
 - Whether the caller wants Spanish-language help, so your team can route it
 
-Licensed agents discuss plans and enroll. Related pages: [Medicare call center seats](/industries/medicare), [inbound call center services](/services/inbound-call-center) and [live transfer programs](/services/live-transfers).`,
+Licensed agents discuss plans and enroll. Related pages: [inbound call center services](/services/inbound-call-center) and [live transfer programs](/services/live-transfers).`,
   },
 
   medicaid: {
@@ -207,30 +177,6 @@ Quote calls only save licensed time if the details arrive complete:
 As arithmetic only: 1,000 renewals a month at about 4 minutes of dialling and talk per policy is about 67 hours; at an assumed 80% occupancy, 83 staffed hours, or $2,083–$3,750 a month onshore at the published ranges. Compare with the premium kept when a review saves a policy.`,
   },
 
-  "home-insurance": {
-    updated: "2026-12-08",
-    guideTitle: "Home insurance call center programs: closings, renewals and storms",
-    guide: `## Three workloads and how each is staffed
-
-| Workload | Timing | What agents do |
-|---|---|---|
-| Purchase and closing calls | Driven by closing dates from lenders and agents | Capture property details and the closing date so licensed staff bind on time |
-| Renewals and non-renewals | 30–60 days before term end, or after a carrier non-renewal notice | Book remarket reviews; log the reason the client is shopping |
-| Storm overflow | Hours after a severe weather event | Take first-notice details and messages, route claims calls to the carrier's line |
-
-## Property intake checklist
-
-- Address, year built, square footage, construction type
-- Roof age and material, and any updates to plumbing, electrical or heating
-- Prior claims, mortgagee and closing date
-- Consent to be called back and best times
-
-## Storm-day arithmetic
-
-As arithmetic only: adding 6 overflow seats for 10 hours a day over 5 days is 300 agent hours: $7,500–$13,500 onshore, $2,400–$5,400 nearshore or $1,800–$4,200 offshore at the published ranges.
-
-Related pages: [after-hours and overflow coverage](/services/after-hours-overflow), [auto insurance call center](/industries/auto-insurance) and [customer retention](/services/customer-retention).`,
-  },
   "financial-services": {
     updated: "2026-12-08",
     guideTitle: "Lending lead generation: which program fits your firm",
@@ -238,7 +184,7 @@ Related pages: [after-hours and overflow coverage](/services/after-hours-overflo
 
 | Your firm | What callers want | What agents confirm before a hand-off | Page |
 |---|---|---|---|
-| Mortgage lender or broker | A purchase or refinance quote | Loan purpose, property type and state, timeline, consent | [Mortgage leads](/industries/mortgage) |
+| Mortgage lender or broker | A purchase or refinance quote | Loan purpose, property type and state, timeline, consent | [Phone lead generation](/services/lead-generation) |
 | Commercial lender or broker | Financing for a property or business | Property or business type, loan amount range, timing, decision-maker | [Commercial mortgage leads](/industries/commercial-lending) |
 | Personal loan lender | A fast answer on a loan application | Application status, missing documents, consent to be contacted | [Personal loan leads](/industries/personal-lending) |
 | Debt settlement firm | Relief from unsecured debt | Debt types and rough total, hardship, interest in a consultation | [Debt settlement leads](/industries/debt-settlement) |
@@ -259,7 +205,6 @@ Lending leads are usually shared with, or compared against, other lenders, so th
 The servicing side (authenticated account support for lenders and fintechs) is described in the sections below. Billing models are on the [pricing page](/pricing); hand-offs can run as [live transfers](/services/live-transfers) or [appointments](/services/appointment-setting).`,
   },
 
-  mortgage: { updated: "2026-12-08" },
   roofing: { updated: "2026-12-15" },
   hvac: { updated: "2026-12-08" },
   "home-services": { updated: "2026-12-08" },

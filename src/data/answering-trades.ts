@@ -100,7 +100,7 @@ export const answeringTrades: Offering[] = [
       "Message accuracy (QA audited)",
       "Calls screened as spam or wrong number",
     ],
-    relatedIndustries: ["home-services", "home-warranty", "home-insurance"],
+    relatedIndustries: ["home-services", "home-warranty"],
     relatedServices: ["answering-services", "after-hours-overflow", "answering-services/hvac"],
     faqs: [
       {
@@ -478,7 +478,7 @@ Our [HVAC leads page](/industries/hvac) covers outbound work such as calling rep
       "Calls by type and hour",
       "Message accuracy (QA audited)",
     ],
-    relatedIndustries: ["home-services", "home-insurance", "home-security"],
+    relatedIndustries: ["home-services", "home-security"],
     relatedServices: ["answering-services", "after-hours-overflow", "answering-services/real-estate"],
     faqs: [
       {
@@ -879,7 +879,7 @@ For roofing-specific lead and claim calls, see our [roofing page](/industries/ro
       "Leads entered in your CRM",
       "Message accuracy (QA audited)",
     ],
-    relatedIndustries: ["mortgage", "home-insurance", "home-warranty"],
+    relatedIndustries: ["home-warranty"],
     relatedServices: ["answering-services", "answering-services/property-management", "appointment-setting"],
     faqs: [
       {
@@ -1021,7 +1021,7 @@ To get your own figure, count last month's calls to your sign, listing and offic
 
 Outbound follow-up is calling, so calling rules apply: the [Telemarketing Sales Rule](${TSR_310_4}) allows these calls only from 8 in the morning to 9 at night in each lead's time zone, unless that lead agreed otherwise, and Do Not Call rules apply. See [how Callbrisk approaches consent and Do Not Call](/compliance). This is not legal advice.
 
-Related pages: [mortgage](/industries/mortgage) for lender call programs and the [answering service overview](/services/answering-services) for forwarding and testing.
+Related page: the [answering service overview](/services/answering-services) for forwarding and testing.
 
 ## What to send before go-live
 

@@ -35,7 +35,7 @@ ${costTable("$25–$45", "$4,333–$7,800", "$5,417–$9,750", "$18,200–$32,76
 - Which states can licensed agents sell in, if your program needs licensing?
 - How is quality reviewed, and how often do you see the results?
 
-Compare all three models on the [locations overview](/locations), or see programs that often need onshore agents: [Medicare call center](/industries/medicare), [life insurance call center](/industries/life-insurance) and [B2B appointment setting](/services/b2b-appointment-setting).`,
+Compare all three models on the [locations overview](/locations), or see programs that often need onshore agents: [life insurance call center](/industries/life-insurance) and [B2B appointment setting](/services/b2b-appointment-setting).`,
   },
   "latin-america": {
     updated: "2026-12-08",

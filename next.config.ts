@@ -16,6 +16,11 @@ const nextConfig: NextConfig = {
     const merged = [
       // 21 Dec 2026: /industries/education (0 impressions in 28 days, off the small-business/sales core) -> industries hub.
       { source: "/industries/education", destination: "/industries", statusCode: 301 },
+      // 26 Dec 2026 (supervisor order 10, one release): 0 impressions and 0 clicks in 90 days, never fetched by Google;
+      // insurance and lending operations sit in the sister brand's lane under the approved brand split.
+      { source: "/industries/home-insurance", destination: "/industries", statusCode: 301 },
+      { source: "/industries/medicare", destination: "/industries", statusCode: 301 },
+      { source: "/industries/mortgage", destination: "/services/lead-generation", statusCode: 301 },
     ];
     if (process.env.VERCEL_ENV !== "production") return merged;
     return [

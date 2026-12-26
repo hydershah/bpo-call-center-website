@@ -352,7 +352,7 @@ All read 15 December 2026 on each company's own website:
     primaryKeyword: "mortgage lead generation laws",
     body: `Three bodies of law decide whether a mortgage lead practice is legal. RESPA Section 8 bars paying for referrals but allows paying fair value for real services. Some states license lead generators; Connecticut requires a license. The TCPA and the Telemarketing Sales Rule decide whom you may call, how and when. Of the usual pricing models, paying a seller per closed loan is the hardest to defend as payment for services.
 
-This page is for the lender or broker who signs lead contracts and sets calling policy. It is published by Callbrisk, a call center that calls lenders' leads and bills per agent hour, and it is not legal advice. Every statute, regulation and regulator page cited was read on 18 December 2026; where the law is unsettled, the page says so.
+This page is for the lender or broker who signs lead contracts and sets calling policy. It is published by Callbrisk, a call center that calls lenders' leads and bills per agent hour, and it is not legal advice. Every statute, regulation and regulator page cited was read on 18 December 2026 (the three texts on rates and terms on 26 December); where the law is unsettled, the page says so.
 
 ## Which law answers which question
 
@@ -363,7 +363,7 @@ This page is for the lender or broker who signs lead contracts and sets calling 
 | Does the seller need a state license, and may I buy from it if it has none? | State mortgage licensing law | The state table below |
 | May I call or text this number, and how? | FCC TCPA rules, the FTC's Telemarketing Sales Rule, state law | 47 CFR 64.1200; 16 CFR 310 |
 | May a credit bureau sell me this list? | Fair Credit Reporting Act, as amended in 2025 | Public Law 119-36 |
-| What may a caller say about rates and terms? | SAFE Act, Regulation H, Regulation Z | Set out on our [mortgage page](/industries/mortgage) |
+| What may a caller say about rates and terms? | SAFE Act, Regulation H, Regulation Z | [12 USC 5102(4)](https://www.govinfo.gov/content/pkg/USCODE-2023-title12/html/USCODE-2023-title12-chap51-sec5102.htm); [12 CFR 1008.103(c)(2)](https://www.ecfr.gov/current/title-12/section-1008.103); [12 CFR 1026.24](https://www.ecfr.gov/current/title-12/section-1026.24) |
 
 ## RESPA Section 8: what you may pay a lead seller for
 
@@ -474,7 +474,7 @@ The starting positions below are general guidance from our reading of the texts 
 
 Callbrisk is a call center. Its agents call the mortgage leads and inquiries you already hold, qualify each borrower against your criteria, then book an appointment or transfer a live call to your licensed loan officers. Mortgage calling programs are billed per agent hour, not per loan funded; Callbrisk does not sell lead lists or give legal advice. Have counsel review any calling agreement, ours included, under Section 8 and the licensing rules of the states you lend in.
 
-The [mortgage calling programs page](/industries/mortgage) shows where a screening call stops and what a program can include, and the [per-agent-hour ranges](/pricing) are published. If you hold leads your loan officers cannot reach in time, [tell us which lead sources you have and who takes the transfers](/contact).
+Our [phone lead generation programs](/services/lead-generation) page shows what a program can include, and the [per-agent-hour ranges](/pricing) are published. If you hold leads your loan officers cannot reach in time, [tell us which lead sources you have and who takes the transfers](/contact).
 
 ## Sources
 
@@ -494,7 +494,9 @@ Read on 18 December 2026:
 - Eleventh Circuit, [Insurance Marketing Coalition v. FCC](https://media.ca11.uscourts.gov/opinions/pub/files/202410277.pdf), filed 24 January 2025
 - [Public Law 119-36](https://www.govinfo.gov/content/pkg/PLAW-119publ36/html/PLAW-119publ36.htm), Homebuyers Privacy Protection Act
 
-*Not legal advice. This page states what the cited texts say as read on 18 December 2026; state laws change, and how a rule applies to your program is a question for your counsel.*`,
+Read on 26 December 2026 (the table row on rates and terms): 12 USC 5102(4), the SAFE Act definition of a loan originator; 12 CFR 1008.103(c)(2), the Regulation H reading of "offers or negotiates", including steering; 12 CFR 1026.24, Regulation Z advertising rules (eCFR, current to 22 December 2026).
+
+*Not legal advice. This page states what the cited texts say as read on 18 and 26 December 2026; state laws change, and how a rule applies to your program is a question for your counsel.*`,
     relatedServices: ["lead-generation", "live-transfers", "lead-qualification"],
     faqs: [],
   },

@@ -21,7 +21,7 @@ function withPatches<T extends { slug: string }>(list: T[], patches: Record<stri
   return list.map((x) => (patches[x.slug] ? { ...x, ...patches[x.slug] } : x));
 }
 
-// Every record is published: 17 services, 5 technology pages, 28 industries (education merged into /industries on 21 Dec 2026), 3 locations and all posts.
+// Every record is published: 17 services, 5 technology pages, 25 industries (education merged into /industries on 21 Dec 2026; home-insurance and medicare into /industries and mortgage into /services/lead-generation on 26 Dec 2026), 3 locations and all posts.
 export const services = withPatches([...allServices, ...servicesB], { ...serviceGuides, "answering-services": answeringHubGuide });
 export const industries: Industry[] = withPatches([...industriesA, ...industriesB], industryGuides);
 export const technologies = withPatches(allTechnologies, technologyGuides);
