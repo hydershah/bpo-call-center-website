@@ -970,7 +970,7 @@ The first job on a tow line is working out who is calling. This is a typical sta
 | Heavy-duty or fleet account | Unit number, vehicle class, load, location, account reference | Page heavy-duty on-call | By your account rates |
 | "Where is my truck?" | Job or PO number, caller ID | ETA from the dispatcher, never a guess | n/a |
 
-If most of your club work arrives through a dispatch platform rather than by phone, the line mostly carries cash calls, police requests and impound questions, and the script is weighted that way. Companies that only open cars and never tow handle lockouts differently, with ownership questions in place of drivetrain ones; see our [locksmith answering service](/services/answering-services/locksmith). Repair shops that take in your tows need the other half of that call, the drop-off, the estimate wording and an owner who answers the next morning; our [auto repair answering service](/services/answering-services/auto-repair) shows how those calls are taken.
+If most of your club work arrives through a dispatch platform rather than by phone, the line mostly carries cash calls, police requests and impound questions, and the script is weighted that way. Companies that only open cars and never tow handle lockouts differently, with ownership questions in place of drivetrain ones; see our [locksmith answering service](/services/answering-services/locksmith).
 
 ## Location capture, by setting
 
@@ -2053,7 +2053,7 @@ Shops that also take plumbing calls can compare how burst pipes and leaks are tr
     guideTitle: "Auto repair calls: routing, estimate rules, VINs, tow-ins and cost",
     intro: [
       "An auto repair answering service puts live agents on an independent shop's phone line. They answer in the shop's name, write down the vehicle (year, make, model, mileage and VIN) and what the driver is noticing, book a diagnostic or maintenance slot, record tow-in and after-hours drop-off details, and send anything about price, approval or diagnosis to a service advisor. Callbrisk bills for it per agent hour, at the ranges on our [pricing page](/pricing).",
-      "Two things set a repair shop's line apart. The first is that the money conversation is regulated. In the three states whose rules we read for this page, a customer is entitled to an estimate, or to be told of the right to one, and extra work needs the customer's consent before it is done. So agents never give an estimate or say \"go ahead\" on anyone's behalf; they take the details and put the approval call in front of the advisor who will record it.",
+      "Two things set a repair shop's line apart. The first is that the money conversation is regulated. In the three states whose rules we read for this page, a customer is entitled to an estimate on all but small jobs, or to be told of the right to one, and going more than a small margin over that estimate needs the customer's consent first (California allows no margin at all). So agents never give an estimate or say \"go ahead\" on anyone's behalf; they take the details and put the approval call in front of the advisor who will record it.",
       "The second is that one line carries two very different callers: drivers trying to get a car in, and customers asking whether theirs is ready. A shop that stops for every status call loses bay time, and one that lets them ring out loses the customer. Agents answer status calls only from what your office has entered and turn the rest into messages.",
     ],
     benefits: [
@@ -2174,7 +2174,7 @@ None of this is legal advice. A shop in another state starts from its own statut
 
 ## Reading the VIN over the phone
 
-The VIN decides which parts and procedures fit, and most callers have never read one aloud. Federal rules make it 17 characters long and, on passenger cars and on trucks and multipurpose vehicles up to 4,536 kg gross vehicle weight rating, readable from outside through the glass near the left windshield pillar ([49 CFR 565.13 and 565.23](${ECFR_565}), paragraphs (b) and (f)). NHTSA's [recall page](${NHTSA_RECALLS}) tells owners to look on the lower left of the windshield, and says the VIN is also on the registration card and may be on the insurance card.
+The VIN decides which parts and procedures fit, and most callers have never read one aloud. Federal rules make it 17 characters long and, on passenger cars and on trucks and multipurpose vehicles up to 4,536 kg gross vehicle weight rating, inside the passenger compartment, readable through the glass by someone standing outside next to the left windshield pillar ([49 CFR 565.13 and 565.23](${ECFR_565}), paragraphs (b) and (f)). NHTSA's [recall page](${NHTSA_RECALLS}) tells owners to look on the lower left of the windshield, and says the VIN is also on the registration card and may be on the insurance card.
 
 The same rules leave out the letters I, O and Q (paragraph (g)), so when a caller reads "O", agents write a zero and read the full VIN back in short groups. If the caller cannot get to the car, the ticket records the plate and "VIN not read", and the advisor decides whether that holds up the booking.
 
@@ -2196,7 +2196,7 @@ Every booking, tow-in or message carries the same fields:
 2. The agent asks whether she is somewhere safe (yes, inside the station) and whether anyone was hurt (no).
 3. She has roadside cover. Under your rule, the agent gives her your shop address to pass to her roadside company and notes that the car will arrive after closing.
 4. The agent takes the year, make, model and plate, and the VIN from the windshield as she reads it through the glass, writing the "O" she reads as a zero.
-5. The shop is in Ohio, so your estimate wording is read: she has the right to a written or oral estimate, and your diagnostic charge is stated as you wrote it. She chooses a written estimate.
+5. The shop is in Ohio, and your rules have agents read your estimate wording on every first call: she has the right to a written or oral estimate, and your diagnostic charge is stated as you wrote it. She chooses a written estimate.
 6. The agent records where the keys will be left, that the check engine light came on before the power loss, and a mobile number she will answer from 8 a.m.
 7. Your rules do not page anyone for a tow-in that is already arranged, so the call is logged as a tow-in for the first advisor, with the estimate choice noted.
 
@@ -2233,7 +2233,7 @@ As arithmetic only, using the same 4-minute calls and the lowest-cost published 
 
 How the rows are built: AnswerForce is its 500-minute plan plus 100 minutes at $1.85, then plus 700 minutes. Specialty Answering Service is its 500-minute plan plus 100 minutes at $1.34, then its 1,000-minute plan plus 200 minutes at $1.29. PATLive is its 500-minute plan plus 100 minutes at $1.79, then its 1,000-minute plan plus 200 minutes at $1.69. Smith.ai is its 90-call plan plus 60 calls at $10.50, then its 300-call plan. Dialzara is $199 plus 100 minutes at $0.40, then $349 plus 200 minutes at $0.35. Goodcall is $79 plus 50 callers at 79¢, then its $129 plan. Callbook is $149 plus 300 minutes at $0.40, then $299 plus 450 minutes at $0.40. Every call here lasts exactly 4 minutes, so rounding changes nothing; on real calls, rounding every call to the next full minute adds billed time beyond what was actually spoken.
 
-On these numbers the AI plans cost least. Whichever service you test, call it as a customer: say you want to approve the extra work your advisor phoned about, ask what a brake job costs, and see whether it books, quotes or hands you to a person.
+On these numbers the AI plans are the cheapest of the outside services, and Callbrisk's onshore handle-time range is below every live service in the table, before any minimum your proposal sets. Whichever service you test, call it as a customer: say you want to approve the extra work your advisor phoned about, ask what a brake job costs, and see whether it books, quotes or hands you to a person.
 
 ## When this service does not suit a repair shop
 
