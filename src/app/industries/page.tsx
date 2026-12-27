@@ -16,7 +16,7 @@ export const metadata: Metadata = buildMetadata({
 const changesMd = `| Industry group | What changes on the call | Rules that shape the script | Example pages |
 |---|---|---|---|
 | Insurance | Screening before a licensed hand-off; seasonal peaks | State licensing; CMS marketing rules for Medicaid plans | [Final expense](/industries/final-expense), [life](/industries/life-insurance), [auto](/industries/auto-insurance), [Medicaid](/industries/medicaid) |
-| Lending and financial | Speed to contact on shared leads; licensed loan officers take over | TSR, TCPA consent, debt relief fee rule | [Lending hub](/industries/financial-services), [personal lending](/industries/personal-lending), [debt settlement](/industries/debt-settlement) |
+| Lending and financial | Speed to contact on shared leads; licensed loan officers take over | TSR, TCPA consent, debt relief fee rule | [Lending hub](/industries/financial-services), [personal lending](/industries/personal-lending), [tax resolution](/industries/tax-resolution) |
 | Home services | In-home appointments with every decision-maker present; storm and seasonal surges | TCPA consent, state calling windows | [Roofing](/industries/roofing), [HVAC](/industries/hvac), [solar](/industries/solar) |
 | Healthcare and hearing | Older callers, reminders and recall; no clinical advice | Privacy rules, practice-approved scripts | [Patient acquisition](/industries/healthcare), [hearing aids](/industries/hearing-aids) |
 | Other | B2B meetings, legal inquiries, donor calls, retail support | ABA model rules for law firms, TSR charitable disclosures | [SaaS sales outsourcing](/industries/b2b-technology), [law firms](/industries/legal), [nonprofits](/industries/nonprofit) |

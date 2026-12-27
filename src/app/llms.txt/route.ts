@@ -12,6 +12,7 @@ export function GET() {
     "",
     "## Pricing and how it works",
     line("Pricing", "/pricing", "published hourly ranges by location, pricing models and worked monthly bills"),
+    line("Answering service cost calculator", "/tools/answering-service-cost-calculator", "a per-minute answering plan's monthly bill with rounding, wrap-up, spam and overage applied, next to handle time per agent hour at the published ranges (ranges, not a quote)"),
     line("How it works", "/how-it-works", "steps from discovery to a pilot and scale-up"),
     line("Compliance", "/compliance", "TCPA, Telemarketing Sales Rule and Do Not Call practices"),
     line("Locations", "/locations", "onshore, nearshore and offshore delivery compared"),

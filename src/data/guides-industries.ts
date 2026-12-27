@@ -187,7 +187,7 @@ As arithmetic only: 1,000 renewals a month at about 4 minutes of dialling and ta
 | Mortgage lender or broker | A purchase or refinance quote | Loan purpose, property type and state, timeline, consent | [Phone lead generation](/services/lead-generation) |
 | Commercial lender or broker | Financing for a property or business | Property or business type, loan amount range, timing, decision-maker | [Commercial mortgage leads](/industries/commercial-lending) |
 | Personal loan lender | A fast answer on a loan application | Application status, missing documents, consent to be contacted | [Personal loan leads](/industries/personal-lending) |
-| Debt settlement firm | Relief from unsecured debt | Debt types and rough total, hardship, interest in a consultation | [Debt settlement leads](/industries/debt-settlement) |
+| Debt settlement firm | Relief from unsecured debt | Debt types and rough total, hardship, interest in a consultation | [Debt relief live transfers](/services/live-transfers) |
 | Tax resolution firm | Help with a tax balance or notice | Balance range, notice type, years affected | [Tax resolution leads](/industries/tax-resolution) |
 
 Mortgage teams still deciding which lead sources to build can start with our guide on [how to generate mortgage leads, source by source](/blog/how-to-generate-mortgage-leads), including the permission each source gives you to call.
@@ -266,30 +266,6 @@ As arithmetic only: 3,000 applications a month at about 5 minutes of total calli
 Related: [lending lead generation hub](/industries/financial-services), [lead generation services](/services/lead-generation) and [live transfers](/services/live-transfers).`,
   },
 
-  "debt-settlement": {
-    updated: "2026-12-08",
-    guideTitle: "Debt settlement leads: screening and the federal fee rule",
-    guide: `## The fee rule every debt relief script must respect
-
-Under the Telemarketing Sales Rule, a debt relief company may not ask for or collect a fee until it has settled or changed at least one of the customer's debts under a signed agreement and the customer has paid at least once under that agreement ([16 CFR 310.4(a)(5)](${TSR_310_4})). Agents never promise a result or a fee level; your counsel approves the script.
-
-## Screening table
-
-| Question | Why it matters |
-|---|---|
-| Which debts: credit cards, personal loans, medical bills, collections? | Most programs accept unsecured debt only |
-| Rough total owed | Programs set a minimum balance |
-| Is the caller behind, or about to be? | Indicates hardship and urgency |
-| Any secured debts (mortgage, auto) the caller wants included? | These usually go to another option |
-| Best time for a consultation | Sets up a transfer or an appointment |
-
-## Arithmetic
-
-As arithmetic only: two onshore agents for a month (about 347 hours) cost $8,667–$15,600 at the published range. If they produce 90 consultations held, each costs $96–$173 to set. Compare with your enrolment rate per consultation.
-
-Related: [live transfer leads](/services/live-transfers), [tax resolution leads](/industries/tax-resolution) and our [compliance page](/compliance).`,
-  },
-
   "tax-resolution": {
     updated: "2026-12-08",
     guideTitle: "Tax resolution leads: what to ask before a consultation",
@@ -311,7 +287,7 @@ Taxpayers are warned constantly about IRS impersonation calls, so a legitimate f
 
 As arithmetic only: one onshore agent for a month (about 173 hours) costs $4,333–$7,800 at the published range. If it produces 40 qualified consultations, each costs $108–$195. Inbound response calls from TV or radio can be staffed as an [inbound call center program](/services/inbound-call-center).
 
-Related: [debt settlement leads](/industries/debt-settlement), [live transfer leads](/services/live-transfers) and the [lending lead generation hub](/industries/financial-services).`,
+Related: [live transfer leads](/services/live-transfers) and the [lending lead generation hub](/industries/financial-services).`,
   },
 
   solar: {
