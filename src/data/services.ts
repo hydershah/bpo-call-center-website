@@ -366,7 +366,6 @@ Our pricing page describes the hourly model as paying for productive agent time 
     relatedIndustries: [
       "solar",
       "life-insurance",
-      "debt-settlement",
       "b2b-technology",
     ],
     relatedServices: [
@@ -609,7 +608,7 @@ Our pricing page describes the hourly model as paying for productive agent time 
       "final-expense",
       "auto-insurance",
       "aca-health-insurance",
-      "debt-settlement",
+      "tax-resolution",
       "solar",
     ],
     relatedServices: ["pay-per-call", "lead-qualification", "lead-generation"],
@@ -1736,7 +1735,7 @@ One seat open all week is 168 hours, about 4.2 times a 40-hour schedule, before 
     intro: [
       "A telephone answering service puts live agents on your business line: they answer in your company name, take complete messages, book appointments and reach on-call staff by your rules. Callbrisk bills the minutes agents spend on your calls per agent hour: $25–$45 onshore, $8–$18 nearshore or $6–$14 offshore ([published ranges](/pricing), not a quote), plus any minimum your proposal sets.",
       "The value of a live answering service is in the call handling instructions. We document exactly how each call type is treated: which messages can wait until morning, which require an immediate call patch to the on-call technician or manager, who to try next if they do not answer, and how messages are delivered, whether by text, email or a call to your office. If you only need nights, weekends and busy periods covered, see our [after-hours and overflow coverage](/services/after-hours-overflow).",
-      "Callbrisk builds answering lines for owner-run and small-team businesses where the people who answer the phone are also the people doing the work: plumbers, HVAC and electrical contractors, roofers, restoration and pest control companies, property managers, builders, real estate offices, IT providers, [tow operators](/services/answering-services/towing), [locksmiths who take lockout calls at night](/services/answering-services/locksmith), [garage door companies fielding broken-spring and stuck-door calls](/services/answering-services/garage-door), [snow removal contractors sorting storm-day calls by contract](/services/answering-services/snow-removal), [appliance repair shops that need the model number and payer on every ticket](/services/answering-services/appliance-repair) and [auto repair shops that need the VIN on every repair order](/services/answering-services/auto-repair). Each trade page below shows the call types, dispatch rules and setup for that business. To compare per-minute, per-call and hourly pricing before you talk to anyone, read our [answering service cost guide](/blog/answering-service-cost).",
+      "Callbrisk builds answering lines for owner-run and small-team businesses where the people who answer the phone are also the people doing the work: plumbers, HVAC and electrical contractors, roofers, restoration and pest control companies, property managers, builders, real estate offices, IT providers, [tow operators](/services/answering-services/towing), [locksmiths who take lockout calls at night](/services/answering-services/locksmith), [garage door companies fielding broken-spring and stuck-door calls](/services/answering-services/garage-door), [snow removal contractors sorting storm-day calls by contract](/services/answering-services/snow-removal), [appliance repair shops that need the model number and payer on every ticket](/services/answering-services/appliance-repair) and [auto repair shops that need the VIN on every repair order](/services/answering-services/auto-repair). Each trade page below shows the call types, dispatch rules and setup for that business. To compare per-minute, per-call and hourly pricing before you talk to anyone, read our [answering service cost guide](/blog/answering-service-cost) or enter your own call count in the [answering service cost calculator](/tools/answering-service-cost-calculator).",
     ],
     benefits: [
       {
@@ -1997,7 +1996,7 @@ Callbrisk bills an after-hours line per agent hour for handle time: the time age
 | Nearshore | $8–$18 | $32–$72 | $0.13–$0.30 |
 | Offshore | $6–$14 | $24–$56 | $0.10–$0.23 |
 
-These figures are illustrative and come before any minimum in your proposal. For comparison, the same 240 minutes at the $1.85–$2.60 overage rates ThePricer lists would come to $444–$624 before any plan allowance; bundled plans bring that effective rate down. Plan for your busiest month, not your average one: a cold snap or storm that triples calls to 180 also triples the hours, to 12, or $300–$540 onshore.
+These figures are illustrative and come before any minimum in your proposal. For comparison, the same 240 minutes at the $1.85–$2.60 overage rates ThePricer lists would come to $444–$624 before any plan allowance; bundled plans bring that effective rate down. Plan for your busiest month, not your average one: a cold snap or storm that triples calls to 180 also triples the hours, to 12, or $300–$540 onshore. To try your own night and weekend volumes, the [answering service cost calculator](/tools/answering-service-cost-calculator) shows what a per-minute plan's rounding, wrap-up time and overage do to the same calls, next to handle time per agent hour.
 
 Before you commit, your written proposal sets out the agent location and hourly rate for your line, any monthly minimum, how time is measured, whether nights, weekends or holidays are priced differently, any one-time setup cost, and the length and success measures of a pilot if you start with one.
 

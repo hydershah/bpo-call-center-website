@@ -188,6 +188,7 @@ const recentGroups: { title: string; links: ServiceLink[] }[] = [
   {
     title: "Costs, support and lending rules",
     links: [
+      { name: "Answering service cost calculator: per-minute plans vs handle time", href: "/tools/answering-service-cost-calculator" },
       { name: "Answering service prices and billing increments, as of 23 Dec 2026", href: "/blog/answering-service-cost" },
       { name: "IT and MSP after-hours answering service", href: "/services/answering-services/it-msp" },
       { name: "Live chat outsourcing for support and sales", href: "/services/live-chat-support" },

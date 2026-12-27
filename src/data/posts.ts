@@ -15,7 +15,7 @@ export const posts: Post[] = [
     primaryKeyword: "answering service cost",
     body: `An answering service costs $1.09–$2.99 a receptionist minute on the live per-minute plans priced below, $7–$10 a call on per-call bundles, or a flat $199 a month for an AI receptionist (pricing pages re-checked 23 December 2026). Callbrisk bills per agent hour of handle time instead: $25–$45 onshore, $8–$18 nearshore, $6–$14 offshore (published ranges, not a quote).
 
-Those headline numbers hide most of the difference between two bills. The unit you are billed in, how each call is rounded, what counts as billable work and whether there is a minimum decide what you actually pay. This guide sets out what vendors publish, how each one counts a minute or a call, what moves the total, and one month of calls priced at five vendors, with the arithmetic shown.
+Those headline numbers hide most of the difference between two bills. The unit you are billed in, how each call is rounded, what counts as billable work and whether there is a minimum decide what you actually pay. This guide sets out what vendors publish, how each one counts a minute or a call, what moves the total, and one month of calls priced at five vendors, with the arithmetic shown. To run your own month instead, the [answering service cost calculator](/tools/answering-service-cost-calculator) applies a plan's allowance, overage and rounding to your call count and sets handle time per agent hour beside it.
 
 ## What do answering services charge? Published prices as of 23 December 2026
 

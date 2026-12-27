@@ -429,7 +429,6 @@ export const technologies: Offering[] = [
     ],
     relatedIndustries: [
       "final-expense",
-      "debt-settlement",
       "healthcare",
       "financial-services",
     ],

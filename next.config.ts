@@ -21,6 +21,9 @@ const nextConfig: NextConfig = {
       { source: "/industries/home-insurance", destination: "/industries", statusCode: 301 },
       { source: "/industries/medicare", destination: "/industries", statusCode: 301 },
       { source: "/industries/mortgage", destination: "/services/lead-generation", statusCode: 301 },
+      // 27 Dec 2026 (order 10, release 2 of 2): 6 impressions and 0 clicks in 90 days. Debt relief calls were the page's only
+      // Callbrisk service, screened and live-transferred to the firm's specialists; its screening table and TSR rules moved there.
+      { source: "/industries/debt-settlement", destination: "/services/live-transfers", statusCode: 301 },
     ];
     if (process.env.VERCEL_ENV !== "production") return merged;
     return [

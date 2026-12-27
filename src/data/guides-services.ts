@@ -168,7 +168,7 @@ Read 15 December 2026.
   },
 
   "live-transfers": {
-    updated: "2026-12-08",
+    updated: "2026-12-27",
     guideTitle: "Live transfer leads: how transfers work and how they are billed",
     guide: `## How a live transfer works
 
@@ -201,6 +201,26 @@ Callbrisk bills transfers that pass the agreed billable duration; the price per 
 ## The arithmetic behind a per-transfer price
 
 If you buy agent hours instead of transfers, divide the month's cost by billable transfers to compare. As arithmetic only, not a forecast: 160 onshore hours cost $4,000–$7,200; if they produce 120 billable transfers, each costs $33–$60.
+
+## Debt relief transfers: what agents screen and which rules apply
+
+For a debt settlement or other debt relief firm, agents confirm the basics before your specialist joins the call, and transfer only callers your program can serve.
+
+| Question | Why it matters |
+|---|---|
+| Which debts: credit cards, personal loans, medical bills, collections? | Most programs accept unsecured debt only |
+| Rough total owed | Programs set a minimum balance |
+| Is the caller behind on payments, or about to be? | Shows hardship and urgency |
+| Any secured debts, such as a mortgage or car loan, the caller wants included? | These usually go to another option |
+| State of residence | Your state list decides who can be transferred |
+
+Three parts of the FTC's Telemarketing Sales Rule shape these scripts:
+
+- **No fee in advance.** A seller of debt relief services may not ask for or take a fee until at least one debt has been settled, reduced or otherwise changed under an agreement the customer signed, and the customer has made at least one payment under it ([16 CFR 310.4(a)(5)](https://www.ecfr.gov/current/title-16/chapter-I/subchapter-C/part-310/section-310.4)).
+- **Disclosures before the customer agrees to pay,** including how long the promised results will take and, where the service makes settlement offers, when each creditor will get one and how much the customer must save first ([16 CFR 310.3(a)(1)(viii)](https://www.ecfr.gov/current/title-16/chapter-I/subchapter-C/part-310/section-310.3)).
+- **Inbound calls are covered too.** The rule's exemption for calls that answer an advertisement does not reach advertising for debt relief ([16 CFR 310.6(b)(5)(i)](https://www.ecfr.gov/current/title-16/chapter-I/subchapter-C/part-310/section-310.6)), so response lines need the same scripts as outbound calls.
+
+Agents never promise a result, a savings figure or a fee level; your specialists give the required disclosures from scripts your counsel approves. Rule text read on eCFR on 27 December 2026 (current to 22 December 2026). Tax debt callers follow a different screen, set out on our [tax resolution leads](/industries/tax-resolution) page.
 
 Insurance agencies, carriers and IMOs can see how transfer programs run by line on our [final expense call center](/industries/final-expense) page. For the consent and calling-hour rules behind outbound transfer programs, see [our compliance approach](/compliance).`,
   },

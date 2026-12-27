@@ -29,7 +29,6 @@ function FooterColumn({ title, links }: { title: string; links: { name: string; 
 const featuredIndustrySlugs = [
   "final-expense",
   "auto-insurance",
-  "debt-settlement",
   "solar",
   "roofing",
   "hvac",

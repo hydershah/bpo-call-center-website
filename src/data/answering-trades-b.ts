@@ -2002,7 +2002,7 @@ The AI plans are cheapest on these numbers. Before choosing any provider, listen
 - **Almost all your work comes as home warranty dispatches through a portal.** If few customers phone you directly, a portal and a callback list may be enough.
 - **No one goes out after hours.** Then a message, the safety wording and a first-thing callback list cover most of what a live line would at night.
 
-Shops that also take plumbing calls can compare how burst pipes and leaks are triaged on the [plumbing answering service](/services/answering-services/plumbing), and heating and cooling contractors can see no-heat and no-cool rules on the [HVAC answering service](/services/answering-services/hvac). To price your own line, [send us your monthly call count and how many of those calls are warranty work](/contact).
+Shops that also take plumbing calls can compare how burst pipes and leaks are triaged on the [plumbing answering service](/services/answering-services/plumbing), and heating and cooling contractors can see no-heat and no-cool rules on the [HVAC answering service](/services/answering-services/hvac). If your shop also takes furnace and air-conditioning calls, our [HVAC answering service comparison](/blog/best-answering-services-hvac) prices a normal month and a heat-wave month on eight providers' published plans, so you can see what a summer rush of no-cool calls would add to the bill before you choose one. To price your own line, [send us your monthly call count and how many of those calls are warranty work](/contact).
 
 ## Sources
 

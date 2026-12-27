@@ -21,6 +21,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     entry("/compliance"),
     entry("/about"),
     entry("/contact"),
+    entry("/tools/answering-service-cost-calculator", "2026-12-27"),
     ...services.map((s) => entry(`/services/${s.slug}`, s.updated)),
     ...answeringTrades.map((t) => entry(answeringTradePath(t.slug), t.updated)),
     ...industries.map((i) => entry(`/industries/${i.slug}`, i.updated)),
