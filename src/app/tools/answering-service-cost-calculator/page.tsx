@@ -50,7 +50,7 @@ The calculator opens on these numbers. As arithmetic only, not a forecast: 200 c
 | Minutes over the allowance | 640 − 250 | 390 minutes |
 | Monthly bill | $555 + 390 × $2.39 = $555 + $932.10 | **$1,487.10** |
 
-Rounding, wrap-up and spam add 234 billed minutes to 406 minutes of talk. Plan fit matters as much: the same month on Moneypenny's 500-minute plan is $985 + 140 × $2.09 = **$1,277.60**, about $210 less, which is what the table under the calculator shows when it picks each provider's cheapest plan.
+Wrap-up and rounding add 234 billed minutes to 406 minutes of talk (spam calls included in both). Plan fit matters as much: the same month on Moneypenny's 500-minute plan is $985 + 140 × $2.09 = **$1,277.60**, about $210 less, which is what the table under the calculator shows when it picks each provider's cheapest plan.
 
 The increment alone moves the same month like this, keeping the 250-minute plan's prices and changing only the rounding step (Moneypenny itself publishes 30 seconds):
 

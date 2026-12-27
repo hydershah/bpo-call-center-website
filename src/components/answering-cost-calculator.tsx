@@ -25,10 +25,13 @@ const increments = [
 ];
 
 const providers = Array.from(new Set(answeringPlans.map((p) => p.provider)));
+// Empty, invalid and negative entries count as 0.
 const num = (s: string) => {
   const n = Number.parseFloat(s);
-  return Number.isFinite(n) ? n : 0;
+  return Number.isFinite(n) ? Math.max(0, n) : 0;
 };
+// Upper limits for the calculator's inputs; an entry above one is used at the limit and the visitor is told.
+const LIMITS = { calls: 100000, avgMinutes: 120, afterCall: 60, spamPct: 100, spamSeconds: 3600 };
 const fmtMin = (n: number) => n.toLocaleString("en-US", { maximumFractionDigits: 1 });
 const fmtHours = (n: number) => n.toLocaleString("en-US", { maximumFractionDigits: 2 });
 
@@ -140,12 +143,19 @@ export function AnsweringCostCalculator() {
   };
 
   const inputs: CostInputs = {
-    calls: Math.min(100000, num(calls)),
-    avgMinutes: Math.min(120, num(avgMinutes)),
-    spamPct: num(spamPct),
-    spamSeconds: Math.min(3600, num(spamSeconds)),
-    afterCallMinutes: Math.min(60, num(afterCall)),
+    calls: Math.min(LIMITS.calls, num(calls)),
+    avgMinutes: Math.min(LIMITS.avgMinutes, num(avgMinutes)),
+    spamPct: Math.min(LIMITS.spamPct, num(spamPct)),
+    spamSeconds: Math.min(LIMITS.spamSeconds, num(spamSeconds)),
+    afterCallMinutes: Math.min(LIMITS.afterCall, num(afterCall)),
   };
+  const capped = [
+    num(calls) > LIMITS.calls && "calls at 100,000 a month",
+    num(avgMinutes) > LIMITS.avgMinutes && "average call length at 120 minutes",
+    num(afterCall) > LIMITS.afterCall && "after-call time at 60 minutes",
+    num(spamPct) > LIMITS.spamPct && "spam share at 100%",
+    num(spamSeconds) > LIMITS.spamSeconds && "spam call length at 3,600 seconds",
+  ].filter(Boolean) as string[];
 
   const bill = perMinuteBill(inputs, {
     monthly: num(monthly),
@@ -182,7 +192,7 @@ export function AnsweringCostCalculator() {
         return {
           provider,
           plan: isRange ? "Pay as you go, $1.60–$1.95 a minute" : p.plan,
-          total: isRange ? `${usd(best.total)}–${usd(worst.total)}` : usd(best.total),
+          total: isRange && worst.total > best.total ? `${usd(best.total)}–${usd(worst.total)}` : usd(best.total),
           sortKey: best.total,
           rules,
         };
@@ -324,6 +334,11 @@ export function AnsweringCostCalculator() {
       </form>
 
       <div className="mt-10 border-t border-slate-200 pt-8">
+        {capped.length > 0 && (
+          <p role="status" className="mb-6 rounded-md border border-amber-300 bg-amber-50 px-4 py-3 text-sm leading-6 text-amber-900">
+            Above the calculator&apos;s limits, so these figures use {capped.join(", ")}.
+          </p>
+        )}
         <h3 className="text-xl font-semibold text-ink">Per-minute plan: your monthly bill</h3>
         <p className="mt-4 text-4xl font-semibold text-ink" aria-live="polite" aria-atomic="true">
           {usd(bill.total)}
