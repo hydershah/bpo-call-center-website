@@ -590,19 +590,19 @@ If your company also handles sales of homes, the [real estate answering service]
 
 ## Property management call center or answering service?
 
-When a property manager asks for a call center rather than an answering service, the difference is usually where a call ends. An answering service covers the line when the office is closed or every phone is busy: it pages on-call maintenance for conditions on your emergency list and leaves everything else as a message for the morning. A property management call center takes on more of the office's own phone work, so the request is finished on the call instead of waiting for someone to retype it.
+When a property manager asks for a call center rather than an answering service, the difference is usually which hours and which calls leave the office. An answering service covers the line when the office is closed or every phone is busy, and its job is triage: page on-call maintenance for conditions on your emergency list and turn everything else into a work order or message for the morning. A property management call center also takes on part of the office's daytime phone work, so routine calls are finished by agents instead of being passed back to your staff.
 
 | Call | Answering service | Property management call center |
 |---|---|---|
-| Maintenance emergency at night | On-call or an approved vendor paged by your list | The same, with the work order already opened |
-| Routine maintenance request | Message or email to the office | Work order entered in your software while the resident is still on the phone |
-| Resident asking about an earlier request | Message for the office | Answered from the request's status, where agents can see it |
-| Leasing or showing inquiry | Listing details read from your sheet, showing request logged | The same, with the showing booked on your calendar where access is provided |
+| Maintenance emergency | On-call or an approved vendor paged by your list, at night and in overflow | The same rules, during whatever hours agents cover |
+| Routine maintenance request | Work order entered in your software or emailed to the office, after hours or in overflow | The same for daytime calls, so coordinators are not taking them themselves |
+| Resident asking about an earlier request | Message for the office | Answered from the work order if agents can see it in your software; otherwise a message |
+| Leasing or showing inquiry | Listing details from your sheet, showing request logged | The same, during office hours as well as after |
 | Office hours | Overflow when your staff cannot pick up | Agents take a share of daytime calls on a schedule you agree |
 
-**An answering service usually fits** when your office handles its own calls during the day and the after-hours job is getting the right emergency to the right person. **A call center fits** when leasing staff and maintenance coordinators lose their day to routine requests and callbacks, or when several apartment communities share one number and calls back up.
+**An answering service usually fits** when your office handles its own calls during the day and the after-hours job is getting the right emergency to the right person. **A call center fits** when leasing staff and maintenance coordinators lose their day to routine requests and status questions, or when several apartment communities share one number and calls back up.
 
-At Callbrisk both are run by agents on your written rules, and both are priced per agent hour. Answering is billed for handle time, the time agents spend on your calls, at $25–$45 onshore, $8–$18 nearshore or $6–$14 offshore (ranges, not a quote), and spam and wrong-number calls are not billed. For a call center program, whether agents are dedicated to your portfolio or shared and which hours they cover move the price; both, and any minimum, are set in your written proposal, and what agents can see and do in your software is agreed during setup. A pilot with its length, volume and KPIs agreed up front can test the call center setup on one group of properties before the rest move over. The [inbound call center service](/services/inbound-call-center) page explains how staffing is planned from your call patterns, and the [comparison of property management answering services](/blog/best-answering-services-property-management) prices per-minute and per-unit plans against the same calls.
+At Callbrisk both are run by agents on your written rules and billed per agent hour. Answering is billed for handle time at the rates in the pricing section above, and spam and wrong-number calls are not billed. For a call center program, whether agents are dedicated to your portfolio or shared and which hours they cover move the price; both, and any minimum, are set in your written proposal, and what agents can see and do in your software is agreed during setup. A pilot with its length, volume, KPIs and pricing agreed up front can test the setup on one group of properties before the rest move over. The [inbound call center service](/services/inbound-call-center) page explains how staffing is planned from your call patterns.
 
 ## When this is the wrong fit
 

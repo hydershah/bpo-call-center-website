@@ -41,7 +41,7 @@ const fitMd = `| Your goal | Program | Usually billed |
 | Stop missing calls at night or at peak | [After-hours answering and overflow](/services/after-hours-overflow) | Set in your proposal |
 | Keep and grow existing customers | [Customer retention](/services/customer-retention), [upselling and cross-selling](/services/upselling-cross-selling) | Per agent hour or hybrid |
 
-Weighing a per-appointment quote against an hourly one? Our guide to [what ten appointment setting vendors publish](/blog/appointment-setting-cost) lists their own prices as of 24 December 2026, whether per meeting, per seat, per month or per call, and turns the monthly plans into a cost per held meeting.`;
+Weighing a per-appointment quote against an hourly one? Our [appointment setting cost guide](/blog/appointment-setting-cost) sets ten vendors' published per-meeting, per-seat, monthly and per-call prices side by side, then converts most of the seat and retainer plans, and our hourly ranges, into a cost per held meeting.`;
 
 const homeFaqs: FAQ[] = [
   {
