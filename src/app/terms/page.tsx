@@ -4,7 +4,7 @@ import { buildMetadata } from "@/lib/seo";
 import { site } from "@/lib/site";
 
 export const metadata: Metadata = buildMetadata({
-  title: "Terms of Service",
+  title: "Terms of Service: Website Use and Liability",
   description: `The terms of service that govern your use of the ${site.name} website, including acceptable use, content disclaimers, intellectual property and liability.`,
   path: "/terms",
 });

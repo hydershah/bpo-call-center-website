@@ -39,7 +39,9 @@ const fitMd = `| Your goal | Program | Usually billed |
 | Call lists and build pipeline | [Outbound call center services](/services/outbound-call-center), [cold calling](/services/cold-calling), [telemarketing](/services/telemarketing) | Per agent hour |
 | Answer sales and support lines | [Inbound call center services](/services/inbound-call-center), [customer service outsourcing](/services/customer-service) | Per agent hour |
 | Stop missing calls at night or at peak | [After-hours answering and overflow](/services/after-hours-overflow) | Set in your proposal |
-| Keep and grow existing customers | [Customer retention](/services/customer-retention), [upselling and cross-selling](/services/upselling-cross-selling) | Per agent hour or hybrid |`;
+| Keep and grow existing customers | [Customer retention](/services/customer-retention), [upselling and cross-selling](/services/upselling-cross-selling) | Per agent hour or hybrid |
+
+Weighing a per-appointment quote against an hourly one? Our guide to [what ten appointment setting vendors publish](/blog/appointment-setting-cost) lists their own prices as of 24 December 2026, whether per meeting, per seat, per month or per call, and turns the monthly plans into a cost per held meeting.`;
 
 const homeFaqs: FAQ[] = [
   {

@@ -530,7 +530,7 @@ export const tradeReviews: Record<string, Partial<Offering>> = Object.fromEntrie
   ["plumbing", "hvac", "property-management", "contractors", "real-estate", "it-msp", "electrician", "restoration", "pest-control", "roofing", "towing", "locksmith", "garage-door", "snow-removal", "appliance-repair", "auto-repair"].map(
     (slug) => [
       slug,
-      { updated: slug === "auto-repair" ? "2026-12-26" : slug === "appliance-repair" ? "2026-12-25" : slug === "snow-removal" ? "2026-12-24" : slug === "garage-door" ? "2026-12-23" : slug === "locksmith" ? "2026-12-22" : slug === "towing" ? "2026-12-21" : slug === "real-estate" ? "2026-12-17" : slug === "it-msp" ? "2026-12-10" : "2026-12-08" },
+      { updated: slug === "property-management" ? "2026-12-28" : slug === "auto-repair" ? "2026-12-26" : slug === "appliance-repair" ? "2026-12-25" : slug === "snow-removal" ? "2026-12-24" : slug === "garage-door" ? "2026-12-23" : slug === "locksmith" ? "2026-12-22" : slug === "towing" ? "2026-12-21" : slug === "real-estate" ? "2026-12-17" : slug === "it-msp" ? "2026-12-10" : "2026-12-08" },
     ],
   ),
 );
