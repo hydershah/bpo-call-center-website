@@ -4,7 +4,7 @@ import { buildMetadata } from "@/lib/seo";
 import { site } from "@/lib/site";
 
 export const metadata: Metadata = buildMetadata({
-  title: "Privacy Policy",
+  title: "Privacy Policy: Data We Collect, Use and Share",
   description: `Read how ${site.name} collects, uses, shares and protects personal information submitted through this website, and the privacy choices available to you.`,
   path: "/privacy-policy",
 });
