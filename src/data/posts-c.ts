@@ -296,6 +296,8 @@ How to read the table:
 - **AnswerFirst** is shown as a range because its per-minute rate falls with usage; the page does not publish the breakpoints.
 - **Callbrisk** is handle time ÷ 60 × the hourly rate, before any minimum its proposal sets. At very low volume, a minimum can outweigh the hourly arithmetic.
 
+For a wider field than the eight services here, our guide to [answering service prices by pricing model](/blog/answering-service-cost) sets out the plans of 11 providers as re-read on 23 December 2026, with the overage rate and billing increment each pricing page states, and what 30-second or full-minute rounding adds to a short message call.
+
 ## Which service fits which portfolio
 
 - **You run on Buildium and want a price that does not move with the weather:** Buildium's contact center bills per unit and connects to your account.
