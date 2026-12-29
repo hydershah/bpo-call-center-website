@@ -289,11 +289,11 @@ Calls can also be turned into same-call hand-offs; see how [live transfers](/ser
 
 An outsourced telesales team spends its shift on people who can buy during the call. A typical day mixes inbound calls from your ads or renewal notices, callbacks to people who asked for a quote or left an order unfinished, and calls to current customers about renewals and upgrades. Each sale ends the same way: the agent states the price and terms, takes payment, records the customer's agreement and enters the order in your system.
 
-**How it differs from a consumer telemarketing program.** A B2C [outsourced telemarketing](/services/telemarketing) program is often judged on conversations, sign-ups or appointments that someone else turns into revenue. Telesales is judged on sales that stay sold, so the report to read is revenue per agent hour beside cancellations and chargebacks. And because the agent takes the money, the Telemarketing Sales Rule's payment provisions apply to every sale:
+**How it differs from a consumer telemarketing program.** A B2C [outsourced telemarketing](/services/telemarketing) program is often judged on conversations, sign-ups or appointments that someone else turns into revenue. Telesales is judged on sales that stay sold, so the report to read is revenue per agent hour beside cancellations and chargebacks. And because the agent takes the money, the Telemarketing Sales Rule's payment provisions reach most consumer telesales calls, including outbound calls and any upsell. A call the consumer places in response to an ad is usually exempt from most of the rule, but not from the payment-method ban in the second point ([16 CFR 310.6(b)(4)–(6)](${TSR_310_6})):
 
 - Before any charge, the customer must give express informed consent, both to paying and to the account that will be billed. If the seller can charge an account without getting the number from the customer on the call, and a free trial later converts to paid, the caller must collect at least the last four digits of that account and keep an audio recording of the whole transaction ([16 CFR 310.4(a)(7)](${TSR_310_4})).
-- A remotely created check or other remotely created payment order, a cash-to-cash money transfer and a cash reload mechanism cannot be accepted as payment ([16 CFR 310.4(a)(9)–(10)](${TSR_310_4})).
-- Calls selling to businesses are exempt from most of the rule, but not from its bans on misrepresenting material terms or making false statements to induce payment ([16 CFR 310.6(b)(7)](${TSR_310_6})).
+- The seller or telemarketer may not create a remotely created check or other remotely created payment order as payment, or accept a cash-to-cash money transfer or a cash reload mechanism ([16 CFR 310.4(a)(9)–(10)](${TSR_310_4})).
+- Calls selling to businesses are exempt from most of the rule, but not from its bans on misrepresenting material terms or making false statements to induce payment, and the exemption does not cover calls selling nondurable office or cleaning supplies ([16 CFR 310.6(b)(7)](${TSR_310_6})).
 
 **What sets the price.** Telesales outsourcing companies price from the same inputs, so brief each one identically:
 
@@ -340,7 +340,7 @@ Read 22 December 2026 (eCFR current to 18 December 2026).
 Read 29 December 2026 (eCFR current to 23 December 2026).
 
 - Federal Trade Commission, Telemarketing Sales Rule, [16 CFR 310.4(a)(7), (a)(9) and (a)(10)](${TSR_310_4}) (express informed consent to a charge; preacquired account information with a free-to-pay conversion; payment methods a telemarketer may not accept).
-- Federal Trade Commission, Telemarketing Sales Rule, [16 CFR 310.6(b)(7)](${TSR_310_6}) (calls to businesses, and why 310.3(a)(2) and (a)(4), on misrepresentation and false statements, still reach them).
+- Federal Trade Commission, Telemarketing Sales Rule, [16 CFR 310.6(b)(4)–(7)](${TSR_310_6}) (calls the customer starts, and which parts of the rule still apply; calls to businesses, and why 310.3(a)(2) and (a)(4), on misrepresentation and false statements, still reach them).
 - Federal Trade Commission, Telemarketing Sales Rule, [16 CFR 310.2](${TSR_310_2}) (definitions of preacquired account information, free-to-pay conversion, remotely created payment order, cash-to-cash money transfer and cash reload mechanism).`,
   },
 

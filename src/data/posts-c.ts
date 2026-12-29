@@ -239,6 +239,7 @@ All read on 15 December 2026 on each company's own website:
     excerpt:
       "AnswerFirst, Abby Connect, Buildium, MAP Communications, PATLive, Smith.ai, Specialty Answering Service and Callbrisk, compared on what each publishes about price, billing and tenant maintenance emergencies, with a normal month and a cold-snap month priced on every plan.",
     date: "2026-12-15",
+    updated: "2026-12-29",
     category: "Buyer's guide",
     primaryKeyword: "best answering service for property management",
     body: `The best answering service for property management is the one whose bill and emergency rules fit your portfolio. Pay-as-you-go per-minute plans start at $30–$49 a month plus $1.37–$2.99 a minute, Buildium charges $0.70–$1.10 per unit, and Callbrisk, which publishes this comparison, bills handle time per agent hour at $25–$45 onshore.
@@ -296,7 +297,7 @@ How to read the table:
 - **AnswerFirst** is shown as a range because its per-minute rate falls with usage; the page does not publish the breakpoints.
 - **Callbrisk** is handle time ÷ 60 × the hourly rate, before any minimum its proposal sets. At very low volume, a minimum can outweigh the hourly arithmetic.
 
-For a wider field than the eight services here, our guide to [answering service prices by pricing model](/blog/answering-service-cost) sets out the plans of 11 providers as re-read on 23 December 2026, with the overage rate and billing increment each pricing page states, and what 30-second or full-minute rounding adds to a short message call.
+For a wider field than the eight services here, our guide to [answering service prices by pricing model](/blog/answering-service-cost) sets out the plans of 11 providers as re-read on 23 December 2026, with each plan's overage rate and billing increment where its pricing page states them, and what 30-second or full-minute rounding adds to a short message call.
 
 ## Which service fits which portfolio
 
