@@ -205,7 +205,7 @@ Lending leads are usually shared with, or compared against, other lenders, so th
 The servicing side (authenticated account support for lenders and fintechs) is described in the sections below. Billing models are on the [pricing page](/pricing); hand-offs can run as [live transfers](/services/live-transfers) or [appointments](/services/appointment-setting).`,
   },
 
-  roofing: { updated: "2026-12-15" },
+  roofing: { updated: "2026-12-29" },
   hvac: { updated: "2026-12-08" },
   "home-services": { updated: "2026-12-08" },
 
