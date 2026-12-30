@@ -682,6 +682,8 @@ The right-hand column matters as much as the tier. Many disputes about after-hou
 
 Two rules sit above the whole table. If anyone describes injury, fire or danger to life, the first instruction is to call 911, and the page follows. And when several units in one building call about one failure, the agent adds each caller to the open incident, so the on-call tech gets one updated page rather than five separate ones.
 
+Weather drives two rows of this list: a cold snap brings the no-heat calls, a heat wave the no-cooling ones. If those nights go to an answering service billed by the minute, our [HVAC answering price comparison](/blog/best-answering-services-hvac) prices a 600-minute month and a heat-wave month at three times the calls on eight services' published plans, read 25 December 2026, so you can see how far the bill moves when the phones get busy.
+
 ## Where the law sets the floor
 
 Habitability laws do not tell you which calls to page at night, but they decide which conditions you cannot leave in the routine queue. The examples below show how differently states write the floor; check the rules for every state and city where you manage units.

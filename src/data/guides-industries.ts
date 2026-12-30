@@ -534,11 +534,25 @@ Related: [lead qualification process](/blog/lead-qualification-process), [live t
   },
 
   nonprofit: {
-    updated: "2026-12-08",
+    updated: "2026-12-30",
     guideTitle: "Nonprofit fundraising calls: disclosures, pledges and cost",
     guide: `## What a charitable call must say
 
 When a telemarketer calls on a charity's behalf, the Telemarketing Sales Rule requires two prompt disclosures: the name of the charitable organization, and that the caller is asking for a donation ([16 CFR 310.4(e)](https://www.ecfr.gov/current/title-16/chapter-I/subchapter-C/part-310/section-310.4)). Donors who ask not to be called again by or for that charity are not called again. Many states also require professional fundraisers to register; check yours before launch.
+
+## Do Not Call, prerecorded messages and cell phones on a fundraising call
+
+Federal calling rules treat a call that asks for a donation differently from a sales call. Each row below gives the rule and the section it comes from, read on eCFR on 30 December 2026. State charitable solicitation laws (registration, filed contracts, extra disclosures) differ by state and are not summarised here.
+
+| Situation | What the federal text says | Section |
+|---|---|---|
+| The National Do Not Call Registry lists the number | The FTC's registry rule is written for calls that try to sell goods or services, so a call asking only for a donation falls outside it. The FCC's national registry rule applies to "telephone solicitation", a term that excludes calls "by or on behalf of a tax-exempt nonprofit organization" | [16 CFR 310.4(b)(1)(iii)(B)](${TSR_310_4}); [47 CFR 64.1200(f)(15)(iii)](${TCPA_64_1200}) |
+| The donor asked not to be called again | A telemarketer may not call a person who has said they do not want calls made on behalf of that charity, so the charity's own do-not-call list binds the paid caller | [16 CFR 310.4(b)(1)(iii)(A)](${TSR_310_4}) |
+| A prerecorded fundraising message | A telemarketer may send one only to a member of, or previous donor to, the charity, and the message must give the required disclosures and an automated opt-out that adds the number to the charity's do-not-call list | [16 CFR 310.4(b)(1)(v)(B)](${TSR_310_4}) |
+| Autodialed or prerecorded calls to cell phones | They need the called person's prior express consent. For calls by or for a tax-exempt nonprofit, the FCC asks for prior express consent rather than the prior express written consent it requires for telemarketing | [47 CFR 64.1200(a)(1)-(2)](${TCPA_64_1200}) |
+| Prerecorded calls to a home phone | A tax-exempt nonprofit's prerecorded calls to a residential line need no consent if there are no more than three in any consecutive 30-day period and opt-out requests are honored; more calls need the person's prior express consent | [47 CFR 64.1200(a)(3)(iv)](${TCPA_64_1200}) |
+
+This is a summary of the federal text, not legal advice; have counsel confirm the rules for each state you call.
 
 ## Programs and when to run them
 
@@ -553,7 +567,14 @@ When a telemarketer calls on a charity's behalf, the Telemarketing Sales Rule re
 
 As arithmetic only: 160 nearshore agent hours cost $1,280–$2,880 at the published range. If they secure 120 pledges averaging $60 and 80% are fulfilled, that is $5,760 raised for that month's calling. Use your own pledge rate and average gift before deciding.
 
-Related: [customer retention-style outreach](/services/customer-retention), [inbound lines for appeals](/services/inbound-call-center) and our [compliance page](/compliance).`,
+Related: [customer retention-style outreach](/services/customer-retention), [inbound lines for appeals](/services/inbound-call-center) and our [compliance page](/compliance).
+
+## Sources
+
+Read 30 December 2026 (eCFR text dated 24 December 2026).
+
+- Federal Trade Commission, Telemarketing Sales Rule, [16 CFR 310.4](${TSR_310_4}): paragraph (e), the two disclosures in a call asking for a donation; (b)(1)(iii)(A) and (B), the do-not-call list kept for the seller or charity and the registry rule; (b)(1)(v)(B), prerecorded calls to members and previous donors.
+- Federal Communications Commission, [47 CFR 64.1200](${TCPA_64_1200}): (a)(1) and (a)(2), consent for autodialed and prerecorded calls; (a)(3)(iv), prerecorded calls to residential lines by tax-exempt nonprofits; (f)(15)(iii), the definition of telephone solicitation.`,
   },
 
   "retail-ecommerce": {
