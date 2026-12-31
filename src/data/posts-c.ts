@@ -135,6 +135,7 @@ Read on 15 December 2026:
     excerpt:
       "Which forwarding type to use, the codes AT&T, Verizon, T-Mobile and Xfinity publish for each, how to schedule after-hours forwarding in a VoIP system, and the test calls to place before go-live.",
     date: "2026-12-15",
+    updated: "2026-12-31",
     category: "Guides",
     primaryKeyword: "how to forward calls to answering service",
     body: `To forward calls to an answering service, switch on call forwarding for the number customers dial and point it at the number the service gives you. Choose all calls, unanswered or busy calls, or an after-hours schedule, then place test calls. Callbrisk answers forwarded lines and bills handle time per agent hour at its published rates.
@@ -152,7 +153,7 @@ The codes differ by carrier and line type, so the table below takes each one fro
 | Scheduled (time of day) | A phone system rule forwards at set hours, weekends and holidays | After-hours coverage without anyone remembering to dial a code |
 | Selective | Only calls from numbers on a list forward | Rarely for an answering service; useful for routing a few key callers |
 
-A common setup combines them: no-answer and busy forwarding during business hours for overflow, and all-call or scheduled forwarding after closing. Each type you turn on needs its own test. If you take calls from the road, for example while hooking up a vehicle, no-answer forwarding left on all day lets the service catch what you cannot pick up; our [towing answering service](/services/answering-services/towing) page shows how those calls are sorted.
+A common setup combines them: no-answer and busy forwarding during business hours for overflow, and all-call or scheduled forwarding after closing. Each type you turn on needs its own test. All-call forwarding also sends spam, wrong numbers and hang-ups to the service, and plans differ on whether those calls are billed: [how answering services count minutes and calls](/blog/answering-service-cost#how-do-answering-services-count-minutes-and-calls) sets out what each provider's page said on 23 December 2026 about billing spam, wrong-number and short calls and after-call wrap-up, including where a page says nothing. If you take calls from the road, for example while hooking up a vehicle, no-answer forwarding left on all day lets the service catch what you cannot pick up; our [towing answering service](/services/answering-services/towing) page shows how those calls are sorted.
 
 ## Carrier codes, from each carrier's own help page
 

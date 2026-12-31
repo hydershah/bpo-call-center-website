@@ -9,6 +9,7 @@ const TSR_310_4 = "https://www.law.cornell.edu/cfr/text/16/310.4";
 const TSR_310_6 = "https://www.law.cornell.edu/cfr/text/16/310.6";
 const FTC_TSR_GUIDE = "https://www.ftc.gov/business-guidance/resources/complying-telemarketing-sales-rule";
 const FCC_64_1200 = "https://www.law.cornell.edu/cfr/text/47/64.1200";
+const TSR_2024_FR = "https://www.federalregister.gov/documents/2024/04/16/2024-07180/telemarketing-sales-rule";
 const FL_501_616 = "https://www.flsenate.gov/Laws/Statutes/2025/501.616";
 const FL_501_059 = "https://www.flsenate.gov/Laws/Statutes/2025/501.059";
 
@@ -447,6 +448,23 @@ Agree in writing who owns lists, notes and recordings created on your program, a
 ## B2B calling rules in brief
 
 Most business-to-business calls are exempt from the FTC's Telemarketing Sales Rule, with exceptions the [telemarketing page](/services/telemarketing) explains. Calls that reach mobile phones still fall under FCC rules, and requests to stop calling are honored. Our [compliance approach](/compliance) covers scrubbing and recording. This is not legal advice.
+
+The federal text behind that summary, read on 31 December 2026:
+
+| Situation on a B2B appointment call | What the federal text says | Section |
+|---|---|---|
+| A call asking a business to buy goods or services | Exempt from most of the Telemarketing Sales Rule, with two prohibitions that still apply: misrepresenting the material information the rule lists, such as total cost, restrictions or refund terms, and any false or misleading statement used to get the business to pay. Both have reached B2B calls since 16 May 2024 | [16 CFR 310.6(b)(7)(i)](${TSR_310_6}); [89 FR 26760](${TSR_2024_FR}) |
+| A call selling nondurable office or cleaning supplies at retail | The business-to-business exemption does not apply, though the rule's do-not-call registry and recordkeeping provisions still do not reach these sellers | [16 CFR 310.6(b)(7)(ii)](${TSR_310_6}) |
+| A prospect's number is a cell phone | A call made with an automatic telephone dialing system, or with a recorded or artificial voice, needs the called person's prior express consent, in writing when the call is telemarketing or includes an advertisement, with exceptions such as emergency calls. A call an agent dials by hand and speaks on live is outside that consent rule, but the calling-hours and do-not-call rules still reach wireless numbers | [47 CFR 64.1200(a)(1)(iii), (a)(2), (e)](${FCC_64_1200}) |
+| The National Do Not Call Registry | Under the FCC's text, no telephone solicitation may go to a residential subscriber who has put the number on the registry, and paragraph (e) applies it to wireless numbers; the text does not reach business lines | [47 CFR 64.1200(c)(2), (e)](${FCC_64_1200}) |
+
+The consent rule covers every mobile number, business or not, and an owner's personal mobile on a "business" list may be on the registry. Scrub and log those numbers as you would consumer numbers.
+
+### Sources
+
+- Federal Trade Commission, Telemarketing Sales Rule, [16 CFR 310.6(b)(7)](${TSR_310_6}) (Cornell LII text, amended through 89 FR 99075, 10 December 2024): the business-to-business exemption and its two exceptions.
+- Federal Trade Commission, [final rule amending the Telemarketing Sales Rule, 89 FR 26760](${TSR_2024_FR}) (16 April 2024): the two prohibitions extended to B2B calls, in force from 16 May 2024.
+- Federal Communications Commission, [47 CFR 64.1200](${FCC_64_1200}) (Cornell LII text): (a)(1)(iii) and (a)(2), consent for autodialed and prerecorded calls to cell phones; (c)(2), the national do-not-call registry rule; (e), wireless numbers.
 
 ## When B2B appointment setting is the wrong buy
 
