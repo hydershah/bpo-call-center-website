@@ -12,6 +12,8 @@ const TSR_310_4 = "https://www.ecfr.gov/current/title-16/chapter-I/subchapter-C/
 const TSR_310_5 = "https://www.ecfr.gov/current/title-16/chapter-I/subchapter-C/part-310/section-310.5";
 const TSR_310_2 = "https://www.ecfr.gov/current/title-16/chapter-I/subchapter-C/part-310/section-310.2";
 const TSR_310_6 = "https://www.ecfr.gov/current/title-16/chapter-I/subchapter-C/part-310/section-310.6";
+const ROSCA_8403 = "https://www.law.cornell.edu/uscode/text/15/8403";
+const REG_F_1006 = "https://www.ecfr.gov/current/title-12/chapter-X/part-1006";
 const TCPA_64_1200 = "https://www.ecfr.gov/current/title-47/chapter-I/subchapter-B/part-64/subpart-L/section-64.1200";
 
 export const serviceGuides: Record<string, Partial<Offering>> = {
@@ -345,7 +347,7 @@ Read 29 December 2026 (eCFR current to 23 December 2026).
   },
 
   "customer-acquisition": {
-    updated: "2026-12-08",
+    updated: "2027-01-01",
     guideTitle: "Customer acquisition services: which stage to outsource",
     guide: `## The acquisition funnel, stage by stage
 
@@ -370,7 +372,21 @@ Customer acquisition cost (CAC) is what you spend to win one customer. For the p
 - A named owner on your side for leads that come back as poor fit
 - Weekly review of win rate by lead source, so the program can drop sources that do not convert
 
-Agree these rules before the first dial; on Callbrisk programs they are settled in the discovery and set-up steps, and the [five steps from discovery to scale](/how-it-works) show when each one is signed off. Per-hour, per-result and hybrid options are compared on our [pricing page](/pricing).`,
+Agree these rules before the first dial; on Callbrisk programs they are settled in the discovery and set-up steps, and the [five steps from discovery to scale](/how-it-works) show when each one is signed off. Per-hour, per-result and hybrid options are compared on our [pricing page](/pricing).
+
+## Outsourced customer acquisition and retention: how much to hand off
+
+A company that outsources customer acquisition can choose from three scopes. The right one depends on where customers are lost: before the sale, at the hand-off, or in the first months after it.
+
+| What you hand off | When it fits | What to settle first |
+|---|---|---|
+| One acquisition stage, such as speed-to-lead calls or qualification | Your closers convert well, but new leads wait hours for a first call | One written definition of a qualified lead, and a CRM log of every hand-off |
+| The whole acquisition funnel, from first call to close | You have no phone team of your own, or need one quickly for a new market | A cost-per-customer target and source-to-customer tracking before launch |
+| Acquisition plus retention: welcome calls, a save desk and win-back calls | Customers who leave early wipe out what each one cost to win | One customer record that both teams work from |
+
+The third scope keeps one team answerable for whether a customer stays long enough to pay back the cost of winning them. Whatever the scope, a customer's request to stop calling covers your sales and win-back calls alike under the FCC's rule on company-specific do-not-call lists ([47 CFR 64.1200(d)](${TCPA_64_1200})). What save-desk, outreach and win-back programs involve is set out under [customer retention services](/services/customer-retention).
+
+Whichever scope you choose, start with a pilot whose length, volume, KPIs and pricing are agreed up front, then widen the scope once the numbers are in.`,
   },
 
   "upselling-cross-selling": {
@@ -403,7 +419,7 @@ The number that decides whether a program pays: added revenue ÷ agent hours. As
   },
 
   "customer-retention": {
-    updated: "2026-12-08",
+    updated: "2027-01-01",
     guideTitle: "Customer retention services: save desk, outreach and win-back",
     guide: `## Three retention programs and when to use each
 
@@ -419,10 +435,10 @@ As an illustration of the method, not a forecast: 400 cancellation calls a month
 
 ## Rules that protect the customer and you
 
-- Never make cancelling harder than signing up; agents must process a firm cancellation request
-- Offer only what your policy allows, and record the offer and the answer
-- Payment-reminder calls about a debt can fall under debt-collection rules; tell us if your program involves them so counsel can review
-- Win-back calls to former customers follow the same Do Not Call and calling-hour rules as any outbound program; see our [compliance page](/compliance)
+- **Cancelling.** Never make cancelling harder than signing up; agents process a firm cancellation request. For anything sold online with automatic recurring charges, the Restore Online Shoppers' Confidence Act requires "simple mechanisms" for a consumer to stop those charges ([15 U.S.C. 8403](${ROSCA_8403})), and many states have automatic-renewal laws of their own, so have counsel review the cancellation path.
+- **Offers.** Offer only what your policy allows, and record the offer and the answer.
+- **Payment reminders.** Calls about a past-due debt can fall under the Fair Debt Collection Practices Act and the CFPB's Regulation F, which cover anyone collecting consumer debts owed to someone else, including an outsourced team calling on your behalf, and creditors collecting under another name ([12 CFR part 1006](${REG_F_1006})); some state laws also reach creditors. Tell us if your program involves them so counsel can review.
+- **Win-back calls.** If a former customer has since joined the National Do Not Call Registry, they may still be called for 540 days after their last purchase or transaction under the Telemarketing Sales Rule of the FTC ([16 CFR 310.2](${TSR_310_2})), or 18 months under the FCC's version ([47 CFR 64.1200(f)(5)](${TCPA_64_1200})), unless the customer has asked your company not to call. This exception does not cover autodialed or prerecorded calls to mobile numbers, which need the customer's consent. Each call falls inside the 8 a.m.–9 p.m. federal window, counted in the customer's time zone, or inside any shorter window their state sets ([47 CFR 64.1200(c)(1)](${TCPA_64_1200}); [16 CFR 310.4(c)](${TSR_310_4})), and each do-not-call request is added to your own company list ([47 CFR 64.1200(d)](${TCPA_64_1200})). See our [compliance page](/compliance) for the steps a program can include.
 
 ## What to send before a retention program starts
 
@@ -431,7 +447,16 @@ As an illustration of the method, not a forecast: 400 cancellation calls a month
 - Your churn and save numbers today, so the program has a baseline
 - The systems agents need to see plan, usage and billing history
 
-Retention calls pair naturally with [upselling and cross-selling](/services/upselling-cross-selling) and with [customer service outsourcing](/services/customer-service). Pricing for each billing model is on the [pricing page](/pricing).`,
+Retention calls pair naturally with [upselling and cross-selling](/services/upselling-cross-selling) and with [customer service outsourcing](/services/customer-service). Pricing for each billing model is on the [pricing page](/pricing).
+
+## Sources
+
+Read 1 January 2027.
+
+- Restore Online Shoppers' Confidence Act, [15 U.S.C. 8403](${ROSCA_8403}) (online sales with automatic recurring charges, and the simple way to stop them).
+- Consumer Financial Protection Bureau, Regulation F, [12 CFR part 1006](${REG_F_1006}) (debt collection practices).
+- FCC telephone consumer protection rules, [47 CFR 64.1200](${TCPA_64_1200}) (paragraph (c)(1), calling times; (d), company do-not-call lists; (f)(5), the established business relationship).
+- The FTC's telemarketing rule, [16 CFR 310.2](${TSR_310_2}) (what counts as an established business relationship) and [16 CFR 310.4(c)](${TSR_310_4}) (permitted calling times).`,
   },
 
   "customer-service": {
@@ -561,7 +586,7 @@ export const tradeReviews: Record<string, Partial<Offering>> = Object.fromEntrie
   ["plumbing", "hvac", "property-management", "contractors", "real-estate", "it-msp", "electrician", "restoration", "pest-control", "roofing", "towing", "locksmith", "garage-door", "snow-removal", "appliance-repair", "auto-repair"].map(
     (slug) => [
       slug,
-      { updated: slug === "property-management" ? "2026-12-28" : slug === "auto-repair" ? "2026-12-26" : slug === "appliance-repair" ? "2026-12-25" : slug === "snow-removal" ? "2026-12-24" : slug === "garage-door" ? "2026-12-23" : slug === "locksmith" ? "2026-12-22" : slug === "towing" ? "2026-12-21" : slug === "real-estate" ? "2026-12-17" : slug === "it-msp" ? "2026-12-10" : "2026-12-08" },
+      { updated: slug === "property-management" ? "2026-12-28" : slug === "auto-repair" ? "2026-12-26" : slug === "appliance-repair" ? "2026-12-25" : slug === "snow-removal" ? "2027-01-01" : slug === "garage-door" ? "2026-12-23" : slug === "locksmith" ? "2026-12-22" : slug === "towing" ? "2026-12-21" : slug === "real-estate" ? "2026-12-17" : slug === "it-msp" ? "2026-12-10" : "2026-12-08" },
     ],
   ),
 );
